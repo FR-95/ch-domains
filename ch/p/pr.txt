@@ -1015,7 +1015,6 @@ prajaneli.ch
 prajer.ch
 prajerfamily.ch
 prajudizienbuch.ch
-prak-tisch.ch
 prak-tische.ch
 prak.ch
 prak.gnu.ch
@@ -3928,6 +3927,7 @@ praxis-panakeia.ch
 praxis-panier.ch
 praxis-panzer.ch
 praxis-papak.ch
+praxis-pape.ch
 praxis-paradeplatz.ch
 praxis-parkhof.ch
 praxis-parterre.ch
@@ -7058,6 +7058,7 @@ praxistobler.ch
 praxistodeschini.ch
 praxistrachsel.ch
 praxistrainer.ch
+praxistranova.ch
 praxistransfer.ch
 praxistreff.ch
 praxistreuhand.ch
@@ -7526,8 +7527,6 @@ pre-consult.ch
 pre-convert.ch
 pre-crm.ch
 pre-cut-lids.ch
-pre-d-amignes.ch
-pre-damignes.ch
 pre-de-vert.ch
 pre-du-stand.ch
 pre-ealarmstarter.ch
@@ -7936,7 +7935,6 @@ precyclingsa.ch
 pred-sa.ch
 pred.ch
 preda-kulm.ch
-predamignes.ch
 predan.ch
 predar.ch
 predasca.ch
@@ -8330,6 +8328,7 @@ preisdschungel.ch
 preisduell.ch
 preise-computerkurse.ch
 preise-umzugsreinigung.ch
+preise-vergleichen.ch
 preise-wohnungsreinigung.ch
 preise.ch
 preise1x1.ch
@@ -8871,7 +8870,6 @@ premierssecoursalagare.ch
 premierssecoursbienne.ch
 premierssecoursneuchatel.ch
 premierssecourstactiques.ch
-premierstaff.ch
 premierstyle.ch
 premiersuisse.ch
 premierswiss.ch
@@ -9434,6 +9432,7 @@ premiumcut.ch
 premiumdach.ch
 premiumdashcam.ch
 premiumdashcams.ch
+premiumdates.ch
 premiumdeals.ch
 premiumdecken.ch
 premiumdelivery.ch
@@ -9703,7 +9702,6 @@ premiumspirits.ch
 premiumspitex.ch
 premiumsports.ch
 premiumsportsgroup.ch
-premiumstaff.ch
 premiumstelle24.ch
 premiumstickerei.ch
 premiumstore.ch
@@ -10310,7 +10308,6 @@ presence-magazine.ch
 presence-media.ch
 presence-mp.ch
 presence-plus.ch
-presence-posture.ch
 presence-pro.ch
 presence-sante.ch
 presence-sociale.ch
@@ -11047,7 +11044,6 @@ prestige-events.ch
 prestige-fashion.ch
 prestige-fo.ch
 prestige-gp.ch
-prestige-group.ch
 prestige-gym.ch
 prestige-habitat.ch
 prestige-hm.ch
@@ -11157,7 +11153,6 @@ prestigeflow.ch
 prestigefoods.ch
 prestigegp.ch
 prestigegraphique.ch
-prestigegroup.ch
 prestigehairdesignbasel.ch
 prestigehairlounge.ch
 prestigehome.ch
@@ -11781,6 +11776,7 @@ preventiondangersnaturels.ch
 preventiondelinfection.ch
 preventiondusuicide-cantondeberne.ch
 preventionecrans.ch
+preventionhub.ch
 preventionincendies.ch
 preventioninsurer.ch
 preventionjuridique.ch
@@ -12292,6 +12288,10 @@ priba.ch
 priban.ch
 pribanic.ch
 pribasys.ch
+pribblyagentur.ch
+pribblydigital.ch
+pribblystudio.ch
+pribblyteam.ch
 pribe-plus.ch
 pribe-support.ch
 pribe.ch
@@ -12474,6 +12474,7 @@ prideboys.ch
 pridebride.ch
 pridebrideevents.ch
 pridefashion.ch
+pridefest.ch
 pridefestival.ch
 pridefestivalzuerich.ch
 pridefestivalzurich.ch
@@ -14547,6 +14548,7 @@ primusgmbh.ch
 primusgroupag.ch
 primushairdesign.ch
 primusheilquelle.ch
+primushome-ag.ch
 primushome.ch
 primusit.ch
 primusled.ch
@@ -16475,6 +16477,7 @@ privacybydesign.ch
 privacybydesignswitzerland.ch
 privacycafe.ch
 privacycdn.ch
+privacychain.ch
 privacychameleon.ch
 privacycheck.ch
 privacychecker.ch
@@ -21395,7 +21398,6 @@ procrastination.ch
 procrea-eizellspende.ch
 procrea.ch
 procreaag.ch
-procreaevents.ch
 procrealab.ch
 procrearenovation.ch
 procreasocialfreezing.ch
@@ -21597,14 +21599,12 @@ prodart.ch
 prodartgold.ch
 prodartis.ch
 prodat-erp.ch
-prodat-sql.ch
 prodat.ch
 prodata-group.ch
 prodata.ch
 prodatagroup.ch
 prodatalgi.ch
 prodatamanagementservices.ch
-prodatatest.ch
 prodate.ch
 prodavi.ch
 prodavnica.ch
@@ -22171,7 +22171,6 @@ produitswellness.ch
 produki.ch
 produkionservice.ch
 produkt-automat.ch
-produkt-bewertungen.ch
 produkt-bilder.ch
 produkt-der-woche.ch
 produkt-der-zukunft.ch
@@ -22191,7 +22190,6 @@ produkt-shop.ch
 produkt-shopping.ch
 produkt-sieger.ch
 produkt-spuren.ch
-produkt-test.ch
 produkt-veredelung.ch
 produkt-video.ch
 produkt-visualisierung.ch
@@ -22418,7 +22416,6 @@ produktstore.ch
 produktstudio.ch
 produktsuche.ch
 produktsystem.ch
-produkttest.ch
 produkttester.ch
 produkttests.ch
 produkttipp.ch
@@ -24365,7 +24362,6 @@ progettodonna.ch
 progettoele.ch
 progettoelettricita.ch
 progettoenergia.ch
-progettoeventi.ch
 progettofiscale.ch
 progettogiubiasco.ch
 progettohaiti.ch
@@ -25242,6 +25238,7 @@ projectblackout.ch
 projectblanc.ch
 projectbook.ch
 projectboreas.ch
+projectbot.ch
 projectbrainstorm.ch
 projectbridge.ch
 projectbubbles.ch
@@ -25645,6 +25642,7 @@ projekt-nachkalkulation.ch
 projekt-netz.ch
 projekt-neuland.ch
 projekt-nocturne.ch
+projekt-nova.ch
 projekt-nube.ch
 projekt-offerte.ch
 projekt-office.ch
@@ -26111,6 +26109,7 @@ projektnavigation.ch
 projektneptun.ch
 projektnetz.ch
 projektneuland.ch
+projektnova.ch
 projekto-mechanik.ch
 projekto.ch
 projektoase.ch
@@ -28582,7 +28581,6 @@ prontokredit.ch
 prontolabs.ch
 prontolax.ch
 prontolegna.ch
-prontoline.ch
 prontolino.ch
 prontolux.ch
 prontomail.ch
@@ -29690,7 +29688,6 @@ proracor.ch
 proraetia.ch
 prorail.ch
 prorama.ch
-prorank.ch
 proranking.ch
 prorapid.ch
 prorapidmen.ch
@@ -31145,7 +31142,6 @@ protegard.ch
 protegas.ch
 protege-tique.ch
 protege-tiques.ch
-protege-toit.ch
 protege.ch
 protegedent.ch
 protegedents.ch
@@ -33592,7 +33588,6 @@ pryntad.ch
 prynto.ch
 pryntz.ch
 pryo.ch
-pryon.ch
 pryonix.ch
 pryor.ch
 pryorize.ch

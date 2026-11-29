@@ -3798,7 +3798,6 @@ gun-expo.ch
 gun-land.ch
 gun-lock.ch
 gun-marker.ch
-gun-oil.ch
 gun-parts.ch
 gun-restore.ch
 gun-shop.ch
@@ -4906,7 +4905,6 @@ gut-ibikon.ch
 gut-im-bett.ch
 gut-immo.ch
 gut-immobilienundfinanz-ag.ch
-gut-in-form.ch
 gut-inform.ch
 gut-informiert.ch
 gut-ink.ch
@@ -5553,7 +5551,6 @@ gutimbett.ch
 gutimbild.ch
 gutimport.ch
 gutimpuls.ch
-gutinform.ch
 gutins.ch
 gutinschuss.ch
 gutinstalliert.ch

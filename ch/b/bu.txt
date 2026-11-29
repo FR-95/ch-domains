@@ -1267,7 +1267,6 @@ buchhaltung-steuern.ch
 buchhaltung-stgallen.ch
 buchhaltung-thun.ch
 buchhaltung-und-services.ch
-buchhaltung-und-steuern.ch
 buchhaltung-vor-ort.ch
 buchhaltung-wahl.ch
 buchhaltung-waller.ch
@@ -1411,7 +1410,6 @@ buchhaltungssystem.ch
 buchhaltungssysteme.ch
 buchhaltungssystemen.ch
 buchhaltungstipps.ch
-buchhaltungstrobel.ch
 buchhaltungsuniversum.ch
 buchhaltungsvergleich.ch
 buchhaltungswerk.ch
@@ -2683,7 +2681,6 @@ budgetkredit.ch
 budgetkreditkarte.ch
 budgetkreuzfahrt.ch
 budgetkreuzfahrten.ch
-budgetkueche.ch
 budgetkurier.ch
 budgetkurs.ch
 budgetleasing.ch
@@ -6854,7 +6851,6 @@ buhubakery.ch
 buhurt.ch
 buhwil.ch
 bui-expo.ch
-bui-werte.ch
 bui.ch
 buiag.ch
 buiaga.ch
@@ -9042,6 +9038,7 @@ buntir.ch
 buntischundschwaerzlich.ch
 buntiundchrischi.ch
 buntiwaelt.ch
+buntkicktgut.ch
 buntlieben.ch
 buntmetall.ch
 buntmetalle.ch
@@ -10281,7 +10278,6 @@ burgerkingrvisp.ch
 burgerkingrwinterthur.ch
 burgerkit.ch
 burgerkorporation-liesberg.ch
-burgerkorporation-zwingen.ch
 burgerkorporation.ch
 burgerkurier.ch
 burgerlab.ch
@@ -10388,7 +10384,6 @@ burgerstein.ch
 burgersteinshop.ch
 burgersteinvitamine.ch
 burgersteinvitamines.ch
-burgerstocker.ch
 burgerstone.ch
 burgerswisspen.ch
 burgert.ch
@@ -13919,7 +13914,6 @@ busn.ch
 busnavetta.ch
 busnel.ch
 busnet.ch
-busnitch.ch
 buso.ch
 busoberthurgau.ch
 busoco.ch
@@ -13958,7 +13952,6 @@ buspro.ch
 buspro1.ch
 buspro2proffix.ch
 busproapps.ch
-busprofis.ch
 busproject.ch
 busproshop.ch
 buspruefung.ch
@@ -15171,6 +15164,7 @@ buyalskyy.ch
 buyamacintosh.ch
 buyandbuild.ch
 buyandhelp.ch
+buyandhold.ch
 buyandsell.ch
 buyandshow.ch
 buyanycar.ch

@@ -1914,6 +1914,7 @@ sharingglobal.ch
 sharinghome.ch
 sharingiscaring.ch
 sharingismyreligion.ch
+sharingkreis.ch
 sharingmatterssa.ch
 sharingmoments.ch
 sharingoffice.ch
@@ -3972,7 +3973,6 @@ shiba-furrer.ch
 shiba-ken.ch
 shiba-zucht.ch
 shiba.ch
-shibaandco.ch
 shibafurrer.ch
 shibainu.ch
 shibaken.ch
@@ -3989,7 +3989,6 @@ shibarigeneve.ch
 shibarigood.ch
 shibarigoods.ch
 shibarism.ch
-shibart.ch
 shibashi-emmental.ch
 shibashi-net.ch
 shibashi-qigong.ch
@@ -4069,6 +4068,7 @@ shieldlabs.ch
 shieldmail.ch
 shieldmassmode.ch
 shieldmaster.ch
+shieldofdogs.ch
 shieldone.ch
 shieldscan.ch
 shieldum.ch
@@ -8212,7 +8212,6 @@ showroom2go.ch
 showroom39.ch
 showroom77.ch
 showroomdesartistes.ch
-showroomdesreves.ch
 showroomify.ch
 showroomoutlet.ch
 showroomprive.ch

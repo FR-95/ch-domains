@@ -1139,6 +1139,7 @@ klaq.ch
 klar-a.ch
 klar-ah.ch
 klar-app.ch
+klar-apps.ch
 klar-autoglas.ch
 klar-beratung.ch
 klar-blick.ch
@@ -1193,6 +1194,7 @@ klar-text.ch
 klar-traum.ch
 klar-und-einfach.ch
 klar-und-froh.ch
+klar-vorsorgen.ch
 klar-webagentur.ch
 klar-werk.ch
 klar-wir-helfen.ch
@@ -1353,7 +1355,6 @@ klaresglas.ch
 klaresicht.ch
 klaresplus.ch
 klaresprache.ch
-klaresto.ch
 klaretexte.ch
 klareverhaeltnisse.ch
 klarevo.ch
@@ -2449,7 +2450,6 @@ klavierbauerverein.ch
 klavierbauschule.ch
 klaviercoach.ch
 klavierdiscount.ch
-klavierduo-holma.ch
 klavierduo.ch
 klaviere-fluegel.ch
 klaviere.ch
@@ -2503,7 +2503,6 @@ klavierparadies.ch
 klavierpodcast.ch
 klavierpoesie.ch
 klavierpunkt.ch
-klavierreparatur.ch
 klavierreparaturen.ch
 klavierrevision.ch
 klavierschule-biel.ch
@@ -4459,7 +4458,6 @@ klempnerarbeiten.ch
 klempnerdienst24h.ch
 klempnerei-basel.ch
 klempnerei-boedeli.ch
-klempnerei.ch
 klena.ch
 klenanzeigen.ch
 klenco.ch
@@ -5016,6 +5014,7 @@ klickversichert.ch
 klickvinyl.ch
 klickwelten.ch
 klickwerk.ch
+klickwerkspeich.ch
 klickwerkstatt.ch
 klickwert.ch
 klickwipf.ch
@@ -5677,7 +5676,6 @@ klimanotstandfrauenfeld.ch
 klimanotstandsplan.ch
 klimanova.ch
 klimaoase.ch
-klimaoasen-innerschweiz.ch
 klimaoffensive.ch
 klimaofferte.ch
 klimaoprema.ch
@@ -6793,7 +6791,6 @@ kloeti-karikaturen.ch
 kloeti-law.ch
 kloeti-maler.ch
 kloeti-pharmaconsulting.ch
-kloeti-schweiz.ch
 kloeti.ch
 kloetilaw.ch
 kloetipharmaconsulting.ch

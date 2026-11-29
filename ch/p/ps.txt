@@ -463,6 +463,7 @@ psa-indice.ch
 psa-insurance-online.ch
 psa-insurance-solutions.ch
 psa-kurse.ch
+psa-lagerzentrale.ch
 psa-logistics.ch
 psa-miete.ch
 psa-mobil.ch
@@ -2188,7 +2189,6 @@ psychiatrie-grenchen.ch
 psychiatrie-hess.ch
 psychiatrie-horgen-affoltern.ch
 psychiatrie-im-alter.ch
-psychiatrie-info.ch
 psychiatrie-integrative.ch
 psychiatrie-interlaken.ch
 psychiatrie-interventionnelle.ch
@@ -3183,7 +3183,6 @@ psychosophia.ch
 psychosozial-ag.ch
 psychosozial-brugg.ch
 psychosozial.ch
-psychosoziale-abklaerung.ch
 psychosoziale-ambulante-pflege.ch
 psychosoziale-begleitung.ch
 psychosoziale-beraterin.ch
@@ -3198,7 +3197,6 @@ psychosoziale-beratung-winterthur.ch
 psychosoziale-beratung-zug.ch
 psychosoziale-beratung.ch
 psychosoziale-beratung50plus.ch
-psychosoziale-beratungen.ch
 psychosoziale-beratungsstelle.ch
 psychosoziale-betreuung.ch
 psychosoziale-entwicklung.ch
@@ -3729,6 +3727,7 @@ psychotherapie-kinder.ch
 psychotherapie-kippel.ch
 psychotherapie-kirstentimmer.ch
 psychotherapie-klaeusler.ch
+psychotherapie-kleeblatt.ch
 psychotherapie-klinik.ch
 psychotherapie-knapp.ch
 psychotherapie-kocaman.ch

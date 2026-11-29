@@ -2318,7 +2318,6 @@ skillandmove.ch
 skillandyou.ch
 skillanyou.ch
 skillathletic-lugano.ch
-skillathletic.ch
 skillathon.ch
 skillatics.ch
 skillaware.ch
@@ -3175,6 +3174,7 @@ skinly.ch
 skinmag.ch
 skinmagic.ch
 skinmaschinen.ch
+skinmask.ch
 skinmatch.ch
 skinmc.ch
 skinmed-cosmetology.ch
@@ -4430,6 +4430,7 @@ skognist.ch
 skogprinsesse.ch
 skogr.ch
 skograproductions.ch
+skogsdroem.ch
 skogskobold.ch
 skogsvard.ch
 skok.ch
@@ -6256,7 +6257,6 @@ skytag.ch
 skytale-security.ch
 skytale.ch
 skytalents.ch
-skytalesecurity.ch
 skytanking.ch
 skytax.ch
 skytaxi.ch

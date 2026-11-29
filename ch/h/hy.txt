@@ -9,7 +9,6 @@ hy-ls.ch
 hy-phen.ch
 hy-pro.ch
 hy-save.ch
-hy-seeds.ch
 hy-speed.ch
 hy-tech-glass.ch
 hy-tech.ch
@@ -231,7 +230,6 @@ hybridevent.ch
 hybridfahren.ch
 hybridfahrzeug.ch
 hybridfahrzeuge.ch
-hybridfenster.ch
 hybridfilter.ch
 hybridfilters.ch
 hybridgames.ch
@@ -374,6 +372,7 @@ hydraclear.ch
 hydracompute.ch
 hydraconsult.ch
 hydracy.ch
+hydradelta.ch
 hydrae.ch
 hydrafacial-kosmetik.ch
 hydrafacial-lausanne.ch
@@ -890,7 +889,6 @@ hydronatural.ch
 hydronet.ch
 hydronevisions.ch
 hydronexxt.ch
-hydronics.ch
 hydronix.ch
 hydronova.ch
 hydronylon.ch
@@ -1946,6 +1944,7 @@ hypermartialarts.ch
 hypermatrix.ch
 hypermed.ch
 hypermedia.ch
+hypermens.ch
 hypermiler.ch
 hypermiling.ch
 hypermind.ch
@@ -2038,7 +2037,6 @@ hyperstrong.ch
 hyperstudio.ch
 hyperstuffworks.ch
 hypersuper.ch
-hypersuv.ch
 hyperswiss.ch
 hypersymmetrics.ch
 hypertalent.ch
@@ -3353,7 +3351,6 @@ hypnosepayerne.ch
 hypnoseperle.ch
 hypnosepnl.ch
 hypnosepodcast.ch
-hypnoseportal.ch
 hypnosepourtous.ch
 hypnosepower.ch
 hypnosepraxis-baden.ch
@@ -4546,7 +4543,6 @@ hyse.ch
 hyseb.ch
 hysec.ch
 hyseco.ch
-hyseeds.ch
 hysek-design.ch
 hysek.ch
 hysenaj-nettoyage.ch

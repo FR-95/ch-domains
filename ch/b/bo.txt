@@ -324,6 +324,7 @@ boardingrooms.ch
 boardingschools.ch
 boardingtime.ch
 boardinstitute.ch
+boardlab.ch
 boardleader.ch
 boardleaders.ch
 boardlens.ch
@@ -588,6 +589,7 @@ boatme.ch
 boatmon.ch
 boatmonitor.ch
 boatnbe.ch
+boatncatch.ch
 boatnet.ch
 boato-bistrot-bed.ch
 boato.ch
@@ -855,7 +857,6 @@ bobi-group.ch
 bobi-the-van.ch
 bobi.ch
 bobi24.ch
-bobiagency.ch
 bobialpin.ch
 bobiapp.ch
 bobibazooka.ch
@@ -2947,7 +2948,6 @@ bodycare-bk.ch
 bodycare-haller.ch
 bodycare-sursee.ch
 bodycare-wolhusen.ch
-bodycare.ch
 bodycare24.ch
 bodycareplus.ch
 bodycarepraxis-martina.ch
@@ -3156,6 +3156,7 @@ bodyhealthmassagepraxis.ch
 bodyhealthprotocol.ch
 bodyhealthswiss.ch
 bodyhealthtest.ch
+bodyheartsoul.ch
 bodyhelp.ch
 bodyhelper.ch
 bodyheroes.ch
@@ -3650,6 +3651,7 @@ bodyworkcenter.ch
 bodyworker-basel.ch
 bodyworker.ch
 bodyworkforyou.ch
+bodyworkjana.ch
 bodyworklugano.ch
 bodyworks.ch
 bodyworkshops.ch
@@ -5352,6 +5354,7 @@ bois-concept.ch
 bois-d-amont.ch
 bois-damont.ch
 bois-de-bout.ch
+bois-de-chauffage-fleurysa.ch
 bois-de-chauffage-fleutry-sa.ch
 bois-de-chauffage.ch
 bois-de-cheminee.ch
@@ -5909,7 +5912,6 @@ boldhousesocial.ch
 boldi-art.ch
 boldi.ch
 boldini-ernaehrung.ch
-boldini.ch
 boldinivini.ch
 boldink.ch
 boldiq-data.ch
@@ -6239,6 +6241,7 @@ bollhalder.ch
 bollhalderreinigung.ch
 bollhalders.ch
 bollhalderwalser.ch
+bollhalter.ch
 bollhof-kaisten.ch
 bollhof-oeschgen.ch
 bollhof-zuzgen.ch
@@ -9719,7 +9722,6 @@ books2go.ch
 books360.ch
 books42.ch
 books4kids.ch
-books4life.ch
 books4you.ch
 booksaasfee.ch
 booksalon.ch
@@ -9916,7 +9918,6 @@ boombata-music.ch
 boombay.ch
 boombeach.ch
 boombeat.ch
-boombert.ch
 boombetcasino.ch
 boombird.ch
 boombiz.ch
@@ -11783,7 +11784,6 @@ borgodelvino.ch
 borgodevelopment.ch
 borgodiagno.ch
 borgodoro.ch
-borgoegnazia.ch
 borgofrymare.ch
 borgogno-weber.ch
 borgogno.ch
@@ -12979,7 +12979,6 @@ bosmedia.ch
 bosmok.ch
 bosna.ch
 bosnadrip.ch
-bosnafood.ch
 bosnapita.ch
 bosnart.ch
 bosnatv.ch
@@ -16114,7 +16113,6 @@ boutiquebrasil.ch
 boutiquebromelia.ch
 boutiquebylouie.ch
 boutiquecadeau.ch
-boutiquecadeaux.ch
 boutiquecakes.ch
 boutiquecapitalpartners.ch
 boutiquecarateri.ch
@@ -16285,7 +16283,6 @@ boutiquesdunet.ch
 boutiquesimpathy.ch
 boutiquesirocco.ch
 boutiquesmile.ch
-boutiquesofia.ch
 boutiquesoho.ch
 boutiquesohogva.ch
 boutiquesonline.ch
@@ -17462,7 +17459,6 @@ boxspringexpert.ch
 boxspringliebe.ch
 boxspringoase.ch
 boxspringprofi.ch
-boxsprings.ch
 boxspringwelt.ch
 boxspringwerk.ch
 boxspringxl.ch

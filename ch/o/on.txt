@@ -1228,7 +1228,6 @@ one2one-online.ch
 one2one-personaltraining.ch
 one2one-photography.ch
 one2one-podcast.ch
-one2one-pttn.ch
 one2one-studio.ch
 one2one-training.ch
 one2one.ch
@@ -3141,6 +3140,7 @@ onlicatheter.ch
 onlie-coaching.ch
 onlie-psychotherapie.ch
 onlie-supervision.ch
+onlifans.ch
 onlife.ch
 onlife360.ch
 onlifeartist.ch
@@ -3812,9 +3812,7 @@ online-marketing-services.ch
 online-marketing-solutions.ch
 online-marketing-ssth.ch
 online-marketing-unternehmen.ch
-online-marketing-weiterbildung.ch
 online-marketing-werkstatt.ch
-online-marketing-zertifikat.ch
 online-marketing-zurich.ch
 online-marketing.ch
 online-marketingagentur.ch
@@ -5191,7 +5189,6 @@ onlinemarketing-kmu.ch
 onlinemarketing-konferenz.ch
 onlinemarketing-kongress.ch
 onlinemarketing-kurs.ch
-onlinemarketing-lehrgang.ch
 onlinemarketing-luzern.ch
 onlinemarketing-mueller.ch
 onlinemarketing-praxis.ch
@@ -5201,9 +5198,7 @@ onlinemarketing-stellen.ch
 onlinemarketing-strategie.ch
 onlinemarketing-support.ch
 onlinemarketing-unternehmen.ch
-onlinemarketing-weiterbildung.ch
 onlinemarketing-zentrum.ch
-onlinemarketing-zertifikat.ch
 onlinemarketing-zuerich.ch
 onlinemarketing-zug.ch
 onlinemarketing.ch
@@ -5402,7 +5397,6 @@ onlinepost24.ch
 onlineposter.ch
 onlineposterservice.ch
 onlinepr.ch
-onlinepraesentation.ch
 onlinepraxis.ch
 onlinepreis.ch
 onlinepreisvergleich.ch
@@ -5932,7 +5926,6 @@ onlineweek.ch
 onlineweg.ch
 onlinewein.ch
 onlineweinhandel.ch
-onlineweinshop.ch
 onlineweiterbildung.ch
 onlinewelt.ch
 onlinewelten.ch
@@ -7011,6 +7004,7 @@ ontoday.ch
 ontologicalcoaching.ch
 ontologie-elementar.ch
 ontologis.ch
+ontology.ch
 ontomeeting.ch
 ontoo.ch
 ontop-clean.ch

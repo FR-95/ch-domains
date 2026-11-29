@@ -255,9 +255,12 @@ vpneu.ch
 vpneus.ch
 vpnexperten.ch
 vpnfluvialtech.ch
+vpngratis.ch
+vpngratuit.ch
 vpnhome.ch
 vpni.ch
 vpnkonzept.ch
+vpnkostenlos.ch
 vpnleonardo.ch
 vpnmail.ch
 vpnnet.ch
@@ -291,7 +294,6 @@ vpod-labmed.ch
 vpod-luftverkehr.ch
 vpod-luzern.ch
 vpod-ngo.ch
-vpod-ost.ch
 vpod-ostschweiz.ch
 vpod-schwyz.ch
 vpod-sh.ch

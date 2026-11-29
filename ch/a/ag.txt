@@ -197,7 +197,6 @@ ag2026.ch
 ag2029.ch
 ag24.ch
 ag247.ch
-ag27.ch
 ag28.ch
 ag2compta.ch
 ag3.ch
@@ -1654,10 +1653,8 @@ agenda21wohlen-be.ch
 agenda24.ch
 agenda4.ch
 agendaa.ch
-agendaascona.ch
 agendabasel.ch
 agendabaselland.ch
-agendabellinzona.ch
 agendabern.ch
 agendabienetre.ch
 agendabilite.ch
@@ -1683,7 +1680,6 @@ agendaintegration.ch
 agendair.ch
 agendalatina.ch
 agendalocarnese.ch
-agendalocarno.ch
 agendaloop.ch
 agendalugano.ch
 agendamaster.ch
@@ -1845,6 +1841,7 @@ agentaffaire.ch
 agentaffairesbrevete.ch
 agentagentur.ch
 agentai.ch
+agentair.ch
 agentambi.ch
 agentapp.ch
 agentaragmbh.ch
@@ -2166,11 +2163,11 @@ agentroom.ch
 agentroute.ch
 agents-ai.ch
 agents-as-a-service.ch
+agents-aura.ch
 agents-culturels.ch
 agents-for-impact.ch
 agents-ia.ch
 agents-immobiliers.ch
-agents-independants.ch
 agents-invest.ch
 agents.ch
 agents2agents.ch
@@ -2192,7 +2189,6 @@ agentseo.ch
 agentsforwork.ch
 agentshub.ch
 agentsia.ch
-agentsindependants.ch
 agentskills.ch
 agentsmith.ch
 agentsofdilemma.ch
@@ -5137,7 +5133,6 @@ agro-entrepreneurs.ch
 agro-es.ch
 agro-espace.ch
 agro-event.ch
-agro-farming.ch
 agro-fiduciaire.ch
 agro-flex.ch
 agro-forst-ramser.ch

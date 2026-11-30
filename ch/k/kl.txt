@@ -2033,7 +2033,6 @@ klassikabo.ch
 klassikagenda.ch
 klassikamdom.ch
 klassikamsee-lachen.ch
-klassikamsee.ch
 klassikantenne.ch
 klassikaudio.ch
 klassikauto.ch
@@ -4517,6 +4516,8 @@ kleresca.ch
 kleri.ch
 kleris.ch
 klerna.ch
+klero.ch
+klero24.ch
 klervicavarec.ch
 kles.ch
 klescorp.ch
@@ -4975,6 +4976,7 @@ klickpfad.ch
 klickpilot.ch
 klickpiloten.ch
 klickpiraten.ch
+klickplatz.ch
 klickplus.ch
 klickpreis.ch
 klickpro.ch
@@ -6446,11 +6448,9 @@ klinischehypnose.ch
 klinischehypnosegeraldine.ch
 klinischehypnosetherapie.ch
 klinischehypnotherapie.ch
-klinischenstudien.ch
 klinischepni.ch
 klinischesozialarbeit.ch
 klinischesozialearbeit.ch
-klinischestudien.ch
 klinitas.ch
 klink-chemie.ch
 klink.ch
@@ -7492,6 +7492,7 @@ klugscheisser.ch
 klugscheisserchen.ch
 klugscheisserpapier.ch
 klugscheisserpauli.ch
+klugscroll.ch
 klugsen.ch
 klugsolutions.ch
 klugsparen.ch

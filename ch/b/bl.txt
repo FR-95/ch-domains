@@ -1608,7 +1608,6 @@ blacktransfers.ch
 blacktranslations.ch
 blacktree.ch
 blacktrees.ch
-blacktronic.ch
 blacktrub.ch
 blacktulip-factory.ch
 blacktulip.ch
@@ -4642,7 +4641,6 @@ blfm.ch
 blfog.ch
 blfr-sby.ch
 blfstore.ch
-blg-carrelages.ch
 blg-coaching.ch
 blg-veda.ch
 blg.ch
@@ -6033,7 +6031,6 @@ blockchain-mimicry.ch
 blockchain-nation.ch
 blockchain-neuchatel.ch
 blockchain-optimization.ch
-blockchain-pme.ch
 blockchain-provenance.ch
 blockchain-pulse-survey.ch
 blockchain-recht.ch
@@ -7374,7 +7371,6 @@ bloxolid.ch
 bloxon.ch
 bloxpert.ch
 bloxs.ch
-bloxwi.ch
 bloxx.ch
 bloxxs.ch
 bloxxx.ch
@@ -9361,6 +9357,7 @@ bluequestresources.ch
 bluequote.ch
 bluerabbit.ch
 blueraccoon.ch
+bluerace.ch
 blueradio.ch
 bluerain.ch
 bluerainbow.ch

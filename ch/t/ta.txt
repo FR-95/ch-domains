@@ -255,7 +255,6 @@ tabakanbau.ch
 tabakandmore.ch
 tabakbar.ch
 tabakbelp.ch
-tabakberatung-schweiz.ch
 tabakblatt.ch
 tabakcorner.ch
 tabakdiscount.ch
@@ -1797,7 +1796,6 @@ taeschi.ch
 taeschler.ch
 taeschlers.ch
 taeschlersarmenstorf.ch
-taeschli.ch
 taessla.ch
 taet-tat.ch
 taetigkeitsanalyse.ch
@@ -2843,7 +2841,6 @@ tagi.ch
 tagiabo.ch
 tagiboezberg.ch
 tagidornacherstrasse.ch
-tagima.ch
 tagimami.ch
 tagimo.ch
 tagine.ch
@@ -3368,6 +3365,7 @@ tail-trails.ch
 tail.ch
 taila.ch
 tailarts.ch
+tailbase.ch
 tailblazers.ch
 taildraggerpilot.ch
 tailevents.ch
@@ -5689,6 +5687,7 @@ talyavision.ch
 talynor.ch
 talyra.ch
 talysm.ch
+talyve-transport.ch
 talyvo-dev.ch
 talyxis.ch
 talzenna.ch
@@ -12135,7 +12134,6 @@ tasteofsicily.ch
 tasteofslovenia.ch
 tasteofsuccess.ch
 tasteofswitzerland.ch
-tasteofsyria.ch
 tasteoftamil.ch
 tasteoftea.ch
 tasteoftexas.ch
@@ -14256,7 +14254,6 @@ tavolax.ch
 tavoledifumetto.ch
 tavoli-granito.ch
 tavoli.ch
-tavolialvolo.ch
 tavoliamo.ch
 tavolin.ch
 tavolina.ch
@@ -14268,7 +14265,6 @@ tavolino-steinamrhein.ch
 tavolino.ch
 tavolinomagico.ch
 tavolio.ch
-tavoliticino.ch
 tavolla.ch
 tavolo-booking.ch
 tavolo-da-ristorante.ch
@@ -14768,7 +14764,6 @@ taxi-abc.ch
 taxi-ad.ch
 taxi-aeroport-geneve.ch
 taxi-aeroport.ch
-taxi-aesch.ch
 taxi-ag.ch
 taxi-agim-stmoritz.ch
 taxi-aigle.ch
@@ -14783,7 +14778,6 @@ taxi-alex.ch
 taxi-all-time.ch
 taxi-allaman.ch
 taxi-alliance.ch
-taxi-allschwil.ch
 taxi-alpes-suisse.ch
 taxi-amarillo.ch
 taxi-ambassador.ch
@@ -14831,7 +14825,6 @@ taxi-bhf.ch
 taxi-biel.ch
 taxi-binningen.ch
 taxi-birmensdorf.ch
-taxi-birsfelden.ch
 taxi-bleu.ch
 taxi-bluestar.ch
 taxi-boat.ch
@@ -14841,7 +14834,6 @@ taxi-booking.ch
 taxi-boot-locarno.ch
 taxi-boot.ch
 taxi-botelho-apollo.ch
-taxi-bottmingen.ch
 taxi-bras-sousa.ch
 taxi-bremgarten.ch
 taxi-brousse.ch
@@ -14920,7 +14912,6 @@ taxi-elsa.ch
 taxi-en-lavaux.ch
 taxi-erich.ch
 taxi-eschenbach.ch
-taxi-ettingen.ch
 taxi-eve.ch
 taxi-evionnaz.ch
 taxi-excelsior.ch
@@ -14994,7 +14985,6 @@ taxi-horizon.ch
 taxi-hub.ch
 taxi-hutko.ch
 taxi-id.ch
-taxi-ilanz.ch
 taxi-imhof.ch
 taxi-imran.ch
 taxi-in-das-mich.ch
@@ -15022,7 +15012,6 @@ taxi-kollbrunn.ch
 taxi-kreuzlingen.ch
 taxi-kriens.ch
 taxi-kull-bern.ch
-taxi-laax.ch
 taxi-langnau.ch
 taxi-laufen.ch
 taxi-laufental.ch
@@ -15056,7 +15045,6 @@ taxi-local.ch
 taxi-locarno.ch
 taxi-loran-chur.ch
 taxi-louis.ch
-taxi-lowcost-lausanne.ch
 taxi-lsn.ch
 taxi-lucern.ch
 taxi-lucerne.ch
@@ -15120,7 +15108,6 @@ taxi-nyon-aeroport.ch
 taxi-nyon-gland.ch
 taxi-nyon.ch
 taxi-oberdorf.ch
-taxi-oberwil.ch
 taxi-ochsner.ch
 taxi-officiel.ch
 taxi-olivier.ch
@@ -15248,7 +15235,6 @@ taxi-tbl.ch
 taxi-telly.ch
 taxi-thalwil.ch
 taxi-theorie.ch
-taxi-therwil.ch
 taxi-thun.ch
 taxi-thurauen.ch
 taxi-thurgau.ch
@@ -15523,7 +15509,6 @@ taxibissone.ch
 taxibl.ch
 taxiblitz.ch
 taxiblock.ch
-taxiboat.ch
 taxiboatlugano.ch
 taxiboats.ch
 taxibob.ch
@@ -15691,7 +15676,6 @@ taxiflash.ch
 taxiflatrate.ch
 taxiflawil.ch
 taxiflight.ch
-taxiflims.ch
 taxiflorida.ch
 taxiflug-zug.ch
 taxiflughafen.ch
@@ -15772,7 +15756,6 @@ taxihousi-lyss.ch
 taxihousi.ch
 taxihub.ch
 taxii.ch
-taxiilanz.ch
 taxiinfo.ch
 taxiinsmich.ch
 taxiinterlaken.ch
@@ -15808,7 +15791,6 @@ taxikradolf.ch
 taxikunde.ch
 taxikundin.ch
 taxikurs.ch
-taxilaax.ch
 taxilac.ch
 taxilachauxdefonds.ch
 taxilacote.ch
@@ -16096,7 +16078,6 @@ taxirivierabiasca.ch
 taxiro.ch
 taxirobo.ch
 taxirocky.ch
-taxirolle.ch
 taxirolleprestige.ch
 taxiromand.ch
 taxiroot.ch

@@ -135,7 +135,6 @@ fuchs-hefti.ch
 fuchs-helikopter.ch
 fuchs-herz.ch
 fuchs-heukran.ch
-fuchs-hofstetten.ch
 fuchs-holding.ch
 fuchs-holzschnitzereien.ch
 fuchs-holzschnitzkurse.ch
@@ -3199,6 +3198,7 @@ fundklar.ch
 fundkunst.ch
 fundl.ch
 fundlab.ch
+fundlager.ch
 fundleague.ch
 fundlens.ch
 fundler.ch
@@ -6264,6 +6264,7 @@ fusspflege-erika.ch
 fusspflege-erlen.ch
 fusspflege-ettenhausen.ch
 fusspflege-ettiswil.ch
+fusspflege-eveline.ch
 fusspflege-fabienne.ch
 fusspflege-fachausbildung.ch
 fusspflege-fachpraxis.ch
@@ -6752,7 +6753,6 @@ fussreflexmassage-wohlen.ch
 fussreflexmassage.ch
 fussreflexmassagen.ch
 fussreflexologie.ch
-fussreflexplus.ch
 fussreflexpunkt.ch
 fussreflextherapie-gisler.ch
 fussreflextherapie-watt.ch

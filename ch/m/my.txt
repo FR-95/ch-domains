@@ -384,7 +384,6 @@ my-creature.ch
 my-credentials.ch
 my-credit.ch
 my-credo.ch
-my-crem.ch
 my-creux-du-van.ch
 my-crew.ch
 my-crowd.ch
@@ -3273,7 +3272,6 @@ mybuschi.ch
 mybusiness.ch
 mybusiness360.ch
 mybusinessadvisor.ch
-mybusinesscard.ch
 mybusinesscare.ch
 mybusinessclass.ch
 mybusinesscloud.ch
@@ -3909,6 +3907,7 @@ mycocoon.ch
 mycocooningandmore.ch
 mycocoonstore.ch
 mycode.ch
+mycodechecker.ch
 mycoderm.ch
 mycodesbois.ch
 mycodex.ch
@@ -4055,6 +4054,7 @@ myconstruct.ch
 myconstructions.ch
 myconsultant.ch
 myconsulting.ch
+myconsulting365.ch
 mycontent.ch
 mycontest.ch
 mycontipark.ch
@@ -4090,6 +4090,7 @@ mycora.ch
 mycoradar.ch
 mycorbettamontaggi.ch
 mycore.ch
+mycore365.ch
 mycoreport.ch
 mycorganica.ch
 mycorhize.ch
@@ -4848,6 +4849,7 @@ myecommerce.ch
 myeconomy.ch
 myecoparts.ch
 myecosun.ch
+myecosystem365.ch
 myecover.ch
 myeddi.ch
 myeddie.ch
@@ -6564,7 +6566,6 @@ myimmobilia.ch
 myimmobilie.ch
 myimmobilien.ch
 myimmobilienag.ch
-myimmobilier.ch
 myimmobilis.ch
 myimmocenter.ch
 myimmodeal.ch
@@ -7480,6 +7481,7 @@ mylivezone.ch
 myliving.ch
 myliving24.ch
 mylivingart.ch
+mylivinghome.ch
 mylivingspace.ch
 mylivingwill.ch
 mylivit.ch
@@ -7760,6 +7762,7 @@ mymarihuana.ch
 mymarina.ch
 mymarini.ch
 mymario.ch
+mymarkdown.ch
 mymarket-swiss.ch
 mymarket.ch
 mymarket24.ch
@@ -8779,6 +8782,8 @@ myotelo.ch
 myoteloshop.ch
 myotera.ch
 myotest.ch
+myotherapeut.ch
+myotherapie.ch
 myotherapyzurich.ch
 myoticon.ch
 myotin.ch
@@ -9215,6 +9220,7 @@ myplans.ch
 myplant-dental.ch
 myplant.ch
 myplantalia.ch
+myplatform365.ch
 myplayce.ch
 myplayer.ch
 myplayer2.ch
@@ -10289,7 +10295,6 @@ myscrabble.ch
 myscrat.ch
 myscreen.ch
 myscreeningtest.ch
-myscreenprotector.ch
 myscrilla.ch
 myscripting.ch
 myscriptum.ch
@@ -11012,7 +11017,6 @@ mystery-jass.ch
 mystery-licences.ch
 mystery-lingerie.ch
 mystery-live.ch
-mystery-lunch.ch
 mystery-of-indian-summers.ch
 mystery-park.ch
 mystery-patient.ch
@@ -11360,6 +11364,7 @@ mysurber.ch
 mysurf.ch
 mysurfandturf.ch
 mysurfboard.ch
+mysurfcoach.ch
 mysuro.ch
 mysurselva.ch
 mysurvival.ch
@@ -11411,6 +11416,7 @@ myswiss-tweed.ch
 myswiss-wool.ch
 myswiss-yarn.ch
 myswiss.ch
+myswiss365.ch
 myswiss4you.ch
 myswissaccount.ch
 myswissaccountant.ch

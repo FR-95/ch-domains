@@ -474,7 +474,6 @@ mcbeef.ch
 mcbellagio.ch
 mcbellatola.ch
 mcbellinzona.ch
-mcberg.ch
 mcberl.ch
 mcbern.ch
 mcbesch.ch
@@ -1539,7 +1538,6 @@ mcpaint-colors.ch
 mcpaint-colours.ch
 mcpaint.ch
 mcpanel.ch
-mcpaper.ch
 mcpaperland.ch
 mcparkett.ch
 mcparking.ch
@@ -1999,6 +1997,7 @@ mcy-studio.ch
 mcy.ch
 mcyan.ch
 mcys.ch
+mcytransport.ch
 mcz-bern.ch
 mcz.ch
 mczamora.ch

@@ -960,6 +960,7 @@ biblecorner.ch
 bibledetudechallenge.ch
 biblediscovery.ch
 bibleengagement.ch
+bibleenmarche.ch
 bibleforyou.ch
 biblegrafix.ch
 biblegratuite.ch
@@ -3710,6 +3711,7 @@ bierimarkus.ch
 bierimedia.ch
 bierimport.ch
 bierindustrie.ch
+bierinet.ch
 biering.ch
 bierinsel.ch
 bierionline.ch
@@ -6952,7 +6954,6 @@ bikeschmiede.ch
 bikeschmuck.ch
 bikeschool-arosa.ch
 bikeschool-bonaduz.ch
-bikeschool-engadin.ch
 bikeschool-grindelwald.ch
 bikeschool-jungfrau.ch
 bikeschool.ch
@@ -10432,7 +10433,6 @@ bimkoordination.ch
 bimkoordinator.ch
 bimlab.ch
 bimlaboratory.ch
-bimlabs.ch
 bimland.ch
 bimlandscape.ch
 bimlandschaft.ch
@@ -12180,6 +12180,7 @@ bio-sicherheit.ch
 bio-sirup.ch
 bio-site.ch
 bio-skin.ch
+bio-skincare.ch
 bio-slim.ch
 bio-solar-haus.ch
 bio-sonnenblume.ch
@@ -15643,7 +15644,6 @@ biosphaerehof.ch
 biosphaeremarkt.ch
 biosphaeren.ch
 biosphaerenakademie.ch
-biosphaerenkraeuter.ch
 biosphaerenreservat.ch
 biosphaerenschule.ch
 biosphaerentours.ch
@@ -16504,6 +16504,7 @@ bircherweb.ch
 bircheyen.ch
 birchgarage.ch
 birchgroup.ch
+birchhof-beizli.ch
 birchhof.ch
 birchi-center.ch
 birchi.ch
@@ -17554,6 +17555,7 @@ birsuferweg-laufental.ch
 birsuferweg.ch
 birswasserkraft.ch
 birsweb.ch
+birswelle.ch
 birt.ch
 birte.ch
 birtedorenkamp.ch
@@ -18069,7 +18071,6 @@ bisig-envision.ch
 bisig-haustechnik.ch
 bisig-info.ch
 bisig-osteopathie.ch
-bisig-treuhand.ch
 bisig.ch
 bisigbedachungen.ch
 bisigosteopathie.ch
@@ -19166,7 +19167,6 @@ bitcoin-seminar.ch
 bitcoin-senioren.ch
 bitcoin-shop.ch
 bitcoin-si.ch
-bitcoin-sofort.ch
 bitcoin-solothurn.ch
 bitcoin-solutions.ch
 bitcoin-spende.ch
@@ -19524,7 +19524,6 @@ bitcoinsha256.ch
 bitcoinshopping.ch
 bitcoinskauf.ch
 bitcoinskaufen.ch
-bitcoinsms.ch
 bitcoinsocietyswitzerland.ch
 bitcoinsocks.ch
 bitcoinsolution.ch
@@ -20300,7 +20299,6 @@ bitterstoffe.ch
 bittersuess.ch
 bittersweet.ch
 bittersweetco.ch
-bittersweetmusic.ch
 bittertropfen.ch
 bitterzart.ch
 bitteschoen.ch

@@ -541,8 +541,6 @@ image-studio.ch
 image-style.ch
 image-suisse.ch
 image-switzerland.ch
-image-technologie.ch
-image-technology.ch
 image-to-web.ch
 image-tool.ch
 image-training.ch
@@ -711,8 +709,6 @@ imagesradx.ch
 imagestore.ch
 imagestudio.ch
 imageteam.ch
-imagetechnologie.ch
-imagetechnology.ch
 imagetonmonde.ch
 imagetool.ch
 imagetools.ch
@@ -1758,6 +1754,7 @@ imeman.ch
 imember.ch
 imemoriam.ch
 imemshop.ch
+imen-celestin-juin-2027.ch
 imen-naturopathe.ch
 imen.ch
 imena-luxebeaute.ch
@@ -2626,7 +2623,6 @@ imkergrundkurs.ch
 imkergut.ch
 imkerhandwerk.ch
 imkerhaus.ch
-imkerherz.ch
 imkerhof.ch
 imkerhonig.ch
 imkerhuus.ch
@@ -5567,6 +5563,7 @@ immobilien-report.ch
 immobilien-reporter.ch
 immobilien-richtig-verkaufen.ch
 immobilien-ring.ch
+immobilien-roemer.ch
 immobilien-rotkorn.ch
 immobilien-rufer.ch
 immobilien-ruh.ch
@@ -5705,6 +5702,7 @@ immobilien-verkaufen-schweiz.ch
 immobilien-verkaufen-winterthur.ch
 immobilien-verkaufen-zug.ch
 immobilien-verkaufen.ch
+immobilien-verkaufsdossier.ch
 immobilien-verlag.ch
 immobilien-vermarkter.ch
 immobilien-vermarkterin.ch
@@ -6690,7 +6688,6 @@ immobilienvision.ch
 immobilienvisualisierung.ch
 immobilienvonrehetobelag.ch
 immobilienvorsorge.ch
-immobilienvs.ch
 immobilienwaedenswil.ch
 immobilienwallis.ch
 immobilienwebseite.ch
@@ -11456,7 +11453,6 @@ impiantilegna-svizzera.ch
 impiantiminotti.ch
 impiantisportivi.ch
 impiantistica.ch
-impiantizigomatici.ch
 impianto-info.ch
 impiantologia.ch
 impictus.ch

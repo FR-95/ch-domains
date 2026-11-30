@@ -67,7 +67,6 @@ sb-hinterland.ch
 sb-holzbau.ch
 sb-holzwaerch.ch
 sb-home.ch
-sb-houzbou.ch
 sb-human.ch
 sb-hundesalonkokoro.ch
 sb-hypnose-coaching.ch
@@ -208,6 +207,7 @@ sba-zug.ch
 sba.ch
 sbaa.ch
 sbaag.ch
+sbabasel.ch
 sbabayaga.ch
 sbac.ch
 sbacademy.ch
@@ -1032,6 +1032,7 @@ sbnow.ch
 sbnservices.ch
 sbnw.ch
 sbo-ag.ch
+sbo-app.ch
 sbo-bet.ch
 sbo-coolimpool.ch
 sbo-games.ch
@@ -1383,7 +1384,6 @@ sbuachlaedeli.ch
 sbublitz.ch
 sbuch.ch
 sbucher.ch
-sbuchter.ch
 sbuconsulting.ch
 sbudi.ch
 sbue.ch

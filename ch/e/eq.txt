@@ -375,7 +375,6 @@ equi-saphir.ch
 equi-schlumpf.ch
 equi-scope.ch
 equi-score.ch
-equi-sensus.ch
 equi-sport.ch
 equi-strath.ch
 equi-suisje.ch
@@ -486,7 +485,6 @@ equidenlogbuch.ch
 equidenschwenkelberg.ch
 equident.ch
 equidental.ch
-equidentist.ch
 equidesign.ch
 equidiary.ch
 equidistribution.ch
@@ -1408,5 +1406,6 @@ eqylibr.ch
 eqyon.ch
 eqyop.ch
 eqyp.ch
+eqz.ch
 eqze.ch
 eqzws.ch

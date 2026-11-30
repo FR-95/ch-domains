@@ -25,7 +25,6 @@ wo-ist-es-warm.ch
 wo-ist-flohmarkt.ch
 wo-ist-mein-papa.ch
 wo-ist-mein-vater.ch
-wo-ist-meine-fahne.ch
 wo-ist-tobi.ch
 wo-ist-walter.ch
 wo-ist-walther.ch
@@ -5074,6 +5073,7 @@ wolve-group.ch
 wolvencare.ch
 wolver.ch
 wolvera.ch
+wolverin.ch
 wolverine-bluegrass.ch
 wolverine.ch
 wolverines-jazzband.ch
@@ -5167,7 +5167,6 @@ womanitu.ch
 womanity.ch
 womanizer.ch
 womankind.ch
-womanly.ch
 womanmed.ch
 womanneeds.ch
 womanonamission.ch
@@ -6588,6 +6587,7 @@ woodstar.ch
 woodster.ch
 woodstick-shop.ch
 woodstick.ch
+woodstile.ch
 woodstock-bar.ch
 woodstock-bois.ch
 woodstock-craft.ch
@@ -7701,7 +7701,6 @@ workbooster-consulting.ch
 workbooster-treuhand.ch
 workbooster.ch
 workboss.ch
-workbot.ch
 workbox-personal.ch
 workbox-personalag.ch
 workbox.ch
@@ -8142,7 +8141,6 @@ workmirror.ch
 workmituns.ch
 workmo.ch
 workmobile.ch
-workmobileoffice.ch
 workmode.ch
 workmotion.ch
 workmove.ch

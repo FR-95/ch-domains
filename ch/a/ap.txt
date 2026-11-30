@@ -67,7 +67,6 @@ ap-haustechnik.ch
 ap-hh.ch
 ap-hub.ch
 ap-immo.ch
-ap-immobilien.ch
 ap-informatik.ch
 ap-intec.ch
 ap-invest.ch
@@ -821,7 +820,6 @@ ape-chatel-st-denis.ch
 ape-chavannes.ch
 ape-chavornay.ch
 ape-chenebougeries.ch
-ape-cologny.ch
 ape-cossonay.ch
 ape-crissier.ch
 ape-customs.ch
@@ -1409,9 +1407,11 @@ apex-menuiserie.ch
 apex-modules.ch
 apex-motorsport.ch
 apex-perf.ch
+apex-performance-swiss.ch
 apex-performance.ch
 apex-pouches.ch
 apex-property.ch
+apex-rail.ch
 apex-realestate.ch
 apex-reinigung.ch
 apex-rentals.ch
@@ -2230,6 +2230,7 @@ apilatus-flugzeugpflege.ch
 apilatus-reinigungen.ch
 apilatus.ch
 apilaya.ch
+apilc.ch
 apilean.ch
 apilex.ch
 apiline.ch
@@ -4223,6 +4224,7 @@ app-ventur.ch
 app-verbier.ch
 app-vtc.ch
 app-web.ch
+app-werk.ch
 app-werkstatt.ch
 app-worldsoft.ch
 app-wyss.ch
@@ -4249,7 +4251,6 @@ app4biz.ch
 app4brokers.ch
 app4ibp.ch
 app4me.ch
-app4media.ch
 app4moc.ch
 app4protection.ch
 app4u.ch
@@ -4591,6 +4592,7 @@ appcontrol-biomed.ch
 appcontrol.ch
 appcontrolbiomed.ch
 appcore.ch
+appcps.ch
 appcr.ch
 appcraft.ch
 appcrafted.ch
@@ -6955,6 +6957,7 @@ apsara.ch
 apsarapraxis.ch
 apsaras.ch
 apsat.ch
+apsb-suisse.ch
 apsb.ch
 apschuhe.ch
 apschweiz.ch
@@ -7076,6 +7079,7 @@ aptaris.ch
 aptarit.ch
 aptaro.ch
 aptasic.ch
+aptatio.ch
 aptavi.ch
 aptavisia.ch
 aptavo.ch

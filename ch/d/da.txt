@@ -825,6 +825,7 @@ dachenergie.ch
 dacher-profis.ch
 dacher.ch
 dachersatzziegel.ch
+dachertrag.ch
 dachexpert.ch
 dachexperte.ch
 dachexperten.ch
@@ -1277,6 +1278,7 @@ dachvermietung.ch
 dachverpachten.ch
 dachverpachtung.ch
 dachvision.ch
+dachvomfach.ch
 dachwaerts.ch
 dachwalti.ch
 dachwand.ch
@@ -3600,6 +3602,7 @@ dalimmo.ch
 dalimo.ch
 dalimuseum.ch
 dalina.ch
+dalincandles.ch
 dalinda-sursee.ch
 dalinga.ch
 dalingua.ch
@@ -4548,7 +4551,6 @@ damienchevrier.ch
 damiencottet.ch
 damiencottier.ch
 damiendarioli.ch
-damiendurandiere.ch
 damienetcaroline.ch
 damienf.ch
 damiengauthier.ch
@@ -5422,7 +5424,6 @@ dancefunction.ch
 dancefusion.ch
 dancegallery.ch
 dancegeneration.ch
-dancegrity.ch
 dancehall-biel.ch
 dancehall-bienne.ch
 dancehall.ch
@@ -5800,7 +5801,6 @@ daneuropesuisse.ch
 danev-elektrotechnik.ch
 danev.ch
 danevi.ch
-daneweb.ch
 danex-int-marc.ch
 danex.ch
 daneximmobilien.ch
@@ -5962,6 +5962,7 @@ daniauto.ch
 daniautomobile.ch
 daniautosagl.ch
 daniautoservice.ch
+daniawippermann.ch
 daniba.ch
 danibal.ch
 danibau.ch
@@ -6998,7 +6999,6 @@ danielavorpe.ch
 danielawaelti.ch
 danielawaldvogel.ch
 danielaweber.ch
-danielaweidmann.ch
 danielaweiss.ch
 danielawenger.ch
 danielawernli.ch
@@ -10286,6 +10286,7 @@ darkbox.ch
 darkbutcher.ch
 darkbyte.ch
 darkcare.ch
+darkcave.ch
 darkchannel.ch
 darkchat.ch
 darkchickencity.ch
@@ -11135,7 +11136,6 @@ das-beste-netz.ch
 das-beste-zuegelunternehmen.ch
 das-bett.ch
 das-bewegte-klassenzimmer.ch
-das-bewusstsein-vom-alten-paradies.ch
 das-bienenkompetenzzentrum.ch
 das-bild-der-erde.ch
 das-bild.ch
@@ -11573,6 +11573,7 @@ das-treuhand.ch
 das-treuhandabo.ch
 das-trinkwasser.ch
 das-trockene-auge.ch
+das-uhrwerk-des-winters.ch
 das-umbau-team.ch
 das-umbauteam.ch
 das-unikal.ch
@@ -11998,7 +11999,6 @@ dasfestzelt.ch
 dasfeuer.ch
 dasfeuilleton.ch
 dasfilet.ch
-dasfilmlabor.ch
 dasfinanzatelier.ch
 dasfischhuus.ch
 dasfleisch.ch
@@ -12673,7 +12673,6 @@ dasoutdoorsofa.ch
 dasp.ch
 daspaardate.ch
 daspack.ch
-daspada.ch
 daspag.ch
 daspaket.ch
 daspanorama.ch
@@ -12882,7 +12881,6 @@ dassy-berufsbekleidung.ch
 dassy-shop.ch
 dassy.ch
 dassym.ch
-dassyndikat.ch
 dassystem.ch
 dassywebshop.ch
 dassyworkwear.ch
@@ -13391,7 +13389,6 @@ data-watch.ch
 data-winterthur.ch
 data-works.ch
 data-wrangler.ch
-data-x.ch
 data-yostoppe.ch
 data-zone.ch
 data.ch
@@ -13969,7 +13966,6 @@ dataiq.ch
 datair.ch
 datait.ch
 datajam.ch
-datajobs.ch
 datajour.ch
 datajourney.ch
 datajunkie.ch
@@ -14846,10 +14842,10 @@ daten-raffinerie.ch
 daten-raum.ch
 daten-retten.ch
 daten-retter.ch
-daten-rettung-schweiz.ch
 daten-rettung.ch
 daten-schnueffler.ch
 daten-schuetzen.ch
+daten-schutz.ch
 daten-service.ch
 daten-shredder.ch
 daten-sicherheit.ch
@@ -15566,7 +15562,6 @@ datingmarkt.ch
 datingme.ch
 datingmitherz.ch
 datingnet.ch
-datingnet24.ch
 datingnischen.ch
 datingonline.ch
 datingpartner.ch
@@ -15636,7 +15631,6 @@ datofactum.ch
 datofinance.ch
 datoimmo.ch
 datoken.ch
-datoldo.ch
 datom.ch
 datoma.ch
 datomail.ch
@@ -18282,7 +18276,6 @@ daypartners.ch
 dayparty.ch
 daypartys.ch
 daypasstracker.ch
-daypilot.ch
 dayquila.ch
 dayquiri.ch
 dayraince.ch

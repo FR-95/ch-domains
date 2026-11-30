@@ -429,6 +429,7 @@ plafondesign.ch
 plafondmagique.ch
 plafondmetal.ch
 plafondnova.ch
+plafondo.ch
 plafondplan.ch
 plafonds-2000.ch
 plafonds-acoustique.ch
@@ -1252,6 +1253,7 @@ planchas.ch
 planchasuisse.ch
 planchaud.ch
 planche-de-fy.ch
+planche-de-lours.ch
 planche.ch
 plancheblanche.ch
 plancheck.ch
@@ -1469,7 +1471,6 @@ planerkiste-immobilien.ch
 planerkiste.ch
 planermarkt.ch
 planermaxx.ch
-planero.ch
 planeroo.ch
 planerpartner.ch
 planerpool.ch
@@ -1505,7 +1506,6 @@ planet-alps.ch
 planet-and-you.ch
 planet-arn.ch
 planet-atmosphere.ch
-planet-automotive.ch
 planet-barbecue.ch
 planet-betelberg.ch
 planet-bildwelten.ch
@@ -2455,6 +2455,7 @@ planrecht.ch
 planreif.ch
 planrencontre.ch
 planres.ch
+planretraite.ch
 planroc.ch
 planroom.ch
 plans-a.ch
@@ -4696,6 +4697,7 @@ platzdrue.ch
 platzeins.ch
 platzer-immo.ch
 platzer-immobilienverwaltung.ch
+platzer-modellbau.ch
 platzer.ch
 platzerag.ch
 platzermail.ch
@@ -5055,7 +5057,6 @@ playamocasinos.ch
 playamoschweiz.ch
 playandgo.ch
 playandmeet.ch
-playandmore.ch
 playandmusic.ch
 playandpulse.ch
 playandshare.ch

@@ -1089,6 +1089,7 @@ openbuild.ch
 openbuildings.ch
 openbuilds.ch
 openbureau.ch
+openbus.ch
 openbusiness.ch
 openbusinessai.ch
 openbusinessbasel.ch
@@ -1795,8 +1796,6 @@ openseason.ch
 opensecurity.ch
 openserum.ch
 openservice.ch
-openservicebroker.ch
-openservicebrokerapi.ch
 openservices.ch
 openset.ch
 opensex.ch
@@ -3929,7 +3928,6 @@ optiker-stadelhofen.ch
 optiker-staude.ch
 optiker-suhr.ch
 optiker-svec.ch
-optiker-thun.ch
 optiker-ulmer.ch
 optiker-uster.ch
 optiker-vergleich.ch

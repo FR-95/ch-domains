@@ -172,6 +172,7 @@ claim24.ch
 claim2win.ch
 claim4success.ch
 claimangel.ch
+claimcheck.ch
 claimcloud.ch
 claimer.ch
 claimfactory.ch
@@ -660,6 +661,7 @@ clara-turm.ch
 clara-vital.ch
 clara-water.ch
 clara-zimmermann.ch
+clara-zurich.ch
 clara.ch
 clara135.ch
 claraapartments.ch
@@ -1039,6 +1041,7 @@ clarity-online.ch
 clarity-pro-services.ch
 clarity-space.ch
 clarity-success.ch
+clarity-treuhand.ch
 clarity-vision.ch
 clarity-vs.ch
 clarity-works.ch
@@ -1541,7 +1544,6 @@ classic-car-report.ch
 classic-car-service.ch
 classic-car-services.ch
 classic-car-swiss.ch
-classic-car-trading.ch
 classic-car-travel.ch
 classic-car-trust.ch
 classic-car.ch
@@ -2107,7 +2109,6 @@ claude-chappuis-immobilier.ch
 claude-code-academy.ch
 claude-code-mastery.ch
 claude-code.ch
-claude-comte.ch
 claude-consulting.ch
 claude-cowork.ch
 claude-eckel.ch
@@ -4314,7 +4315,6 @@ cleanfleet.ch
 cleanfloor.ch
 cleanflow.ch
 cleanfm.ch
-cleanfokus.ch
 cleanfood.ch
 cleanfootbed.ch
 cleanforce-swiss.ch
@@ -4526,7 +4526,6 @@ cleanjobs.ch
 cleanjourney.ch
 cleank.ch
 cleankameras.ch
-cleankeeper.ch
 cleankey.ch
 cleanki.ch
 cleankill.ch
@@ -4878,7 +4877,6 @@ cleantrader.ch
 cleantrail.ch
 cleantrix.ch
 cleantrust.ch
-cleantuyau.ch
 cleantuyauteam.ch
 cleantwice.ch
 cleanu.ch
@@ -5493,7 +5491,6 @@ clemensfellmann.ch
 clemensfiechter.ch
 clemensguedel.ch
 clemensheer.ch
-clemensherbst.ch
 clemenshochreuter.ch
 clemenshuber.ch
 clemenslaub.ch
@@ -6995,6 +6992,7 @@ clickphoto.ch
 clickpilot.ch
 clickpiloten.ch
 clickpilots.ch
+clickplatz.ch
 clickpoint.ch
 clickpost.ch
 clickprint24.ch
@@ -7023,6 +7021,7 @@ clicksick.ch
 clickskeks.ch
 clicksmagazin.ch
 clicksmart.ch
+clicksmile.ch
 clicksoft.ch
 clicksolutions.ch
 clicksoundstudio.ch
@@ -7325,6 +7324,7 @@ clikit.ch
 clikk.ch
 clikkasulweb.ch
 clikksy.ch
+clikora.ch
 cliks.ch
 cliksoft.ch
 clikz.ch
@@ -10049,6 +10049,7 @@ cloudconnection.ch
 cloudconnectsa.ch
 cloudcons.ch
 cloudconsult.ch
+cloudconsultant.ch
 cloudconsultants.ch
 cloudconsulting.ch
 cloudcontent.ch
@@ -11273,7 +11274,6 @@ club-happylife.ch
 club-hd.ch
 club-helvetique.ch
 club-hergiswiler-sportfreunde.ch
-club-hexagon.ch
 club-hh.ch
 club-hippique-de-meyrin.ch
 club-history.ch
@@ -11413,6 +11413,7 @@ club-planb.ch
 club-plisat.ch
 club-pm.ch
 club-politique-de-berne.ch
+club-politique.ch
 club-polysport-plo.ch
 club-porsche-romand.ch
 club-prive.ch
@@ -12001,6 +12002,7 @@ clubhaus-backi.ch
 clubhaus-birdie.ch
 clubhaus-cavalla.ch
 clubhaus-fcr.ch
+clubhaus-flumserberg.ch
 clubhaus-glarus.ch
 clubhaus-huenenberg.ch
 clubhaus-on-tour.ch

@@ -1500,6 +1500,7 @@ hochzeit-taufe.ch
 hochzeit-thiessen.ch
 hochzeit-thun.ch
 hochzeit-ticino.ch
+hochzeit-timo-and-nicole.ch
 hochzeit-tm.ch
 hochzeit-torten.ch
 hochzeit-toscana.ch
@@ -2333,7 +2334,6 @@ hocke.ch
 hockenjos-vital.ch
 hockenjos.ch
 hocker-kocher.ch
-hocker.ch
 hockerkocher.ch
 hockerty.ch
 hockertz.ch
@@ -3415,7 +3415,6 @@ hoerenberg.ch
 hoerenergie.ch
 hoerenglaubenleben.ch
 hoerenheute.ch
-hoerensagen.ch
 hoerensehen.ch
 hoerensehenkessler.ch
 hoerenswert.ch
@@ -3484,7 +3483,6 @@ hoergeraeteversicherungschweiz.ch
 hoergeratezentren.ch
 hoergesundheit.ch
 hoergewinn.ch
-hoergewinner.ch
 hoergoeldi.ch
 hoergut-lenzburg.ch
 hoergut-ronchetti.ch
@@ -3709,7 +3707,6 @@ hoerwelt-basel.ch
 hoerwelt.ch
 hoerwerk.ch
 hoerwerkstatt.ch
-hoerwette.ch
 hoerwilli.ch
 hoerwuerdig.ch
 hoerzentrale.ch
@@ -3748,14 +3745,12 @@ hoeseler.ch
 hoeser.ch
 hoesihoesi.ch
 hoesle.ch
-hoesli-ag.ch
 hoesli-alex.ch
 hoesli-art.ch
 hoesli-baumanagement.ch
 hoesli-casanova.ch
 hoesli-concept.ch
 hoesli-consulting.ch
-hoesli-fournituren.ch
 hoesli-hoeri.ch
 hoesli-huber.ch
 hoesli-metzg.ch
@@ -3961,7 +3956,6 @@ hof-kaeser.ch
 hof-kafi.ch
 hof-kallenbach.ch
 hof-keller.ch
-hof-kind.ch
 hof-kino.ch
 hof-klaey.ch
 hof-kleiber.ch
@@ -4899,8 +4893,6 @@ hofkasteln.ch
 hofkeller.ch
 hofkellerei.ch
 hofkes.ch
-hofkind.ch
-hofkinder.ch
 hofkino.ch
 hofkiosk.ch
 hofkirche.ch
@@ -5940,7 +5932,6 @@ hoherkastenmeteo.ch
 hohermuth-architektur.ch
 hohermuth.ch
 hoherratallerias.ch
-hoherwert.ch
 hohes-c.ch
 hohes-t.ch
 hohesc.ch
@@ -6191,7 +6182,6 @@ hoidu.ch
 hoiduu.ch
 hoie.ch
 hoieats.ch
-hoienstein-transport.ch
 hoifan.ch
 hoiferien.ch
 hoifina.ch
@@ -6464,6 +6454,7 @@ holbein-apotheke.ch
 holbein.ch
 holbeinhof.ch
 holbeinpraxis.ch
+holbeinquartet.ch
 holbeinstrasse.ch
 holberg.ch
 holbi-partners.ch
@@ -8131,6 +8122,7 @@ holway.ch
 holweg.ch
 holwerda.ch
 holy-art.ch
+holy-basil.ch
 holy-boards.ch
 holy-cow-gourmet-burger-co-cornavin.ch
 holy-dog.ch
@@ -8160,6 +8152,7 @@ holyandmoly.ch
 holyart.ch
 holyarts.ch
 holyb.ch
+holybasil.ch
 holybc.ch
 holybean.ch
 holybeef.ch
@@ -12564,6 +12557,7 @@ homeo-floriana.ch
 homeo-individuelle.ch
 homeo-jc.ch
 homeo-med.ch
+homeo-pat-sante.ch
 homeo-pat.ch
 homeo-prax.ch
 homeo-praxis.ch
@@ -14772,7 +14766,6 @@ honkytonkfestival.ch
 honkytonkhorsetrail.ch
 honkytonkluzern.ch
 honkytonksaloon.ch
-honkytonkschiff.ch
 honkytonksursee.ch
 honkytonkthun.ch
 honlai.ch
@@ -17469,6 +17462,7 @@ horsegame.ch
 horsegate.ch
 horsegene.ch
 horsegirlstales.ch
+horsego.ch
 horsehandling.ch
 horseharmony.ch
 horsehay.ch
@@ -18712,6 +18706,7 @@ hostettler-reinigung.ch
 hostettler-sh.ch
 hostettler-simon.ch
 hostettler-spezialzucker.ch
+hostettler-treuhand.ch
 hostettler-veloland.ch
 hostettler-werbetechnik.ch
 hostettler.ch
@@ -19007,7 +19002,6 @@ hostmaker.ch
 hostmamba.ch
 hostman.ch
 hostmaniak.ch
-hostmann-steinberg.ch
 hostmanship.ch
 hostmaster.ch
 hostmaster.hugo.ch
@@ -20807,7 +20801,6 @@ hotel-tobler-ascona.ch
 hotel-tobler.ch
 hotel-toediblick.ch
 hotel-toess.ch
-hotel-toggenburg.ch
 hotel-toggenburgerhof.ch
 hotel-torgon.ch
 hotel-toscana.ch
@@ -22242,7 +22235,6 @@ hotelmaria.ch
 hotelmariasils.ch
 hotelmarina.ch
 hotelmarketing-ag.ch
-hotelmarketing-akademie.ch
 hotelmarketing-gmbh.ch
 hotelmarketing-group.ch
 hotelmarketing-gruppe.ch
@@ -22497,7 +22489,6 @@ hotelposthuis.ch
 hotelpostigliun.ch
 hotelpostsils.ch
 hotelpostsimplon.ch
-hotelpostweggis.ch
 hotelpower.ch
 hotelpreisvergleich.ch
 hotelpresident.ch

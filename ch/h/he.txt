@@ -5541,7 +5541,6 @@ heilenmitpilzen.ch
 heilenmitsteinen.ch
 heilennatuerlich.ch
 heilentspannung.ch
-heilenundlernen.ch
 heiler-check.ch
 heiler-gaborfranke.ch
 heiler-glas.ch
@@ -6952,7 +6951,6 @@ heimtierfachcenter.ch
 heimtierfutter.ch
 heimtierheim.ch
 heimtierkompetenzcenter.ch
-heimtierkost.ch
 heimtierkunde.ch
 heimtierliebe.ch
 heimtiermarkt.ch
@@ -7513,7 +7511,6 @@ heinzheil.ch
 heinzheim.ch
 heinzheimann.ch
 heinzheller.ch
-heinzherrmann.ch
 heinzhintermann.ch
 heinzhirter.ch
 heinzhodel.ch
@@ -8040,7 +8037,6 @@ heizaer.ch
 heizag.ch
 heizanlage.ch
 heizanlagen.ch
-heizanlagenvergleich.ch
 heizbaeder.ch
 heizbaer.ch
 heizband.ch
@@ -8654,6 +8650,7 @@ hej-iara.ch
 hej-lilu.ch
 hej-natural.ch
 hej-neea.ch
+hej-nic.ch
 hej-organic.ch
 hej-pia.ch
 hej.ch
@@ -8704,6 +8701,7 @@ hejmarta.ch
 hejmcghee.ch
 hejmo.ch
 hejnatural.ch
+hejnic.ch
 hejnord.ch
 hejo.ch
 hejoe.ch
@@ -8953,6 +8951,7 @@ held-ai.ch
 held-automation.ch
 held-bau.ch
 held-clean.ch
+held-coaching.ch
 held-der-steine.ch
 held-digital.ch
 held-direct.ch
@@ -9227,6 +9226,7 @@ helenalanz.ch
 helenalaurent.ch
 helenalder.ch
 helenalt.ch
+helenaluzern.ch
 helenameier.ch
 helenamerz.ch
 helenamobel.ch
@@ -9284,7 +9284,6 @@ helene-maeder.ch
 helene-mandalidis.ch
 helene-marchand.ch
 helene-marguerite-contesse.ch
-helene-mischol.ch
 helene-morere.ch
 helene-nutrition.ch
 helene-ogi.ch
@@ -9495,7 +9494,6 @@ helfenstein-horw.ch
 helfenstein-management.ch
 helfenstein-metallbau.ch
 helfenstein-products.ch
-helfenstein-sa.ch
 helfenstein-schreinerei.ch
 helfenstein-storen.ch
 helfenstein-storenservice.ch
@@ -10051,6 +10049,7 @@ helion.ch
 helionauten.ch
 helionic.ch
 helionics.ch
+helionix.ch
 helionte.ch
 heliontech.ch
 heliopark.ch
@@ -10771,6 +10770,7 @@ hello-verein-shop.ch
 hello-vorsorge.ch
 hello-waldis.ch
 hello-web.ch
+hello-webtouch.ch
 hello-wechselstube.ch
 hello-world.ch
 hello-yellow24.ch
@@ -11782,6 +11782,7 @@ help2you.ch
 help360.ch
 help365.ch
 help4animals.ch
+help4car.ch
 help4cats.ch
 help4children.ch
 help4dogs.ch
@@ -13021,7 +13022,6 @@ helvetiai.ch
 helvetiaimmo.ch
 helvetiaimmobilien.ch
 helvetiaindustrieservice.ch
-helvetiainfo.ch
 helvetiainternational.ch
 helvetiainvestment.ch
 helvetiait.ch
@@ -13177,6 +13177,7 @@ helvetiatranslations.ch
 helvetiatransport.ch
 helvetiatransporte-crm.ch
 helvetiatransporte.ch
+helvetiatransporte24.ch
 helvetiatransports.ch
 helvetiatravel.ch
 helvetiatravels.ch
@@ -14078,6 +14079,7 @@ helvetika-immo.ch
 helvetika-sports.ch
 helvetika.ch
 helvetikadigital.ch
+helvetikaframe.ch
 helvetikagirls.ch
 helvetikark.ch
 helvetikart.ch
@@ -16684,7 +16686,6 @@ herbstmeisterschaft.ch
 herbstmesse-basel.ch
 herbstmesse-erleben.ch
 herbstmesse-rafz.ch
-herbstmesse-wettingen.ch
 herbstmesse.ch
 herbstmessen.ch
 herbstmode.ch
@@ -17090,7 +17091,6 @@ herguedas.ch
 hergym.ch
 herh.ch
 herhack.ch
-herharmony.ch
 herhealth-academy.ch
 herhealth.ch
 herheimspaziert.ch
@@ -18299,7 +18299,6 @@ herrenzimmer.ch
 herrenzuschuetzen.ch
 herreoobe.ch
 herreos.ch
-herrera-entertainment.ch
 herrera.ch
 herreramauro.ch
 herrero.ch
@@ -18805,6 +18804,7 @@ hertzweyer.ch
 hertzyellow.ch
 heru-beratungen.ch
 heru-matcha.ch
+herublue.ch
 herug.ch
 heruhe.ch
 heruma.ch
@@ -19590,7 +19590,6 @@ herzenswagen.ch
 herzenswahl.ch
 herzenswahrheit.ch
 herzenswarm.ch
-herzensweg-begleitung.ch
 herzensweg-hashimoto.ch
 herzensweg-winterthur.ch
 herzensweg.ch
@@ -19748,6 +19747,7 @@ herzgruppen-beider-basel.ch
 herzgruppen.ch
 herzgruppenluzern.ch
 herzgruppeobwalden.ch
+herzgruss.ch
 herzh.ch
 herzhaende.ch
 herzhaft-gastro.ch
@@ -20022,6 +20022,7 @@ herzloipe.ch
 herzloipen.ch
 herzlos.ch
 herzlove.ch
+herzluft.ch
 herzlungenpraxis.ch
 herzlungenpraxisbasel.ch
 herzlust.ch
@@ -22694,6 +22695,7 @@ heybeautiful.ch
 heybeauty.ch
 heybeautyshop.ch
 heybee.ch
+heybeeprint.ch
 heybelle.ch
 heybelly.ch
 heyben.ch
@@ -23073,7 +23075,6 @@ heypina.ch
 heypixi.ch
 heyplane.ch
 heyplay.ch
-heyplayr.ch
 heypolitiker.ch
 heypolly.ch
 heypolo.ch

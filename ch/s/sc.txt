@@ -9,7 +9,6 @@ sc-allalin.ch
 sc-alterswil.ch
 sc-as.ch
 sc-atb.ch
-sc-atelier.ch
 sc-attiswil.ch
 sc-automobile.ch
 sc-autopflege.ch
@@ -220,7 +219,6 @@ sc-rheinau.ch
 sc-ricken.ch
 sc-ried.ch
 sc-rinerhorn.ch
-sc-rm.ch
 sc-rodersdorf.ch
 sc-rohrbach.ch
 sc-rue.ch
@@ -445,7 +443,6 @@ scailyte.ch
 scaing.ch
 scainkasso.ch
 scaioli.ch
-scaip.ch
 scairolo.ch
 scait.ch
 scaitec.ch
@@ -4091,6 +4088,7 @@ schahlstiftung.ch
 schahmeran.ch
 schai-consult.ch
 schai-vultier.ch
+schai-werk.ch
 schai.ch
 schaible.ch
 schaibleprojects.ch
@@ -4106,6 +4104,7 @@ schairli.ch
 schairon.ch
 schait-kunz.ch
 schaivel.ch
+schaiwerk.ch
 schajn-reinigung.ch
 schakal.ch
 schake.ch
@@ -9539,7 +9538,6 @@ schlafbankv3000.ch
 schlafbar.ch
 schlafbeere.ch
 schlafbeeren.ch
-schlafberater.ch
 schlafberaterausbildung.ch
 schlafberatig.ch
 schlafberatung-bern.ch
@@ -10729,7 +10727,6 @@ schlegel-solar.ch
 schlegel-tankanlagen.ch
 schlegel-textilien.ch
 schlegel-treuhand.ch
-schlegel.ch
 schlegel4.ch
 schlegelag.ch
 schlegelarchitekten.ch
@@ -13217,6 +13214,7 @@ schmelz-spas.ch
 schmelz-whirlpools.ch
 schmelzer.ch
 schmelzfeuer.ch
+schmelzform.ch
 schmelzglas.ch
 schmelzi.ch
 schmelziag.ch
@@ -15207,7 +15205,6 @@ schmuckeis.ch
 schmuckelfe.ch
 schmucker.ch
 schmuckerei.ch
-schmuckeria.ch
 schmuckerleben.ch
 schmuckery.ch
 schmuckes-kunsthandwerk.ch
@@ -15437,7 +15434,6 @@ schmuckzyt-ruchti.ch
 schmuckzyt.ch
 schmuddelwedda.ch
 schmudi.ch
-schmudo-brunnen.ch
 schmudorf.ch
 schmudowabu.ch
 schmueck.ch
@@ -17769,6 +17765,7 @@ schnoesel.ch
 schnogys.ch
 schnoigg.ch
 schnoigge.ch
+schnokus.ch
 schnons.ch
 schnoogenaescht.ch
 schnoogge.ch
@@ -19127,6 +19124,7 @@ schoenstendoerfer.ch
 schoenster-hofladen.ch
 schoenster-tag.ch
 schoenstesendederwelt.ch
+schoenstudio.ch
 schoental-bauma.ch
 schoental-wil.ch
 schoental.ch
@@ -20984,6 +20982,7 @@ schreiblabor.ch
 schreiblehrgang.ch
 schreiblerncoach.ch
 schreibling.ch
+schreiblounge.ch
 schreibmanufaktur.ch
 schreibmappe.ch
 schreibmappen.ch
@@ -23833,7 +23832,6 @@ schuhagentur.ch
 schuhanalyse.ch
 schuhanpassungen.ch
 schuhanzieher.ch
-schuhbaendel-shop.ch
 schuhbaendel.ch
 schuhband.ch
 schuhbank.ch
@@ -27253,9 +27251,7 @@ schulzschirme.ch
 schulzukunft-vors-volk.ch
 schulzukunftvorsvolk.ch
 schulzweck.ch
-schulzweckverband-andelfingen.ch
 schulzweckverband.ch
-schulzweckverbandandelfingen.ch
 schum.ch
 schuma.ch
 schumacher-ag.ch
@@ -27425,7 +27421,6 @@ schupba.ch
 schupbach-executive-cie.ch
 schupbach.ch
 schupetbach.ch
-schupfart-rave.ch
 schupfart.ch
 schupfart24.ch
 schupfartfestival.ch
@@ -27686,6 +27681,7 @@ schutzengeli.ch
 schutzengelstrasse57baar.ch
 schutzengelsystem.ch
 schutzengelsysteme.ch
+schutzenstube-hongg.ch
 schutzenstube.ch
 schutzfaktor-m.ch
 schutzfeld.ch
@@ -28218,7 +28214,6 @@ schwan-kelch.ch
 schwan.ch
 schwanae.ch
 schwanau.ch
-schwanbach.ch
 schwanbar.ch
 schwanbeck.ch
 schwand-baeregg.ch
@@ -28909,7 +28904,6 @@ schwarzhumor.ch
 schwarzichatz.ch
 schwarzimmo.ch
 schwarzinger-consulting.ch
-schwarzinger-management.ch
 schwarzinger.ch
 schwarzis.ch
 schwarzkaeppchen.ch
@@ -30145,7 +30139,6 @@ schweizer-bahnbilder.ch
 schweizer-bahnen.ch
 schweizer-bahnfotos.ch
 schweizer-ballorchester.ch
-schweizer-ballsportblog.ch
 schweizer-bank.ch
 schweizer-banken.ch
 schweizer-bankett.ch
@@ -30989,6 +30982,7 @@ schweizer-rotweine.ch
 schweizer-rueckentag.ch
 schweizer-rueckentage.ch
 schweizer-ruhestandsplanung.ch
+schweizer-rundschau.ch
 schweizer-sa.ch
 schweizer-sackmesser-24.ch
 schweizer-sackmesser.ch
@@ -32608,7 +32602,6 @@ schweizershemales.ch
 schweizershirt.ch
 schweizersholz.ch
 schweizershops.ch
-schweizershow.ch
 schweizersilber.ch
 schweizersilberkaninchenklub.ch
 schweizersilberschmuck.ch
@@ -32904,7 +32897,6 @@ schweizesim.ch
 schweizeuportal.ch
 schweizeuropa.ch
 schweizexpress.ch
-schweizfan.ch
 schweizfanatiker.ch
 schweizfatbike.ch
 schweizfenster.ch
@@ -33128,7 +33120,6 @@ schweizsexdates.ch
 schweizsexkontakte.ch
 schweizsextreffen.ch
 schweizshop.ch
-schweizshow.ch
 schweizshuttle.ch
 schweizskrilcasino.ch
 schweizslot.ch
@@ -33688,7 +33679,6 @@ schwiizr.ch
 schwiizrap.ch
 schwiizreinigung.ch
 schwiizrp.ch
-schwiizshow.ch
 schwiiztransport.ch
 schwiizumzug.ch
 schwiku.ch
@@ -34637,7 +34627,6 @@ schwizis.ch
 schwizkey.ch
 schwizkocht.ch
 schwizli.ch
-schwizshow.ch
 schwizwit.ch
 schwizz.ch
 schwizzer.ch
@@ -36765,7 +36754,6 @@ scottwalker.ch
 scottwamba.ch
 scotty-car.ch
 scotty-on-tour.ch
-scotty.ch
 scotty1928.ch
 scottyconseils.ch
 scotus.ch

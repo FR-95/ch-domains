@@ -331,7 +331,6 @@ craftedweb.ch
 craftedwithlove.ch
 craftelier.ch
 craftempowered.ch
-craften.ch
 crafteno.ch
 crafter-camper.ch
 crafter-campingbus.ch
@@ -339,6 +338,7 @@ crafter-wohnmobil.ch
 crafter.ch
 craftercamper.ch
 craftercampingbus.ch
+crafterflow.ch
 crafteria.ch
 crafteriart.ch
 crafterlity.ch
@@ -1837,6 +1837,7 @@ crayonmalin.ch
 crayonoir.ch
 crayonrocks.ch
 crayons-de-soleil.ch
+crayonscopains.ch
 crayonsolidaires.ch
 craywheels.ch
 crayz.ch
@@ -2484,6 +2485,7 @@ crea-glass.ch
 crea-hair.ch
 crea-hairstyle.ch
 crea-holz.ch
+crea-home.ch
 crea-house.ch
 crea-immo.ch
 crea-immobilier.ch
@@ -3456,6 +3458,7 @@ createandreveal.ch
 createarea.ch
 createbalance.ch
 createbase.ch
+createbubble.ch
 createbusiness.ch
 createbyyou.ch
 createc-sarl.ch
@@ -3501,7 +3504,6 @@ createenagency.ch
 createflow.ch
 createfo.ch
 createforkids.ch
-createfromwithin.ch
 createfuture.ch
 createhome.ch
 createhost.ch
@@ -3680,7 +3682,6 @@ creatifclub.ch
 creatifcouvert.ch
 creatiff-coiffure-bex.ch
 creatiff.ch
-creatifge.ch
 creatifmusic.ch
 creatifo.ch
 creatifpassion.ch
@@ -5556,7 +5557,6 @@ creditme.ch
 creditmunicipal.ch
 creditmutuel.ch
 creditmutuelequity.ch
-creditnet.ch
 creditneto.ch
 creditnow.ch
 creditnumerique.ch
@@ -6004,7 +6004,6 @@ crementum.ch
 cremeofnature.ch
 cremer.ch
 cremerbruhin.ch
-cremerenversante.ch
 cremeriaslow.ch
 cremerie-les-martel.ch
 cremerie-vegane.ch
@@ -6205,7 +6204,6 @@ creperiebreizhalp.ch
 creperiecatherine.ch
 creperiecheztonton.ch
 creperiedecarouge.ch
-creperiedegrancy.ch
 creperiedelancienport.ch
 creperiederue.ch
 creperiedesphilosophes.ch
@@ -6651,7 +6649,6 @@ crew-chat.ch
 crew-check.ch
 crew-compass.ch
 crew-entertainment.ch
-crew-intra.ch
 crew-management.ch
 crew-pool.ch
 crew-resource-management.ch
@@ -7911,7 +7908,6 @@ crmincloud.ch
 crminformationen.ch
 crminimal.ch
 crminstitut.ch
-crminstitute.ch
 crmit.ch
 crmjob.ch
 crmkompass.ch
@@ -9515,7 +9511,6 @@ crowdpay.ch
 crowdplace.ch
 crowdplay.ch
 crowdplease.ch
-crowdproperty.ch
 crowdpv.ch
 crowdrating.ch
 crowdreal.ch
@@ -9623,7 +9618,6 @@ crown-escort-male.ch
 crown-facility-management.ch
 crown-facility-services.ch
 crown-facility.ch
-crown-golf.ch
 crown-home.ch
 crown-immobilien.ch
 crown-nature.ch
@@ -10564,7 +10558,6 @@ cryostasis.ch
 cryosthetic.ch
 cryostop.ch
 cryostorage.ch
-cryostore.ch
 cryosuccess.ch
 cryosuisse.ch
 cryoswiss.ch

@@ -1852,5 +1852,11 @@
     "registered": 1132,
     "deregistered": 1488,
     "total": 2681313
+  },
+  {
+    "date": "2026-12-01",
+    "registered": 2474,
+    "deregistered": 1592,
+    "total": 2682195
   }
 ]

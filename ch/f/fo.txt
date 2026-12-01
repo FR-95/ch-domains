@@ -354,6 +354,7 @@ focus-t.ch
 focus-technology.ch
 focus-th.ch
 focus-timer.ch
+focus-tracker.ch
 focus-trail.ch
 focus-training.ch
 focus-treuhand.ch
@@ -852,6 +853,7 @@ foerderdiagnostik.ch
 foerderer.ch
 foerdergeld-check.ch
 foerdergeldcheck.ch
+foerdergelder-energie.ch
 foerdergelder.ch
 foerdergeldzentrale.ch
 foerdergesuche.ch
@@ -1154,7 +1156,6 @@ fogzone.ch
 foh-mix.ch
 foh-rental.ch
 fohag.ch
-fohc-verein.ch
 fohconsulting.ch
 foherb.ch
 fohg.ch
@@ -1631,6 +1632,7 @@ fokusbuchs.ch
 fokusbucht.ch
 fokusclip.ch
 fokuscoaching.ch
+fokuscorona.ch
 fokusdemenz.ch
 fokusdental.ch
 fokusdesgin.ch
@@ -1823,6 +1825,7 @@ foldager.ch
 foldandfire.ch
 foldar.ch
 foldaris.ch
+foldary.ch
 foldaway-haptics.ch
 foldaway.ch
 foldboks.ch
@@ -1834,6 +1837,7 @@ folder.ch
 foldercrate.ch
 folders.ch
 foldersys.ch
+foldfarming.ch
 foldflex.ch
 folding-society.ch
 folding.ch
@@ -2100,6 +2104,7 @@ folinis.ch
 folino-avocat.ch
 folino.ch
 folio-fiduciaire.ch
+folio-swiss.ch
 folio.ch
 folioapp.ch
 folioasso.ch
@@ -2130,6 +2135,7 @@ folioristo.ch
 folioscope.ch
 folioservices.ch
 foliosophy.ch
+folioswiss.ch
 foliotex.ch
 foliowerbung.ch
 foliqo.ch
@@ -2637,7 +2643,6 @@ fondation-beau-sourire.ch
 fondation-beloved.ch
 fondation-benaroyo.ch
 fondation-berger.ch
-fondation-bernard-et-caroline-de-watteville.ch
 fondation-bertarelli.ch
 fondation-bewee.ch
 fondation-beyeler.ch
@@ -2705,7 +2710,6 @@ fondation-cvcl.ch
 fondation-david-lynch.ch
 fondation-de-reuter.ch
 fondation-de-vernand.ch
-fondation-de-watteville.ch
 fondation-debora.ch
 fondation-denantou.ch
 fondation-des-grangettes.ch
@@ -5279,7 +5283,6 @@ foodcoop-triemli.ch
 foodcoop-trift.ch
 foodcoop-witikon.ch
 foodcoop-zhoberland.ch
-foodcoop-zurgertrud.ch
 foodcoop.ch
 foodcoops.ch
 foodcoopshop.ch
@@ -5360,7 +5363,6 @@ foodexpert.ch
 foodexplorers.ch
 foodexplosion.ch
 foodexpo.ch
-foodexpress-gelterkinden.ch
 foodexpress.ch
 foodexpress24.ch
 foodextra.ch
@@ -5476,7 +5478,6 @@ foodherogroup.ch
 foodhikes.ch
 foodhistory.ch
 foodhive.ch
-foodhome.ch
 foodhorecasa.ch
 foodhouse.ch
 foodhub-waedenswil.ch
@@ -6355,6 +6356,7 @@ footbase.ch
 footberna.ch
 footbit.ch
 footbloc.ch
+footbook.ch
 footcare-sport.ch
 footcare.ch
 footcaregeneva.ch
@@ -6505,6 +6507,7 @@ foottalent11.ch
 foottokcasting.ch
 foottraffic.ch
 foottruck.ch
+footunity.ch
 footuro.ch
 footvalais.ch
 footvaud.ch
@@ -6578,6 +6581,7 @@ foquz.ch
 for-all-of-us.ch
 for-all.ch
 for-art.ch
+for-bb.ch
 for-beats.ch
 for-broker.ch
 for-c.ch
@@ -6628,7 +6632,6 @@ for-pro.ch
 for-q.ch
 for-refugees.ch
 for-rest.ch
-for-s.ch
 for-sail.ch
 for-sale.ch
 for-sante.ch
@@ -7242,7 +7245,6 @@ ford-zentralschweiz.ch
 ford-zubehoer.ch
 ford-zuchwil-emilfrey.ch
 ford-zuerich-emilfrey.ch
-ford-zulassung.ch
 ford.ch
 ford24.ch
 ford32.ch
@@ -7388,6 +7390,7 @@ fordvignale-stgallen.ch
 fordvignale.ch
 fordwerner.ch
 fordxmini.ch
+fordy.ch
 fordz.ch
 fore-check.ch
 fore-golf.ch
@@ -8904,7 +8907,6 @@ formation-romande.ch
 formation-safety-security.ch
 formation-salaire.ch
 formation-salaires.ch
-formation-sales-navigator.ch
 formation-sans-harcelement.ch
 formation-sante-mentale.ch
 formation-sante.ch
@@ -9166,7 +9168,6 @@ formationsuperieure-ict.ch
 formationtantra.ch
 formationtattoo-valais.ch
 formationteplilly.ch
-formationtest.ch
 formationtherafit.ch
 formationvalais.ch
 formationvelo.ch
@@ -9229,6 +9230,7 @@ formatwerk.ch
 formatyp.ch
 formatz.ch
 formatzofingen.ch
+formaven.ch
 formavenir.ch
 formaverde.ch
 formavie.ch
@@ -10756,7 +10758,6 @@ fortbestand.ch
 fortbilden.ch
 fortbildung-bernwest.ch
 fortbildung-foerdern.ch
-fortbildung-kbt.ch
 fortbildung-nordwest.ch
 fortbildung-recht.ch
 fortbildung.ch
@@ -11177,6 +11178,7 @@ fortsensemble.ch
 fortsetzung-folgt.ch
 fortsetzung.ch
 fortsetzungsbegehren.ch
+fortskins.ch
 fortsumter.ch
 fortti.ch
 forttis-courtage.ch
@@ -11354,6 +11356,7 @@ fortuvio.ch
 fortuvo.ch
 fortuzino.ch
 fortvox.ch
+fortwo.ch
 fortworth.ch
 fortx.ch
 forty-2.ch
@@ -11538,7 +11541,6 @@ forum-geburt.ch
 forum-geldpolitik.ch
 forum-gemeinwohl.ch
 forum-geneva.ch
-forum-geneve.ch
 forum-geopolitica.ch
 forum-gerontologie.ch
 forum-gesundheit.ch
@@ -13728,7 +13730,6 @@ fotogarten.ch
 fotogasser.ch
 fotoge.ch
 fotogebraucht.ch
-fotogecko.ch
 fotogedenken.ch
 fotogen-scanservice.ch
 fotogen.ch

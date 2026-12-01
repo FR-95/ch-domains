@@ -1772,7 +1772,6 @@ agent-fi.ch
 agent-first.ch
 agent-flow.ch
 agent-harness.ch
-agent-ia-receptionniste.ch
 agent-ia.ch
 agent-immo.ch
 agent-intelligent.ch
@@ -1804,7 +1803,6 @@ agent-solutions.ch
 agent-studio.ch
 agent-suite.ch
 agent-system.ch
-agent-telephonique-ia.ch
 agent-to-agent.ch
 agent-traffic.ch
 agent-transfer-shield.ch
@@ -2453,6 +2451,7 @@ agenturhaus.ch
 agenturhausamsee.ch
 agenturhe.ch
 agenturhelden.ch
+agenturherzblut.ch
 agenturhoster.ch
 agenturhosting.ch
 agenturimgruenen.ch
@@ -2965,6 +2964,7 @@ agiev.ch
 agiez.ch
 agiez24.ch
 agif.ch
+agifinance.ch
 agiflex.ch
 agiforschung.ch
 agifund.ch
@@ -3800,7 +3800,6 @@ agnesnoyer.ch
 agnespauli.ch
 agnesperret.ch
 agnespisenti.ch
-agnesportfolio.ch
 agnesrabaca.ch
 agnesroth.ch
 agnesschablonenshop.ch
@@ -4268,7 +4267,6 @@ agrandweekend.ch
 agranet.ch
 agranext.ch
 agranimaux.ch
-agraniou.ch
 agrano.ch
 agranti.ch
 agraph.ch
@@ -4792,6 +4790,7 @@ agrifertilizers.ch
 agrifestival.ch
 agrifete.ch
 agrifin.ch
+agrifind.ch
 agrifirm.ch
 agrifit.ch
 agriflash.ch

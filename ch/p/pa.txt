@@ -902,7 +902,6 @@ pachoud-chapes.ch
 pacht-anwalt.ch
 pacht-rechtsanwalt.ch
 pacht.ch
-pachten.ch
 pachterverband.ch
 pachtland.ch
 pachtrecht-anwalt.ch
@@ -3695,11 +3694,9 @@ pak-luftmessung.ch
 pak-messung.ch
 pak-sanierung.ch
 pak.ch
-paka-distribution.ch
 paka-haenni.ch
 paka.ch
 pakadesign.ch
-pakadistribution.ch
 pakadoo.ch
 pakageshop.ch
 pakagestore.ch
@@ -4176,6 +4173,7 @@ palatial.ch
 palatin.ch
 palatina.ch
 palatinapersonal.ch
+palatinat.ch
 palatini-ag.ch
 palatini.ch
 palatinus.ch
@@ -5684,6 +5682,7 @@ pamuca.ch
 pamudesign.ch
 pamuff.ch
 pamuk.ch
+pamukag.ch
 pamukprojekte.ch
 pamura-ag.ch
 pamura.ch
@@ -5691,7 +5690,6 @@ pamuya.ch
 pamwine.ch
 pamx.ch
 pamy.ch
-pamynico.ch
 pamyra.ch
 pamyscountrylinedancers.ch
 pamz.ch
@@ -6338,6 +6336,7 @@ pandent.ch
 pander-escort.ch
 pandermatt.ch
 panderoh.ch
+pandev.ch
 pandex.ch
 pandhys-schweiz.ch
 pandhys.ch
@@ -6966,6 +6965,7 @@ pankreaszentrum-bern.ch
 pankreaszentrum.ch
 pankreatitis.ch
 panky.ch
+panlabs.ch
 panlectric.ch
 panlicht.ch
 panlog.ch
@@ -7102,6 +7102,7 @@ pannenhilfe-zh.ch
 pannenhilfe-zuerich.ch
 pannenhilfe.ch
 pannenhilfe24.ch
+pannenhilfe24gmbh.ch
 pannenhilfebern.ch
 pannenhilfeuri.ch
 pannenhilfevergleich.ch
@@ -7184,6 +7185,7 @@ panoha.ch
 panolin.ch
 panolocal.ch
 panolounge.ch
+panolux.ch
 panolyse.ch
 panom.ch
 panoma.ch
@@ -7214,7 +7216,6 @@ panopticum.ch
 panoptikum-zuerich.ch
 panoptikum.ch
 panoptimum.ch
-panoptix.ch
 panopto.ch
 panopub.ch
 panora-app.ch
@@ -10574,6 +10575,7 @@ parameter-darstellung.ch
 parameter.ch
 parameterdarstellung.ch
 parameterpro.ch
+parametiri.ch
 parametric-sds.ch
 parametric-solutions.ch
 parametric.ch
@@ -11077,6 +11079,7 @@ parceldrop.ch
 parcelhub.ch
 parcelia.ch
 parcelinternational.ch
+parcelio.ch
 parcell.ch
 parcellab.ch
 parcellaire.ch
@@ -11370,6 +11373,7 @@ pardysong.ch
 pardytipp.ch
 pardytreasurehunt.ch
 pare-brise.ch
+pare-pipa.ch
 pare-soleil.ch
 pare-vue.ch
 pare.ch
@@ -11571,6 +11575,7 @@ parenzo-midnight-delivery.ch
 pareo.ch
 pareon.ch
 parepi.ch
+parepipa.ch
 parere.ch
 parergon.ch
 pares-ag.ch
@@ -12659,7 +12664,6 @@ parkettgarage.ch
 parkettglauser.ch
 parketthafizi.ch
 parketthandel.ch
-parketthandwerk.ch
 parketthaus.ch
 parketthero.ch
 parkettherrliberg.ch
@@ -13732,6 +13736,8 @@ parlementsdejeunes.ch
 parlementsdesjeunes.ch
 parlemoi.ch
 parlens.ch
+parleparan.ch
+parleparants.ch
 parleparent.ch
 parleparents.ch
 parlepied.ch
@@ -13742,6 +13748,7 @@ parler-parent.ch
 parler-parents.ch
 parler-peut-aider.ch
 parler-peut-sauver.ch
+parler-proteger.ch
 parler.ch
 parlerauxanimaux.ch
 parlerei.ch
@@ -13749,6 +13756,7 @@ parlerenpublic.ch
 parlerfranc.ch
 parlerfrancs.ch
 parlerlabouchepleine.ch
+parlerparant.ch
 parlerparent.ch
 parlerparents.ch
 parlerpeutsauver.ch
@@ -13761,6 +13769,7 @@ parletoucher.ch
 parley-arabian.ch
 parley.ch
 parlezmoidavenir.ch
+parlezparent.ch
 parlfrauen.ch
 parlg.ch
 parlgncd.ch
@@ -15456,6 +15465,7 @@ partspak.ch
 partspapa.ch
 partspec.ch
 partsplus.ch
+partsplusconnect.ch
 partspluspro.ch
 partspool.ch
 partsshop.ch
@@ -17296,6 +17306,7 @@ pashabarbershop-vip.ch
 pashae.ch
 pashafood-grenchen.ch
 pashafood.ch
+pashageneva.ch
 pashainvestments.ch
 pashaj.ch
 pashalounge.ch
@@ -17700,6 +17711,7 @@ passaportodellelingue.ch
 passaportodelticino.ch
 passaportomusei.ch
 passaportosvizzero.ch
+passaportoticino.ch
 passapp-test.ch
 passapp.ch
 passaquay.ch
@@ -17826,7 +17838,6 @@ passeparla.ch
 passeparto.ch
 passepartout-biel.ch
 passepartout-broye.ch
-passepartout-ch.ch
 passepartout-consulting.ch
 passepartout-design.ch
 passepartout-rahmen.ch
@@ -18023,7 +18034,6 @@ passfoto.ch
 passfotoautomat.ch
 passfotobaden.ch
 passfotobiel.ch
-passfotograf.ch
 passfotografen.ch
 passfotojetzt.ch
 passfotopro.ch
@@ -19607,7 +19617,6 @@ pateasucre.ch
 pateatamicis.ch
 pateatartiner.ch
 pateb.ch
-patec.ch
 pateco.ch
 pategli.ch
 patek-boutique.ch
@@ -22081,7 +22090,6 @@ patris-health.ch
 patris.ch
 patrisai.ch
 patrisaudit.ch
-patrischaedoardo.ch
 patriscloud.ch
 patrisconsulting.ch
 patrisdigital.ch
@@ -22416,6 +22424,7 @@ patser.ch
 patserv.ch
 patsh.ch
 patship.ch
+patsi.ch
 patsingssongs.ch
 patsinstrumentenshop.ch
 patsmassagestuebli.ch
@@ -22834,7 +22843,6 @@ paula-wilhelm.ch
 paula-zahner.ch
 paula-zinner.ch
 paula.ch
-paulaalmes.ch
 paulaarvio.ch
 paulabeauty.ch
 paulabeck.ch
@@ -23202,6 +23210,7 @@ paulinevoutey.ch
 paulineyapi.ch
 paulinezufferey.ch
 pauling.ch
+paulinho-santos-show.ch
 paulini.ch
 paulinmail.ch
 paulinn.ch
@@ -23870,6 +23879,7 @@ pavillon-heckmann.ch
 pavillon-lamellendach.ch
 pavillon-le-corbusier.ch
 pavillon-montet.ch
+pavillon-nautique.ch
 pavillon-noir.ch
 pavillon-olten.ch
 pavillon-ressource.ch
@@ -23900,6 +23910,7 @@ pavillongoldau.ch
 pavillongroup.ch
 pavillonimpark.ch
 pavillonlecorbusier.ch
+pavillonnautique.ch
 pavillonnoir-fishing.ch
 pavillonnomade.ch
 pavillonolten.ch
@@ -24436,7 +24447,6 @@ paxetbonum-fonds.ch
 paxeye.ch
 paxfamilia.ch
 paxfenster.ch
-paxform.ch
 paxgrading.ch
 paxhelvetica.ch
 paxholding.ch
@@ -25030,6 +25040,7 @@ payprotocol.ch
 payq.ch
 payqr.ch
 payquick.ch
+payr.ch
 payrails.ch
 payrex.ch
 payrexx-seaio.ch

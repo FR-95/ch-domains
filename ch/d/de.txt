@@ -1051,6 +1051,7 @@ deb-massages.ch
 deb-srv2.sight-sound.ch
 deb.ch
 deb3.ch
+deba-gmbh.ch
 deba-practice.ch
 deba.ch
 debabel.ch
@@ -1336,7 +1337,6 @@ debisi.ch
 debiskitchen.ch
 debiskreativreich.ch
 debit-card.ch
-debit-karte.ch
 debit-service.ch
 debit-suisse.ch
 debit-trust.ch
@@ -1858,7 +1858,6 @@ decandolle.ch
 decanoos.ch
 decantalo.ch
 decanter.ch
-decanto.ch
 decap-bois-deco.ch
 decap-pro.ch
 decapage.ch
@@ -1870,6 +1869,7 @@ decapitani-law.ch
 decapitani-uffer.ch
 decapitani.ch
 decapitanibau.ch
+decapod10.ch
 decappro.ch
 decaprod.ch
 decapsarl.ch
@@ -5544,6 +5544,7 @@ dein-carob.ch
 dein-carrosseriepartner.ch
 dein-case.ch
 dein-catering.ch
+dein-chlaus.ch
 dein-choaching-bern.ch
 dein-coa.ch
 dein-coach.ch
@@ -5624,6 +5625,7 @@ dein-feierabend.ch
 dein-feriendeal.ch
 dein-ferienhaus.ch
 dein-fest.ch
+dein-feuerwerk.ch
 dein-figuranwalt.ch
 dein-finanzberater.ch
 dein-finanzchef.ch
@@ -5746,6 +5748,7 @@ dein-kartenlegen.ch
 dein-kassensystem.ch
 dein-ki-agent.ch
 dein-ki-assistent.ch
+dein-ki-berater.ch
 dein-ki-coach.ch
 dein-ki-erfolg.ch
 dein-ki-mitarbeiter.ch
@@ -5876,7 +5879,6 @@ dein-parfum.ch
 dein-parkett.ch
 dein-parkplatzschild.ch
 dein-pc.ch
-dein-pelz.ch
 dein-pensionsplaner.ch
 dein-perfektes-coaching-business.ch
 dein-perfektes-coachingbusiness.ch
@@ -5931,6 +5933,7 @@ dein-rucksack.ch
 dein-ruf.ch
 dein-ruhepol.ch
 dein-safeplace.ch
+dein-samichlaus.ch
 dein-sana.ch
 dein-sanierungs-partner.ch
 dein-sanitaer.ch
@@ -6278,6 +6281,7 @@ deincase.ch
 deincasinobonus.ch
 deincatering.ch
 deinchimichurri.ch
+deinchlaus.ch
 deinciso.ch
 deincleaner.ch
 deinclick.ch
@@ -7612,6 +7616,7 @@ deinruhepol.ch
 deins.ch
 deinsaastal.ch
 deinsalon.ch
+deinsamichlaus.ch
 deinsanierungspartner.ch
 deinsattel.ch
 deinscheidungsfreund.ch
@@ -9350,7 +9355,6 @@ delicedechallens.ch
 delicedessens.ch
 delicefactory.ch
 deliceland.ch
-delicemaitrerodolphe.ch
 delicematin.ch
 delicenature.ch
 deliceprovence.ch
@@ -9882,6 +9886,7 @@ dellacristina.ch
 dellacroce.ch
 dellading.ch
 delladucata.ch
+dellafoglia.ch
 dellafortuna.ch
 dellagiacoma-rsb.ch
 dellagiacoma.ch
@@ -10299,7 +10304,6 @@ delphine-douceheure.ch
 delphine-doula.ch
 delphine-lebrun.ch
 delphine-ludovic.ch
-delphine-malapert.ch
 delphine-morel.ch
 delphine-pierre.ch
 delphine-piller.ch
@@ -10778,6 +10782,7 @@ deltahomerealestate.ch
 deltahomeservice.ch
 deltahosting.ch
 deltahotel.ch
+deltahub.ch
 deltahuus.ch
 deltaimmo.ch
 deltaimmobiliare.ch
@@ -10809,6 +10814,7 @@ deltalogic.ch
 deltaloq.ch
 deltalux.ch
 deltaluz.ch
+deltamail.ch
 deltamanagement.ch
 deltamassage.ch
 deltamatic.ch
@@ -11109,6 +11115,7 @@ deluxe-marketing.ch
 deluxe-massagen.ch
 deluxe-moebel.ch
 deluxe-parkett.ch
+deluxe-pergola.ch
 deluxe-print.ch
 deluxe-properties.ch
 deluxe-reinigungen.ch
@@ -12033,6 +12040,7 @@ demetrios.ch
 demetrioweishaupt.ch
 demetz.ch
 demeulemeester.ch
+demeura.ch
 demeure-d-exception.ch
 demeure-ing.ch
 demeure.ch
@@ -12046,6 +12054,7 @@ demeuro.ch
 demeuron.ch
 demex-la-cote.ch
 demex.ch
+demexpress.ch
 demeyer.ch
 demeyere.ch
 demeyeregroup.ch
@@ -12082,7 +12091,6 @@ demianwy.ch
 demiap.ch
 demias-reflexzonentherapie.ch
 demiba.ch
-demic.ch
 demicab.ch
 demicco.ch
 demicheli-wellness.ch
@@ -12173,7 +12181,6 @@ demiri-immobilien.ch
 demiri.ch
 demiriclean.ch
 demirigroup.ch
-demirimmo.ch
 demirinsektenschutz.ch
 demirkiran.ch
 demiro.ch
@@ -12334,7 +12341,6 @@ demobroker.ch
 demobunterwegs.ch
 demobus.ch
 democ.ch
-democases-by-sdm.ch
 demochurch.ch
 democite.ch
 democloud.ch
@@ -12918,7 +12924,6 @@ denglers.ch
 denglong.ch
 denglos.ch
 dengon.ch
-dengrowth.ch
 dengue-fever.ch
 dengue.ch
 denguefieber.ch
@@ -14082,7 +14087,6 @@ dentaire-beaulieu.ch
 dentaire-conthey.ch
 dentaire-cosmetic.ch
 dentaire-lancy-bachet.ch
-dentaire-tivoli.ch
 dentaire-valais.ch
 dentaire.ch
 dentairebeaulieu.ch
@@ -14315,6 +14319,7 @@ dentalc.ch
 dentalcal.ch
 dentalcall.ch
 dentalcard.ch
+dentalcare-issa.ch
 dentalcare-sandra-kobel.ch
 dentalcare.ch
 dentalcare11.ch
@@ -15965,6 +15970,7 @@ depannage-serrure.ch
 depannage-serrure24.ch
 depannage-serrures.ch
 depannage-serrurier-geneve-rapide.ch
+depannage-serrurier-lausanne-urgence.ch
 depannage-serrurier-sos-serrure-urgence.ch
 depannage-serrurier.ch
 depannage-serruriers.ch
@@ -16599,7 +16605,6 @@ dequervain.ch
 dequesne.ch
 dequincieuxmenuiserie.ch
 dequoi.ch
-der-5-minuten-impuls.ch
 der-9-sinn.ch
 der-aargau-kann-mehr.ch
 der-abschlepper.ch
@@ -17480,6 +17485,7 @@ der.ch
 der10der.ch
 der10temann.ch
 der220er.ch
+der366tag.ch
 der4temusketier.ch
 der4teraum.ch
 der5tetag.ch
@@ -18605,7 +18611,6 @@ derkleineadvokat.ch
 derkleinebrillenbaer.ch
 derkleinebruder.ch
 derkleinebruelli.ch
-derkleineesel.ch
 derkleinegaertner.ch
 derkleinegastrokritiker.ch
 derkleinegleiter.ch
@@ -20003,7 +20008,6 @@ derringkonfigurator.ch
 derringmacher.ch
 derritter.ch
 derrobert.ch
-derroboterkocher.ch
 derrollendegipser.ch
 derrollendemaler.ch
 derron-furniture.ch
@@ -23840,6 +23844,7 @@ detailzone.ch
 detalentsearch.ch
 detalix.ch
 detalpeak.ch
+detaly.ch
 detapas.ch
 detaq.ch
 detartec.ch
@@ -24955,6 +24960,7 @@ deuxwatch.ch
 deuza.ch
 deuzicronapine.ch
 dev-ab3.ch
+dev-ada-architecture.ch
 dev-adesso-prime.ch
 dev-agency.ch
 dev-ai.ch
@@ -25756,6 +25762,7 @@ devin-service.ch
 devin.ch
 devinator.ch
 devinaz.ch
+devinbrunner.ch
 devincenti.ch
 devinci-bikes.ch
 devincisarl.ch
@@ -26007,6 +26014,7 @@ devisieren.ch
 devisierung.ch
 devisio.ch
 devisli.ch
+devislocal.ch
 devisly.ch
 devismaison.ch
 devismatch.ch
@@ -26077,7 +26085,6 @@ devitjobs.ch
 devito-coiffure.ch
 devito-holzbau.ch
 devito.ch
-devitohandmade.ch
 devittori-architettura.ch
 devittori.ch
 devittorih2o.ch
@@ -26170,7 +26177,6 @@ devo.ch
 devoc.ch
 devocean.ch
 devochki.ch
-devoclean.ch
 devocompta.ch
 devocracy.ch
 devoda.ch
@@ -26903,3 +26909,4 @@ dezte.ch
 deztok.ch
 dezulian.ch
 dezuliani.ch
+dezzo.ch

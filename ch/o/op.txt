@@ -59,7 +59,6 @@ op-zentrum-meinen.ch
 op-zentrum-rotkreuz.ch
 op-zentrum-thun.ch
 op-zentrumbasel.ch
-op1.ch
 op10.ch
 op2.ch
 op3.ch
@@ -1893,6 +1892,7 @@ openstat.ch
 openstats.ch
 openstorage.ch
 openstoragedesign.ch
+openstore.ch
 openstory.ch
 openstrategy.ch
 openstream.ch
@@ -1975,6 +1975,7 @@ opentwin.ch
 opentxt.ch
 openuado.ch
 openui.ch
+openunit.ch
 openuniversity.ch
 openup-swiss.ch
 openup.ch
@@ -2395,7 +2396,6 @@ opes-e.ch
 opes-revision.ch
 opes-treuhand.ch
 opes.ch
-opesart.ch
 opescador.ch
 opescoin.ch
 opesem.ch
@@ -2863,7 +2863,6 @@ oplinex.ch
 oplitae.ch
 oplo.ch
 oploauto.ch
-oplog-consulting.ch
 oplohome.ch
 oploverz.ch
 oplus-gesundheitspflege.ch
@@ -4252,7 +4251,6 @@ optimarc.ch
 optimare.ch
 optimarestaurantbar-stgallen.ch
 optimaris.ch
-optimark.ch
 optimartigny.ch
 optimasales.ch
 optimaservices.ch

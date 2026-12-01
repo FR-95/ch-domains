@@ -781,7 +781,6 @@ kadeo.ch
 kadepartner.ch
 kader-akademie.ch
 kader-consulting.ch
-kader-event.ch
 kader-jobs.ch
 kader-personal.ch
 kader-salaer.ch
@@ -988,6 +987,7 @@ kadoshchur.ch
 kadr.ch
 kadra.ch
 kadra2d.ch
+kadragefilm.ch
 kadran.ch
 kadrant.ch
 kadranz.ch
@@ -1720,6 +1720,7 @@ kaese24.ch
 kaeseabo.ch
 kaeseag.ch
 kaeseakademie.ch
+kaeseammarkt.ch
 kaesebar.ch
 kaeseberg.ch
 kaesebox.ch
@@ -1894,7 +1895,6 @@ kaeserei-ruettiberg.ch
 kaeserei-saentisblick.ch
 kaeserei-schangnau.ch
 kaeserei-schmid.ch
-kaeserei-schmidli.ch
 kaeserei-seetal.ch
 kaeserei-sommeri.ch
 kaeserei-struss.ch
@@ -2188,6 +2188,7 @@ kaffee-aargau.ch
 kaffee-abo.ch
 kaffee-akademie.ch
 kaffee-alternativen.ch
+kaffee-aroma.ch
 kaffee-atelier.ch
 kaffee-augenblick.ch
 kaffee-automat.ch
@@ -2324,6 +2325,7 @@ kaffeealternativen.ch
 kaffeeangebot.ch
 kaffeeape.ch
 kaffeearabica.ch
+kaffeearoma.ch
 kaffeeausbildung.ch
 kaffeeautomat.ch
 kaffeeautomaten-service.ch
@@ -2539,6 +2541,7 @@ kaffeemokador.ch
 kaffeemoment.ch
 kaffeemomente.ch
 kaffeemontag.ch
+kaffeemonviso.ch
 kaffeemoreno.ch
 kaffeemuehle-thun.ch
 kaffeemuehle.ch
@@ -2870,6 +2873,7 @@ kafifarmer.ch
 kafifeischter.ch
 kafifeld.ch
 kafifenster.ch
+kafifika.ch
 kafifilter.ch
 kafiflaeck.ch
 kafiflio.ch
@@ -3901,6 +3905,7 @@ kaizai.ch
 kaizapp.ch
 kaizea.ch
 kaizen-ag.ch
+kaizen-app.ch
 kaizen-bautenschutz.ch
 kaizen-coaching.ch
 kaizen-com.ch
@@ -3917,6 +3922,7 @@ kaizen-x.ch
 kaizen.ch
 kaizen360.ch
 kaizenacademy.ch
+kaizenbodymind.ch
 kaizencapital.ch
 kaizenclassroom.ch
 kaizenclothing.ch
@@ -3950,6 +3956,7 @@ kaizest.ch
 kaizheng.ch
 kaizi.ch
 kaizo.ch
+kaizoritual.ch
 kaizorn-dersalon.ch
 kaizorn.ch
 kaizuno.ch
@@ -4631,6 +4638,7 @@ kalendarz.ch
 kalender-analyse.ch
 kalender-biel.ch
 kalender-ch.ch
+kalender-der-kreise.ch
 kalender-der-religionen.ch
 kalender-der-sensoriker.ch
 kalender-druck.ch
@@ -5084,6 +5092,7 @@ kalkwandler.ch
 kalkweiss.ch
 kalkwerk.ch
 kalkxpert.ch
+kalky.ch
 kall.ch
 kalla.ch
 kallaender.ch
@@ -5404,6 +5413,7 @@ kalthalbeisen.ch
 kalthoff.ch
 kaltholding.ch
 kalti.ch
+kaltimmobilien.ch
 kaltkopf.ch
 kaltli.ch
 kaltluft.ch
@@ -5478,6 +5488,7 @@ kaluna.ch
 kalunder-consulting.ch
 kalunder.ch
 kalungu.ch
+kalunka.ch
 kalus.ch
 kaluscha.ch
 kalux.ch
@@ -5915,6 +5926,7 @@ kamerabus.ch
 kamerad.ch
 kameraden.ch
 kameradenmarkt.ch
+kameradenpaeckli.ch
 kameradiscount.ch
 kamerado.ch
 kameradschaft.ch
@@ -6459,6 +6471,7 @@ kammerer.ch
 kammerexpo.ch
 kammerfm.ch
 kammerfotos.ch
+kammerfuchs.ch
 kammergesellschaft.ch
 kammergesellschaft1830.ch
 kammerhofer.ch
@@ -6810,6 +6823,7 @@ kampfsport-mollis.ch
 kampfsport-outlet.ch
 kampfsport-saastal.ch
 kampfsport-schulen.ch
+kampfsport-schweiz.ch
 kampfsport-shop.ch
 kampfsport-solothurn.ch
 kampfsport-team.ch
@@ -7529,7 +7543,6 @@ kanel.ch
 kanela.ch
 kanelbullar.ch
 kanelbullen.ch
-kaneoriginal.ch
 kaner-tec.ch
 kanero.ch
 kanes.ch
@@ -12231,6 +12244,7 @@ karolus.ch
 karoly.ch
 karolybilder.ch
 karom.ch
+karoma-shop.ch
 karoma.ch
 karomacaffe.ch
 karomail.ch
@@ -12710,6 +12724,7 @@ kartbahn-morschach.ch
 kartbahn-sulgen.ch
 kartbahn-verzeichnis.ch
 kartbahn.ch
+kartbahnbasel.ch
 kartbahnen.ch
 kartbahnlyss.ch
 kartbahnruemlang.ch
@@ -13019,6 +13034,7 @@ kartenregal.ch
 kartenreich.ch
 kartensafe.ch
 kartensammlung.ch
+kartenschatz-shop.ch
 kartenschatz.ch
 kartenschmiede.ch
 kartenschublade.ch
@@ -13382,6 +13398,7 @@ karuta.ch
 karuun.ch
 karvan.ch
 karvaro.ch
+karvayreinigung.ch
 karvio.ch
 karvv.ch
 karwan.ch
@@ -13831,7 +13848,6 @@ kasparzimmermann.ch
 kaspaswiss.ch
 kasper-advokatur.ch
 kasper-automobile.ch
-kasper-chauffeur.ch
 kasper-clean.ch
 kasper-florio.ch
 kasper-gervasi.ch
@@ -15001,6 +15017,7 @@ katharina-hittich.ch
 katharina-huerzeler.ch
 katharina-issler.ch
 katharina-jakob.ch
+katharina-johanna.ch
 katharina-juerg.ch
 katharina-kapelle.ch
 katharina-kilchenmann.ch
@@ -17636,7 +17653,6 @@ kavenoq.ch
 kavent.ch
 kavenui.ch
 kaverne.ch
-kaverni.ch
 kavero.ch
 kaverys.ch
 kavi.ch
@@ -17958,7 +17974,6 @@ kayak-aventure.ch
 kayak-club.ch
 kayak-engadin.ch
 kayak-finance.ch
-kayak-fishing.ch
 kayak-leisure.ch
 kayak-point.ch
 kayak-shop.ch
@@ -18081,6 +18096,7 @@ kaymak.ch
 kayman.ch
 kaymanautohandel.ch
 kaymara.ch
+kaymel.ch
 kaymo.ch
 kaynails.ch
 kaynails25.ch

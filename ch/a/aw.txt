@@ -89,6 +89,7 @@ awa-bus.ch
 awa-carwash.ch
 awa-coiffure.ch
 awa-constructions-metalliques.ch
+awa-group.ch
 awa-metal.ch
 awa-mind.ch
 awa-planbau.ch
@@ -125,7 +126,6 @@ await.ch
 awaitedbloom.ch
 awak.ch
 awake-amaya.ch
-awake-foundation.ch
 awake-life.ch
 awake-shirts.ch
 awake-silence.ch

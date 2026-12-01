@@ -590,7 +590,6 @@ liber-tic.ch
 liber.ch
 libera-circolazione-no.ch
 libera-familia.ch
-libera-gf.ch
 libera-mente.ch
 libera-pingpong.ch
 libera-portal.ch
@@ -1384,6 +1383,7 @@ librerio.ch
 libres-independants.ch
 libres-professionnels.ch
 libres.ch
+librescommelart.ch
 libresense.ch
 libreservice.ch
 librespace.ch
@@ -4039,7 +4039,6 @@ liechtensteinischelandesbank.ch
 liechtensteinjobs.ch
 liechtensteinlife.ch
 liechtensteinmotels.ch
-liechtensteinpoloclub.ch
 liechtensteinsothebysrealty.ch
 liechtensteinsummit.ch
 liechter.ch
@@ -5213,7 +5212,6 @@ life-emotions.ch
 life-enablement.ch
 life-end-coach.ch
 life-end.ch
-life-energie.ch
 life-energy-work.ch
 life-energy.ch
 life-enhanced.ch
@@ -5453,6 +5451,7 @@ lifeandstylegmbh.ch
 lifeandwork.ch
 lifeapp.ch
 lifeappltd.ch
+lifearchitecture.ch
 lifearea.ch
 lifeareaconcept.ch
 lifeart.ch
@@ -5727,6 +5726,7 @@ lifeforce-one.ch
 lifeforce.ch
 lifeforce1.ch
 lifeforge.ch
+lifeforlux.ch
 lifeformation.ch
 lifeforms.ch
 lifeforum.ch
@@ -5826,7 +5826,6 @@ lifeisgoodfornow.ch
 lifeisgreat.ch
 lifeishardinthemountains.ch
 lifeisinme.ch
-lifeiskaif.ch
 lifeislife.ch
 lifeism.ch
 lifeismovement.ch
@@ -6081,6 +6080,7 @@ lifes.ch
 lifesabit.ch
 lifesafe4all.ch
 lifesanctuary.ch
+lifesaro.ch
 lifesart.ch
 lifesave4all.ch
 lifesaver.ch
@@ -6203,7 +6203,9 @@ lifesourcecapital.ch
 lifespace.ch
 lifespan-integration.ch
 lifespan.ch
+lifespanaxis.ch
 lifespanintegration.ch
+lifespanmetric.ch
 lifespanworkplace.ch
 lifesphere.ch
 lifespice.ch
@@ -8272,6 +8274,7 @@ likely.ch
 likemag.ch
 likemagazin.ch
 likemagazine.ch
+likemagic.ch
 likemail.ch
 likemat.ch
 likeme.ch
@@ -8323,6 +8326,7 @@ likeyou.ch
 likeyourhome.ch
 likeyournails.ch
 likez.ch
+likha.ch
 likheure.ch
 likhobaba.ch
 liki-therm.ch
@@ -8759,6 +8763,7 @@ lilicentre.ch
 lilichic.ch
 lilidieente.ch
 lilidieschreinerin.ch
+lilidimaio.ch
 lilie-beauty.ch
 lilie-brau.ch
 lilie-garage.ch
@@ -9417,7 +9422,6 @@ limagofoundation.ch
 limagrain.ch
 limagroup.ch
 limagy.ch
-limahana.ch
 limai.ch
 limail.ch
 limain.ch
@@ -9634,6 +9638,7 @@ limeinvestment.ch
 limeit.ch
 limejuice.ch
 limekon.ch
+limel.ch
 limela.ch
 limelife.ch
 limelifebyalcone.ch
@@ -9803,6 +9808,7 @@ limite-limite.ch
 limitec.ch
 limited-audit.ch
 limited-cars.ch
+limited-ed.ch
 limited-edition-band.ch
 limited-edition-wines.ch
 limited-edition.ch
@@ -11381,6 +11387,7 @@ linde-law.ch
 linde-linden.ch
 linde-lindenthal.ch
 linde-marbach.ch
+linde-melchnau.ch
 linde-metzg.ch
 linde-mh-fs.ch
 linde-mh-infoservice.ch
@@ -12003,6 +12010,7 @@ lindt-excellence.ch
 lindt-experience.ch
 lindt-extrafin.ch
 lindt-gewinnspiel.ch
+lindt-growth-academy-sc.ch
 lindt-hello.ch
 lindt-home-of-chocolate.ch
 lindt-kirschstengli.ch
@@ -12518,6 +12526,7 @@ linfinito.ch
 linfinity.ch
 linfluenza.ch
 linfo.ch
+linfodrenaggiolugano.ch
 linfomi.ch
 linforehab.ch
 linformaticien.ch
@@ -14265,7 +14274,6 @@ linuxday.ch
 linuxdays.ch
 linuxfabi.ch
 linuxfabrik.ch
-linuxfacile.ch
 linuxfactory.ch
 linuxfoo.ch
 linuxforensics.ch
@@ -14273,8 +14281,6 @@ linuxfreund.ch
 linuxfriends.ch
 linuxgarage.ch
 linuxgl.ch
-linuxguru.ch
-linuxhilfe.ch
 linuxhosting.ch
 linuxhotel.ch
 linuxianer.ch
@@ -14858,7 +14864,6 @@ lionsoul-frauenfeld.ch
 lionsoul-gym.ch
 lionsoul-performance.ch
 lionsoul.ch
-lionsoulcrossfit.ch
 lionsoulperformance.ch
 lionspace.ch
 lionspack.ch
@@ -14928,6 +14933,7 @@ liora-worben.ch
 liora-yes.ch
 liora.ch
 lioraai.ch
+lioraapps.ch
 liorabern.ch
 lioradesign.ch
 liorafashion.ch
@@ -15266,7 +15272,6 @@ lippenlesen.ch
 lippenoel.ch
 lippenpflege.ch
 lippenpiercing.ch
-lippenpiercingluzern.ch
 lippenpigmentierung.ch
 lippenpomade.ch
 lippenrueti.ch
@@ -15316,7 +15321,6 @@ lippuner-metallbau.ch
 lippuner-pflaesterungen.ch
 lippuner-productions.ch
 lippuner-realestate.ch
-lippuner-spenglerei.ch
 lippuner-th.ch
 lippunerag.ch
 lippunercommunications.ch
@@ -15852,6 +15856,7 @@ lirep.ch
 lireplus.ch
 lireshop.ch
 liret.ch
+liretoile.ch
 lireva.ch
 lirevo.ch
 lirex.ch
@@ -16801,6 +16806,7 @@ listit.ch
 listkov.ch
 listlead.ch
 listlocal.ch
+listly-staging.ch
 listly.ch
 listmann.ch
 listme.ch
@@ -16818,6 +16824,7 @@ listone-giordano-parkett.ch
 listonegiordano.ch
 listoo.ch
 listooo.ch
+listoora.ch
 listoposto.ch
 listos.ch
 listostudio.ch
@@ -17396,6 +17403,7 @@ littauberg.ch
 littauerberg.ch
 littaurale.ch
 littautrail.ch
+litte-alchemist.ch
 litte-thumb.ch
 litte.ch
 littech.ch
@@ -17712,6 +17720,7 @@ littleblossom.ch
 littleboar.ch
 littlebobrand.ch
 littlebohem.ch
+littlebookworms.ch
 littlebox.ch
 littlebrazil.ch
 littlebricklane.ch
@@ -18510,7 +18519,6 @@ live-in.ch
 live-industry.ch
 live-info.ch
 live-invest.ch
-live-is-art.ch
 live-it-coaching.ch
 live-it.ch
 live-jazz.ch
@@ -18787,6 +18795,7 @@ livedanstonsalon.ch
 livedata.ch
 livedate.ch
 livedates.ch
+livedating.ch
 livedays.ch
 livedeal.ch
 livedealers.ch
@@ -18865,6 +18874,7 @@ livegrooves.ch
 livehandel.ch
 livehappy-ag.ch
 livehappy-totalunternehmer.ch
+livehappy-web.ch
 livehappy.ch
 livehealthy.ch
 livehelp.ch
@@ -19501,6 +19511,7 @@ liviaebneter.ch
 liviaegger.ch
 liviaenderli.ch
 liviafagioli.ch
+liviafalk.ch
 liviafischer.ch
 liviafotografie.ch
 liviafurler-app.ch
@@ -19547,6 +19558,7 @@ liviasalis.ch
 liviasauter.ch
 liviasblumen.ch
 liviasblumenbus.ch
+liviaschilter.ch
 liviaschmid.ch
 liviaschneider.ch
 liviaschroeder.ch
@@ -20554,6 +20566,7 @@ livstudent.ch
 livstudio.ch
 livsuites.ch
 livsummer.ch
+livsverk.ch
 livsyoga.ch
 livsys.ch
 livt.ch

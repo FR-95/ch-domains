@@ -412,7 +412,6 @@ flageolets.ch
 flagfood.ch
 flagfootball.ch
 flagfootballacademy.ch
-flagfranchise.ch
 flaggala.ch
 flagge.ch
 flagged.ch
@@ -494,6 +493,7 @@ flagstuff.ch
 flagstyler.ch
 flagstyler24.ch
 flagtag.ch
+flagusto.ch
 flagy.ch
 flagyps.ch
 flahault.ch
@@ -621,6 +621,7 @@ flame-alpacas.ch
 flame-atelier.ch
 flame-bees.ch
 flame-cases.ch
+flame-es.ch
 flame-home.ch
 flame-networks.ch
 flame-networx.ch
@@ -2491,6 +2492,7 @@ fleischkaesklub.ch
 fleischkaufen.ch
 fleischklopfer.ch
 fleischkompetenz.ch
+fleischladen.ch
 fleischli-gaertnerei.ch
 fleischli-partner.ch
 fleischli-transporte.ch
@@ -2558,6 +2560,7 @@ fleischrinder.ch
 fleischrinderschweiz.ch
 fleischsaftgarung.ch
 fleischsaucen.ch
+fleischshop.ch
 fleischsnack.ch
 fleischsommelier.ch
 fleischspezialitaeten.ch
@@ -2626,6 +2629,7 @@ fleissner-ag.ch
 fleissner.ch
 fleissstern.ch
 fleko.ch
+fleks.ch
 flektieren.ch
 flektis.ch
 flektiv.ch
@@ -2750,7 +2754,6 @@ fleur-creative.ch
 fleur-d-eden.ch
 fleur-d-epine.ch
 fleur-d-or.ch
-fleur-de-beurre.ch
 fleur-de-cacao.ch
 fleur-de-cafe.ch
 fleur-de-chanvre.ch
@@ -2993,7 +2996,6 @@ fleurs-cornut.ch
 fleurs-d-elfes.ch
 fleurs-d-eveil.ch
 fleurs-de-bach.ch
-fleurs-de-beurre.ch
 fleurs-de-beyrouth.ch
 fleurs-de-jolissaint.ch
 fleurs-de-mettlen.ch
@@ -3434,7 +3436,6 @@ flexfix.ch
 flexflow.ch
 flexfoil.ch
 flexfolio.ch
-flexforce.ch
 flexform-luzern.ch
 flexform-schweiz.ch
 flexform.ch
@@ -3472,6 +3473,7 @@ flexi-bar.ch
 flexi-box.ch
 flexi-bus.ch
 flexi-car.ch
+flexi-conseil.ch
 flexi-credit.ch
 flexi-drive.ch
 flexi-flow.ch
@@ -3944,7 +3946,6 @@ flexspace.ch
 flexspacecoworking.ch
 flexsplint.ch
 flexstadt.ch
-flexstaff.ch
 flexstar.ch
 flexstart-production.ch
 flexstart.ch
@@ -5894,7 +5895,6 @@ flohundfaun.ch
 flohvongruenigen.ch
 flohweb.ch
 flohwerk.ch
-flohzirkus.ch
 floid.ch
 floimohr.ch
 floin.ch
@@ -6220,6 +6220,7 @@ floorstore.ch
 floorstore24.ch
 floorswiss.ch
 floortec.ch
+floortech.ch
 floortecrevetements.ch
 floortek.ch
 floortime.ch
@@ -6585,6 +6586,7 @@ florarueckbau.ch
 floras.ch
 florasabendmode.ch
 florasana.ch
+florascasa.ch
 floraself.ch
 floraselfbio.ch
 floraselvatica.ch
@@ -6729,7 +6731,6 @@ florence-iff.ch
 florence-jaquet.ch
 florence-l-weber.ch
 florence-lavanchy.ch
-florence-magnenat.ch
 florence-meyer.ch
 florence-moline.ch
 florence-muench.ch
@@ -7134,6 +7135,7 @@ floriangeering.ch
 floriangehrig.ch
 floriangerberphotography.ch
 floriangerla.ch
+floriangermann-wip.ch
 floriangermann.ch
 floriangloor.ch
 floriangnaegi.ch
@@ -8109,7 +8111,6 @@ flowacker.ch
 flowad.ch
 flowaddicts.ch
 flowadminetrh.ch
-flowadminrh.ch
 flowadminrhsarl.ch
 flowagents.ch
 flowagi.ch
@@ -8227,7 +8228,6 @@ flowconstruction.ch
 flowconsulting.ch
 flowcontrol.ch
 flowcore.ch
-flowcorner.ch
 flowcorp.ch
 flowcraft.ch
 flowcraniosacraltherapie.ch
@@ -8252,6 +8252,7 @@ flowdocs.ch
 flowdoo.ch
 flowdrill.ch
 flowdrilling.ch
+flowdrink.ch
 flowearth.ch
 floweb.ch
 flowebia.ch
@@ -9589,7 +9590,6 @@ flug-geil.ch
 flug-guru.ch
 flug-hafen.ch
 flug-hotel.ch
-flug-medizin.ch
 flug-meilen-sammeln.ch
 flug-modus.ch
 flug-recht.ch
@@ -10880,7 +10880,6 @@ fluteatelier.ch
 flutec.ch
 flutecraft.ch
 flutedebambou.ch
-flutedepan.ch
 flutefestival.ch
 flutes-cuendet.ch
 flutescuendet.ch
@@ -11069,6 +11068,7 @@ fluxsolutions.ch
 fluxsound.ch
 fluxspace.ch
 fluxswiss-backup.ch
+fluxswiss.ch
 fluxsys.ch
 fluxte.ch
 fluxtechnology.ch
@@ -12285,7 +12285,6 @@ flystop.ch
 flystore.ch
 flysuisse.ch
 flysun.ch
-flysurf.ch
 flysurfer.ch
 flyswiss.ch
 flyswissairlines.ch
@@ -12391,7 +12390,6 @@ flyyt.ch
 flyz.ch
 flyzalps.ch
 flyzone-ibriqi.ch
-flyzone-ultimate.ch
 flyzone.ch
 flyzuerich.ch
 flyzurich.ch

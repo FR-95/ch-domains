@@ -1434,7 +1434,6 @@ voice-academy.ch
 voice-actor.ch
 voice-agent.ch
 voice-ai-demo.ch
-voice-ai-hotel.ch
 voice-ai.ch
 voice-and-guitar-lovers.ch
 voice-artist.ch
@@ -1561,7 +1560,6 @@ voicedoc.ch
 voicedrop.ch
 voiceemail-exchange.ch
 voiceengineering.ch
-voicefirst.ch
 voiceforyou.ch
 voicefree.ch
 voicefreegroup.ch
@@ -1708,6 +1706,7 @@ voicetechnologies.ch
 voicethree.ch
 voicetogrowth.ch
 voicetojob.ch
+voicetotext.ch
 voicetranscribe.ch
 voicetro.ch
 voicetutor.ch
@@ -1723,6 +1722,7 @@ voicework.ch
 voiceworkers.ch
 voiceworks.ch
 voicewriter.ch
+voicexy.ch
 voiceyourvision.ch
 voicha.ch
 voicheck.ch
@@ -1865,6 +1865,7 @@ voilap.ch
 voilapay.ch
 voilapp.ch
 voilaproduction.ch
+voilaqr.ch
 voilaquoi.ch
 voilasocialclub.ch
 voilastudio.ch
@@ -1890,7 +1891,6 @@ voile.ch
 voile24.ch
 voilebaer.ch
 voileenvue.ch
-voileetloisirs.ch
 voilegeneve.ch
 voilelibremorges.ch
 voilence.ch
@@ -2131,7 +2131,6 @@ voithpaper.ch
 voitsport-race.ch
 voitsport.ch
 voittaja.ch
-voitura.ch
 voiture-ancienne.ch
 voiture-electrique-romandie.ch
 voiture-electrique.ch
@@ -2742,7 +2741,6 @@ volkernugel.ch
 volkerscharnagl.ch
 volkersteiger.ch
 volkertiemann.ch
-volkerwuerfel-sa.ch
 volketswil-muldenservice.ch
 volketswil-westcore.ch
 volketswil-zuerich.ch
@@ -3026,7 +3024,6 @@ volkstoken.ch
 volkston.ch
 volkstribunal.ch
 volksturnier.ch
-volksvelo.ch
 volksverarschung.ch
 volksverdummung-schweiz.ch
 volksverdummung.ch
@@ -5077,6 +5074,7 @@ von-engelberg.ch
 von-erla.ch
 von-escher.ch
 von-euw-ag.ch
+von-euw.ch
 von-ey.ch
 von-falkenburg.ch
 von-falkenhayn.ch
@@ -6530,6 +6528,7 @@ vorabend.ch
 vorablesen.ch
 vorace.ch
 voragen-gestalten.ch
+vorallemgesund.ch
 voralp.ch
 voralpdata.ch
 voralpen-charme.ch
@@ -7002,6 +7001,7 @@ vorkursvorkurse.ch
 vorkurswinterthur.ch
 vorkurszug.ch
 vorla.ch
+vorladung.ch
 vorlaeufige-verkehrsberechtigung.ch
 vorlag.ch
 vorlage-agb.ch
@@ -8045,7 +8045,6 @@ vostech.ch
 vosti.ch
 vostok-boxing.ch
 vostok.ch
-vostokclothing.ch
 vostra-farmacia.ch
 vostra-farmacista.ch
 vostra-presenza-su-internet.ch
@@ -9246,7 +9245,6 @@ voyant-marcel.ch
 voyant-medium-aaroon.ch
 voyant-medium-adama.ch
 voyant-medium-africain.ch
-voyant-medium-david.ch
 voyant-medium-kara.ch
 voyant-medium-michel.ch
 voyant-medium-richard.ch

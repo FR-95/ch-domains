@@ -231,6 +231,7 @@ l-drive-suisse.ch
 l-drive-svizzera.ch
 l-drive-swiss.ch
 l-drive-zh.ch
+l-drive-zug.ch
 l-drive.ch
 l-drivefahrschule.ch
 l-driver.ch
@@ -287,7 +288,6 @@ l-esensciel.ch
 l-espace-real-estate.ch
 l-espacedufond.ch
 l-esprit-de-famille.ch
-l-esprit-du-vin.ch
 l-esquisse.ch
 l-essencielles.ch
 l-essentiel.ch
@@ -492,6 +492,7 @@ l-o-m.ch
 l-o-s.ch
 l-o.ch
 l-oeil-de-michele.ch
+l-oeil-de-michelle.ch
 l-oenotheque.ch
 l-oeuvre.ch
 l-oiseau-bleu-barbu.ch

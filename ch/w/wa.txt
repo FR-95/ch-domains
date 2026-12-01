@@ -681,6 +681,7 @@ wacor.ch
 wacore.ch
 wacosoft.ch
 wacowear.ch
+wacr.ch
 wacro.ch
 wacs.ch
 wacu.ch
@@ -1227,7 +1228,6 @@ waerme-pumpe.ch
 waerme-pumpen.ch
 waerme-punkt.ch
 waerme-schenken.ch
-waerme-schweiz.ch
 waerme-thalwil.ch
 waerme-thurgau.ch
 waerme-unteraegeri.ch
@@ -1237,7 +1237,6 @@ waerme-wellness.ch
 waerme-werkstatt.ch
 waerme-wunder.ch
 waerme-zollikofen.ch
-waerme-zuerich.ch
 waerme.ch
 waerme24.ch
 waermeaadorf.ch
@@ -1458,7 +1457,6 @@ waermeschrank.ch
 waermeschutz.ch
 waermeschutzfenster.ch
 waermeschutzvorhang.ch
-waermeschweiz.ch
 waermeservice.ch
 waermesocken.ch
 waermesohlen.ch
@@ -1531,7 +1529,6 @@ waermewerk.ch
 waermewerkstatt.ch
 waermewuerfel.ch
 waermezaehler.ch
-waermezuerich.ch
 waermflaschen.ch
 waermflaschenguertel.ch
 waermli.ch
@@ -2635,6 +2632,7 @@ wahlradarbern.ch
 wahlresultate.ch
 wahlschweizerevents.ch
 wahlspiel.ch
+wahlstab.ch
 wahlstimmung.ch
 wahlstudienjahr.ch
 wahlswiper.ch
@@ -3127,6 +3125,7 @@ wakehouse.ch
 wakehousegunten.ch
 wakeknight.ch
 wakelake.ch
+wakeline.ch
 wakelove.ch
 wakelucerne.ch
 wakely.ch
@@ -3528,6 +3527,7 @@ waldaugarage.ch
 waldauimmobilien.ch
 waldaupark.ch
 waldb.ch
+waldba.ch
 waldbach-medien.ch
 waldbachmedien.ch
 waldbad-zimmeregg.ch
@@ -3965,6 +3965,7 @@ waldglarnerland.ch
 waldglobal.ch
 waldgold-harzsalbe.ch
 waldgold.ch
+waldgrabenhof.ch
 waldgraefin.ch
 waldgrotte.ch
 waldgruen.ch
@@ -4353,7 +4354,6 @@ waldmorgen.ch
 waldmueller.ch
 waldmus.ch
 waldmuus.ch
-waldmystik.ch
 waldnacht.ch
 waldnah.ch
 waldnatur.ch
@@ -4448,6 +4448,7 @@ waldplan.ch
 waldplanung.ch
 waldplatz.ch
 waldplausch.ch
+waldplus.ch
 waldpoet.ch
 waldponyspielgruppe.ch
 waldportal.ch
@@ -5360,6 +5361,7 @@ walkingtoyou.ch
 walkingveyrier.ch
 walkingwalnuts.ch
 walkingwines.ch
+walkingwolfventures.ch
 walkingwords.ch
 walkingworld.ch
 walkingwran.ch
@@ -5855,7 +5857,6 @@ walliser-klub-zh.ch
 walliser-koestlichkeiten.ch
 walliser-landschaf.ch
 walliser-magenbrot.ch
-walliser-medien.ch
 walliser-moebel.ch
 walliser-nachrichten.ch
 walliser-natursteine.ch
@@ -6206,6 +6207,7 @@ wallstreetmarketbrief.ch
 wallstreetweb.ch
 wallswiss.ch
 walltattoo.ch
+walltax.ch
 walltec.ch
 walltech.ch
 walltherm.ch
@@ -6676,7 +6678,6 @@ walterbuehler.ch
 walterbuergi.ch
 walterburger.ch
 walterburkard.ch
-walterburri.ch
 waltercallsambulance.ch
 walterclenin.ch
 waltercoiffeur.ch
@@ -8615,6 +8616,7 @@ wannier.ch
 wannihorn.ch
 wanninger.ch
 wanninurlaub.ch
+wannist.ch
 wannja.ch
 wannkommendienoten.ch
 wannmussicharbeiten.ch
@@ -8623,6 +8625,7 @@ wannowear.ch
 wannpasst.ch
 wannpay.ch
 wannsee.ch
+wannundwo.ch
 wannwaswo.ch
 wannweid.ch
 wannweidpark.ch
@@ -8734,6 +8737,7 @@ wap-solvalor.ch
 wap.ch
 wapa.ch
 wapag.ch
+wapage.ch
 wapanda.ch
 wapaws.ch
 wapcoders.ch
@@ -9527,6 +9531,7 @@ warumnid-theater.ch
 warumwirmaenner.ch
 warung.ch
 warungkopi.ch
+warungmakan.ch
 warungsantai.ch
 warungsegara.ch
 warutaru.ch
@@ -10044,7 +10049,6 @@ waserfamily.ch
 wasergartenbau.ch
 waserholzbau.ch
 waserhumanresources.ch
-waserimmo.ch
 waserinformatic.ch
 waserkleingeraete.ch
 waserlachs.ch
@@ -11188,7 +11192,6 @@ wasserretention.ch
 wasserretter.ch
 wasserrettung.ch
 wasserrettungschweiz.ch
-wasserrettungsdienst.ch
 wasserrinnen.ch
 wasserrudergeraet.ch
 wasserrueckhaltebecken.ch
@@ -11319,7 +11322,6 @@ wassershiatsu.ch
 wassershop.ch
 wassersicherheit.ch
 wassersicherheitscheck.ch
-wassersicherungsdienst.ch
 wassersins.ch
 wasserski-basel.ch
 wasserski-cham.ch
@@ -11948,7 +11950,6 @@ watch4lux.ch
 watch4movies.ch
 watch4now.ch
 watch4swiss.ch
-watch4u.ch
 watch4you.ch
 watcha-swiss.ch
 watcha.ch
@@ -12584,7 +12585,6 @@ waterjet.ch
 waterjetcutting.ch
 waterjetgruppe.ch
 waterjetschweiz.ch
-waterjetting.ch
 waterjoe.ch
 waterjointventure.ch
 waterjoo.ch
@@ -12876,6 +12876,7 @@ watt4u.ch
 watta.ch
 wattabeer.ch
 wattabout.ch
+wattalife.ch
 wattanywhere.ch
 wattapex.ch
 wattawis.ch
@@ -13074,7 +13075,6 @@ wau-miau-hilfe.ch
 wau-miau-mit-elmira.ch
 wau-miau.ch
 wau-moment.ch
-wau-schweiz.ch
 wau-schwiiz.ch
 wau-shop.ch
 wau-wau.ch

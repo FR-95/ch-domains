@@ -315,6 +315,7 @@ dobygrip.ch
 doc-advisor.ch
 doc-aesthetic.ch
 doc-agent.ch
+doc-and-me.ch
 doc-apo.ch
 doc-apps.ch
 doc-b.ch
@@ -452,6 +453,7 @@ docampus-pharma.ch
 docampus-therapia.ch
 docampus.ch
 docandcare.ch
+docandme.ch
 docandor.ch
 docandpost.ch
 docanimal.ch
@@ -574,6 +576,7 @@ docesucesso.ch
 doceum.ch
 docevo.ch
 docextract.ch
+docfabric.ch
 docfactory.ch
 docfee.ch
 docfernie.ch
@@ -603,6 +606,7 @@ docgo.ch
 docgpt.ch
 docgreen.ch
 docgreenai.ch
+docgrid.ch
 docgrou.ch
 docgroup.ch
 docguardian.ch
@@ -1660,7 +1664,6 @@ dodge-truck.ch
 dodge-viper.ch
 dodge-winterthur.ch
 dodge-woody.ch
-dodge-zulassung.ch
 dodge.ch
 dodgeancox.ch
 dodgeandcox.ch
@@ -1791,6 +1794,7 @@ dody.ch
 doe-com.ch
 doe-comm.ch
 doe-soft.ch
+doe-workbench.ch
 doe.ch
 doeart.ch
 doeast.ch
@@ -2915,7 +2919,6 @@ dogs-der-hundehort.ch
 dogs-elegance.ch
 dogs-first.ch
 dogs-fribourg.ch
-dogs-friends.ch
 dogs-garden.ch
 dogs-hairdress.ch
 dogs-hundeschule.ch
@@ -2956,7 +2959,6 @@ dogsandco.ch
 dogsandeggs.ch
 dogsandfeelings.ch
 dogsandfox.ch
-dogsandfriends.ch
 dogsandpeople.ch
 dogsandscience.ch
 dogsandsport.ch
@@ -4987,7 +4989,6 @@ domain-umzug.ch
 domain-universe.ch
 domain-verkauf.ch
 domain-verkaufen.ch
-domain-vermietung.ch
 domain-versteigerung.ch
 domain-verwalten.ch
 domain-verwalter.ch
@@ -6347,6 +6348,7 @@ domiciliation-vaud.ch
 domiciliation-zug.ch
 domiciliation.ch
 domiciliationgeneve.ch
+domiciliationneuchatel.ch
 domiciliations.ch
 domiciliationsuisse.ch
 domiciliationswiss.ch
@@ -6966,7 +6968,6 @@ dominiknaeff.ch
 dominiknaff.ch
 dominiknebel.ch
 dominiknef.ch
-dominiknguyen.ch
 dominiknoli.ch
 dominikogilvie.ch
 dominikosswald.ch
@@ -7747,7 +7748,6 @@ domopool.ch
 domoprodukte.ch
 domoprotect.ch
 domoptic.ch
-domor.ch
 domora.ch
 domoray.ch
 domore.ch
@@ -8432,6 +8432,7 @@ donbernawines.ch
 donbetcasino.ch
 donbeto.ch
 donbianchi.ch
+donbor.ch
 donbosco-basel.ch
 donbosco.ch
 donboscobasel.ch
@@ -9509,7 +9510,6 @@ dopamo.ch
 dopas.ch
 dopatka.ch
 dopau.ch
-dopaya.ch
 dopbio.ch
 dope-boyz.ch
 dope-cbd.ch
@@ -10314,6 +10314,7 @@ dorfgarageauto.ch
 dorfgarageayhan.ch
 dorfgarageelsau.ch
 dorfgaragefn.ch
+dorfgaragegretener.ch
 dorfgarageheiden.ch
 dorfgaragehellberg.ch
 dorfgaragelaemmle.ch
@@ -10667,7 +10668,6 @@ dorfschreinerei-althaus.ch
 dorfschreinerei-andermatt.ch
 dorfschreinerei-keller.ch
 dorfschreinerei.ch
-dorfschreinereibachs.ch
 dorfschreinereizeller.ch
 dorfschuer.ch
 dorfschuhmacher.ch
@@ -11924,6 +11924,7 @@ dossier-benevolat.ch
 dossier-benevole.ch
 dossier-check.ch
 dossier-da-sanadad.ch
+dossier-de-cession.ch
 dossier-de-controle.ch
 dossier-de-presse.ch
 dossier-de-sante.ch
@@ -11934,6 +11935,7 @@ dossier-engagiert-freiwillig.ch
 dossier-engagiertfreiwillig.ch
 dossier-freiwillig-engagiert.ch
 dossier-freiwillig.ch
+dossier-locatif.ch
 dossier-manager.ch
 dossier-medical.ch
 dossier-netizen.ch
@@ -12011,6 +12013,7 @@ dossiersuisse.ch
 dossiersullasaltue.ch
 dossiert.ch
 dossiertest.ch
+dossiertresor.ch
 dossierwerk.ch
 dossierwerkstatt.ch
 dossify.ch
@@ -12835,7 +12838,6 @@ doula-fribourg.ch
 doula-geburtsbegleiterin.ch
 doula-geburtsbegleitung-schweiz.ch
 doula-geburtsbegleitung.ch
-doula-graubuenden.ch
 doula-haptonomie.ch
 doula-hettlingen.ch
 doula-holistique-au-coeur-de-la-vie.ch

@@ -268,6 +268,7 @@ fmb-ingenieure.ch
 fmb-investments.ch
 fmb-muehleberg.ch
 fmb-reinigung.ch
+fmb-renovation.ch
 fmb-sagl.ch
 fmb-schmitten.ch
 fmb-ssg.ch
@@ -371,6 +372,7 @@ fmdigital.ch
 fmdizvor.ch
 fmdkolo.ch
 fmdoku.ch
+fmdp.ch
 fmds.ch
 fmdsa.ch
 fmduarte.ch
@@ -653,6 +655,7 @@ fmoser.ch
 fmoservice.ch
 fmostard.ch
 fmp-cars.ch
+fmp-global-capital.ch
 fmp-global.ch
 fmp-law.ch
 fmp-net.ch
@@ -846,7 +849,6 @@ fmtsamgmt.ch
 fmtsamgt.ch
 fmtueren.ch
 fmturmalin.ch
-fmty.ch
 fmu.ch
 fmueller.ch
 fmullerproduction.ch

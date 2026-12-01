@@ -77,7 +77,6 @@ so-fris.ch
 so-garden.ch
 so-gb.ch
 so-gegen-rassismus.ch
-so-geht-ambulant.ch
 so-geht-autark.ch
 so-geht-bauen.ch
 so-geht-diabetes-heute.ch
@@ -228,6 +227,7 @@ so-und-light.ch
 so-ungerecht.ch
 so-up.ch
 so-use.ch
+so-va.ch
 so-verein.ch
 so-vernetzt.ch
 so-vieh.ch
@@ -1296,6 +1296,7 @@ socialinsider.ch
 socialinsight.ch
 socialinsurance.ch
 socialintelligence.ch
+socialintelligenceacademy.ch
 socialintranet.ch
 socialinvest.ch
 socialinvestors.ch
@@ -2867,6 +2868,7 @@ sofia-automobile.ch
 sofia-balance.ch
 sofia-creations.ch
 sofia-deanta.ch
+sofia-events.ch
 sofia-g.ch
 sofia-gallo.ch
 sofia-hintermann.ch
@@ -4702,7 +4704,6 @@ soigner.ch
 soignerensuisse.ch
 soignetonfutur.ch
 soigneursauto.ch
-soignez-moi.ch
 soignezmoi.ch
 soihundscheibe.ch
 soiina.ch
@@ -7173,7 +7174,6 @@ solarium-sonnencreme.ch
 solarium-sursee.ch
 solarium-uster.ch
 solarium-volketswil.ch
-solarium-wabern.ch
 solarium-weinfelden.ch
 solarium-wellness.ch
 solarium-wetzikon.ch
@@ -7594,7 +7594,6 @@ solarprof.ch
 solarprofi.ch
 solarprofi24.ch
 solarprofis.ch
-solarproject.ch
 solarprojects.ch
 solarprojectsp2.ch
 solarprojekt.ch
@@ -8104,6 +8103,7 @@ solarxpert.ch
 solarxperts.ch
 solarxxl.ch
 solary-energy.ch
+solary.ch
 solarya.ch
 solaryoga.ch
 solarys-capital.ch
@@ -8744,6 +8744,7 @@ soleno-ag.ch
 soleno-haus.ch
 soleno.ch
 solenoid.ch
+solenpierre.ch
 solens.ch
 solenso-global.ch
 solenso-power.ch
@@ -9531,6 +9532,7 @@ solim.ch
 solimacreative.ch
 soliman-assurance.ch
 soliman-zurkirchen.ch
+soliman.ch
 solimando.ch
 solimar.ch
 solimatt.ch
@@ -9696,6 +9698,7 @@ solitaireeventlokal.ch
 solitairering.ch
 solitaires-solidaires.ch
 solitaires.ch
+solitar-online.ch
 solitario.ch
 solitas.ch
 solite.ch
@@ -10177,6 +10180,7 @@ solosolar.ch
 solosolution.ch
 solosouveraen.ch
 solospecial.ch
+solossor.ch
 solostec.ch
 solostep.ch
 solostove-bonfire.ch
@@ -10394,6 +10398,7 @@ soloundco.ch
 solouno.ch
 solova.ch
 solovelybox.ch
+solovendo.ch
 soloverde.ch
 soloverlag.ch
 soloveyko.ch
@@ -10405,6 +10410,7 @@ solovivo.ch
 solovladi.ch
 solovoices.ch
 solow.ch
+solowall.ch
 soloweb.ch
 solowell.ch
 solowerk.ch
@@ -11423,7 +11429,6 @@ solveo-consulting.ch
 solveo.ch
 solveoconseil.ch
 solveoconsulting.ch
-solveora.ch
 solveproblems.ch
 solver-advisory.ch
 solver-consulting.ch
@@ -12877,6 +12882,7 @@ somnicoach.ch
 somnics.ch
 somnigroup.ch
 somnilab.ch
+somnilux.ch
 somnio.ch
 somniora.ch
 somniq.ch
@@ -13017,6 +13023,7 @@ somwin.ch
 somy.ch
 somya.ch
 somyso.ch
+somyx.ch
 son-angi.ch
 son-art.ch
 son-gohan.ch
@@ -15584,7 +15591,6 @@ sonomag.ch
 sonomanor.ch
 sonomatic.ch
 sonomed.ch
-sonometre.ch
 sonomic.ch
 sonomix-archivage.ch
 sonomix-gc-vaud.ch
@@ -15795,7 +15801,6 @@ sontool.ch
 sontorrella.ch
 sontovell.ch
 sontre.ch
-sonu.ch
 sonuistik.ch
 sonum.ch
 sonunica.ch
@@ -16433,7 +16438,6 @@ sophienklinik.ch
 sophienova.ch
 sophienpark.ch
 sophienussbaum.ch
-sophienwald.ch
 sophieosteopathe.ch
 sophiepapastergios.ch
 sophiepasquier.ch
@@ -17425,7 +17429,6 @@ sorn.ch
 sorna.ch
 sornalu.ch
 sornalusa.ch
-sornard.ch
 sornea.ch
 sornetan.ch
 sornexia.ch
@@ -17518,11 +17521,9 @@ soroptimistgruyere.ch
 soroptimistlachauxdefonds.ch
 sorora.ch
 sorores.ch
-sorori-the.ch
 sororis.ch
 sororite-avocat.ch
 sororite.ch
-sororithe.ch
 soros.ch
 sorote.ch
 sorotec.ch
@@ -17648,6 +17649,7 @@ sortezdemachambre.ch
 sortia.ch
 sortibox.ch
 sortie-associe.ch
+sortie-bail.ch
 sortie-d-eglise-non.ch
 sortie-d-eglise-reformee.ch
 sortie-de-groupe.ch
@@ -18036,7 +18038,6 @@ sos-leukaemie.ch
 sos-liban.ch
 sos-light.ch
 sos-loc.ch
-sos-location.ch
 sos-locations.ch
 sos-locaux.ch
 sos-luzern.ch
@@ -18693,7 +18694,6 @@ sospuledro.ch
 sospunaise.ch
 sospunaises.ch
 sosrail.ch
-sosrayonnages.ch
 sosrazzismo.ch
 sosredaction.ch
 sosreifen.ch
@@ -18763,7 +18763,6 @@ sosticino.ch
 sostituzione-bruciatore.ch
 sostituzionebruciatore.ch
 sostituzioneparabrezza.ch
-sostituzionevetrorotto.ch
 sostizzo.ch
 sostmann.ch
 sostmeier.ch
@@ -19137,6 +19136,7 @@ soukup.ch
 soukys.ch
 soul-academy.ch
 soul-access.ch
+soul-aera.ch
 soul-aligned.ch
 soul-and-colours.ch
 soul-angel.ch
@@ -19289,6 +19289,7 @@ soulaccess.ch
 soulace.ch
 soulactive.ch
 soulactivity.ch
+soulaera.ch
 soulafashionagency.ch
 soulage-mi.ch
 soulager-les-pme.ch
@@ -19339,6 +19340,7 @@ soulblog.ch
 soulblossom.ch
 soulblueprint.ch
 soulboard.ch
+soulbody.ch
 soulbodyfusion.ch
 soulbodywork.ch
 soulboost.ch
@@ -19747,7 +19749,6 @@ soulofanimals.ch
 soulofawoman.ch
 soulofbastet.ch
 soulofbeauty.ch
-soulofcacao.ch
 soulofcask.ch
 soulofgym.ch
 soulofjade.ch
@@ -19770,6 +19771,7 @@ soulpainting.ch
 soulpair.ch
 soulpanther.ch
 soulparadise.ch
+soulpath.ch
 soulpathatsea.ch
 soulpaw.ch
 soulpawliving.ch
@@ -21100,6 +21102,7 @@ souslapluie.ch
 souslaplumedeceline.ch
 souslayourte.ch
 souslebemont79.ch
+souslechateau.ch
 souslecieldelouest.ch
 souslecorce.ch
 souslefiguier.ch
@@ -21537,6 +21540,7 @@ sovariatreuhand.ch
 sovaris.ch
 sovarisgroup.ch
 sovaro.ch
+sovastra.ch
 sovasushi.ch
 sovath.ch
 sovaya.ch

@@ -75,6 +75,7 @@ ci-sarl.ch
 ci-server.ch
 ci-shop.ch
 ci-sono.ch
+ci-ticino.ch
 ci-vediamo-per-un-caffe.ch
 ci-ventes.ch
 ci-vision.ch
@@ -519,6 +520,7 @@ cicero-punkte.ch
 cicero-schulung.ch
 cicero-studio.ch
 cicero.ch
+cicerobot.ch
 cicerocyril.ch
 ciceromovie.ch
 cicerone.ch
@@ -1253,6 +1255,7 @@ cigarsolutions.ch
 cigarspassion.ch
 cigarstar.ch
 cigarstore.ch
+cigarsuisse.ch
 cigart.ch
 cigarte.ch
 cigarterminal.ch
@@ -1472,6 +1475,7 @@ cillitbang.ch
 cillo.ch
 cillos.ch
 cilma.ch
+cilmi.ch
 cilo-bikes.ch
 cilo-classic.ch
 cilo-classics.ch
@@ -2312,7 +2316,6 @@ cinemaplus.ch
 cinemapp.ch
 cinemapreview.ch
 cinemaprive.ch
-cinemaran.ch
 cinemarathon.ch
 cinemaregency.ch
 cinemareloaded.ch
@@ -2636,7 +2639,6 @@ cinnamonsundays.ch
 cinnamontree.ch
 cinnamood.ch
 cinnanord.ch
-cinnar.ch
 cinnasand-nutrition.ch
 cinnasand.ch
 cinnasens.ch
@@ -3519,6 +3521,7 @@ circuloazul.ch
 circuloempresarial.ch
 circuloespanol.ch
 circuloespanolyverdon.ch
+circulon.ch
 circuloorigem.ch
 circulor.ch
 circulr.ch
@@ -5371,7 +5374,6 @@ cityguide-lausanne.ch
 cityguide-lucerne.ch
 cityguide-luzern.ch
 cityguide-medien.ch
-cityguide-schweiz.ch
 cityguide-swiss.ch
 cityguide-thun.ch
 cityguide-zuerich.ch
@@ -5482,7 +5484,6 @@ citykonzert.ch
 citykrimi.ch
 citykurier.ch
 citykurierdienst.ch
-citylab.ch
 citylabbern.ch
 citylac.ch
 citylager.ch

@@ -32,6 +32,7 @@ ia-conseil.ch
 ia-conseils.ch
 ia-consult.ch
 ia-consulting.ch
+ia-corsica.ch
 ia-ee.ch
 ia-en-pharmacie.ch
 ia-enfin-simple.ch
@@ -51,7 +52,6 @@ ia-futur.ch
 ia-generative.ch
 ia-geneve.ch
 ia-geo.ch
-ia-hotellerie.ch
 ia-hub-lausanne.ch
 ia-infrastructura.ch
 ia-infrastructure.ch
@@ -85,6 +85,7 @@ ia-nord.ch
 ia-orana-massage.ch
 ia-partenaire.ch
 ia-partner.ch
+ia-paul.ch
 ia-pedia.ch
 ia-pme.ch
 ia-prevention.ch
@@ -115,7 +116,6 @@ ia-suisseromande.ch
 ia-swiss.ch
 ia-swisscompta.ch
 ia-tech.ch
-ia-telephonie.ch
 ia-ticino.ch
 ia-tout.ch
 ia-usa.ch
@@ -646,7 +646,6 @@ iamnebo.ch
 iamnotcrying.ch
 iamnotcryingitisliterallyjustlife.ch
 iamnotplastic.ch
-iamnotri.ch
 iamnow.ch
 iamo.ch
 iamoff.ch
@@ -1020,6 +1019,8 @@ iative.ch
 iatlab.ch
 iatmos.ch
 iatop.ch
+iatourencommun.ch
+iatourencommuns.ch
 iatout.ch
 iatravel.ch
 iatrion.ch

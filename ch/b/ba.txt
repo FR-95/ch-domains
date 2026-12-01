@@ -3260,7 +3260,6 @@ backengel.ch
 backenmachtgluecklich.ch
 backenmitbetty.ch
 backenmitfredys.ch
-backenmitherz.ch
 backenmitliebe.ch
 backenmitursi.ch
 backensfeld-transporte.ch
@@ -3909,6 +3908,7 @@ backyardadventures.ch
 backyardbakery.ch
 backyardbeef.ch
 backyardbeets.ch
+backyardcult.ch
 backyardculture.ch
 backyarddesign.ch
 backyarddiscovery.ch
@@ -4145,6 +4145,7 @@ bad-taste-party.ch
 bad-taste.ch
 bad-tech.ch
 bad-technik.ch
+bad-textil.ch
 bad-umbau-weinfelden.ch
 bad-umbau.ch
 bad-umbauen.ch
@@ -4797,7 +4798,6 @@ badetuecher.ch
 badeurlaub.ch
 badeurlaubschweiz.ch
 badevelopmentag.ch
-badewache.ch
 badewanne-freistehend.ch
 badewanne-ragaz.ch
 badewanne-raus-dusche-rein.ch
@@ -5579,6 +5579,7 @@ badtechnik.ch
 badteppich-ch.ch
 badteppich.ch
 badteppiche.ch
+badtextil.ch
 badtextilien.ch
 badtherm.ch
 badthingzh.ch
@@ -5736,6 +5737,7 @@ baechi-huenibach.ch
 baechi-kmu-support.ch
 baechi-muralfoundation.ch
 baechi-privee.ch
+baechi-steuern.ch
 baechi-ti.ch
 baechi.ch
 baechibeizli.ch
@@ -7727,7 +7729,6 @@ bagger-bachmann.ch
 bagger-baumaschinen.ch
 bagger-cafe.ch
 bagger-discount.ch
-bagger-express.ch
 bagger-fahren.ch
 bagger-forrer.ch
 bagger-forst-gerber.ch
@@ -8149,6 +8150,7 @@ bahartherapy.ch
 bahartreuhand.ch
 bahasolutions.ch
 bahatechnik.ch
+bahati.ch
 bahatiyauhuru.ch
 bahaullah-bahai.ch
 bahaus.ch
@@ -8746,7 +8748,6 @@ bahnmodellbau.ch
 bahnmontagen.ch
 bahnmueller.ch
 bahnmuseum-albula.ch
-bahnmuseum-appenzell.ch
 bahnmuseumalbula.ch
 bahnnetz.ch
 bahnoldtimer.ch
@@ -10694,7 +10695,6 @@ bale.ch
 balea.ch
 baleal.ch
 baleamen.ch
-baleardi.ch
 balearen.ch
 baleares.ch
 balearesfashion.ch
@@ -11605,6 +11605,7 @@ ballettschule-zurich-oerlikon.ch
 ballettschule-zurich.ch
 ballettschule-zurichoerlikon.ch
 ballettschule.ch
+ballettschulebaden.ch
 ballettschuleconny.ch
 ballettschulekreuzlingen.ch
 ballettschulelooser.ch
@@ -12977,6 +12978,7 @@ bam-bino.ch
 bam-boerse.ch
 bam-co.ch
 bam-comedy.ch
+bam-goodies.ch
 bam-group.ch
 bam-mies.ch
 bam-narratives.ch
@@ -13444,6 +13446,7 @@ baminox.ch
 bamiro.ch
 bamit.ch
 bamix.ch
+bamjob.ch
 bamk-of-switzerland.ch
 baml.ch
 bamla.ch
@@ -13478,7 +13481,6 @@ bamonamac.ch
 bamontage.ch
 bamos.ch
 bamosag.ch
-bamotech.ch
 bamou.ch
 bamp.ch
 bampam-stickerart.ch
@@ -13990,6 +13992,7 @@ bandcoaching.ch
 bandcontest.ch
 bandcrumb.ch
 banddirektbuchen.ch
+banddistrictwallis.ch
 bande-de-cyclistes.ch
 bande-son.ch
 bande.ch
@@ -14552,7 +14555,6 @@ bank-one.ch
 bank-online-anadi.ch
 bank-online.ch
 bank-ostschweiz.ch
-bank-payments.ch
 bank-per-mausklick.ch
 bank-philoro.ch
 bank-point.ch
@@ -16429,6 +16431,7 @@ barbara-haering.ch
 barbara-hatt.ch
 barbara-heer.ch
 barbara-heidi-maurer.ch
+barbara-heritier.ch
 barbara-herzhaft.ch
 barbara-hiltebrand.ch
 barbara-himalaya.ch
@@ -18398,7 +18401,6 @@ barinka.ch
 barino.ch
 barinvest.ch
 bariolee.ch
-barion-haustechnik.ch
 barion.ch
 barione.ch
 barios.ch
@@ -18750,6 +18752,7 @@ barmettler-ei.ch
 barmettler-gartenbau.ch
 barmettler-goldrush.ch
 barmettler-gruppe.ch
+barmettler-holz.ch
 barmettler-ict-hosting.ch
 barmettler-ict.ch
 barmettler-rechtsanwaelte.ch
@@ -20879,12 +20882,14 @@ baselbasketball.ch
 baselbasketregio.ch
 baselbasketunited.ch
 baselbass.ch
+baselbauen.ch
 baselbaut.ch
 baselbautzukunft.ch
 baselbc.ch
 baselbeat.ch
 baselbeautycenter.ch
 baselbeer.ch
+baselbeerfestival.ch
 baselbeertour.ch
 baselbeinacht.ch
 baselbentley.ch
@@ -20966,6 +20971,7 @@ baselcare.ch
 baselcasino.ch
 baselcasinoonline.ch
 baselcast.ch
+baselcatering.ch
 baselchapter.ch
 baselcharity.ch
 baselcharme.ch
@@ -21223,7 +21229,6 @@ baselland-erlebnisse.ch
 baselland-ferien.ch
 baselland-genussland.ch
 baselland-kantonalbank.ch
-baselland-maler.ch
 baselland-notare.ch
 baselland-notariat.ch
 baselland-outdoor.ch
@@ -22316,6 +22321,7 @@ basketballzurich.ch
 basketbellinzona.ch
 basketbern.ch
 basketcamp.ch
+basketcourt.ch
 basketcourtepin.ch
 basketeer.ch
 basketful.ch
@@ -22340,6 +22346,7 @@ basketspieltage.ch
 basketstabio.ch
 basketstargordola.ch
 basketstars.ch
+basketsud.ch
 baskettiamo.ch
 baskettimeout.ch
 basketvallee.ch
@@ -22701,6 +22708,7 @@ baslerliedertafel.ch
 baslerliegenschaften.ch
 baslerliibli.ch
 baslerlogen.ch
+baslermakler.ch
 baslermaler.ch
 baslermalermeister.ch
 baslermanufaktur.ch
@@ -22926,6 +22934,7 @@ bassbauer.ch
 bassbaukurse.ch
 bassbaustelle.ch
 bassbelt-pieterlen.ch
+bassbelt.ch
 bassbet-casino.ch
 bassbet-schweiz.ch
 bassbet-suisse.ch
@@ -23589,6 +23598,7 @@ batalazurich.ch
 bataleon.ch
 bataleonsnowboards.ch
 batan.ch
+batan296.ch
 batanbe.ch
 batanga.ch
 batanganaekobo.ch
@@ -23859,6 +23869,7 @@ bati-nettoyage.ch
 bati-news.ch
 bati-odoo.ch
 bati-one.ch
+bati-pilot.ch
 bati-platrerie.ch
 bati-plus-construction.ch
 bati-plus.ch
@@ -24200,6 +24211,7 @@ bativaud.ch
 bativer-suisse.ch
 bativer.ch
 bativert.ch
+bativia.ch
 bativision.ch
 bativo.ch
 bativor.ch
@@ -25381,6 +25393,7 @@ bauabnahmen.ch
 bauabrechnung.ch
 bauabsatz.ch
 bauabsaugung-mieten.ch
+bauabsperrlatte.ch
 bauabteilung.ch
 bauaczeni.ch
 bauadmin.ch
@@ -25812,7 +25825,6 @@ bauchmuskeltraining.ch
 bauchnabel-piercing.ch
 bauchnabel-therapie.ch
 bauchnabelpiercing.ch
-bauchnabelpiercingluzern.ch
 bauchnabeltherapie.ch
 bauchnuschti.ch
 bauchnusti.ch
@@ -27482,6 +27494,7 @@ baukorrektur.ch
 baukosmetik.ch
 baukosmetiker.ch
 baukosmos.ch
+baukost.ch
 baukosten-assistent.ch
 baukosten-autopilot.ch
 baukosten-ebkp-h.ch
@@ -28642,6 +28655,7 @@ baumgarten-hottwil.ch
 baumgarten-kuettigen.ch
 baumgarten-sevelen.ch
 baumgarten-solar.ch
+baumgarten-wikon.ch
 baumgarten-zuerich-hoengg.ch
 baumgarten-zumikon.ch
 baumgarten.ch
@@ -29218,6 +29232,7 @@ baumstammtis.ch
 baumstark-naturgarten.ch
 baumstark-naturnah.ch
 baumstark.ch
+baumstarks.ch
 baumstatik.ch
 baumsteincapital.ch
 baumstieger.ch
@@ -29548,6 +29563,7 @@ baupreis.ch
 baupreise-schweiz.ch
 baupreise.ch
 baupreisindex.ch
+bauprint.ch
 bauprinzip.ch
 baupro-altburg.ch
 baupro-baumanagement.ch
@@ -30884,6 +30900,8 @@ bauwagen-tiny-house.ch
 bauwagen.ch
 bauwagenferien.ch
 bauwand.ch
+bauwandplatte.ch
+bauwandplatten.ch
 bauwaren.ch
 bauwart.ch
 bauwasser.ch
@@ -31030,6 +31048,7 @@ bauzaun-discount.ch
 bauzaun.ch
 bauzaun24.ch
 bauzaunkontor.ch
+bauzaunplatten.ch
 bauzaunwelt.ch
 bauzeichner-forum.ch
 bauzeichner-pk.ch
@@ -31476,7 +31495,6 @@ bayflix.ch
 bayfront.ch
 bayfu.ch
 baygeo.ch
-baygin-cleaning.ch
 baygon.ch
 baygroup.ch
 bayiha.ch
@@ -31502,6 +31520,7 @@ baylife.ch
 bayliner.ch
 bayliss.ch
 baylock.ch
+baylon.ch
 baylozsecurity.ch
 baymedia.ch
 baymity.ch

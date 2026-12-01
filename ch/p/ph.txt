@@ -397,7 +397,6 @@ pharm-action.ch
 pharm-actuel.ch
 pharm-app.ch
 pharm-art.ch
-pharm-congress.ch
 pharm-fit.ch
 pharm-gz.ch
 pharm-insight.ch
@@ -2746,6 +2745,7 @@ philippe-chappuis.ch
 philippe-charpentier.ch
 philippe-chevrier.ch
 philippe-clavecin.ch
+philippe-corpataux-erbrecht.ch
 philippe-darioli.ch
 philippe-de-cheron.ch
 philippe-de-gottrau.ch
@@ -2784,7 +2784,6 @@ philippe-morax.ch
 philippe-moser.ch
 philippe-mueller.ch
 philippe-nicod.ch
-philippe-pascoet.ch
 philippe-perrot.ch
 philippe-pfiffner.ch
 philippe-pzz.ch
@@ -2906,6 +2905,7 @@ philippeguignard.ch
 philippehahn.ch
 philippehertigadvisory.ch
 philippeheule.ch
+philippehollenstein.ch
 philippeholzer.ch
 philippehottinger.ch
 philippehottinguer.ch
@@ -3300,6 +3300,7 @@ philippzemp.ch
 philippzgraggen.ch
 philippziegler.ch
 philippzimmermann.ch
+philippzopp.ch
 philippzubler.ch
 philippzumbuehl.ch
 philippzutt.ch
@@ -3790,6 +3791,7 @@ phishshield.ch
 phishtitan.ch
 phishy.ch
 phisi.ch
+phisik.ch
 phisimulation.ch
 phisiolab.ch
 phisiomalagnou.ch
@@ -4417,7 +4419,6 @@ phonecado.ch
 phonecall.ch
 phonecap.ch
 phonecards.ch
-phonecare.ch
 phonecase.ch
 phonecases.ch
 phonecasesswiss.ch
@@ -5492,6 +5493,7 @@ photographik.ch
 photographilipp.ch
 photographin.ch
 photographina.ch
+photographinglife.ch
 photographio.ch
 photographique.ch
 photographis-studio.ch
@@ -7965,6 +7967,7 @@ physio-schoenenbuch.ch
 physio-schoenenwerd.ch
 physio-schrimpf.ch
 physio-schuetzenmatt.ch
+physio-schulle.ch
 physio-schutzengel.ch
 physio-schwarz.ch
 physio-schweiz.ch
@@ -8582,7 +8585,6 @@ physioboutique.ch
 physiobox-einsiedeln.ch
 physiobox.ch
 physioboxeinsiedeln.ch
-physioboxlaufen.ch
 physioboxreinach.ch
 physiobr.ch
 physiobramois.ch
@@ -9155,6 +9157,7 @@ physiojungo.ch
 physiojura.ch
 physiok.ch
 physiok2.ch
+physiokaisten.ch
 physiokalchbuehl.ch
 physiokalender.ch
 physiokandil.ch
@@ -9720,7 +9723,6 @@ physiorivedroite.ch
 physiorivesud.ch
 physioriviera.ch
 physioroadmap.ch
-physiorob.ch
 physiorobellaz.ch
 physiorobersten.ch
 physioroduit.ch
@@ -10751,6 +10753,7 @@ physiotherapielengacher.ch
 physiotherapielengnau.ch
 physiotherapieletzigrund.ch
 physiotherapielindspitz.ch
+physiotherapieluzern.ch
 physiotherapiemagazin.ch
 physiotherapiemalters.ch
 physiotherapiemarch.ch

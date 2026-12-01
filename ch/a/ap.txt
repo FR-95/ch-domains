@@ -199,6 +199,7 @@ apa-klima.ch
 apa-lavoro.ch
 apa-lsgl.ch
 apa-olten.ch
+apa-schule.ch
 apa-zurich.ch
 apa.ch
 apa13.ch
@@ -1389,7 +1390,6 @@ apex-group.ch
 apex-handel.ch
 apex-hauswartung.ch
 apex-hauswartungen.ch
-apex-helvetia.ch
 apex-home.ch
 apex-hygienetech.ch
 apex-immobilien.ch
@@ -1465,7 +1465,6 @@ apexcoin.ch
 apexcollective.ch
 apexconnect.ch
 apexconstructions.ch
-apexconsulting.ch
 apexcore.ch
 apexcraft.ch
 apexcreations.ch
@@ -1496,7 +1495,6 @@ apexgland.ch
 apexgo.ch
 apexgroup.ch
 apexgva.ch
-apexhelvetia.ch
 apexhockey.ch
 apexi.ch
 apexia.ch
@@ -2112,6 +2110,7 @@ apicoaching.ch
 apicole.ch
 apicoltura-antonietti.ch
 apicoltura-apis.ch
+apicoltura-bassi.ch
 apicoltura-biologica-di-floriano-rosa.ch
 apicoltura-carpintero.ch
 apicoltura-garbaninerini.ch
@@ -3202,7 +3201,6 @@ apollonservice.ch
 apollonservices.ch
 apollontec.ch
 apollontechnologies.ch
-apollontrading.ch
 apollonventures.ch
 apollonvital.ch
 apollonwealth.ch
@@ -4218,6 +4216,7 @@ app-trouver-un-cours.ch
 app-truck.ch
 app-tv.ch
 app-u.ch
+app-universum.ch
 app-v.ch
 app-velobox-lausanne.ch
 app-ventur.ch
@@ -4508,7 +4507,6 @@ apparthotels.ch
 apparthotelzurbriggen.ch
 appartig.ch
 appartment-plus.ch
-appartment-thyon.ch
 appartment.ch
 appartment24.ch
 appartmenthaus-quadern.ch
@@ -4707,7 +4705,6 @@ appello.ch
 appelqueer.ch
 appels-arch.ch
 appels-d-offres-suisse.ch
-appels-ia.ch
 appels-offres-publics.ch
 appels.ch
 appelsdoffres.ch
@@ -5818,6 +5815,8 @@ appliedessentials.ch
 appliedhealthcare.ch
 appliedinfsec.ch
 appliedl.ch
+appliedlearning.ch
+appliedlearninglab.ch
 appliedlogic.ch
 appliedmaterials.ch
 appliedmedical.ch
@@ -6912,6 +6911,7 @@ aprz.ch
 aprzh.ch
 aps-ag.ch
 aps-construction.ch
+aps-design.ch
 aps-elsener.ch
 aps-et.ch
 aps-free.ch
@@ -6945,6 +6945,7 @@ aps.ch
 aps20.ch
 aps21cc-shop.ch
 aps24.ch
+aps3d.ch
 aps74.ch
 apsa-ag.ch
 apsag.ch
@@ -6966,6 +6967,7 @@ apsconcept.ch
 apsconceptsarl.ch
 apscout.ch
 apscv.ch
+apsd.ch
 apsdesign.ch
 apse-moudon.ch
 apse.ch

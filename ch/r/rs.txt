@@ -119,7 +119,6 @@ rs-immo.ch
 rs-immobilien.ch
 rs-industriepumpen.ch
 rs-info.ch
-rs-informatique.ch
 rs-ing.ch
 rs-ingenieurs.ch
 rs-int.ch
@@ -591,6 +590,7 @@ rseebacher.ch
 rseg.ch
 rselection.ch
 rselectric.ch
+rselectricite.ch
 rselektro.ch
 rselektroservice.ch
 rsenergie.ch

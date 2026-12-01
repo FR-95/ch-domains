@@ -34,6 +34,7 @@ kp-p.ch
 kp-partners.ch
 kp-pharma-tec.ch
 kp-physio.ch
+kp-portal.ch
 kp-print.ch
 kp-rueck.ch
 kp-sozialberatungen.ch
@@ -281,6 +282,7 @@ kpo-revision.ch
 kpo.ch
 kpool.ch
 kpop-dance-academy.ch
+kpop-random-dance.ch
 kpop.ch
 kpoparchive.ch
 kpopbias.ch

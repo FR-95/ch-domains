@@ -248,7 +248,6 @@ blacho-tex.ch
 blachotex.ch
 blacinvest.ch
 black-and-more.ch
-black-and-snow.ch
 black-and-white.ch
 black-angel-tattoo.ch
 black-angus-beef.ch
@@ -1002,6 +1001,7 @@ blackhoursevents.ch
 blackhouse.ch
 blackhusky.ch
 blacki.ch
+blacki28.ch
 blackice.ch
 blackicecapital.ch
 blackie.ch
@@ -1096,7 +1096,6 @@ blacklimousines.ch
 blacklimousineswiss.ch
 blackline-carstyling.ch
 blackline-limotaxi.ch
-blackline-limousine.ch
 blackline.ch
 blackliner.ch
 blacklinesafety.ch
@@ -1608,6 +1607,7 @@ blacktransfers.ch
 blacktranslations.ch
 blacktree.ch
 blacktrees.ch
+blacktronic.ch
 blacktrub.ch
 blacktulip-factory.ch
 blacktulip.ch
@@ -2579,7 +2579,6 @@ blashaus.ch
 blashes.ch
 blashy.ch
 blashybeauty.ch
-blashyheadspa.ch
 blashypro.ch
 blashyrkh.ch
 blashyshop.ch
@@ -4395,7 +4394,6 @@ blessed-resurrection.ch
 blessed.ch
 blessedbeauty.ch
 blessedbyana.ch
-blessedenough.ch
 blessedheart.ch
 blessedhouse.ch
 blessedmother.ch
@@ -4641,6 +4639,7 @@ blfm.ch
 blfog.ch
 blfr-sby.ch
 blfstore.ch
+blg-carrelages.ch
 blg-coaching.ch
 blg-veda.ch
 blg.ch
@@ -5136,7 +5135,6 @@ blindlife.ch
 blindlings.ch
 blindlingsinspirierend.ch
 blindlinks.ch
-blindluck.ch
 blindluckcasino.ch
 blindman.ch
 blindmodul.ch
@@ -5564,6 +5562,7 @@ blitzfight.ch
 blitzfirstgroup-reinigung.ch
 blitzfirstgroup-storen.ch
 blitzfirstgroup.ch
+blitzfix-elektro.ch
 blitzfix.ch
 blitzfood.ch
 blitzforeyes.ch
@@ -6020,6 +6019,7 @@ blockchain-gdpr.ch
 blockchain-geneva.ch
 blockchain-group.ch
 blockchain-in-finance.ch
+blockchain-in-switzerland.ch
 blockchain-insight.ch
 blockchain-investigation-agency.ch
 blockchain-jobs-schweiz.ch
@@ -6098,6 +6098,7 @@ blockchainhubdavos.ch
 blockchainimmo.ch
 blockchainindex.ch
 blockchaininside.ch
+blockchaininswitzerland.ch
 blockchainkunst.ch
 blockchainlaw.ch
 blockchainlawyer.ch
@@ -6671,7 +6672,6 @@ blogwelt.ch
 blogwerk.ch
 blogwiese.ch
 blogworks.ch
-blogxikon.ch
 blogz.ch
 blogzeit.ch
 blogzilla.ch
@@ -7315,6 +7315,7 @@ blowdrybar.ch
 blowdrylooks.ch
 blowdrystyles.ch
 blower-door-messung.ch
+blower-door-swiss.ch
 blower-door-test.ch
 blower.ch
 blowerdoor-schweiz.ch
@@ -10099,7 +10100,6 @@ blueyellow.ch
 blueyes.ch
 blueyetech.ch
 blueyeti.ch
-blueyoga.ch
 blueyonder.ch
 blueyou.ch
 bluez.ch

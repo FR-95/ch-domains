@@ -1051,7 +1051,6 @@ urbanroom.ch
 urbanrooms.ch
 urbanroots.ch
 urbanrowing.ch
-urbanrun.ch
 urbanrush.ch
 urbans.ch
 urbansager.ch
@@ -1409,6 +1408,7 @@ urdo.ch
 urdorf-braucht-dich.ch
 urdorf-kinesiologie.ch
 urdorf-nord.ch
+urdorf-plus.ch
 urdorf.ch
 urdorf24.ch
 urdorf25.ch
@@ -1416,6 +1416,7 @@ urdorfer-honig.ch
 urdorferstrasse28.ch
 urdorfnord-haustechnik.ch
 urdorfnord.ch
+urdorfplus.ch
 urdrive.ch
 urdrof.ch
 urdrogerie.ch
@@ -2494,7 +2495,6 @@ urnenmarkt.ch
 urnenmitcharme.ch
 urnennetz.ch
 urnennische.ch
-urnenparadies.ch
 urnenplus.ch
 urnenpottery.ch
 urnensack.ch
@@ -3182,6 +3182,7 @@ urpower.ch
 urpp.ch
 urpraline.ch
 urpress.ch
+urprint.ch
 urprinzip.ch
 urproduktion.ch
 urpuls.ch
@@ -3239,7 +3240,6 @@ urs-camenzind.ch
 urs-castelberg.ch
 urs-cathrein.ch
 urs-christen.ch
-urs-coiffeur.ch
 urs-dieterich.ch
 urs-dietrich.ch
 urs-dolder.ch

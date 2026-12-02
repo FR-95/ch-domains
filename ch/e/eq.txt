@@ -3,6 +3,7 @@ eq-5d.ch
 eq-9d.ch
 eq-cafe.ch
 eq-flachdach.ch
+eq-flight.ch
 eq-genesis.ch
 eq-gipser.ch
 eq-hwb.ch
@@ -76,6 +77,7 @@ eqlifeteam.ch
 eqlosion.ch
 eqlt-token.ch
 eqm.ch
+eqms.ch
 eqmun.ch
 eqn-landmark.ch
 eqn.ch

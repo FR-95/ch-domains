@@ -1202,7 +1202,6 @@ klar-wirhelfen.ch
 klar-wirkungsvoll.ch
 klar-zinvold.ch
 klar-zu.ch
-klar-zueri-unterland.ch
 klar.ch
 klar24.ch
 klar25.ch
@@ -1513,6 +1512,7 @@ klarkante.ch
 klarkasse.ch
 klarkauf.ch
 klarki.ch
+klarkit.ch
 klarklima.ch
 klarkom.ch
 klarkomm.ch
@@ -1584,6 +1584,7 @@ klarort.ch
 klarosnap.ch
 klarosound.ch
 klarotec.ch
+klarova-reinigung.ch
 klaroviq.ch
 klaroweb.ch
 klarpatientenverfuegung.ch
@@ -3491,6 +3492,7 @@ kleinekunstwerke.ch
 kleinelandhausidylle.ch
 kleinelernfabrik.ch
 kleineleutegrossergott.ch
+kleineliebe.ch
 kleineloewen.ch
 kleinemaenner.ch
 kleinemanufaktur.ch
@@ -4266,6 +4268,7 @@ kleintierpraxisriginord.ch
 kleintierpraxisruge.ch
 kleintierpraxisseetal.ch
 kleintierpraxisseon.ch
+kleintierpraxissimba.ch
 kleintierpraxissteinhausen.ch
 kleintierpraxisvetplus.ch
 kleintierpraxiswetzikon.ch
@@ -4315,7 +4318,6 @@ kleintransporter-mieten.ch
 kleintransporter.ch
 kleintransporteschweiz.ch
 kleintreuhand.ch
-kleintrierpraxissimba.ch
 kleintwann.ch
 kleinundbissig.ch
 kleinundclever.ch
@@ -4390,6 +4392,7 @@ klemara.ch
 klemata.ch
 klematis.ch
 klemenjak.ch
+klemens-ebikon.ch
 klemens.ch
 klemensberger.ch
 klemensbont.ch
@@ -5265,7 +5268,6 @@ klima-wohnung.ch
 klima-workshop.ch
 klima-world.ch
 klima-wp.ch
-klima-zeitung.ch
 klima-zuerich.ch
 klima-zukunft-lenzburg.ch
 klima.ch
@@ -6568,6 +6570,7 @@ klipundklar-security.ch
 klipundklar.ch
 kliq-ibb.ch
 kliq.ch
+kliqo.ch
 kliqrpoint.ch
 kliqrworld.ch
 kliqs.ch
@@ -6855,6 +6858,7 @@ klooner.ch
 kloop.ch
 klooqs-services.ch
 klooqs.ch
+kloos-montage.ch
 kloos.ch
 kloozlaw.ch
 klop.ch

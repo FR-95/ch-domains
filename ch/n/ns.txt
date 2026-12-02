@@ -97,6 +97,7 @@ ns-sephir-03.sephir.ch
 ns-services.ch
 ns-solution.ch
 ns-stallion2.ganjaland.ch
+ns-systems.ch
 ns-t.ch
 ns-ti.ch
 ns-training.ch
@@ -965,7 +966,6 @@ ns1.bbconsulting.ch
 ns1.bbx.ch
 ns1.bbzwinf.ch
 ns1.bc-net.ch
-ns1.bcts.ch
 ns1.bcv.ch
 ns1.be-hosted.ch
 ns1.be-source-it.ch
@@ -2491,7 +2491,6 @@ ns1.matrixserver.ch
 ns1.matrixx.ch
 ns1.matti-consulting.ch
 ns1.mavillemespromos.ch
-ns1.mawood.ch
 ns1.maxbit.ch
 ns1.maxload.ch
 ns1.mayam.ch
@@ -3108,7 +3107,6 @@ ns1.rhserver.ch
 ns1.ria.ch
 ns1.richdesign.ch
 ns1.richkart.ch
-ns1.rieker-cloud.ch
 ns1.riesenservices.ch
 ns1.rigidata.ch
 ns1.rillsoft.ch
@@ -4268,7 +4266,6 @@ ns2.baz-med.ch
 ns2.bbcom.ch
 ns2.bbconsulting.ch
 ns2.bc-net.ch
-ns2.bcts.ch
 ns2.bcv.ch
 ns2.be-source-it.ch
 ns2.be-source.ch
@@ -5736,7 +5733,6 @@ ns2.matrixserver.ch
 ns2.matrixx.ch
 ns2.matti-consulting.ch
 ns2.mavillemespromos.ch
-ns2.mawood.ch
 ns2.maxbit.ch
 ns2.maxload.ch
 ns2.mayam.ch
@@ -6315,7 +6311,6 @@ ns2.rhserver.ch
 ns2.ria.ch
 ns2.richdesign.ch
 ns2.richkart.ch
-ns2.rieker-cloud.ch
 ns2.riesenservices.ch
 ns2.rimmele.ch
 ns2.riono.ch
@@ -7585,7 +7580,6 @@ ns3.manuelfritschi.ch
 ns3.marco-salzmann.ch
 ns3.masterhomepage.ch
 ns3.matrixserver.ch
-ns3.mawood.ch
 ns3.maxload.ch
 ns3.mbur.ch
 ns3.mc4web.ch
@@ -8098,7 +8092,6 @@ ns4.makats.ch
 ns4.marco-salzmann.ch
 ns4.martronic.ch
 ns4.matrixserver.ch
-ns4.mawood.ch
 ns4.maxbit.ch
 ns4.mipla.ch
 ns4.miraweb.ch

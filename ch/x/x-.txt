@@ -145,6 +145,7 @@ x-dream-media.ch
 x-dreambike.ch
 x-dreambikes.ch
 x-dreamfly-siku.ch
+x-dreamfly.ch
 x-drive.ch
 x-drone.ch
 x-duathlon.ch
@@ -231,6 +232,8 @@ x-inf.ch
 x-informatik.ch
 x-infra.ch
 x-ing.ch
+x-intra.ch
+x-intra24.ch
 x-ipno.ch
 x-island.ch
 x-itrinker.ch

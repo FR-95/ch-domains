@@ -1643,6 +1643,7 @@ beastsidecrew.ch
 beastwarriorstudios.ch
 beasty.ch
 beastz.ch
+beasuperhuman.ch
 beaswater.ch
 beaswiss.ch
 beaswissfarmer.ch
@@ -2714,6 +2715,8 @@ beatzuesli.ch
 beau-bouleau.ch
 beau-campiche.ch
 beau-color.ch
+beau-entsorgung.ch
+beau-hausmeisterservice.ch
 beau-jardin.ch
 beau-lieu.ch
 beau-life.ch
@@ -2729,6 +2732,7 @@ beau-rivage-zermatt.ch
 beau-rivage.ch
 beau-sante.ch
 beau-sauvage.ch
+beau-seefrachtcontainer.ch
 beau-sejour.ch
 beau-site.ch
 beau-soleil.ch
@@ -3326,6 +3330,7 @@ beauty-dg.ch
 beauty-diamond.ch
 beauty-discount.ch
 beauty-doctor.ch
+beauty-dog.ch
 beauty-doktor.ch
 beauty-dream.ch
 beauty-dreams.ch
@@ -4004,6 +4009,7 @@ beautychair.ch
 beautychannel.ch
 beautycharisma.ch
 beautycheck.ch
+beautycheckstudio.ch
 beautychic.ch
 beautychicrg.ch
 beautychoice.ch
@@ -6077,6 +6083,7 @@ becomeri.ch
 becomes.ch
 becomeswiss.ch
 becomethebestversion.ch
+becomethechampion.ch
 becomewealthy.ch
 becomeyourpotential.ch
 becomez.ch
@@ -6957,6 +6964,7 @@ beef-club.ch
 beef-doener.ch
 beef-geneve.ch
 beef-grillbar.ch
+beef-it.ch
 beef-jerky-switzerland.ch
 beef-jerky.ch
 beef-kasino.ch
@@ -7955,7 +7963,6 @@ beewraps.ch
 beex.ch
 beexcellent.ch
 beexclusive.ch
-beexens.ch
 beexfit-academy.ch
 beexfit-group.ch
 beexfit-studio.ch
@@ -9198,6 +9205,7 @@ beiersdorf.ch
 beifahrer.ch
 beifahrersitz.ch
 beifall.ch
+beifraustorch.ch
 beifreunden.ch
 beifuss.ch
 beige-et-blanc.ch
@@ -10795,7 +10803,6 @@ belius.ch
 belivate.ch
 belive.ch
 belivecoaching.ch
-belivegenerative.ch
 belively.ch
 belivext.ch
 belivia.ch
@@ -12513,7 +12520,6 @@ belmondo.ch
 belmondocafebar.ch
 belmondoparkett.ch
 belmondostanzkapelle.ch
-belmondozh.ch
 belmont-arosa.ch
 belmont-bouge.ch
 belmont-broye.ch
@@ -14018,7 +14024,6 @@ benefashion.ch
 benefeci.ch
 benefeed.ch
 benefeel.ch
-beneffectum.ch
 beneffit.ch
 benefi-k.ch
 benefiber.ch
@@ -16764,6 +16769,7 @@ berardservices.ch
 berardtransports.ch
 berariu.ch
 beraro.ch
+berasomit.ch
 beraswisscbd.ch
 berat-art.ch
 berat.ch
@@ -17726,6 +17732,7 @@ berg-bild.ch
 berg-bonsai.ch
 berg-box.ch
 berg-brauerei.ch
+berg-buch.ch
 berg-cafe.ch
 berg-camper.ch
 berg-cm.ch
@@ -18849,7 +18856,6 @@ berghof-hallau.ch
 berghof-moos.ch
 berghof-praxis.ch
 berghof-rohr.ch
-berghof-stoffel.ch
 berghof-zermatt.ch
 berghof.ch
 berghofbalmberg.ch
@@ -18917,7 +18923,6 @@ berghuehner.ch
 berghuepfer.ch
 berghues.ch
 berghuesli.ch
-berghuetta-raschuns.ch
 berghuette-maderanertal.ch
 berghuette-metsch.ch
 berghuette-mieten.ch
@@ -19304,6 +19309,7 @@ bergphysiobivio.ch
 bergpieper.ch
 bergpirat.ch
 bergpixel.ch
+bergplaner.ch
 bergplausch.ch
 bergplaybase.ch
 bergplus.ch
@@ -19514,12 +19520,6 @@ bergsinn.ch
 bergsion.ch
 bergski.ch
 bergsl.ch
-bergslaget.ch
-bergslagets.ch
-bergslagetskog.ch
-bergslagetskogar.ch
-bergslagetsskog.ch
-bergslagetsskogar.ch
 bergsmann.ch
 bergsoft.ch
 bergsolawi.ch
@@ -21455,7 +21455,6 @@ berner-polizeischule.ch
 berner-puppentheater.ch
 berner-raclette.ch
 berner-ranger.ch
-berner-rassismusstammtisch.ch
 berner-realestate.ch
 berner-reformationsjahr-2028.ch
 berner-regionalbanken.ch
@@ -22905,7 +22904,6 @@ bernschwimmt.ch
 bernscrollt.ch
 bernsdorf.ch
 bernsecuritydialogue.ch
-bernsehenundsterben.ch
 bernseitensprungzimmer.ch
 bernseo.ch
 bernserbau.ch
@@ -24419,6 +24417,9 @@ berufsvorbereitung.ch
 berufsvorbereitungsjahr.ch
 berufsvorsorge.ch
 berufswahl-agenda.ch
+berufswahl-bb.ch
+berufswahl-bl.ch
+berufswahl-bs.ch
 berufswahl-coach.ch
 berufswahl-digital.ch
 berufswahl-heute.ch
@@ -24430,8 +24431,11 @@ berufswahl-toggenburg.ch
 berufswahl.ch
 berufswahlagenda.ch
 berufswahlapp.ch
+berufswahlbb.ch
 berufswahlbegleiter.ch
 berufswahlbern.ch
+berufswahlbl.ch
+berufswahlbs.ch
 berufswahlcheck.ch
 berufswahlcoach.ch
 berufswahlcoaching.ch
@@ -27147,7 +27151,6 @@ bestesproduktdesjahres.ch
 bestessteakderwelt.ch
 bestesteuerofferte.ch
 bestestierfutter.ch
-bestetest.ch
 bestethaimassage.ch
 bestetransporte.ch
 besteuerung-privatpersonen.ch
@@ -27224,6 +27227,7 @@ bestforhealth.ch
 bestforhome.ch
 bestforhumus.ch
 bestforkids.ch
+bestforless.ch
 bestforlife.ch
 bestform.ch
 bestformoney.ch
@@ -28120,6 +28124,7 @@ besucherhelden.ch
 besuchermanagement.ch
 besuchermaschine.ch
 besucherparkplaetze.ch
+besucherparkplatz.ch
 besucherplatz.ch
 besucherregistrierung.ch
 besucherrundgang.ch
@@ -28194,6 +28199,7 @@ besync.ch
 besyo.ch
 bet-22.ch
 bet-24.ch
+bet-365-casino-ch.ch
 bet-365-ch.ch
 bet-365-schw.ch
 bet-365-schweiz.ch
@@ -28902,7 +28908,6 @@ betmaximus.ch
 betmgm.ch
 betmgmcasino.ch
 betmiga.ch
-betmoney.ch
 betnana.ch
 betnation.ch
 betnball.ch
@@ -32192,6 +32197,7 @@ bewegunggesundheit.ch
 bewegungimalter.ch
 bewegungimdoerfli.ch
 bewegungimfluss.ch
+bewegungimklang.ch
 bewegungimzentrum.ch
 bewegungistleben.ch
 bewegungistmedizin.ch
@@ -32488,7 +32494,6 @@ bewerber-avatar.ch
 bewerber-bulletin.ch
 bewerber-coach.ch
 bewerber-digital.ch
-bewerber-innen.ch
 bewerber-kiste.ch
 bewerber-marketing.ch
 bewerber-pool.ch
@@ -33708,6 +33713,7 @@ beyondcheesecake.ch
 beyondcheeses.ch
 beyondcivic.ch
 beyondclassic.ch
+beyondclean.ch
 beyondclinic.ch
 beyondclinicsgroup.ch
 beyondcloud.ch
@@ -34013,6 +34019,7 @@ beyoufrauenwerkstatt.ch
 beyouhypnose.ch
 beyouknow.ch
 beyoul.ch
+beyoulash.ch
 beyoung.ch
 beyounikat.ch
 beyouniq.ch

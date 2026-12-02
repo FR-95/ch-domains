@@ -1,6 +1,7 @@
 gc-68.ch
 gc-a.ch
 gc-advisory.ch
+gc-agency.ch
 gc-ahype.ch
 gc-akademie.ch
 gc-amicitia.ch
@@ -244,7 +245,6 @@ gcforce.ch
 gcforum.ch
 gcfrauenfussball.ch
 gcfrauenfussballshop.ch
-gcfribourg.ch
 gcfroidevaux.ch
 gcfs.ch
 gcftreuwertconsulting.ch

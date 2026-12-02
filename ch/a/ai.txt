@@ -44,7 +44,6 @@ ai-agenturen.ch
 ai-agility.ch
 ai-ai-ai.ch
 ai-ai.ch
-ai-akademie.ch
 ai-alfred.ch
 ai-alpine.ch
 ai-alvarado.ch
@@ -1831,6 +1830,7 @@ aidannot.ch
 aidanoneil.ch
 aidanouaim.ch
 aidanova.ch
+aidanschelbert.ch
 aidaorga.ch
 aidaperla.ch
 aidaradio.ch
@@ -2106,6 +2106,7 @@ aideveloper.ch
 aidevelopers.ch
 aidevelopment.ch
 aidevia.ch
+aidevita.ch
 aidevops.ch
 aidex.ch
 aidexa.ch
@@ -2266,8 +2267,6 @@ aieb.ch
 aiec.ch
 aied.ch
 aiedge.ch
-aiedu.ch
-aieduai.ch
 aieducation.ch
 aiedv.ch
 aiee.ch
@@ -2573,7 +2572,6 @@ aigle-pediatrie.ch
 aigle-region.ch
 aigle-reservation-salles.ch
 aigle-store.ch
-aigle-textile.ch
 aigle-therapie.ch
 aigle-tourisme.ch
 aigle-transport.ch
@@ -2674,6 +2672,7 @@ aiguille-tes-sens.ch
 aiguilledelatza.ch
 aiguilles-rouges.ch
 aiguillesrouges.ch
+aiguilleur.ch
 aiguillon.ch
 aiguiseai.ch
 aiguiseur.ch
@@ -2840,6 +2839,8 @@ aiken.ch
 aikena.ch
 aikeso.ch
 aikey.ch
+aikeynote.ch
+aikeynotespeaker.ch
 aikeyos.ch
 aiki-balance.ch
 aiki-budo.ch
@@ -3349,6 +3350,7 @@ aimarketing.ch
 aimarketingagency.ch
 aimarketingagentur.ch
 aimarketingblog.ch
+aimarketingbrain.ch
 aimarketingexecutivepulse.ch
 aimarketingjobs.ch
 aimarketingleiter.ch
@@ -3484,6 +3486,9 @@ aimhouse.ch
 aimhub.ch
 aimi.ch
 aimicrom.ch
+aimie-decrausaz.ch
+aimie.ch
+aimiedecrausaz.ch
 aimievitrines.ch
 aimigo.ch
 aimimichem.ch
@@ -6471,6 +6476,7 @@ aisot.ch
 aisource.ch
 aisources.ch
 aispark.ch
+aispeaker.ch
 aispecialist.ch
 aispecialists.ch
 aispectrum.ch
@@ -6915,7 +6921,6 @@ aivisibility-audit.ch
 aivisibility.ch
 aivisibilitylab.ch
 aivisible.ch
-aivisio.ch
 aivision.ch
 aivisionboard.ch
 aivisions.ch
@@ -6945,6 +6950,7 @@ aivon.ch
 aivonta.ch
 aivora-solutions.ch
 aivora.ch
+aivoratech.ch
 aivorevision.ch
 aivory.ch
 aivote.ch

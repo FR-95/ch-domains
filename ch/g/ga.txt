@@ -2230,7 +2230,6 @@ gaffd.ch
 gaffeltoppsegel.ch
 gaffen-toetet.ch
 gaffer-tape.ch
-gaffer.ch
 gafferfilm.ch
 gaffertape.ch
 gafferzaun.ch
@@ -2697,7 +2696,6 @@ gaiking.ch
 gail.ch
 gaileidl.ch
 gailey-law.ch
-gailey.ch
 gaili-siacha.ch
 gailingrickling.ch
 gailisiacha.ch
@@ -2951,7 +2949,6 @@ gal-e.ch
 gal-immobilien.ch
 gal-line.ch
 gal-lostorf.ch
-gal-mix-service.ch
 gal-zh.ch
 gal.ch
 gala-bau.ch
@@ -4135,7 +4132,6 @@ galio.ch
 galion.ch
 galions.ch
 galioppe.ch
-galiot.ch
 galiots.ch
 galiotto.ch
 galip.ch
@@ -5082,6 +5078,7 @@ gamayun.ch
 gamayunallianz.ch
 gamazone.ch
 gamb.ch
+gamba-casino-ch.ch
 gamba-casino.ch
 gamba-consulenze.ch
 gamba-energies.ch
@@ -5089,6 +5086,7 @@ gamba.ch
 gamba83.ch
 gambaag.ch
 gambabouldering.ch
+gambacasino-ch.ch
 gambacasino.ch
 gambacciani.ch
 gambach.ch
@@ -6726,10 +6724,12 @@ gannon.ch
 gano-beistandschaften.ch
 gano-gmbh.ch
 gano-montagen.ch
+gano-pt.ch
 gano.ch
 ganobo.ch
 ganomo.ch
 ganon.ch
+ganopt.ch
 ganouchi.ch
 ganova.ch
 ganovate.ch
@@ -6801,6 +6801,7 @@ gantconsulting.ch
 gante.ch
 gantech.ch
 gantefoer.ch
+gantello.ch
 ganten-group.ch
 ganten.ch
 gantenbein-ag.ch
@@ -6889,6 +6890,7 @@ gantners.ch
 ganto.ch
 gantoo.ch
 gantos.ch
+gantradar.ch
 gantrade.ch
 gantrisch-artprints.ch
 gantrisch-bank.ch
@@ -7487,7 +7489,6 @@ gap-construction.ch
 gap-engineering.ch
 gap-filler.ch
 gap-gerechtigkeit.ch
-gap-handel.ch
 gap-immobilier.ch
 gap-mailing.ch
 gap-moudon.ch
@@ -7556,6 +7557,7 @@ gappel.ch
 gappenzeller.ch
 gappro.ch
 gapps.ch
+gappu.ch
 gappuccino.ch
 gapqtech.ch
 gapriel.ch
@@ -9132,7 +9134,6 @@ garage440.ch
 garage46.ch
 garage4u.ch
 garage4wd.ch
-garage4you.ch
 garage5.ch
 garage51.ch
 garage53.ch
@@ -9187,6 +9188,7 @@ garageamaillard.ch
 garageamc.ch
 garageamendola.ch
 garageamgraben.ch
+garageamirie85.ch
 garageammann.ch
 garageamort.ch
 garageamrein.ch
@@ -12010,6 +12012,7 @@ garrido.ch
 garrincha.ch
 garrio.ch
 garrison-ai.ch
+garrisonbet.ch
 garrisonsecurities.ch
 garrisonte.ch
 garritydesignstudio.ch
@@ -15457,7 +15460,6 @@ gastro-chur.ch
 gastro-cleaner.ch
 gastro-cloud-solution.ch
 gastro-club-zuerich.ch
-gastro-coach.ch
 gastro-coaching.ch
 gastro-cockpit.ch
 gastro-company.ch
@@ -15703,6 +15705,7 @@ gastro-sowe.ch
 gastro-spektrum.ch
 gastro-spots.ch
 gastro-spuelmaschine.ch
+gastro-spuelmaschinen.ch
 gastro-stanna.ch
 gastro-star.ch
 gastro-stark.ch
@@ -15832,7 +15835,6 @@ gastroandmore.ch
 gastroangels.ch
 gastroanhaenger.ch
 gastroantonino.ch
-gastroanzeigen.ch
 gastroanzeiger.ch
 gastroapp.ch
 gastroapparate.ch
@@ -15948,6 +15950,7 @@ gastroclubzuerich.ch
 gastroclubzurich.ch
 gastrocms.ch
 gastrocoach.ch
+gastrocoaching.ch
 gastrocockpit.ch
 gastrocoin.ch
 gastrocold.ch

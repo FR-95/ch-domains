@@ -193,7 +193,6 @@ cm8.ch
 cm87-27.ch
 cm88.ch
 cma-art.ch
-cma-bau.ch
 cma-coaching.ch
 cma-community.ch
 cma-consulting.ch
@@ -960,6 +959,7 @@ cmpfr.ch
 cmpfribourg.ch
 cmpg.ch
 cmpgroup.ch
+cmphoto.ch
 cmpimmo.ch
 cmpl.ch
 cmplainpalais.ch

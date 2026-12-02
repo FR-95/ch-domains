@@ -658,6 +658,7 @@ a-mail.ch
 a-main-levee.ch
 a-maker.ch
 a-malik.ch
+a-man.ch
 a-mancino.ch
 a-mano-art.ch
 a-mano.ch
@@ -891,6 +892,7 @@ a-quadroni.ch
 a-quanto.ch
 a-qui-lie.ch
 a-r-a.ch
+a-r-c-h-i-t-e-c-t-e.ch
 a-r-chitekt.ch
 a-r-chitekten.ch
 a-r-chitektur.ch
@@ -986,7 +988,6 @@ a-schwarz-ag.ch
 a-science.ch
 a-scout.ch
 a-scr.ch
-a-secret-beauty.ch
 a-security.ch
 a-selmani.ch
 a-senften.ch
@@ -1183,6 +1184,7 @@ a-vero-werte.ch
 a-vgp.ch
 a-vhi.ch
 a-vie.ch
+a-view.ch
 a-villa.ch
 a-vinciguerra.ch
 a-vis.ch

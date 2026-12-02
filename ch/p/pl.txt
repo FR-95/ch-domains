@@ -1330,12 +1330,15 @@ plancul-vaud.ch
 plancul.ch
 planculbeurette.ch
 planculdominatrice.ch
+planculfribourg.ch
 planculgeneva.ch
+planculgeneve.ch
 planculradar.ch
 planculromandie.ch
 planculsuisse.ch
 planculsuissex.ch
 plancultrans.ch
+planculvalais.ch
 planculvaud.ch
 planculx.ch
 pland.ch
@@ -2264,6 +2267,7 @@ planmass.ch
 planmaster.ch
 planmat.ch
 planmate.ch
+planmax.ch
 planme.ch
 planmeca.ch
 planmeister.ch
@@ -2404,6 +2408,7 @@ planperfectstudio.ch
 planphilippe.ch
 planphysio.ch
 planpilot.ch
+planpin.ch
 planplan.ch
 planplay.ch
 planplot-online.ch
@@ -2442,6 +2447,8 @@ planqc.ch
 planqivo.ch
 planqmanagement.ch
 planqr.ch
+planqromandie.ch
+planqsuisse.ch
 planquadrat.ch
 planr-architektur.ch
 planr.ch
@@ -2580,6 +2587,7 @@ plant-care-tool.ch
 plant-care.ch
 plant-crown.ch
 plant-for-the-planet.ch
+plant-health-import-requirements.ch
 plant-health.ch
 plant-ident.ch
 plant-info.ch
@@ -3131,6 +3139,7 @@ planwein.ch
 planwelt.ch
 planwerk-3.ch
 planwerk-althaus.ch
+planwerk-dolder.ch
 planwerk-erni.ch
 planwerk-ing.ch
 planwerk-ostalb.ch
@@ -4138,6 +4147,7 @@ platinumplay.ch
 platinumplaysuisse.ch
 platinumpromotion.ch
 platinumracing.ch
+platinumsanctuary.ch
 platinumschweiz.ch
 platinumseaandsky.ch
 platinumservices.ch
@@ -4788,6 +4798,7 @@ platztierarzt.ch
 platztor.ch
 platztraum.ch
 platzuna.ch
+platzwahl-fussball.ch
 platzwahl.ch
 platzwart.ch
 platzwartkurs.ch
@@ -4956,6 +4967,7 @@ play-monkey.ch
 play-more-football.ch
 play-music.ch
 play-musik.ch
+play-next.ch
 play-nity.ch
 play-now.ch
 play-nyx.ch
@@ -5360,6 +5372,7 @@ playit-classics.ch
 playit.ch
 playitagainshakti.ch
 playitloud.ch
+playjonny-casino-ch.ch
 playjonny-casino.ch
 playjonny-ch.ch
 playjonny-spiel.ch
@@ -6098,6 +6111,7 @@ plejadenpress.ch
 plejader.ch
 plejado.ch
 plejd.ch
+plejda.ch
 pleje.ch
 plek.ch
 plekna.ch

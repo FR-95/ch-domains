@@ -866,6 +866,7 @@ pharmaciedepuidoux.ch
 pharmaciedequay.ch
 pharmaciedesaillon.ch
 pharmaciedesaule.ch
+pharmaciedesbanques.ch
 pharmaciedesbergues.ch
 pharmaciedesbiches.ch
 pharmaciedescolombieres.ch
@@ -908,7 +909,6 @@ pharmaciedumidi.ch
 pharmacieduparc.ch
 pharmaciedurocher.ch
 pharmaciedusapin.ch
-pharmaciedusoleil.ch
 pharmaciedustade.ch
 pharmacieduvallon.ch
 pharmacieduvauseyon.ch
@@ -1311,7 +1311,6 @@ pharmalief.ch
 pharmaliferesearch.ch
 pharmaline.ch
 pharmalink.ch
-pharmalitigation.ch
 pharmaliv.ch
 pharmalive.ch
 pharmalleray.ch
@@ -1693,6 +1692,7 @@ phase-5.ch
 phase-52.ch
 phase-6.ch
 phase-d.ch
+phase-f.ch
 phase-m.ch
 phase-markt.ch
 phase-null.ch
@@ -2212,6 +2212,7 @@ philamarkt.ch
 philamber.ch
 philameyrin.ch
 philamondo.ch
+philan-consulting.ch
 philanderegg.ch
 philandfriends.ch
 philandsonia.ch
@@ -3367,6 +3368,7 @@ phill-up.ch
 phill.ch
 phillab.ch
 phillabs.ch
+phillamaquina.ch
 phillaw.ch
 philler.ch
 philli.ch
@@ -3564,6 +3566,7 @@ philosophische-praxis.ch
 philosophischelebenspraxis.ch
 philosophisches-cafe-basel.ch
 philosophisches-cafe.ch
+philosophos.ch
 philosophus-secundus.ch
 philosophy.ch
 philosophyzurich.ch
@@ -5754,6 +5757,7 @@ photonola.ch
 photonomade.ch
 photonotes.ch
 photonplatinum.ch
+photonring.ch
 photonsintriques.ch
 photonswiss.ch
 photonsystems.ch
@@ -6512,6 +6516,7 @@ phuketaesch.ch
 phukethaimassage.ch
 phukethomes.ch
 phukethotel.ch
+phuketproperty.ch
 phuketzuerich.ch
 phullcutz.ch
 phun.ch
@@ -7411,6 +7416,7 @@ physio-imfluss.ch
 physio-imhaegli.ch
 physio-impact.ch
 physio-impuls.ch
+physio-impulse.ch
 physio-imstrebel.ch
 physio-in-allschwil.ch
 physio-in-balance.ch
@@ -9707,6 +9713,7 @@ physioreiss.ch
 physiorelax.ch
 physiorenens.ch
 physiorenova.ch
+physiorespiratoire.ch
 physiorespo2.ch
 physiorevivo.ch
 physioreygel.ch
@@ -9813,6 +9820,7 @@ physiosl.ch
 physiosmark.ch
 physiosmart.ch
 physiosnap.ch
+physiosociety.ch
 physiosoins-bulle.ch
 physiosoins-lausanne.ch
 physiosoins-rolle.ch
@@ -9910,6 +9918,7 @@ physiosynergie.ch
 physiosys.ch
 physiosystemische-therapie.ch
 physioszk.ch
+physiotakt.ch
 physiotality.ch
 physiotamaraweder.ch
 physiotanguy.ch
@@ -9979,6 +9988,7 @@ physiotherapeut.ch
 physiotherapeute-domicile.ch
 physiotherapeute-lausanne.ch
 physiotherapeute.ch
+physiotherapeutemontreux.ch
 physiotherapeuten-basel.ch
 physiotherapeuten-luzern.ch
 physiotherapeuten-zuerich.ch
@@ -11137,6 +11147,7 @@ physix-therapy.ch
 physix.ch
 physixc.ch
 physjo.ch
+physjoflow.ch
 physkript.ch
 physlab.ch
 physmed.ch
@@ -11308,6 +11319,7 @@ phytopole.ch
 phytopre.ch
 phytoprevent.ch
 phytoprotect.ch
+phytoquiz.ch
 phytorama.ch
 phytoregister.ch
 phytorelief.ch

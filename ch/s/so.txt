@@ -135,6 +135,7 @@ so-kocht-frau.ch
 so-kocht-man.ch
 so-kocht-mann.ch
 so-kompetent.ch
+so-ksalp.ch
 so-kultur.ch
 so-la.ch
 so-lead.ch
@@ -4141,6 +4142,7 @@ softwareindustrysurvey.ch
 softwareingenieur.ch
 softwareingenieure.ch
 softwareinnovation.ch
+softwareintelligence.ch
 softwareit.ch
 softwarejobs.ch
 softwarekanzlei.ch
@@ -5570,7 +5572,6 @@ solaition.ch
 solajule.ch
 solak.ch
 solakon.ch
-solakosmetik.ch
 solal-digital.ch
 solal.ch
 solala-murten.ch
@@ -5723,7 +5724,6 @@ solar-app.ch
 solar-architekt.ch
 solar-architekten.ch
 solar-architektur.ch
-solar-arena.ch
 solar-aufs-dach.ch
 solar-auftrag.ch
 solar-auswertung-schweiz.ch
@@ -5745,7 +5745,6 @@ solar-batteriespeicher.ch
 solar-battery.ch
 solar-bau.ch
 solar-bauen.ch
-solar-beam.ch
 solar-begeistert.ch
 solar-belle-planete.ch
 solar-bellwald.ch
@@ -7921,6 +7920,7 @@ solartechnik-angebot.ch
 solartechnik-energietechnik.ch
 solartechnik-gantenbein.ch
 solartechnik-salm.ch
+solartechnik-schweiz.ch
 solartechnik-shop.ch
 solartechnik.ch
 solartechnikag.ch
@@ -8131,7 +8131,6 @@ solarziegel.ch
 solarziel.ch
 solarzimmermann.ch
 solarzins.ch
-solarzollikofen.ch
 solarzone.ch
 solarzubehoer.ch
 solarzueri.ch
@@ -8164,7 +8163,6 @@ solatube-shop.ch
 solatube.ch
 solaucreat.ch
 solaudit.ch
-solaun.ch
 solav.ch
 solava.ch
 solavana-ticino.ch
@@ -8280,6 +8278,7 @@ solcare.ch
 solcarlus.ch
 solcasa.ch
 solcasino-ch.ch
+solcasino-schweiz.ch
 solcasino.ch
 solcasinoch.ch
 solcasinos.ch
@@ -9087,6 +9086,7 @@ solid-elements.ch
 solid-ere.ch
 solid-event-floristik.ch
 solid-fassade.ch
+solid-finance.ch
 solid-floor.ch
 solid-floristik-event.ch
 solid-foundation-charity.ch
@@ -9315,6 +9315,7 @@ solidchemicals.ch
 solidcloud.ch
 solidcom.ch
 solidcommunication.ch
+solidcopy.ch
 solidcore.ch
 solidcraft.ch
 solidcrypt-technologies.ch
@@ -12684,6 +12685,7 @@ sommernachtbuelach.ch
 sommernachts-ball.ch
 sommernachtsball-basel.ch
 sommernachtsball.ch
+sommernachtsfest-diepflingen.ch
 sommernachtsfest-herisau.ch
 sommernachtsfest-romanshorn.ch
 sommernachtsfest-steckborn.ch
@@ -14077,7 +14079,6 @@ sonjagiger.ch
 sonjaglamnails.ch
 sonjagrob.ch
 sonjagross.ch
-sonjagrubenmann.ch
 sonjagrueter.ch
 sonjaguldimann.ch
 sonjagut.ch
@@ -15375,6 +15376,7 @@ sonnmattgarage.ch
 sonnmatthof.ch
 sonnmattinside.ch
 sonnmattrombach.ch
+sonno.ch
 sonnocentro.ch
 sonnoerespirazione.ch
 sonnora-accounting.ch
@@ -17076,6 +17078,7 @@ sorea-health.ch
 sorea-onlineshop.ch
 sorea-skincare.ch
 sorea.ch
+soreal-immobilien.ch
 soreal.ch
 sorealestate.ch
 soreamakeupartist.ch
@@ -17981,6 +17984,7 @@ sos-hand.ch
 sos-hands.ch
 sos-handyman.ch
 sos-hardware.ch
+sos-hcp.ch
 sos-hebergement.ch
 sos-herisson.ch
 sos-herissons.ch
@@ -18503,6 +18507,7 @@ soshand.ch
 soshands.ch
 soshanger.ch
 soshape.ch
+soshcp.ch
 soshepatites.ch
 soshi.ch
 soshiki.ch
@@ -18814,6 +18819,7 @@ sosw.ch
 soswatch.ch
 sosweb.ch
 soswiss.ch
+soswisy.ch
 soswivolunteer.ch
 sosworkag.ch
 sosye.ch
@@ -18935,7 +18941,6 @@ sotortilla.ch
 sotos.ch
 sotoscala.ch
 sotoso.ch
-sotozen.ch
 sotp.ch
 sotpunt.ch
 sotra-agency.ch
@@ -19307,6 +19312,7 @@ soulandsmoothjazz.ch
 soulandsoil.ch
 soulandsound.ch
 soulandspicy.ch
+soulandstrings.ch
 soulane.ch
 soulanimal.ch
 soularchitecture.ch
@@ -21625,7 +21631,6 @@ sovereignreserve.ch
 sovereignsafe.ch
 sovereignself.ch
 sovereignswiss.ch
-sovereignte.ch
 sovereigntechfund.ch
 sovereignty-check.ch
 sovereignty-initiative.ch

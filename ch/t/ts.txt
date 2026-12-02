@@ -112,6 +112,7 @@ ts-r.ch
 ts-reinigung.ch
 ts-renovation.ch
 ts-richardson-buecher.ch
+ts-richardson-official.ch
 ts-s.ch
 ts-scanner.ch
 ts-sec.ch
@@ -160,6 +161,7 @@ ts4u.ch
 ts6.ch
 ts8.ch
 tsa-audio.ch
+tsa-bla42.ch
 tsa-climbing.ch
 tsa-domicile.ch
 tsa-estates.ch
@@ -393,7 +395,6 @@ tschai.ch
 tschaia.ch
 tschair.ch
 tschajera.ch
-tschaka-build.ch
 tschaka.ch
 tschaki.ch
 tschakka.ch

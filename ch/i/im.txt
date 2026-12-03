@@ -1675,7 +1675,6 @@ imed.ch
 imeda.ch
 imedaille.ch
 imedasarl.ch
-imedbern.ch
 imedco.ch
 imedcoshielding.ch
 imeddent.ch
@@ -3249,6 +3248,7 @@ imming.ch
 imminger.ch
 imminvest.ch
 immio.ch
+immiq-hausverwaltung.ch
 immiro.ch
 immis.ch
 immisch.ch
@@ -3530,6 +3530,7 @@ immo-crash.ch
 immo-credit.ch
 immo-cs.ch
 immo-cubis.ch
+immo-cuisine.ch
 immo-darling.ch
 immo-darms.ch
 immo-dashboard.ch
@@ -4240,7 +4241,6 @@ immo-service-4you.ch
 immo-service-dienstleister.ch
 immo-service-dienstleistungen.ch
 immo-service-kuehni.ch
-immo-service-oftringen.ch
 immo-service-ost.ch
 immo-service-partner.ch
 immo-service.ch
@@ -5054,6 +5054,7 @@ immobilie-kaufen-bern.ch
 immobilie-kaufen-koeniz.ch
 immobilie-kaufen-norwegen.ch
 immobilie-kaufen-zug.ch
+immobilie-kaufen.ch
 immobilie-luzern.ch
 immobilie-mieten.ch
 immobilie-mittelland.ch
@@ -7404,6 +7405,7 @@ immoctis.ch
 immoctrl.ch
 immocube.ch
 immocugini.ch
+immocuisine.ch
 immocura.ch
 immocuro.ch
 immocut.ch
@@ -8438,6 +8440,7 @@ immomarketsolution.ch
 immomarkler.ch
 immomarkt-zentralschweiz.ch
 immomarkt.ch
+immomarkt360.ch
 immomarktbern.ch
 immomarktluzern.ch
 immomarktplatz.ch
@@ -10659,6 +10662,7 @@ impact-pme.ch
 impact-procurement.ch
 impact-production.ch
 impact-projets.ch
+impact-radar.ch
 impact-realestate.ch
 impact-recruiting.ch
 impact-recruitment.ch
@@ -11125,8 +11129,6 @@ imperiacapitalpartners.ch
 imperiacars.ch
 imperiaholding.ch
 imperial-54.ch
-imperial-creations.ch
-imperial-designs.ch
 imperial-flat.ch
 imperial-garden-x-nota-sushi.ch
 imperial-gesamtleistungen.ch
@@ -11922,7 +11924,6 @@ imposizioni-vegane.ch
 impossibelle.ch
 impossible-bestellen.ch
 impossible.ch
-impossibleburger.ch
 impossiblecestpaspossible.ch
 impossibleroasters.ch
 imposta-energia-no.ch
@@ -12537,6 +12538,7 @@ impromusic.ch
 impronauten.ch
 improneuchatel.ch
 impronova.ch
+impronta.ch
 improntacatering.ch
 improntaviola.ch
 impronyon.ch
@@ -12714,7 +12716,6 @@ impuls-coaching-gesundheit.ch
 impuls-coaching.ch
 impuls-coaching4u.ch
 impuls-coachs.ch
-impuls-compas.ch
 impuls-compass.ch
 impuls-consulting-arts.ch
 impuls-cr.ch
@@ -12758,7 +12759,6 @@ impuls-karten.ch
 impuls-kmu.ch
 impuls-koeniz.ch
 impuls-kommunikation.ch
-impuls-kompas.ch
 impuls-kompass.ch
 impuls-kultur.ch
 impuls-kurse.ch
@@ -12813,6 +12813,7 @@ impuls-trade.ch
 impuls-training.ch
 impuls-treffpunkt.ch
 impuls-treuhand.ch
+impuls-unternehmerkapital.ch
 impuls-web.ch
 impuls-weg.ch
 impuls-wellcare.ch
@@ -12868,7 +12869,6 @@ impulsbox.ch
 impulscafe.ch
 impulscheck.ch
 impulscoaching.ch
-impulscompas.ch
 impulscompass.ch
 impulscrm.ch
 impulscube.ch
@@ -12992,7 +12992,6 @@ impulskarten.ch
 impulskirche-andelfingen.ch
 impulskmu.ch
 impulskoeniz.ch
-impulskompas.ch
 impulskompass.ch
 impulskontrolle.ch
 impulskraft.ch
@@ -13382,6 +13381,7 @@ imsvaud.ch
 imsware.ch
 imswiss.ch
 imsynex.ch
+imsys.ch
 imsystems.ch
 imt-ag.ch
 imt-innovation.ch

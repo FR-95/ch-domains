@@ -47,7 +47,6 @@ ch-armierungen.ch
 ch-art-lotte.ch
 ch-arte.ch
 ch-arts.ch
-ch-at.ch
 ch-atelier.ch
 ch-athome.ch
 ch-aufstellungen.ch
@@ -2637,6 +2636,7 @@ chaletdeslutins.ch
 chaletdiana.ch
 chaletdiele.ch
 chaletdihai.ch
+chaletdimillie.ch
 chaletdiognysos.ch
 chaletdisco.ch
 chaletdmot.ch
@@ -6297,7 +6297,6 @@ charlotteescher.ch
 charlotteetbasile.ch
 charlottefavre.ch
 charlottefischer.ch
-charlottefloris.ch
 charlottefontaine.ch
 charlottefreund.ch
 charlottefrossard.ch
@@ -8952,7 +8951,6 @@ cheapnames.ch
 cheaponlineshop.ch
 cheapparking.ch
 cheapparks.ch
-cheapplugs.ch
 cheapr.ch
 cheaprentalcar.ch
 cheapsecondhomes.ch
@@ -8966,7 +8964,6 @@ cheaptickets.ch
 cheaptoregister.ch
 cheaptrip.ch
 cheaptrips.ch
-cheapumrah.ch
 cheapvps.ch
 cheapweb.ch
 cheapxq.ch
@@ -9440,6 +9437,7 @@ checkthehit.ch
 checktheoil.ch
 checktherhymetour.ch
 checktherisk.ch
+checkthevid.ch
 checktonloyer.ch
 checktonmemoire.ch
 checktool.ch
@@ -10746,7 +10744,6 @@ chendermonschter.ch
 chenderstube.ch
 chendertraeff.ch
 chenderversum.ch
-chenderzaehnli.ch
 chends-chopf.ch
 chendschopf.ch
 chene-biere.ch
@@ -10792,6 +10789,7 @@ chenergie.ch
 chenergy.ch
 chenes-brules.ch
 chenes.ch
+chenesolidaire.ch
 chenet-sa.ch
 cheneval.ch
 chenevard-fermebio.ch
@@ -10967,6 +10965,7 @@ cherenity.ch
 cherepochette.ch
 cheresos.ch
 cheretakis.ch
+cherfutur.ch
 chergui.ch
 cherhof.ch
 cheri-riviera.ch
@@ -13381,6 +13380,7 @@ chickenkick.ch
 chickenking.ch
 chickenkitchen.ch
 chickenkyiv.ch
+chickenlogic.ch
 chickenlove-geneve.ch
 chickenmfc.ch
 chickenmobil.ch
@@ -15711,6 +15711,7 @@ chirobulle.ch
 chirocare.ch
 chirocenter.ch
 chirocentrumchur.ch
+chirochavannes.ch
 chiroclass.ch
 chiroclinic.ch
 chirocordey.ch
@@ -15927,6 +15928,7 @@ chiroptera-ne.ch
 chiroptera.ch
 chiropteres.ch
 chiroptero.ch
+chirorenens.ch
 chiroresearch.ch
 chirorolle.ch
 chiros.ch
@@ -17483,7 +17485,6 @@ chocoemotion.ch
 chocoemotions.ch
 chocoevent.ch
 chocofactory.ch
-chocofini.ch
 chocoflow.ch
 chocofoil.ch
 chocoform.ch
@@ -18239,6 +18240,7 @@ cholehof.ch
 cholemonster.ch
 choler.ch
 cholera.ch
+cholerabaeschwarz.ch
 cholerabeschwarz.ch
 cholereholz.ch
 cholerei.ch
@@ -20136,6 +20138,7 @@ christalanz.ch
 christalbeaute.ch
 christaldi.ch
 christali.ch
+christalive.ch
 christall.ch
 christallwerk.ch
 christamachtwas.ch
@@ -23396,6 +23399,7 @@ chromholding.ch
 chromi.ch
 chromic.ch
 chromicx.ch
+chromie.ch
 chromies.ch
 chromik.ch
 chrominance.ch

@@ -495,6 +495,7 @@ svc-risikokapital.ch
 svc-riskcapital.ch
 svc-sa.ch
 svc-stiftung.ch
+svc.ch
 svc24.ch
 svca.ch
 svcag.ch
@@ -2165,7 +2166,6 @@ svp-kallnach.ch
 svp-kaltbrunn.ch
 svp-kehrsatz.ch
 svp-kemmental.ch
-svp-kerzers.ch
 svp-kiesen-oppligen.ch
 svp-kilchberg.ch
 svp-killwangen.ch
@@ -2806,6 +2806,7 @@ svs-rns.ch
 svs-sa.ch
 svs-schweiz.ch
 svs-sense.ch
+svs-service.ch
 svs-sommeliers.ch
 svs-systems.ch
 svs-tg.ch

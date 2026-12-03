@@ -77,7 +77,6 @@ ur-waldner.ch
 ur-wy.ch
 ur.ch
 ur1.ch
-ur24.ch
 ur28.ch
 ur2b.ch
 ur4ce.ch
@@ -160,6 +159,7 @@ urartconcept.ch
 uras.ch
 urasgiger.ch
 urashiny.ch
+urashqip.ch
 uraspitex.ch
 urassa.ch
 urasth.ch
@@ -684,6 +684,7 @@ urbanestrategien.ch
 urbanesysteme.ch
 urbanet.ch
 urbanetix.ch
+urbanetransformation.ch
 urbanetsa.ch
 urbanetter.ch
 urbanetz.ch
@@ -879,7 +880,6 @@ urbanity.ch
 urbanix.ch
 urbanized.ch
 urbanizer.ch
-urbanjeweler.ch
 urbanjuices.ch
 urbanjungle.ch
 urbanjurgensen.ch
@@ -2436,6 +2436,7 @@ urnaescher-demeterhof.ch
 urnaescher-kaese.ch
 urnaescher-kreuz.ch
 urnaescher-nochrichte.ch
+urnaescher.ch
 urnaescherkaese.ch
 urnaescherkreuz.ch
 urnaeschernochrichte.ch
@@ -3396,7 +3397,6 @@ ursachen-medizin.ch
 ursachenanalyse.ch
 ursachenbehandeln.ch
 ursachendiagnostik.ch
-ursachenforschung.ch
 ursacheundwirkung.ch
 ursachewirkung.ch
 ursachitrading.ch
@@ -3781,7 +3781,6 @@ ursireuter.ch
 ursirhyner.ch
 ursis-aquajogggym.ch
 ursis-backstube.ch
-ursis-geburtsfiguren.ch
 ursis-gewuerzwelt.ch
 ursis-pinselstriche.ch
 ursis-truck.ch

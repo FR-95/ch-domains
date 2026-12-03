@@ -108,7 +108,6 @@ exacom.ch
 exacon.ch
 exaconcept.ch
 exaconseils.ch
-exacore.ch
 exact-360.ch
 exact-construct.ch
 exact-fashion.ch
@@ -1195,6 +1194,7 @@ excudion.ch
 excura.ch
 excuratus.ch
 excursa.ch
+excursia.ch
 excursio.ch
 excursion-scolaire.ch
 excursion.ch
@@ -1812,6 +1812,7 @@ exingenesungsbegleiter.ch
 exinma.ch
 exint.ch
 exinternational.ch
+exio.ch
 exion.ch
 exioo.ch
 exiora.ch
@@ -2605,7 +2606,6 @@ expat-relocation.ch
 expat-savvy.ch
 expat-service.ch
 expat-services-relocation.ch
-expat-services-switzerland.ch
 expat-services.ch
 expat-solution.ch
 expat-support.ch
@@ -4571,6 +4571,7 @@ expomobilia.ch
 expomoebel.ch
 expomoto.ch
 expomusic.ch
+expona.ch
 exponano.ch
 exponat.ch
 exponate.ch
@@ -4744,6 +4745,7 @@ exposed.ch
 exposedeutsch.ch
 exposee4you.ch
 exposeeprofi.ch
+exposeerstellen.ch
 exposehub.ch
 exposenio.ch
 exposeplus.ch

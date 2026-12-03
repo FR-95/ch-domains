@@ -62,7 +62,6 @@ k-art.ch
 k-arte.ch
 k-arts.ch
 k-asp.ch
-k-assurance.ch
 k-atelier.ch
 k-au.ch
 k-auto.ch
@@ -135,7 +134,6 @@ k-company.ch
 k-con.ch
 k-concept.ch
 k-cons.ch
-k-conseils.ch
 k-consult.ch
 k-consulting.ch
 k-cooning.ch
@@ -216,7 +214,6 @@ k-fees.ch
 k-felix.ch
 k-fenetres.ch
 k-festival.ch
-k-fidu.ch
 k-fiduciaire.ch
 k-film.ch
 k-finanz.ch
@@ -243,7 +240,6 @@ k-gipser.ch
 k-glow.ch
 k-group-int.ch
 k-group.ch
-k-groupe.ch
 k-h-a.ch
 k-h.ch
 k-hag.ch
@@ -502,7 +498,6 @@ k-relocation.ch
 k-ren.ch
 k-renov.ch
 k-renovations.ch
-k-restaurants.ch
 k-restauro.ch
 k-rhonepeinture.ch
 k-rider.ch
@@ -566,7 +561,6 @@ k-sportfahrwerke.ch
 k-sportgewindefahrwerke.ch
 k-sportracing-switzerland.ch
 k-sportracing.ch
-k-sports.ch
 k-st.ch
 k-startup.ch
 k-steve.ch
@@ -649,6 +643,7 @@ k-v-w.ch
 k-v-z.ch
 k-van.ch
 k-vc.ch
+k-vending.ch
 k-vibe-festival.ch
 k-vibe.ch
 k-vis.ch

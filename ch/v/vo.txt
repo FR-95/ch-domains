@@ -716,6 +716,7 @@ vogby.ch
 vogc.ch
 voge-moto.ch
 voge-motorcycles.ch
+voge-motos.ch
 voge-schweiz.ch
 voge-suisse.ch
 voge-switzerland.ch
@@ -921,7 +922,6 @@ vogelgruppe.ch
 vogelgruss.ch
 vogelgryff.ch
 vogelgryffbaselland.ch
-vogelgryffen.ch
 vogelhaeuschen.ch
 vogelhaltung.ch
 vogelhaus.ch
@@ -1738,6 +1738,8 @@ void-singularity.ch
 void.ch
 void0.ch
 voidacoustics.ch
+voidareth.ch
+voidarius.ch
 voidaware.ch
 voidbit.ch
 voidborn.ch
@@ -1755,6 +1757,7 @@ voidlee.ch
 voidmesh.ch
 voidnois.ch
 voidpointer.ch
+voidrael.ch
 voids.ch
 voidsandvoices.ch
 voidshell.ch
@@ -2472,6 +2475,7 @@ volawatcher.ch
 volawgroup.ch
 volawtrust.ch
 volback.ch
+volbiplace.ch
 volbiplacebaptiste.ch
 volboldair.ch
 volbos.ch
@@ -3035,6 +3039,8 @@ volksverlag.ch
 volksversand.ch
 volksvertreter.ch
 volksvertretung-kreis10.ch
+volksvertretung-kreis11.ch
+volksvertretung-kreis12.ch
 volksvertretung-kreis6.ch
 volksvital.ch
 volksvitamind3.ch
@@ -6008,6 +6014,7 @@ vonmuralt.ch
 vonmuraltoffice.ch
 vonmuralttreuhand.ch
 vonmymba.ch
+vonmyslowitz.ch
 vonnach.ch
 vonnaturausgesund.ch
 vonneuweiler.ch
@@ -7352,7 +7359,6 @@ vorsorgeauftragkesb.ch
 vorsorgeauftragkonfigurator.ch
 vorsorgeauftragmuster.ch
 vorsorgeauftragschweiz.ch
-vorsorgeauftragvorlage.ch
 vorsorgeausgleich.ch
 vorsorgeausschreibung.ch
 vorsorgeausweis.ch
@@ -7998,7 +8004,6 @@ voss-family.ch
 voss-farming.ch
 voss-health.ch
 voss-helge.ch
-voss-hutter.ch
 voss-solutions.ch
 voss-waermepumpen.ch
 voss-zahnarzt.ch

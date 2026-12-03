@@ -3,6 +3,7 @@ kl-architektur.ch
 kl-bauelemente.ch
 kl-bien-etre.ch
 kl-consulting.ch
+kl-design.ch
 kl-dogaccessories.ch
 kl-flachdachplanung.ch
 kl-fliegengitter.ch
@@ -965,7 +966,6 @@ klangwasser.ch
 klangweg-toggenburg-soundride.ch
 klangweg.ch
 klangwege.ch
-klangwegstudio.ch
 klangweide.ch
 klangweilig.ch
 klangweite.ch
@@ -5067,6 +5067,7 @@ kliid.ch
 kliiholz.ch
 kliik.ch
 kliin.ch
+kliitch-maquette.ch
 kliitch.ch
 klik-info.ch
 klik-tech.ch
@@ -5304,6 +5305,7 @@ klimaanlage-wohnmobil.ch
 klimaanlage-wohnwagen.ch
 klimaanlage-zentrum.ch
 klimaanlage-zuerich.ch
+klimaanlage-zurich.ch
 klimaanlage.ch
 klimaanlage24.ch
 klimaanlagebern.ch
@@ -5318,6 +5320,7 @@ klimaanlagen-shop.ch
 klimaanlagen-wartung.ch
 klimaanlagen-zentrum.ch
 klimaanlagen-zuerich.ch
+klimaanlagen-zurich.ch
 klimaanlagen.ch
 klimaanlagen24.ch
 klimaanlagenbasel.ch
@@ -5331,6 +5334,7 @@ klimaanlagenwartung-zuerichsee.ch
 klimaanlagenwartung.ch
 klimaanlagenzentrum.ch
 klimaanlagenzuerich.ch
+klimaanlagenzurich.ch
 klimaanlagereinigung.ch
 klimaanlagereisemobil.ch
 klimaanlageschweiz.ch
@@ -5338,6 +5342,7 @@ klimaanlagewinterthur.ch
 klimaanlagewohnmobil.ch
 klimaanlagewohnwagen.ch
 klimaanlagezentrum.ch
+klimaanlagezurich.ch
 klimaanpassung.ch
 klimaaria.ch
 klimaart.ch
@@ -5747,6 +5752,7 @@ klimaprofis.ch
 klimaprogramm.ch
 klimaprotest.ch
 klimaprozesse.ch
+klimapunkt.ch
 klimapuzzle.ch
 klimaquick.ch
 klimaradar.ch
@@ -6057,6 +6063,7 @@ kling-swiss.ch
 kling.ch
 klingbacher.ch
 klingbeil.ch
+klingdahin.ch
 klinge-ishikawa.ch
 klinge.ch
 klingeberg.ch
@@ -6526,6 +6533,7 @@ kliobiografien.ch
 klioblog.ch
 klip-a.ch
 klip.ch
+klipatelier.ch
 klipfel-aroma.ch
 klipfel-backhefe.ch
 klipfel-hefe.ch

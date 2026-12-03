@@ -937,7 +937,6 @@ hochrhein-kanu.ch
 hochrhein-musikfestival.ch
 hochrhein-plotter.ch
 hochrhein-terminal.ch
-hochrheinanzeiger.ch
 hochrheinferien.ch
 hochrheinisches.ch
 hochrheinkunst.ch
@@ -1240,6 +1239,7 @@ hochvoltprofi.ch
 hochvoltspezialist.ch
 hochvolttechnik.ch
 hochvolttechniker.ch
+hochvoltwerkstatt.ch
 hochvoltzentrum.ch
 hochwacht-history.ch
 hochwacht-pfannenstiel.ch
@@ -3958,7 +3958,6 @@ hof-kleiber.ch
 hof-kleiner.ch
 hof-klingelburg.ch
 hof-klinik.ch
-hof-krimi.ch
 hof-kultur.ch
 hof-kunterbunt.ch
 hof-laden.ch
@@ -5396,6 +5395,7 @@ hofnueheim.ch
 hofobau.ch
 hofoberegg-hagebutten.ch
 hofoberkirch.ch
+hofobermoos.ch
 hofobertalgut.ch
 hofoffice.ch
 hofomat.ch
@@ -6273,6 +6273,7 @@ hoiversicherung.ch
 hoiwa.ch
 hoiweb.ch
 hoiweb3.ch
+hoiwerk.ch
 hoiwohlen.ch
 hoiza.ch
 hoizame.ch
@@ -7131,6 +7132,7 @@ holisea.ch
 holiservices.ch
 holisis.ch
 holiski.ch
+holiskin.ch
 holisma.ch
 holisme.ch
 holismed.ch
@@ -14212,6 +14214,7 @@ honegger-trading.ch
 honegger-transporte.ch
 honegger-trowal.ch
 honegger.ch
+honegger24.ch
 honeggerarchitekt.ch
 honeggerblank.ch
 honeggerbregenzer.ch
@@ -14234,6 +14237,7 @@ honeggerrealestate.ch
 honeggers.ch
 honeggerstudio.ch
 honeggervisuals.ch
+honeggkuessnachtamrigi.ch
 honeggli-lenk.ch
 honeggo.ch
 honei.ch
@@ -15900,6 +15904,7 @@ hoptec.ch
 hoptech.ch
 hopticino.ch
 hoptics.ch
+hoptimist.ch
 hoptis.ch
 hoptisoins.ch
 hopto.ch
@@ -16704,6 +16709,7 @@ horlogerie-abeille.ch
 horlogerie-bijouterie-coeur-or.ch
 horlogerie-davidguerard.ch
 horlogerie-francophone.ch
+horlogerie-geneve.ch
 horlogerie-hunenberger.ch
 horlogerie-intemporelle.ch
 horlogerie-jura-suisse.ch
@@ -16869,7 +16875,6 @@ hormonzauber.ch
 hormosity.ch
 hormunity.ch
 hormuth.ch
-hormuzsafe.ch
 horn-apartments.ch
 horn-brille.ch
 horn-brillen.ch
@@ -23319,6 +23324,7 @@ hoti-keramik.ch
 hoti-konstrukt.ch
 hoti-kuechen.ch
 hoti-objektservice.ch
+hoti-plattenbelaege.ch
 hoti-s.ch
 hoti-sa.ch
 hoti-sanitaer.ch
@@ -24413,6 +24419,8 @@ houseofdr.ch
 houseofdrinks.ch
 houseofdrones.ch
 houseofeden.ch
+houseofeleos.ch
+houseofemergency.ch
 houseofemra.ch
 houseofentertainment.ch
 houseofentrepreneurs.ch

@@ -2009,7 +2009,6 @@ feierabend-fs.ch
 feierabend-sanitaer.ch
 feierabend-services.ch
 feierabend-texte.ch
-feierabend-umzug.ch
 feierabend-vor-ort.ch
 feierabendbier.ch
 feierabendbrot.ch
@@ -3823,6 +3822,7 @@ felix-jucker.ch
 felix-keller-treuhand.ch
 felix-keller.ch
 felix-kern.ch
+felix-ki.ch
 felix-kuster.ch
 felix-lebt.ch
 felix-luethy.ch
@@ -4788,6 +4788,7 @@ felz.ch
 felzani-malerhandwerk.ch
 felzani.ch
 fem-ag.ch
+fem-boy.ch
 fem-care.ch
 fem-concept.ch
 fem-in-1.ch
@@ -5165,6 +5166,7 @@ femme-de-geneve.ch
 femme-de-menage.ch
 femme-de-nettoyage.ch
 femme-de-valeur.ch
+femme-demenage.ch
 femme-fatale.ch
 femme-genevoise.ch
 femme-globus.ch
@@ -5327,6 +5329,7 @@ femogi.ch
 femolia.ch
 femolight.ch
 femona.ch
+femoney.ch
 femont.ch
 femora-swiss.ch
 femorgasine.ch
@@ -6222,6 +6225,7 @@ fensteraussteller.ch
 fensterausstellung.ch
 fensterautomation.ch
 fensterbaenke.ch
+fensterbaertsch.ch
 fensterbank-express.ch
 fensterbank.ch
 fensterbankguru.ch
@@ -8260,6 +8264,7 @@ ferienmonterosa.ch
 ferienmurten.ch
 feriennamibia.ch
 feriennet.ch
+feriennews.ch
 feriennotruf.ch
 ferienoberwald.ch
 ferienobjekt.ch
@@ -10986,6 +10991,7 @@ feruspizzakurier.ch
 ferutec.ch
 ferux.ch
 fervac.ch
+fervastudio.ch
 ferveau.ch
 ferventech.ch
 fervenza.ch
@@ -11387,6 +11393,7 @@ festilook.ch
 festilove.ch
 festilu.ch
 festiludi.ch
+festim-dona.ch
 festim.ch
 festimap.ch
 festimaton.ch
@@ -12197,7 +12204,6 @@ fetedeladesalpe.ch
 fetedelafraise.ch
 fetedelaliberte.ch
 fetedelamadeleine.ch
-fetedelamour.ch
 fetedelamusique-bielbienne.ch
 fetedelamusique.ch
 fetedelamusiquecossonay.ch

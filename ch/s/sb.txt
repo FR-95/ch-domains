@@ -45,6 +45,7 @@ sb-cycling.ch
 sb-dachdecker.ch
 sb-designeroutlet.ch
 sb-dienstleistungen.ch
+sb-dogs.ch
 sb-education.ch
 sb-electricite.ch
 sb-elternkindberatung.ch
@@ -727,7 +728,6 @@ sbfc.ch
 sbfff.ch
 sbfg.ch
 sbfi-heta.ch
-sbfilms.ch
 sbfinancialconsulting.ch
 sbfmix.ch
 sbformations.ch
@@ -1387,7 +1387,6 @@ sbucher.ch
 sbuconsulting.ch
 sbudi.ch
 sbue.ch
-sbuechli.ch
 sbueffe.ch
 sbuehler.ch
 sbuenzli.ch

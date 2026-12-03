@@ -66,6 +66,7 @@ sh-invest-ag.ch
 sh-job.ch
 sh-joinville.ch
 sh-k.ch
+sh-kantonalfahne.ch
 sh-kom.ch
 sh-kueng.ch
 sh-landzeitung.ch
@@ -157,7 +158,6 @@ sh0p.ch
 sh1.ch
 sh15.ch
 sh1b.ch
-sh2025.ch
 sh2026.ch
 sh2027.ch
 sh21.ch
@@ -796,6 +796,7 @@ shaktisource.ch
 shaktispirit.ch
 shaktistudiomassaggi.ch
 shaktisuisse.ch
+shaktiundfriends.ch
 shaktivana.ch
 shaktivaniayu.ch
 shaktivation.ch
@@ -1354,6 +1355,7 @@ shapeapps.ch
 shapearchi.ch
 shapearchitecture.ch
 shapebiopharma.ch
+shapeboutique.ch
 shapeboxingclub.ch
 shapecapital.ch
 shapecities.ch
@@ -1402,6 +1404,7 @@ shaperegime.ch
 shaperepublic.ch
 shaperepublicshop.ch
 shaperion.ch
+shaperit.ch
 shapers.ch
 shaperslodge.ch
 shapertools.ch
@@ -1764,6 +1767,7 @@ sharenty.ch
 shareo.ch
 shareoffice.ch
 shareoint.ch
+shareondo.ch
 shareone.ch
 shareoriginal-shop.ch
 shareoriginal.ch
@@ -2301,6 +2305,7 @@ shaynah.ch
 shaynajucker.ch
 shayne-riviera.ch
 shayne.ch
+shayo.ch
 shayprime.ch
 shayprimeholdings.ch
 shaz.ch
@@ -2359,6 +2364,7 @@ shbrands.ch
 shbrs.ch
 shbs.ch
 shbt.ch
+shbv-kantonalfahne.ch
 shc-ajoie.ch
 shc-dc.ch
 shc-gmbh.ch
@@ -3519,6 +3525,7 @@ shiatsu-gesundheitsmassagen.ch
 shiatsu-giselagottfried.ch
 shiatsu-glarmin.ch
 shiatsu-gnos.ch
+shiatsu-goldau.ch
 shiatsu-goodall.ch
 shiatsu-grenacher.ch
 shiatsu-grolimund.ch
@@ -4031,6 +4038,7 @@ shibuya-cafe.ch
 shibuya-rorschach.ch
 shibuya.ch
 shibuyaasia.ch
+shibuyafood.ch
 shibuyasushi.ch
 shibydema.ch
 shic.ch
@@ -4635,7 +4643,6 @@ shinrinyoku-kloten.ch
 shinrinyoku-pfad.ch
 shinrinyoku-romandie.ch
 shinrinyoku-schweiz.ch
-shinrinyoku-switzerland.ch
 shinrinyoku-ticino.ch
 shinrinyoku-wald-baden.ch
 shinrinyoku-waldbaden.ch
@@ -5170,6 +5177,7 @@ shishen.ch
 shishi-wishy.ch
 shishis.ch
 shishiwishy.ch
+shishka.ch
 shishko.ch
 shishmanova.ch
 shishumandir.ch
@@ -5415,6 +5423,7 @@ shmontage.ch
 shmoo.ch
 shmotorlhenx.ch
 shmove.ch
+shms-demo.ch
 shms-mail.ch
 shms.ch
 shmsa.ch
@@ -5873,6 +5882,7 @@ shootorama.ch
 shootory.ch
 shootplanner.ch
 shootr.ch
+shootsbyalina.ch
 shootsome.ch
 shootspot.ch
 shootstats.ch
@@ -5906,7 +5916,6 @@ shop-amag.ch
 shop-amalapala.ch
 shop-amc.ch
 shop-ams.ch
-shop-and-go.ch
 shop-and-save.ch
 shop-and-style.ch
 shop-animalssolutions.ch
@@ -6127,7 +6136,6 @@ shop-kostenlos.ch
 shop-kreativ.ch
 shop-kunstmuseumluzern.ch
 shop-kurzentrum.ch
-shop-labellaposa.ch
 shop-labor.ch
 shop-lachs.ch
 shop-laessergroup.ch
@@ -6487,7 +6495,6 @@ shopandbuy.ch
 shopandclean.ch
 shopandearn.ch
 shopandfood.ch
-shopandgo.ch
 shopandmore.ch
 shopandmove.ch
 shopandplay.ch
@@ -7561,6 +7568,7 @@ shopware-agentur-schweiz.ch
 shopware-agentur.ch
 shopware-demo.ch
 shopware-meetup-schweiz.ch
+shopware-newsletter.ch
 shopware-online-shop.ch
 shopware-onlineshop.ch
 shopware-partner.ch
@@ -7815,6 +7823,7 @@ shost.ch
 shosta.ch
 shostakovi.ch
 shosting.ch
+shot-bar.ch
 shot-blocker.ch
 shot-experiences.ch
 shot-maschine.ch

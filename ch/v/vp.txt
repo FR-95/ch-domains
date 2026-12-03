@@ -249,6 +249,7 @@ vpnapp.ch
 vpnauto.ch
 vpncam.ch
 vpncasino.ch
+vpncasinos.ch
 vpnclient.ch
 vpnet.ch
 vpneu.ch
@@ -415,7 +416,6 @@ vpvpartners.ch
 vpw-binningen.ch
 vpw.ch
 vpweb.ch
-vpwheels.ch
 vpwm.ch
 vpz-privileg.ch
 vpz.ch

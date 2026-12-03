@@ -66,6 +66,7 @@ a-angstmann.ch
 a-anwalt.ch
 a-api.ch
 a-appartments.ch
+a-apps.ch
 a-architectes.ch
 a-arco.ch
 a-arnold.ch
@@ -1221,7 +1222,6 @@ a-werft.ch
 a-wider.ch
 a-wie-atlas.ch
 a-wiederhold.ch
-a-wizards-world.ch
 a-wmodellbau.ch
 a-workz.ch
 a-wullschleger.ch
@@ -1297,7 +1297,6 @@ a-zeder.ch
 a-zedv.ch
 a-zeiger.ch
 a-zervices.ch
-a-zett.ch
 a-zevedo.ch
 a-zgesund.ch
 a-zhaus.ch

@@ -1,5 +1,3 @@
-on-200.ch
-on-50.ch
 on-a.ch
 on-air.ch
 on-ar.ch
@@ -51,7 +49,6 @@ on-elektro.ch
 on-entertainment.ch
 on-erotic.ch
 on-erotik.ch
-on-erp.ch
 on-eyes-photography.ch
 on-fahren.ch
 on-fahrzeuge.ch
@@ -71,7 +68,6 @@ on-grid-systems.ch
 on-grid.ch
 on-group.ch
 on-handy.ch
-on-hcm.ch
 on-health.ch
 on-hemp.ch
 on-hits.ch
@@ -169,7 +165,6 @@ on-spiele.ch
 on-sport.ch
 on-sports.ch
 on-stage.ch
-on-start.ch
 on-studio.ch
 on-swiss.ch
 on-t-ecoute.ch
@@ -191,7 +186,6 @@ on-the-way.ch
 on-the-web.ch
 on-themove.ch
 on-time-mail.ch
-on-time.ch
 on-top-alone.ch
 on-top.ch
 on-topic.ch
@@ -837,6 +831,7 @@ ondes-protech.ch
 ondes-scalaires.ch
 ondes-ultrason.ch
 ondes.ch
+ondesdecloche.ch
 ondesflorales.ch
 ondesign.ch
 ondesigns.ch
@@ -912,13 +907,11 @@ ondy.ch
 ondyne.ch
 one-2-four.ch
 one-2-one.ch
-one-200.ch
 one-360.ch
 one-4-all.ch
 one-4-one.ch
 one-4-you.ch
 one-4all.ch
-one-50.ch
 one-a.ch
 one-ag.ch
 one-ai.ch
@@ -987,7 +980,6 @@ one-elements.ch
 one-eleven-cb.ch
 one-eleven.ch
 one-energy.ch
-one-erp.ch
 one-escort.ch
 one-essence.ch
 one-euro-a-day.ch
@@ -1016,7 +1008,6 @@ one-hand-keyboard.ch
 one-hand-keyboards.ch
 one-hand.ch
 one-handed.ch
-one-hcm.ch
 one-health-network.ch
 one-health.ch
 one-help.ch
@@ -1103,6 +1094,7 @@ one-party-mediation.ch
 one-pass.ch
 one-pay.ch
 one-peace.ch
+one-peak.ch
 one-personaltrainerin.ch
 one-physio.ch
 one-pictures.ch
@@ -1145,7 +1137,6 @@ one-solution.ch
 one-source.ch
 one-spirit.ch
 one-spot.ch
-one-start.ch
 one-step-ahead.ch
 one-step-coding.ch
 one-step.ch
@@ -1168,7 +1159,6 @@ one-tech.ch
 one-technology.ch
 one-thing-at-a-time.ch
 one-ticketing.ch
-one-time.ch
 one-to-one.ch
 one-tomorrow.ch
 one-tool-roof.ch
@@ -1576,6 +1566,7 @@ onederworld.ch
 onedesign-webagentur.ch
 onedesignatime.ch
 onedesigns.ch
+onedesk.ch
 onedev.ch
 onedigit.ch
 onedigital-competencecenter.ch
@@ -1669,6 +1660,7 @@ onefood.ch
 onefoot.ch
 oneforall.ch
 oneforex.ch
+oneforge.ch
 oneformat.ch
 oneforme.ch
 oneforone.ch
@@ -2007,6 +1999,7 @@ onenergy.ch
 oneness-center.ch
 oneness-coaching.ch
 oneness-deeksha.ch
+oneness-news.ch
 oneness-schweiz.ch
 onenessklg.ch
 onenessmedicine.ch
@@ -6125,6 +6118,7 @@ onlybest.ch
 onlybiking.ch
 onlybio.ch
 onlybirds.ch
+onlybitcoin.ch
 onlyboat.ch
 onlyboats.ch
 onlybrows.ch
@@ -6133,7 +6127,6 @@ onlycams.ch
 onlycannoli.ch
 onlycans.ch
 onlycar.ch
-onlycards.ch
 onlycardstcg.ch
 onlycars.ch
 onlycat.ch

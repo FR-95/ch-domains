@@ -413,6 +413,7 @@ meapp.ch
 meaquaristic.ch
 mear-health.ch
 mear-technik.ch
+mear.ch
 mearce.ch
 mearchitektur.ch
 mearec.ch
@@ -2815,6 +2816,7 @@ medi-markt.ch
 medi-mat.ch
 medi-me.ch
 medi-medi.ch
+medi-merge.ch
 medi-metropole.ch
 medi-moebeldesign.ch
 medi-nat.ch
@@ -3870,7 +3872,6 @@ mediarecords.ch
 mediaregard.ch
 mediaregie.ch
 mediareisen.ch
-mediarelation.ch
 mediarelations.ch
 mediarelease.ch
 mediarent-cloud.ch
@@ -4805,6 +4806,7 @@ medical-deveyes.ch
 medical-device-regulation.ch
 medical-device-software.ch
 medical-devices-lease.ch
+medical-devices.ch
 medical-didgeridoo.ch
 medical-education.ch
 medical-electronics.ch
@@ -4842,6 +4844,7 @@ medical-helpline.ch
 medical-hemp.ch
 medical-home.ch
 medical-hotel.ch
+medical-hotels.ch
 medical-hotline.ch
 medical-hub.ch
 medical-humanities.ch
@@ -5796,6 +5799,7 @@ medicornol.ch
 medicorp.ch
 medicorum.ch
 medicos.ch
+medicosana.ch
 medicoschweiz.ch
 medicosearch.ch
 medicosocial-jobs.ch
@@ -6843,7 +6847,6 @@ medinatura.ch
 medinature.ch
 medinaulac.ch
 medinauten.ch
-medinaveil.ch
 medinaviveros.ch
 medinbiel.ch
 medinbox.ch
@@ -8419,6 +8422,7 @@ medkongress.ch
 medkonsil.ch
 medkonzept.ch
 medkosmetik.ch
+medkurs.ch
 medkurse.ch
 medl-ag.ch
 medl.ch
@@ -11385,6 +11389,7 @@ mehr-kundenbewertungen.ch
 mehr-leads.ch
 mehr-leben-basel.ch
 mehr-leben-bs.ch
+mehr-leben-im-wasser.ch
 mehr-leben-schweiz.ch
 mehr-leben.ch
 mehr-lebensenergie.ch
@@ -11671,6 +11676,7 @@ mehrlandtechnik.ch
 mehrle.ch
 mehrleads.ch
 mehrleben.ch
+mehrlebenimwasser.ch
 mehrlebensqualitaet.ch
 mehrlebenssinn.ch
 mehrlebenszeit.ch
@@ -12730,7 +12736,6 @@ meierschleich.ch
 meierschmuck.ch
 meierschreinerei.ch
 meierschwarz.ch
-meierschwyz.ch
 meiersconfiserie.ch
 meiersenn.ch
 meierseon.ch
@@ -13603,6 +13608,7 @@ mein-fertighaus.ch
 mein-fest-catering.ch
 mein-fest.ch
 mein-festpreis.ch
+mein-feuerwerk.ch
 mein-filati.ch
 mein-film.ch
 mein-finanz-check.ch
@@ -16378,6 +16384,7 @@ meinfahrzeugverkaufen.ch
 meinfahrzeugverkaufenschweiz.ch
 meinfairmoegen.ch
 meinfaltzelt.ch
+meinfamilienwappen.ch
 meinfamilylab.ch
 meinfanartikel.ch
 meinfang.ch
@@ -18079,6 +18086,7 @@ meiqimedi.ch
 meir.ch
 meira-timepieces.ch
 meiraloom.ch
+meiraschmuckuhren.ch
 meireles.ch
 meiri-taxi-zug.ch
 meiri.ch
@@ -19525,7 +19533,6 @@ melefant.ch
 melegaripita.ch
 melegatti.ch
 meleini.ch
-melek-transport.ch
 melek.ch
 melekholding.ch
 meleksbeautyworld.ch
@@ -20134,7 +20141,6 @@ melle-accounting.ch
 melle-basel.ch
 melle-liegenschaften.ch
 melle.ch
-mellebloomy.ch
 melledenevers.ch
 mellenberger.ch
 mellender.ch
@@ -20289,6 +20295,7 @@ melmona.ch
 melmuka.ch
 melmuvis.ch
 melna.ch
+melnails.ch
 melness.ch
 melnet.ch
 melnic-fashion.ch
@@ -20715,6 +20722,7 @@ meluxie.ch
 melva-home.ch
 melva.ch
 melvan.ch
+melvani.ch
 melveda.ch
 melveil.ch
 melvi.ch
@@ -23825,6 +23833,7 @@ menu1.ch
 menu12.ch
 menu2014.ch
 menu2015.ch
+menu2go.ch
 menu68.ch
 menuaigle.ch
 menuandmore.ch
@@ -24725,6 +24734,7 @@ meralunastudio.ch
 meramoos.ch
 meran-suedtirol.ch
 meran.ch
+merana.ch
 merandi.ch
 meraner.ch
 meranerweinhaus.ch
@@ -24884,6 +24894,7 @@ mercateo.ch
 mercatex.ch
 mercati-rovati.ch
 mercatiallago.ch
+mercaticino.ch
 mercatics.ch
 mercatidialpinavera.ch
 mercatini-di-natale-ticino.ch
@@ -25357,6 +25368,7 @@ merchato.ch
 merchavjah.ch
 merchcamp.ch
 merchcode.ch
+merchcore.ch
 mercher5.ch
 mercheria.ch
 merchery.ch
@@ -26394,6 +26406,7 @@ merkury.ch
 merkverpackungen.ch
 merkwerk.ch
 merkwert.ch
+merkwuerdig.ch
 merky.ch
 merkzahl.ch
 merkzeugkiste.ch
@@ -28546,6 +28559,8 @@ meta-complexity.ch
 meta-conscious.ch
 meta-consulting.ch
 meta-cultura.ch
+meta-detective.ch
+meta-detektiv.ch
 meta-dialog.ch
 meta-engine.ch
 meta-ergo.ch
@@ -28847,6 +28862,8 @@ metadesign.ch
 metadesignsummer.ch
 metadesk.ch
 metadestgs.ch
+metadetective.ch
+metadetektiv.ch
 metadialog.ch
 metadigiart.ch
 metadigital.ch
@@ -30306,6 +30323,7 @@ metapark.ch
 metapartner.ch
 metapass.ch
 metapay.ch
+metapayment.ch
 metapayments.ch
 metapeace.ch
 metaperspektive.ch
@@ -30419,6 +30437,7 @@ metarr.ch
 metarredo.ch
 metas-cert.ch
 metas-fresh.ch
+metas-kutscherhalle.ch
 metas.ch
 metasafe-technik.ch
 metasafe.ch
@@ -30663,6 +30682,7 @@ metaworks.ch
 metaworld.ch
 metaworldcapital.ch
 metaworx.ch
+metawrap.ch
 metawurst.ch
 metax-app.ch
 metax.ch
@@ -31227,6 +31247,7 @@ metierdereve.ch
 metierdesign.ch
 metierdubois.ch
 metierformation.ch
+metierpilot.ch
 metierpoly.ch
 metiers-amenagement.ch
 metiers-auto.ch

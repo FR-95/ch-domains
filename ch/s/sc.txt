@@ -3904,6 +3904,7 @@ schaffner-dentistry.ch
 schaffner-energy.ch
 schaffner-engineering.ch
 schaffner-entwicklungsbegleitung.ch
+schaffner-fam.ch
 schaffner-foret.ch
 schaffner-gartenmoebel.ch
 schaffner-gf.ch
@@ -5301,6 +5302,7 @@ schaufelwat.ch
 schaufelzwerg.ch
 schaufenberger.ch
 schaufenbuel.ch
+schaufenster-basel.ch
 schaufenster-beschriftung.ch
 schaufenster-dekorationen.ch
 schaufenster-folie.ch
@@ -6919,7 +6921,6 @@ scherer-office.ch
 scherer-online.ch
 scherer-pfaeffikon.ch
 scherer-pmc.ch
-scherer-spielplatzpflege.ch
 scherer-spuler-transporte.ch
 scherer-technik.ch
 scherer-treuhand-ag.ch
@@ -9669,7 +9670,6 @@ schlafgutbern.ch
 schlafguthotel.ch
 schlafgutschweiz.ch
 schlafgutschwiez.ch
-schlafharmonie.ch
 schlafhaus.ch
 schlafhelden.ch
 schlafhelm.ch
@@ -15899,7 +15899,6 @@ schnauzenschnitt.ch
 schnauzenstreber.ch
 schnauzenstyling-toggenburg.ch
 schnauzenstyling.ch
-schnauzentrip.ch
 schnauzer-geneva.ch
 schnauzer-hof.ch
 schnauzer-pinscherclub.ch
@@ -22487,6 +22486,7 @@ schridde-gaerten.ch
 schriddegaerten.ch
 schriebl.ch
 schrienerdani.ch
+schriever-gianna.ch
 schriever-schrauben.ch
 schriever.ch
 schrift-art.ch
@@ -27373,6 +27373,7 @@ schumalins.ch
 schuman.ch
 schumann-3d.ch
 schumann-3dplatte.ch
+schumann-druck.ch
 schumann-klinik.ch
 schumann-regulations-system.ch
 schumann-system-3d-plus.ch
@@ -27382,6 +27383,7 @@ schumann.ch
 schumann3d-platte.ch
 schumann3d.ch
 schumann783.ch
+schumanndruck.ch
 schumannecom.ch
 schumannfamily.ch
 schumannklinik.ch
@@ -29730,6 +29732,7 @@ schweiz-japan.ch
 schweiz-jetzt.ch
 schweiz-job.ch
 schweiz-jobs.ch
+schweiz-journal.ch
 schweiz-kalender.ch
 schweiz-kambodscha.ch
 schweiz-kantone.ch
@@ -29769,8 +29772,8 @@ schweiz-lohnrechner.ch
 schweiz-luxusferien.ch
 schweiz-macher-schweiz.ch
 schweiz-macher.ch
-schweiz-macherinnen.ch
 schweiz-macht-mit.ch
+schweiz-magazin.ch
 schweiz-mallorca.ch
 schweiz-marathon.ch
 schweiz-marketing.ch
@@ -29938,6 +29941,7 @@ schweiz-wandern.ch
 schweiz-web-hosting.ch
 schweiz-webcam.ch
 schweiz-webdesign.ch
+schweiz-webhosting.ch
 schweiz-weit.ch
 schweiz-weiterbildung.ch
 schweiz-werbung.ch
@@ -30169,6 +30173,7 @@ schweizer-banknoten.ch
 schweizer-barfussschuhe.ch
 schweizer-batterien-manufaktur.ch
 schweizer-bau-info-service.ch
+schweizer-bau.ch
 schweizer-bauer-magazin.ch
 schweizer-bauer.ch
 schweizer-bauernfleisch.ch
@@ -30782,7 +30787,6 @@ schweizer-luxus.ch
 schweizer-luxusdesign.ch
 schweizer-luxuswelt.ch
 schweizer-macherin.ch
-schweizer-macherinnen.ch
 schweizer-maelzerei.ch
 schweizer-maerchenpreis.ch
 schweizer-magazine.ch
@@ -32890,6 +32894,7 @@ schweizerwirtschaftspolitik.ch
 schweizerwissenschaftspreis.ch
 schweizerwoche.ch
 schweizerwocheag.ch
+schweizerwochen.ch
 schweizerwohlbefinden.ch
 schweizerwohnraum.ch
 schweizerwohntage.ch
@@ -32974,6 +32979,7 @@ schweizimfokus.ch
 schweizimglas.ch
 schweizimherzen.ch
 schweizimmo.ch
+schweizimmobilie.ch
 schweizimmobilien.ch
 schweizimmos.ch
 schweizimpuls.ch
@@ -33124,6 +33130,7 @@ schweizpriva.ch
 schweizpur.ch
 schweizr.ch
 schweizracketsport.ch
+schweizradio.ch
 schweizratgeber.ch
 schweizreal.ch
 schweizrechner.ch
@@ -33218,6 +33225,7 @@ schweizwanderer.ch
 schweizwandern.ch
 schweizweb.ch
 schweizwebcam.ch
+schweizwebhosting.ch
 schweizweit-autoankauf.ch
 schweizweit-freizeit.ch
 schweizweit.ch
@@ -38426,7 +38434,6 @@ scuolaguida-ch.ch
 scuolaguida-locarno.ch
 scuolaguida-longo.ch
 scuolaguida-lugano.ch
-scuolaguida-mendrisio.ch
 scuolaguida.ch
 scuolaguida2gi.ch
 scuolaguida365.ch

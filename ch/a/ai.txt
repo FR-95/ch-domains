@@ -66,6 +66,7 @@ ai-appenzell.ch
 ai-apps.ch
 ai-ar.ch
 ai-archi.ch
+ai-architect.ch
 ai-architecture.ch
 ai-architektur.ch
 ai-art.ch
@@ -309,6 +310,7 @@ ai-dj.ch
 ai-do-it.ch
 ai-do.ch
 ai-doctor.ch
+ai-doktor.ch
 ai-done.ch
 ai-drian.ch
 ai-drive.ch
@@ -790,7 +792,6 @@ ai-reception.ch
 ai-receptionist.ch
 ai-recht.ch
 ai-rechtsanwaelte.ch
-ai-rechtsdienst.ch
 ai-recruiting.ch
 ai-redaktor.ch
 ai-reg.ch
@@ -2779,7 +2780,6 @@ aiinsight.ch
 aiinsights.ch
 aiinsociety.ch
 aiinstitut-swiss.ch
-aiinstitute.ch
 aiintegrated.ch
 aiintegration.ch
 aiintegrator.ch
@@ -3433,6 +3433,7 @@ aimee-schmid.ch
 aimee-solothurn.ch
 aimee-studios.ch
 aimee.ch
+aimeechiron.ch
 aimeedemars.ch
 aimeedesigns.ch
 aimeeee.ch
@@ -4114,7 +4115,6 @@ aiprojektentwicklung.ch
 aiprolink.ch
 aiprompt.ch
 aiprompta.ch
-aipromptcreator.ch
 aiprompts.ch
 aiproof.ch
 aiprop.ch

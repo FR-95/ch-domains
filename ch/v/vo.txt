@@ -2795,6 +2795,7 @@ volks-abstimmung.ch
 volks-bank-verein.ch
 volks-bar.ch
 volks-flitzer.ch
+volks-immobilien.ch
 volks-initiative.ch
 volks-kreuzfahrt.ch
 volks-kreuzfahrten.ch
@@ -2890,6 +2891,9 @@ volkshochschule.ch
 volkshochschulestaefa.ch
 volksiberians.ch
 volksiberiansllc.ch
+volksimmo.ch
+volksimmobilien.ch
+volksimmos.ch
 volksimplantat.ch
 volksinitiative-bitcoin.ch
 volksinitiative-faire-alpendurchfahrt.ch
@@ -7434,6 +7438,7 @@ vorsorgekanzlei.ch
 vorsorgekapital.ch
 vorsorgekasse.ch
 vorsorgekennzahlen.ch
+vorsorgeklar.ch
 vorsorgekoffer.ch
 vorsorgekommission.ch
 vorsorgekompass-schweiz.ch
@@ -8089,7 +8094,6 @@ votame.ch
 votami.ch
 votandum.ch
 votanebiopoli.ch
-votano.ch
 votapek.ch
 votaperte.ch
 votare.ch

@@ -3355,6 +3355,7 @@ kultquartier.ch
 kultra.ch
 kultracing.ch
 kultradio.ch
+kultreklame.ch
 kultronic.ch
 kultroom15.ch
 kultschlager.ch
@@ -4098,6 +4099,7 @@ kulturhirsch.ch
 kulturhof-weyeneth.ch
 kulturhof.ch
 kulturhofwinterthur.ch
+kulturhort.ch
 kulturhotel-bern.ch
 kulturhotel-schweiz.ch
 kulturhotel-stettlen.ch
@@ -7989,7 +7991,6 @@ kunz-cm.ch
 kunz-coiffeur.ch
 kunz-company.ch
 kunz-compliance.ch
-kunz-conseil.ch
 kunz-dachtech.ch
 kunz-design.ch
 kunz-dietlikon.ch

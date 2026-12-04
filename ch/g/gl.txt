@@ -5057,7 +5057,6 @@ globalhrandreward.ch
 globalhrprocess.ch
 globalhub.ch
 globalhuman.ch
-globalhumanhealth.ch
 globalhumanvalues.ch
 globaliaconnect.ch
 globalid.ch
@@ -5556,6 +5555,7 @@ globalwealthfinancial.ch
 globalwealthsolutions.ch
 globalweb.ch
 globalwebpay.ch
+globalwebprotect.ch
 globalwebsa.ch
 globalwellness.ch
 globalwh.ch
@@ -7387,7 +7387,6 @@ glueckmitdemwetter.ch
 glueckmotors.ch
 glueckoer.ch
 gluecks-atelier.ch
-gluecks-barometer.ch
 gluecks-bringer.ch
 gluecks-buero.ch
 gluecks-buex.ch
@@ -7431,7 +7430,6 @@ gluecksbaer.ch
 gluecksbaerchis.ch
 gluecksbaerli.ch
 gluecksbank.ch
-gluecksbarometer.ch
 gluecksbaukasten.ch
 gluecksbaum.ch
 gluecksbengel.ch

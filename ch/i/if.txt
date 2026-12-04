@@ -138,6 +138,7 @@ ifb-ag.ch
 ifb-appenzell.ch
 ifb-group.ch
 ifb-institut.ch
+ifb-schaler.ch
 ifb.ch
 ifba.ch
 ifbag.ch
@@ -674,7 +675,6 @@ ifrb.ch
 ifrcmc.ch
 ifrcpark.ch
 ifrec.ch
-ifredii.ch
 ifremmont.ch
 ifrep.ch
 ifresh.ch

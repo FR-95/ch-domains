@@ -3554,7 +3554,6 @@ adl-ljl.ch
 adl-lostallo.ch
 adl-partners.ch
 adl-plattenleger.ch
-adl-transport.ch
 adl-vb.ch
 adl-zahnarzt.ch
 adl.ch
@@ -4311,7 +4310,6 @@ admincare.ch
 admincash.ch
 admincenter.ch
 adminch.ch
-adminchat.ch
 adminchef.ch
 admincloud.ch
 admincm.ch
@@ -4362,7 +4360,6 @@ adminfree.ch
 admingest.ch
 admingo.ch
 admingod.ch
-admingpt.ch
 admingroup.ch
 adminguru.ch
 admingva.ch
@@ -7509,6 +7506,7 @@ adventmeikirch.ch
 adventmitcalina.ch
 advento.ch
 adventofgeospatial.ch
+adventofsupercars.ch
 adventofsurvey.ch
 adventori.ch
 adventours.ch
@@ -7577,6 +7575,7 @@ adventsgewinnspiel.ch
 adventshaus.ch
 adventshuesli.ch
 adventskalender-24.ch
+adventskalender-armin.ch
 adventskalender-for-bulubu.ch
 adventskalender-kaufen.ch
 adventskalender-kinder.ch
@@ -7598,7 +7597,6 @@ adventskalenderlt.ch
 adventskalenderportal.ch
 adventskalendershop.ch
 adventskalendervergleich.ch
-adventskalitschgi.ch
 adventskarten.ch
 adventskiste.ch
 adventskonzerte.ch

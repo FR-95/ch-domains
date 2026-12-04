@@ -678,7 +678,6 @@ la-fourmiliere.ch
 la-fr.ch
 la-francaise.ch
 la-france.ch
-la-franchi.ch
 la-franchise.ch
 la-franco-suisse.ch
 la-frappe.ch
@@ -1424,7 +1423,6 @@ la-roma.ch
 la-romaine.ch
 la-romana-geneve.ch
 la-romande.ch
-la-romanza.ch
 la-ronde.ch
 la-rondine.ch
 la-rosa-bianca.ch
@@ -2153,6 +2151,7 @@ lab70.ch
 lab77.ch
 lab7x1.ch
 lab8.ch
+lab86.ch
 lab88.ch
 lab91.ch
 laba.ch
@@ -5616,7 +5615,6 @@ lacledesjeux.ch
 lacledesmondes.ch
 lacledesmots.ch
 lacledessens.ch
-lacledor.ch
 lacledujardin.ch
 lacledusoin.ch
 laclef-fribourg.ch
@@ -10652,7 +10650,9 @@ lakebier.ch
 lakeboard.ch
 lakeboat.ch
 lakebook.ch
+lakeboy-group.ch
 lakeboy.ch
+lakeboygroup.ch
 lakebrain.ch
 lakebreeze.ch
 lakebrienz.ch
@@ -13505,6 +13505,7 @@ lamplight.ch
 lamplightersrock.ch
 lamplightmixer.ch
 lampline.ch
+lamplit.ch
 lampo.ch
 lampolili.ch
 lamponline.ch
@@ -15940,6 +15941,7 @@ lang-wohndesign.ch
 lang-wolle.ch
 lang-zahntechnik.ch
 lang-zeit-miete.ch
+lang-zh.ch
 lang-zingg.ch
 lang.ch
 lang1.ch
@@ -17347,7 +17349,6 @@ lanutritionsante.ch
 lanutrizionista.ch
 lanux-it.ch
 lanux.ch
-lanuza-shop.ch
 lanval.ch
 lanvalley.ch
 lanview.ch
@@ -24511,6 +24512,7 @@ laufbewegung-bl.ch
 laufbewegung.ch
 laufbild.ch
 laufblog.ch
+laufboden.ch
 laufbrunnen.ch
 laufbursche.ch
 laufburschen.ch

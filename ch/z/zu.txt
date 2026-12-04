@@ -1518,6 +1518,7 @@ zueri-date.ch
 zueri-elektro.ch
 zueri-events.ch
 zueri-express.ch
+zueri-fahrer.ch
 zueri-fahrschule.ch
 zueri-fan-club.ch
 zueri-fiesch.ch
@@ -6323,6 +6324,7 @@ zupan-akkordeon.ch
 zupan.ch
 zupanag.ch
 zupanai.ch
+zupanchi.ch
 zupaninventory.ch
 zupanmail.ch
 zupapi.ch
@@ -7009,6 +7011,7 @@ zurich-talks-dance.ch
 zurich-tango-marathon.ch
 zurich-tax.ch
 zurich-taxes.ch
+zurich-taxi.ch
 zurich-taxi24.ch
 zurich-teacher-college.ch
 zurich-tech.ch
@@ -7722,7 +7725,6 @@ zurichtradingsimulator.ch
 zurichtransfer.ch
 zurichtransfers.ch
 zurichtransport.ch
-zurichtrend.ch
 zurichtreuhand.ch
 zurichtriathlon.ch
 zurichtuktuk.ch

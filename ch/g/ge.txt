@@ -2318,6 +2318,7 @@ geedsan.ch
 geefacility.ch
 geeg.ch
 geegbay.ch
+geehev.ch
 geeicht-und-geerdet.ch
 geeichte-waage.ch
 geeichte-waagen.ch
@@ -2446,7 +2447,11 @@ geelhoedtransport.ch
 geelig-verbindet.ch
 geeligzentrum.ch
 geely-ersatzteile.ch
+geely-obererzuerichsee.ch
+geely-obersee.ch
+geely-rapperswil-jona.ch
 geely-zuerich.ch
+geely-zuerichsee.ch
 geely.ch
 geelyauto.ch
 geelyautos.ch
@@ -8427,7 +8432,6 @@ geneva-business-consulting.ch
 geneva-camping.ch
 geneva-camps.ch
 geneva-campus.ch
-geneva-capital.ch
 geneva-car-wash.ch
 geneva-care.ch
 geneva-carnaval.ch
@@ -8518,7 +8522,6 @@ geneva-info.ch
 geneva-institute.ch
 geneva-intelligence.ch
 geneva-internet-disputes.ch
-geneva-investing.ch
 geneva-it.ch
 geneva-jazz.ch
 geneva-jets.ch
@@ -8633,7 +8636,6 @@ geneva-tongue-tie-clinic.ch
 geneva-tongue-tie.ch
 geneva-tourism.ch
 geneva-tourisme.ch
-geneva-trading.ch
 geneva-transfer.ch
 geneva-transfers.ch
 geneva-trust.ch
@@ -17722,6 +17724,7 @@ gestaltpsychologie.ch
 gestaltraum.ch
 gestaltsache.ch
 gestaltsam.ch
+gestaltseminar.ch
 gestaltsuisseromande.ch
 gestalttanz.ch
 gestalttherapeut.ch
@@ -18082,7 +18085,6 @@ gestione-presenze.ch
 gestione-risorse-umane.ch
 gestione-tennisgordola.ch
 gestionecantieri.ch
-gestionecasevacanza.ch
 gestionecommesse.ch
 gestionedati.ch
 gestionedegliinquilini.ch

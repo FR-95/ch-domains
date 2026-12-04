@@ -1274,7 +1274,6 @@ puga.ch
 pugach.ch
 pugat.ch
 pugatsch.ch
-pugatsch1.ch
 pugatsch2.ch
 pugerna.ch
 pugi.ch
@@ -2455,6 +2454,7 @@ pumptrack-aarau.ch
 pumptrack-aglion.ch
 pumptrack-am-see.ch
 pumptrack-baerau.ch
+pumptrack-belp.ch
 pumptrack-bl.ch
 pumptrack-boll.ch
 pumptrack-buchs-zh.ch

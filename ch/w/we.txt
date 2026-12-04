@@ -3601,7 +3601,6 @@ weber-training.ch
 weber-transport.ch
 weber-transporte.ch
 weber-treuhand.ch
-weber-veras.ch
 weber-verlag.ch
 weber-verwaltung.ch
 weber-verwaltungen.ch
@@ -16518,7 +16517,6 @@ wemo-tec.ch
 wemo-tech.ch
 wemo.ch
 wemoba.ch
-wemodo.ch
 wemodular.ch
 wemohost.ch
 wemolo.ch
@@ -19750,6 +19748,7 @@ werkzeug-profi.ch
 werkzeug-profi24.ch
 werkzeug-profis.ch
 werkzeug-ratgeber.ch
+werkzeug-roman.ch
 werkzeug-schweiz.ch
 werkzeug-set.ch
 werkzeug-shop.ch

@@ -1818,7 +1818,6 @@ incremed.ch
 increment.ch
 incrementa.ch
 incremental.ch
-incrementum-active-garp-index.ch
 incrementum-invest.ch
 incrementum.ch
 incremis.ch
@@ -5870,6 +5869,7 @@ infk-preprod-cross-preprod2.ch
 infk-preprod-cross.ch
 infk-preprod-custom-brand.ch
 infk-preprod-fake-h1.ch
+infk-preprod-george-test.ch
 infk-preprod-huitieme.ch
 infk-preprod-ikmaniak-legacy.ch
 infk-preprod-infomail-preprod.ch
@@ -6524,6 +6524,7 @@ info-zug.ch
 info.ch
 info1.ch
 info111.ch
+info118.ch
 info1811.ch
 info1899.ch
 info2000.ch
@@ -7118,7 +7119,6 @@ infomaniak-test-redirects.ch
 infomaniak-test-site-facile.ch
 infomaniak-test-ssl.ch
 infomaniak-test-starter-ssl.ch
-infomaniak-test-starter-upgrade-un.ch
 infomaniak-test-starter-upgrade.ch
 infomaniak-test-starter.ch
 infomaniak-test-starter2.ch
@@ -7944,7 +7944,6 @@ informationstechnologie.ch
 informationstechnologierecht.ch
 informationsuebertragung.ch
 informationsverbund.ch
-informationsvermittlung.ch
 informationswissenschaft.ch
 informationsystem.ch
 informationsystems.ch
@@ -17697,12 +17696,6 @@ instagrann.ch
 instagrid-go.ch
 instagrid-link.ch
 instagrid-one.ch
-instagrid-schweiz.ch
-instagrid-shop.ch
-instagrid-suisse.ch
-instagrid-swiss.ch
-instagrid-tools.ch
-instagrid-world.ch
 instagrid.ch
 instagrimm.ch
 instagroup.ch
@@ -17764,6 +17757,7 @@ installation-climatisation-geneve.ch
 installation-climatisation.ch
 installation-de-panneaux-solaires.ch
 installation-en-suisse.ch
+installation-moustiquaire-geneve.ch
 installation-moustiquaire-lausanne.ch
 installation-pac.ch
 installation-panneau-photovoltaique.ch
@@ -20418,6 +20412,7 @@ integroag.ch
 integromind.ch
 integron.ch
 integros.ch
+integrow.ch
 integrowth.ch
 integrtr.ch
 integrum-consulting.ch
@@ -20580,7 +20575,6 @@ intelligencecollaborative.ch
 intelligencecollective.ch
 intelligencedynamics.ch
 intelligencefamiliale.ch
-intelligenceforgood.ch
 intelligencehumaine.ch
 intelligenceimmobiliere.ch
 intelligenceinside.ch

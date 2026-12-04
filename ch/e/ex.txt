@@ -4860,6 +4860,7 @@ express-briefkastenschild.ch
 express-briefkastenschilder.ch
 express-broetchen.ch
 express-bus.ch
+express-check.ch
 express-computer.ch
 express-cordon-bleu.ch
 express-coupon.ch
@@ -5017,6 +5018,7 @@ expresscalc.ch
 expresscaps.ch
 expresscards.ch
 expresscargot.ch
+expresscheck.ch
 expressclean.ch
 expresscloudsolutions.ch
 expresscomputer.ch

@@ -582,6 +582,7 @@ pianoit.ch
 pianojazz.ch
 pianokids.ch
 pianokillers.ch
+pianoklang.ch
 pianola.ch
 pianolay.ch
 pianolehrer.ch
@@ -6736,7 +6737,6 @@ pinkpike.ch
 pinkpineapple.ch
 pinkpizza.ch
 pinkplaza.ch
-pinkpoint.ch
 pinkpoker.ch
 pinkpona.ch
 pinkpony.ch
@@ -9313,7 +9313,6 @@ pittner-faeh.ch
 pittner.ch
 pittodrie.ch
 pitton.ch
-pittonautoecole.ch
 pittoni.ch
 pittore-gesso-comparazione.ch
 pittore5punto0.ch
@@ -9861,6 +9860,7 @@ pixelation.ch
 pixelatlas.ch
 pixelatom.ch
 pixelautomate.ch
+pixelband.ch
 pixelbar.ch
 pixelbarbecue.ch
 pixelbase.ch

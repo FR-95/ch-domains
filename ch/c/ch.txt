@@ -695,7 +695,6 @@ ch20ag.ch
 ch2100.ch
 ch22703.ch
 ch2291.ch
-ch24.ch
 ch26.ch
 ch2cr.ch
 ch2ge.ch
@@ -2103,6 +2102,7 @@ chalet-kandersteg.ch
 chalet-kaufen.ch
 chalet-kibou.ch
 chalet-kiental.ch
+chalet-kim.ch
 chalet-kitty.ch
 chalet-klaudia.ch
 chalet-klosters.ch
@@ -3707,6 +3707,7 @@ champagne-et-fraise.ch
 champagne-events.ch
 champagne-feuillatte.ch
 champagne-fleury.ch
+champagne-invite.ch
 champagne-krug.ch
 champagne-luc-mojard.ch
 champagne-martin-et-martin.ch
@@ -3910,6 +3911,7 @@ championpowerequipment.ch
 champions-bowl.ch
 champions-boxing.ch
 champions-club.ch
+champions-corner.ch
 champions-du-carrelage.ch
 champions-film.ch
 champions-league-finale.ch
@@ -3918,6 +3920,7 @@ champions.ch
 championsacademy.ch
 championschmiede.ch
 championsclub.ch
+championscorner.ch
 championshall.ch
 championship-game.ch
 championship.ch
@@ -7365,7 +7368,6 @@ chat9.ch
 chata.ch
 chatabacus.ch
 chatabenteuer.ch
-chatadmin.ch
 chatads.ch
 chatagent.ch
 chatagnereaz.ch
@@ -8304,6 +8306,7 @@ chauffagiste-geneve.ch
 chauffagiste-genevois.ch
 chauffagiste-lausanne.ch
 chauffagiste-romandie.ch
+chauffagistegeneve.ch
 chauffagistelausanne.ch
 chauffagistes.ch
 chauffarex.ch
@@ -11425,6 +11428,7 @@ chesery-murten.ch
 chesery.ch
 cheserymatte.ch
 chesetta-arosa.ch
+chesetta.ch
 cheshire.ch
 chesi-brauer.ch
 chesi-rothenfluh.ch
@@ -15548,6 +15552,7 @@ chippis24.ch
 chippiscycling.ch
 chippo.ch
 chippy.ch
+chippysofficial.ch
 chips-maker.ch
 chipsafe.ch
 chipsaway.ch
@@ -19657,7 +19662,6 @@ chrisastrophoto.ch
 chrisautoecole.ch
 chrisautomobile.ch
 chrisayka.ch
-chrisb-test-extension-school.ch
 chrisb.ch
 chrisbachmann.ch
 chrisbaeriswyl.ch
@@ -23740,7 +23744,6 @@ chronomaster.ch
 chronomat.ch
 chronomate.ch
 chronome.ch
-chronometer-engineering.ch
 chronometer-sa.ch
 chronometer.ch
 chronometers.ch
@@ -25129,7 +25132,6 @@ chvatal.ch
 chvb-holzbau.ch
 chvb-immobilien.ch
 chvb.ch
-chvconsulting.ch
 chvelmen.ch
 chvendor.ch
 chverein.ch

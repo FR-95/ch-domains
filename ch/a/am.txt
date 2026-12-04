@@ -3646,6 +3646,7 @@ amdacom.ch
 amdacon.ch
 amdaconsulting.ch
 amdaetwyler.ch
+amdagmbh.ch
 amdama-arts.ch
 amdama.ch
 amdamm.ch
@@ -3768,7 +3769,6 @@ ameaa.ch
 ameaatmos.ch
 ameabeauty.ch
 ameacorps.ch
-ameag.ch
 amealforameal.ch
 amealife.ch
 ameamalousamo.ch
@@ -8139,6 +8139,7 @@ amstat-entw.ch
 amstat-int.ch
 amstat-test.ch
 amstat.ch
+amstatlug.ch
 amstaub.ch
 amste.ch
 amstec-motors.ch

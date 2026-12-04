@@ -1405,6 +1405,7 @@ deblock.ch
 deblockhut.ch
 deblockiert.ch
 deblonay.ch
+debloq.ch
 debloquezvosventes.ch
 deblox.ch
 deblue.ch
@@ -2236,6 +2237,7 @@ decisione.ch
 decisionfocus.ch
 decisioni.ch
 decisionia.ch
+decisionintelligence.ch
 decisionintelligenceplatform.ch
 decisionlabsystems.ch
 decisionlayer.ch
@@ -6411,7 +6413,6 @@ deine-empanadas.ch
 deine-endreinigung.ch
 deine-energie-balance.ch
 deine-energie.ch
-deine-entfaltung.ch
 deine-entscheidung.ch
 deine-erde.ch
 deine-erfolgsformel.ch
@@ -6910,7 +6911,6 @@ deinepolizei.ch
 deinepost.ch
 deinepost24.ch
 deinepraxis.ch
-deineprojekte.ch
 deineputzfee.ch
 deineputzfrau.ch
 deineputzfrauen.ch
@@ -7542,6 +7542,7 @@ deinplatz.ch
 deinplatzdeinmatch.ch
 deinplug.ch
 deinplugdesigner.ch
+deinpodcast.ch
 deinpokertisch.ch
 deinpolsterer.ch
 deinpolterabend.ch
@@ -11687,6 +11688,7 @@ demenagementinternational.ch
 demenagementlachauxdefonds.ch
 demenagementlausanne.ch
 demenagementmartigny.ch
+demenagementnyon.ch
 demenagementpascher.ch
 demenagementpatrick.ch
 demenagementrapide.ch
@@ -13523,7 +13525,9 @@ denkkraft.ch
 denkkraftplus.ch
 denkkultur.ch
 denklabor.ch
+denkland.ch
 denklandschaft.ch
+denklandundspiegelland.ch
 denkleichter.ch
 denkli.ch
 denkliebe.ch
@@ -14749,7 +14753,6 @@ dentalreisen.ch
 dentalreisenschweiz.ch
 dentalreisenungarn.ch
 dentalrenaissance.ch
-dentalrent.ch
 dentalrepair.ch
 dentalrepairshop.ch
 dentalreport.ch
@@ -16772,6 +16775,7 @@ der-cello-coach.ch
 der-cellocoach.ch
 der-chef.ch
 der-chefizient.ch
+der-chief-ai-officer.ch
 der-chiro.ch
 der-christliche-club.ch
 der-cider.ch
@@ -16955,6 +16959,7 @@ der-hauseigentumer.ch
 der-haustechniker.ch
 der-hauswart.ch
 der-hautratgeber.ch
+der-head-of-ai.ch
 der-heiler.ch
 der-heimatgeber.ch
 der-heimvorteil.ch
@@ -16965,6 +16970,7 @@ der-herbst.ch
 der-hermetische-weg.ch
 der-herr-der-ringe.ch
 der-herrenfriseur.ch
+der-heutige-tag.ch
 der-historische-blog.ch
 der-hochzeit-dj.ch
 der-hochzeits-dj.ch
@@ -17231,6 +17237,7 @@ der-potenzialentfalter.ch
 der-praktikant.ch
 der-preisbrecher.ch
 der-projektleiter.ch
+der-promptwriter.ch
 der-prostbote.ch
 der-prozessanalyst.ch
 der-prozessinnovator.ch
@@ -19603,7 +19610,6 @@ derminator.ch
 dermio-body.ch
 dermio-face.ch
 dermio.ch
-dermione.ch
 dermionics.ch
 dermionique.ch
 dermionix.ch
@@ -22828,6 +22834,7 @@ desirees-herzens-zeilen.ch
 desireesaegesser.ch
 desireesalathe.ch
 desireescheidegger.ch
+desireeschwer.ch
 desireestutz.ch
 desireethyssen.ch
 desireetravelservice.ch

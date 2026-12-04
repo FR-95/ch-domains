@@ -469,7 +469,6 @@ kraft-dehnen.ch
 kraft-der-elemente.ch
 kraft-der-gedanken.ch
 kraft-der-klaenge.ch
-kraft-der-lieder.ch
 kraft-der-natur.ch
 kraft-der-oele.ch
 kraft-des-dorfes.ch
@@ -5994,7 +5993,6 @@ krisenplan.ch
 krisenportal.ch
 krisenpr.ch
 krisenratgeber.ch
-krisenrecht.ch
 krisenresilienz.ch
 krisenresilienzgipfel.ch
 krisenresistenz.ch
@@ -6835,6 +6833,7 @@ kronba.ch
 kronbach.ch
 kronberg.ch
 kronberger.ch
+kronbergswiss.ch
 kronch.ch
 kroncloud.ch
 kroncosmetics.ch

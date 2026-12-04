@@ -2826,6 +2826,7 @@ hoefer-treuhand.ch
 hoefer.ch
 hoeferag.ch
 hoeferlin-institut.ch
+hoeferlin.ch
 hoeferlininstitut.ch
 hoefert.ch
 hoeffi.ch
@@ -4172,7 +4173,6 @@ hofackergarage.ch
 hofackerstrasse.ch
 hofackerweg-gundetswil.ch
 hofackerzentrum.ch
-hofadiswil.ch
 hofaebleten.ch
 hofaegmues.ch
 hofaengelberg.ch
@@ -7364,6 +7364,8 @@ holisticode.ch
 holisticom.ch
 holisticon.ch
 holisticpath.ch
+holisticpeace.ch
+holisticpeacemovement.ch
 holisticpersonalityinstitute.ch
 holisticpersonaltraining.ch
 holisticphysio.ch
@@ -7407,7 +7409,6 @@ holisticwaves.ch
 holisticway.ch
 holisticways.ch
 holisticwellness.ch
-holisticworld.ch
 holisticyoga.ch
 holisticyogabasel.ch
 holisticyou.ch
@@ -8561,7 +8562,6 @@ holz-ringe.ch
 holz-robinien.ch
 holz-rolladen.ch
 holz-rund.ch
-holz-sackmesser.ch
 holz-saentis.ch
 holz-sandstrahlen.ch
 holz-sauna.ch
@@ -10884,6 +10884,7 @@ holzwerkzeug-museum.ch
 holzwerkzeugfabrik.ch
 holzwerni.ch
 holzwert.ch
+holzwertag.ch
 holzwertig.ch
 holzwespi.ch
 holzwichtel.ch
@@ -12606,6 +12607,7 @@ homeofdarts.ch
 homeofdesign.ch
 homeofdetails.ch
 homeofdumplings.ch
+homeofdusita.ch
 homeofelectric.ch
 homeofembodiment.ch
 homeoff.ch
@@ -13499,7 +13501,6 @@ homewealth.ch
 homewear.ch
 homeweedhome.ch
 homewell.ch
-homewellimmobilier.ch
 homewellspotlight.ch
 homewelt24.ch
 homewelt24shop.ch
@@ -14365,7 +14366,6 @@ honeycake.ch
 honeycandles.ch
 honeycasino.ch
 honeycloud.ch
-honeyclub.ch
 honeycomb-school.ch
 honeycomb.ch
 honeycombs.ch
@@ -17223,6 +17223,7 @@ horovia.ch
 horovitz.ch
 horowitz.ch
 horozon.ch
+horozov.ch
 horoztepe.ch
 horphag.ch
 horpunkt.ch
@@ -24235,7 +24236,6 @@ householder2028.ch
 householdingservicesmascarenhas.ch
 househome.ch
 househub.ch
-househunter-int.ch
 househunter-lakezurich.ch
 househunterlakezurich.ch
 houseid.ch

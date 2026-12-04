@@ -369,7 +369,6 @@ onaswiss.ch
 onaswitzerland.ch
 onatah.ch
 onateac.ch
-onatest.ch
 onatraining.ch
 onatravels.ch
 onatree.ch
@@ -452,6 +451,7 @@ onboos.ch
 onbord.ch
 onborter.ch
 onbotix.ch
+onbouge.ch
 onboxia.ch
 onbrd.ch
 onbrez.ch
@@ -5658,6 +5658,8 @@ onlineshopnews.ch
 onlineshopoliveda.ch
 onlineshoppen.ch
 onlineshopper.ch
+onlineshopperformance-schweiz.ch
+onlineshopperformance.ch
 onlineshoppers.ch
 onlineshopping-schweiz.ch
 onlineshopping.ch

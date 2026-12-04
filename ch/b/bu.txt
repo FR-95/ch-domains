@@ -6891,6 +6891,7 @@ build-digital.ch
 build-dreams.ch
 build-hub.ch
 build-in.ch
+build-index.ch
 build-ing.ch
 build-invest.ch
 build-ltd.ch
@@ -6900,6 +6901,7 @@ build-on.ch
 build-one.ch
 build-os.ch
 build-ovh.ch
+build-profile.ch
 build-smart.ch
 build-tech.ch
 build-the-future.ch
@@ -9944,6 +9946,7 @@ burgenerbc.ch
 burgenercare.ch
 burgenerdigital.ch
 burgenerkinesiologie.ch
+burgenerlsb.ch
 burgenermutter.ch
 burgenern.ch
 burgenerreinigungen.ch
@@ -10320,7 +10323,6 @@ burgermeisterag.ch
 burgermeisterli.ch
 burgermeisters.ch
 burgermobil.ch
-burgermotorgeraete.ch
 burgernet.ch
 burgernicole.ch
 burgernziel.ch
@@ -11353,10 +11355,12 @@ burnteenieclub.ch
 burnthewit.ch
 burnttoast.ch
 burntwice.ch
+burnus-care.ch
 burnus-energetica.ch
 burnus-pro.ch
 burnus-professional.ch
 burnus.ch
+burnuscare.ch
 burnusschweiz.ch
 burnyin.ch
 burnyourears.ch
@@ -13233,7 +13237,6 @@ businessfirstinternational.ch
 businessflawless.ch
 businessflights.ch
 businessflirt.ch
-businessflow-automation.ch
 businessflow.ch
 businessfluege.ch
 businessfluencer.ch

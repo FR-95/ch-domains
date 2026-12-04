@@ -4410,6 +4410,7 @@ ton-murmure-interieur.ch
 ton-net.ch
 ton-on-tour.ch
 ton-pc.ch
+ton-permis.ch
 ton-play.ch
 ton-plein.ch
 ton-poids.ch
@@ -4448,6 +4449,7 @@ tonaccent.ch
 tonacoaching.ch
 tonadieu.ch
 tonadmin.ch
+tonai.ch
 tonaindustries.ch
 tonak.ch
 tonal-klang.ch
@@ -6862,6 +6864,7 @@ top-speakers.ch
 top-speedy-clean.ch
 top-speedy.ch
 top-spitex.ch
+top-sportartikel.ch
 top-spot.ch
 top-standort.ch
 top-start-up.ch
@@ -7089,9 +7092,7 @@ top40.ch
 top42.ch
 top4cat.ch
 top4coaching.ch
-top4cow.ch
 top4dog.ch
-top4horse.ch
 top4job.ch
 top4me.ch
 top4move.ch
@@ -8871,7 +8872,6 @@ topreinigung.ch
 topreinigungbe.ch
 topreinigungschweiz.ch
 topreinigungsservice.ch
-topreinigungthun.ch
 topreinigungzuerich.ch
 topreise.ch
 topreisen24.ch
@@ -11191,7 +11191,6 @@ toucan-coffee.ch
 toucan-pack.ch
 toucan-software.ch
 toucan-wms.ch
-toucan-works.ch
 toucan.ch
 toucanclub.ch
 toucancoffee.ch

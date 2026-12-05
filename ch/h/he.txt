@@ -583,6 +583,7 @@ healinginterior.ch
 healingjourney.ch
 healingjoy.ch
 healinglab.ch
+healingleaves.ch
 healinglife.ch
 healingmassage-selma.ch
 healingmassage.ch
@@ -1287,7 +1288,6 @@ healthkeeper.ch
 healthkey.ch
 healthklair.ch
 healthlab.ch
-healthlaboratory.ch
 healthland.ch
 healthlarge.ch
 healthlaw.ch
@@ -6551,7 +6551,6 @@ heimatverein-magdenau.ch
 heimatvereinigung.ch
 heimatwelt-souvenirs.ch
 heimatwelt.ch
-heimatwerk-bern.ch
 heimatwerk-haslital.ch
 heimatwerk-interlaken.ch
 heimatwerk-saanen.ch
@@ -10435,6 +10434,7 @@ hellas-swiss.ch
 hellas.ch
 hellas3963.ch
 hellaschnider.ch
+hellasclub.ch
 hellasfreunde.ch
 hellasgreek-food.ch
 hellasgreekfood-sg.ch
@@ -12353,6 +12353,7 @@ helvantis.ch
 helvantiscapital.ch
 helvanto.ch
 helvapay.ch
+helvapp.ch
 helvara.ch
 helvarcha.ch
 helvareinigung.ch
@@ -16136,6 +16137,7 @@ herahospitalityproperty.ch
 herahouse.ch
 herahub.ch
 heraief.ch
+heraijournal.ch
 herain.ch
 heraion.ch
 herakles-digital.ch
@@ -19246,6 +19248,7 @@ herzbern.ch
 herzberuehrend.ch
 herzberuehrt.ch
 herzberuehrung.ch
+herzberuf.ch
 herzbeschwerden.ch
 herzbetrag.ch
 herzbewegt.ch
@@ -20031,7 +20034,6 @@ herzlichtbotschaft.ch
 herzlichtbymonika.ch
 herzlichtcafe.ch
 herzlichter.ch
-herzlichtfamiliencafe.ch
 herzlichtfluss.ch
 herzlichtnatur.ch
 herzlichtpraxis.ch
@@ -21395,6 +21397,7 @@ heto.ch
 hetpe.ch
 hetpro.ch
 hetra-luzern.ch
+hetra-transport.ch
 hetra.ch
 hetrai.ch
 hetraies.ch

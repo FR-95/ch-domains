@@ -1645,6 +1645,7 @@ la-te.ch
 la-team.ch
 la-tech.ch
 la-technique-du-batiment.ch
+la-tela.ch
 la-tele.ch
 la-tendence.ch
 la-tene.ch
@@ -3688,6 +3689,7 @@ laboristoire.ch
 laborium.ch
 laborkapelle.ch
 laborkittel.ch
+laborkompass.ch
 laborkuehlschrank.ch
 laborkunz.ch
 laborladen.ch
@@ -11972,6 +11974,7 @@ lamaisondeladanse.ch
 lamaisondelagaufre.ch
 lamaisondelalunette.ch
 lamaisondelapetitearvine.ch
+lamaisondelapiousse.ch
 lamaisondelapistache.ch
 lamaisondelasante.ch
 lamaisondelenergie.ch
@@ -12288,7 +12291,6 @@ lamarmiteduliban.ch
 lamarmitemagique.ch
 lamarmotte.ch
 lamarmottebricole.ch
-lamarmottedesalpes.ch
 lamarmottenax.ch
 lamarmottequimangelefromage.ch
 lamarmottesuisse.ch
@@ -15851,9 +15853,11 @@ lanetville.ch
 lanetzwerk.ch
 laneuchateloise.ch
 laneup.ch
+laneuvevie.ch
 laneuveville-shanghai.ch
 laneuveville.ch
 laneuveville24.ch
+lanevo.ch
 lanexo.ch
 lanexpert.ch
 lanexperts.ch
@@ -18203,6 +18207,7 @@ lapinvert.ch
 lapio.ch
 lapioche-protect.ch
 lapioche.ch
+lapiousse.ch
 lapipa.ch
 lapipaza.ch
 lapipe.ch
@@ -21298,6 +21303,7 @@ laserklinik.ch
 laserkollektiv.ch
 laserkollimator.ch
 laserkommission.ch
+laserkompass.ch
 laserkonstrukt.ch
 laserkorrektur.ch
 laserkorrekturen.ch
@@ -23205,7 +23211,6 @@ latelierplantard.ch
 latelierpourlui.ch
 latelierrenovation.ch
 lateliers.ch
-lateliersaintgraal.ch
 lateliersalondebeaute.ch
 latelierstcergue.ch
 lateliersuisse.ch
@@ -23618,7 +23623,6 @@ latinparty.ch
 latinpassion.ch
 latinpromotion.ch
 latinroots.ch
-latinsilvester.ch
 latinsocialclub.ch
 latinstar.ch
 latinstars.ch
@@ -26548,6 +26552,7 @@ lauschpunkt.ch
 lauschrausch.ch
 lauschsalon.ch
 lauschsicht.ch
+lauschwerk-hoerakustik.ch
 lauschyg.ch
 lauschzeit.ch
 lausea.ch

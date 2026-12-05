@@ -471,6 +471,7 @@ ctrl-c.ch
 ctrl-cafe.ch
 ctrl-data.ch
 ctrl-design.ch
+ctrl-finance.ch
 ctrl-fix.ch
 ctrl-gesellschaft.ch
 ctrl-help.ch

@@ -563,7 +563,6 @@ local-fish.ch
 local-florist.ch
 local-food-festival-frauenfeld.ch
 local-food-festival.ch
-local-food-stories.ch
 local-garage.ch
 local-geneve.ch
 local-global.ch
@@ -1743,6 +1742,7 @@ locationnacelle.ch
 locationneuchatel.ch
 locationpartner.ch
 locationpatrick.ch
+locationphotobooth.ch
 locationpiano.ch
 locationplante.ch
 locationplantes.ch
@@ -3566,7 +3566,6 @@ loftclubthun.ch
 loftcoiffure.ch
 loftcontroll.ch
 loftdesign.ch
-loftdoors.ch
 loftdynamic.ch
 loftea.ch
 lofteight.ch
@@ -4528,6 +4527,7 @@ logisticsplatform.ch
 logisticsportal.ch
 logisticsservices.ch
 logisticssystems.ch
+logisticst-zurich.ch
 logisticste.ch
 logisticstech.ch
 logisticstraining.ch
@@ -6280,6 +6280,7 @@ lokalanzeiger-egnach.ch
 lokalanzeiger.ch
 lokalarzt.ch
 lokalatschloss.ch
+lokalauftritt.ch
 lokalautoankauf.ch
 lokalautoankaufen.ch
 lokalautoverkaufen.ch
@@ -6322,6 +6323,7 @@ lokale-suchzone.ch
 lokale.ch
 lokaleagenda21-bern.ch
 lokaleagenda21.ch
+lokaleai.ch
 lokaleauskunft.ch
 lokaleenergiegemeinschaft.ch
 lokaleenergiegemeinschaften.ch
@@ -6408,6 +6410,7 @@ lokalhof.ch
 lokalhost.ch
 lokalhub.ch
 lokali.ch
+lokalia.ch
 lokalimmobilien.ch
 lokalindex.ch
 lokalinfo.ch
@@ -9348,7 +9351,6 @@ loreedumoleson.ch
 loreedunid.ch
 loreedutarot.ch
 loreen.ch
-loreena.ch
 loreggia.ch
 lorehealthaesthetics.ch
 lorehoffmann.ch
@@ -14066,6 +14068,7 @@ loymusig.ch
 loyoga.ch
 loyola-aspe.ch
 loyola.ch
+loyora.ch
 loypa.ch
 loype.ch
 loys.ch

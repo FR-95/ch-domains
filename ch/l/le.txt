@@ -3156,7 +3156,6 @@ learn-ai.ch
 learn-association.ch
 learn-at-home.ch
 learn-at-last.ch
-learn-auch.ch
 learn-campus.ch
 learn-care.ch
 learn-center.ch
@@ -3392,7 +3391,6 @@ learning-partner.ch
 learning-pilots.ch
 learning-point.ch
 learning-professional.ch
-learning-pulse.ch
 learning-revolution.ch
 learning-services.ch
 learning-slides.ch
@@ -3472,7 +3470,6 @@ learningprod.ch
 learningprofessional.ch
 learningprofessionals.ch
 learningpuk.ch
-learningpulse.ch
 learnings.ch
 learningslides.ch
 learningsmart.ch
@@ -5076,7 +5073,6 @@ lebensfaehre.ch
 lebensfarben.ch
 lebensfarben24.ch
 lebensfeier.ch
-lebensfeiern.ch
 lebensfeld.ch
 lebensfelder.ch
 lebensfenster.ch
@@ -9455,7 +9451,6 @@ leflow09.ch
 leflowstudio.ch
 leflu.ch
 lefoe.ch
-lefolies.ch
 lefoncet.ch
 lefontacce.ch
 lefooding.ch
@@ -10212,6 +10207,7 @@ legaloffice.ch
 legalone.ch
 legalonlinecasino.ch
 legalonlinecasinos.ch
+legalonlinecasinoschweiz.ch
 legalopdescarpates.ch
 legaloperations.ch
 legaloperationsmanagement.ch
@@ -17305,7 +17301,6 @@ leo-star.ch
 leo-studer.ch
 leo-studio.ch
 leo-sutter.ch
-leo-taxi.ch
 leo-tech.ch
 leo-transport.ch
 leo-tripiciano.ch
@@ -17314,7 +17309,6 @@ leo-uitikon.ch
 leo-und-pfuedi.ch
 leo-utiger.ch
 leo-vegas.ch
-leo-ventures.ch
 leo-von-yggdrasil.ch
 leo-webdesign.ch
 leo-windows.ch
@@ -18499,7 +18493,6 @@ leovegas-casino.ch
 leovegas-ch.ch
 leovegas.ch
 leovend.ch
-leoventures.ch
 leoverde.ch
 leoverlag.ch
 leovespa.ch
@@ -19227,6 +19220,7 @@ lepre.ch
 leprealadame.ch
 lepreambule.ch
 leprebois.ch
+leprecepteur.ch
 lepredessantous.ch
 lepredoksaska.ch
 leprelet.ch
@@ -19724,6 +19718,7 @@ lerina.ch
 lerio.ch
 lerioi.ch
 lerire.ch
+lerisoud.ch
 lerital.ch
 leritrovo.ch
 lerituel.ch
@@ -21425,6 +21420,7 @@ leroyal.ch
 leroyallen.ch
 leroybaechtold.ch
 leroyby.ch
+leroycastillo.ch
 leroyer-avocat.ch
 leroyer.ch
 leroyfiduciaire.ch
@@ -22085,6 +22081,7 @@ les-jardins-de-roxane.ch
 les-jardins-du-leman.ch
 les-jardins-musicaux.ch
 les-jardins-pomelia.ch
+les-jardins-soler.ch
 les-jeudis-de-la-guitare.ch
 les-jeudis.ch
 les-jeunes-pousses.ch
@@ -22759,6 +22756,7 @@ lesagitesdubocal.ch
 lesagneauxdes-dents-du-midi.ch
 lesahara.ch
 lesaigonaisrestaurant.ch
+lesaile.ch
 lesailes.ch
 lesailesauvent.ch
 lesailesdaileen.ch
@@ -23494,7 +23492,6 @@ leschams.ch
 leschandolines.ch
 leschansonniers.ch
 leschanterelles.ch
-leschantsencoeur.ch
 leschapuis.ch
 lescharmees.ch
 lescharmes-immobilier.ch
@@ -26679,6 +26676,7 @@ lesvoisinsdelouise.ch
 lesvoisinsducoindelagottettaz.ch
 lesvoisinsdustudio.ch
 lesvoix.ch
+lesvoixdekerartus.ch
 lesvoixdesavoie.ch
 lesvoixdulipoedeme.ch
 lesvolontaires.ch
@@ -30183,6 +30181,7 @@ lexi-cosmetic.ch
 lexi-lrs-training.ch
 lexi-notaris.ch
 lexi-search.ch
+lexi-text.ch
 lexi.ch
 lexia-coiffure.ch
 lexia-ia.ch
@@ -30338,6 +30337,7 @@ lexmundi.ch
 lexna.ch
 lexnet.ch
 lexnews.ch
+lexnot.ch
 lexnote.ch
 lexnova.ch
 lexnow.ch

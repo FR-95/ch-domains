@@ -403,7 +403,6 @@ etbblaser.ch
 etbelektroplanung.ch
 etbrunold.ch
 etbus.ch
-etbutterfly.ch
 etbv.ch
 etbvadmin.ch
 etc-avocat.ch
@@ -941,6 +940,7 @@ ethanstorm.ch
 ethantennis.ch
 ethanull.ch
 ethanwatkins.ch
+ethanwaves.ch
 ethanyadan-medium.ch
 ethar.ch
 etharia.ch
@@ -3268,6 +3268,7 @@ etzberg.ch
 etzchaim.ch
 etzel-bauspengler.ch
 etzel-epaper.ch
+etzel-finance.ch
 etzel-garage.ch
 etzel-haex.ch
 etzel-immo.ch

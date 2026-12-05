@@ -1963,6 +1963,7 @@ pulsereset.ch
 pulses.ch
 pulseshop.ch
 pulsesport.ch
+pulsestudio.ch
 pulseswiss.ch
 pulseterminal.ch
 pulsetoneswit.ch
@@ -4143,7 +4144,6 @@ puregems.ch
 puregene.ch
 pureghost440i.ch
 pureglambeauty.ch
-pureglamour.ch
 pureglanz.ch
 pureglass.ch
 pureglauf.ch
@@ -5536,6 +5536,7 @@ pustertal.ch
 pustertaler-sprinzen-schweiz.ch
 pustertaler-sprinzen.ch
 pustertalersprinzen.ch
+pusterum.ch
 pustezauber.ch
 pustget.ch
 pustiasi.ch

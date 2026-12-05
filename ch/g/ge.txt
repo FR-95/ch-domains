@@ -1803,6 +1803,7 @@ gech.ch
 gechange.ch
 gecho-events.ch
 geci-bau.ch
+gecid.ch
 gecima.ch
 gecina.ch
 gecinqcreative.ch
@@ -4044,7 +4045,6 @@ geisselercargologistik.ch
 geisselerdruck.ch
 geisselhardt.ch
 geisselmacherei.ch
-geissen-tradition.ch
 geissen-trekking.ch
 geissen-wandern.ch
 geissen.ch
@@ -6419,6 +6419,7 @@ gemeinsamstark-bl.ch
 gemeinsamstark.ch
 gemeinsamstarkfuerguido.ch
 gemeinsamstarksein.ch
+gemeinsamstatteinsam-solothurn.ch
 gemeinsamstatteinsam.ch
 gemeinsamstrahlen.ch
 gemeinsamstrom.ch
@@ -9265,6 +9266,7 @@ genevayogamusicfestival.ch
 genevayogatherapy.ch
 genevayummy.ch
 genevaz.ch
+geneve-3d.ch
 geneve-a-croquer.ch
 geneve-a-plumes.ch
 geneve-acu.ch
@@ -11139,7 +11141,6 @@ gentlemindhackers.ch
 gentleminds.ch
 gentlemonkeys.ch
 gentlent.ch
-gentlepsyko.ch
 gentlepumas.ch
 gentleracers.ch
 gentlerental.ch
@@ -15092,7 +15093,6 @@ germa-paysage.ch
 germa-paysages.ch
 germa-showroom.ch
 germa-showrooms.ch
-germa-transport.ch
 germa.ch
 germacon.ch
 germade.ch
@@ -21230,6 +21230,7 @@ getpun.ch
 getpure.ch
 getpureshine.ch
 getqr.ch
+getquadra.ch
 getquin.ch
 getrade.ch
 getraenk.ch

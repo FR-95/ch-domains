@@ -1015,6 +1015,7 @@ kochmesser.ch
 kochmesserjapan.ch
 kochmesserset.ch
 kochmessershop.ch
+kochmio.ch
 kochmitherz.ch
 kochmitmir.ch
 kochmobil.ch
@@ -5056,6 +5057,7 @@ kommunikationsmanufaktur.ch
 kommunikationsmensch.ch
 kommunikationsmenschen.ch
 kommunikationsmodule.ch
+kommunikationspaket-einsamkeit.ch
 kommunikationspielhofer.ch
 kommunikationsplan.ch
 kommunikationsplanerin.ch
@@ -5341,7 +5343,6 @@ kompass-ki.ch
 kompass-kind.ch
 kompass-kinderrecht.ch
 kompass-kinderrechte.ch
-kompass-kindheit.ch
 kompass-kirche.ch
 kompass-kulturvermittlung.ch
 kompass-lab.ch
@@ -8604,6 +8605,7 @@ koolprint.ch
 kools-cleaning.ch
 kools.ch
 koolscleaning.ch
+koolshade.ch
 koolshay.ch
 koolstof.ch
 kooltools.ch
@@ -9456,11 +9458,9 @@ kore-shop.ch
 kore-supply.ch
 kore-technologies.ch
 kore.ch
-korea-beauty.ch
 korea-corp-chem.ch
 korea-direkt.ch
 korea-kimchi.ch
-korea-skincare.ch
 korea-vereinigung.ch
 korea.ch
 koreabeauty.ch
@@ -12105,7 +12105,6 @@ koyama-luethi.ch
 koyashi.ch
 koyastudio.ch
 koye.ch
-koyme.ch
 koyo-healthtech.ch
 koyo-noohn.ch
 koyo-zurich.ch

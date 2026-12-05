@@ -1573,7 +1573,6 @@ gadjos.ch
 gadjumaru.ch
 gadlab.ch
 gadland.ch
-gadlero.ch
 gadlu.ch
 gadmed.ch
 gadmen-alpkaese.ch
@@ -11112,6 +11111,7 @@ garciahub.ch
 garciamalerei.ch
 garciamedia.ch
 garciamenuiserie.ch
+garciaml.ch
 garcianet.ch
 garciapodoley.ch
 garciapodologie.ch
@@ -12088,6 +12088,7 @@ garten-alchemist.ch
 garten-allianz.ch
 garten-alter.ch
 garten-am-see.ch
+garten-anbieter.ch
 garten-arbeiten.ch
 garten-architekt.ch
 garten-architektur.ch
@@ -15233,7 +15234,6 @@ gasthof-national.ch
 gasthof-neuhuesli.ch
 gasthof-ochsen.ch
 gasthof-raben.ch
-gasthof-reh.ch
 gasthof-roessli-wasen.ch
 gasthof-roessli-wohlen.ch
 gasthof-roessli.ch
@@ -17293,6 +17293,7 @@ gateway2africa.ch
 gateway2switzerland.ch
 gateway7.ch
 gatewaybaselnord.ch
+gatewaycapital.ch
 gatewaychur.ch
 gatewayinternational.ch
 gatewaylimmattal.ch
@@ -17328,7 +17329,6 @@ gatherlist.ch
 gatherly.ch
 gathernews.ch
 gatherseats.ch
-gathertogether.ch
 gathletica.ch
 gatho.ch
 gathre.ch

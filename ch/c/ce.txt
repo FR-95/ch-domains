@@ -3316,7 +3316,6 @@ centigrade.ch
 centigrados.ch
 centil-europe.ch
 centillion.ch
-centime-climatique.ch
 centimeclimatique.ch
 centimeter.ch
 centimetergenau.ch
@@ -3355,6 +3354,7 @@ centolire.ch
 centonce.ch
 centonze-carrelage.ch
 centonze.ch
+centonzelegal.ch
 centopizza.ch
 centor.ch
 centorame.ch

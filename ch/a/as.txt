@@ -1545,6 +1545,7 @@ ascione.ch
 asciugamani.ch
 ascj.ch
 ascka.ch
+asckobra.ch
 ascl-finance.ch
 ascl-hin.ch
 ascl-treuhand.ch
@@ -4859,7 +4860,6 @@ asravision.ch
 asrbp.ch
 asrcc.ch
 asrcoaching.ch
-asrdessert.ch
 asre.ch
 asrealestates.ch
 asreep-nls.ch
@@ -6167,6 +6167,7 @@ association-corcovado.ch
 association-creature.ch
 association-crepite.ch
 association-csc.ch
+association-cti.ch
 association-cts.ch
 association-cuir-suisse.ch
 association-cuisines.ch
@@ -6581,7 +6582,6 @@ associationorgueshermance.ch
 associationostara.ch
 associationpan.ch
 associationparole.ch
-associationparoles.ch
 associationpasserelle.ch
 associationpassionvoyage.ch
 associationpatrimoinest-gingolph.ch
@@ -6863,6 +6863,7 @@ assoreti.ch
 assoria.ch
 assoripartire.ch
 assort-private.ch
+assort.ch
 assortprivate.ch
 assos-bijouterie-bijoux-montre.ch
 assos-bijouterie.ch
@@ -9031,7 +9032,6 @@ astromanie.ch
 astromanufaktur.ch
 astromarc.ch
 astromarkt.ch
-astromat.ch
 astromatch.ch
 astromatrix.ch
 astrome.ch
@@ -9627,6 +9627,7 @@ aswin.ch
 aswiss.ch
 aswissaiagency.ch
 aswissbeauty.ch
+aswisscapital.ch
 aswissdomain.ch
 aswisspharm.ch
 aswissstring.ch

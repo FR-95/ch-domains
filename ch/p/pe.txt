@@ -617,7 +617,6 @@ peakpartner.ch
 peakpartnersholding.ch
 peakpartnerskapital.ch
 peakpassion.ch
-peakpc.ch
 peakpecs.ch
 peakpeople.ch
 peakpeopleproduct.ch
@@ -1376,10 +1375,13 @@ pedago.ch
 pedagocolor.ch
 pedagog.ch
 pedagogeek.ch
+pedagogia-academie.ch
+pedagogia-ia.ch
 pedagogia.ch
 pedagogiaforestale.ch
 pedagogiafoundation.ch
 pedagogie-experientielle.ch
+pedagogie-ia.ch
 pedagogie.ch
 pedagogieexperientielle.ch
 pedagogieexplicite.ch
@@ -6029,7 +6031,6 @@ per-anders.ch
 per-apprendre.ch
 per-atdhe.ch
 per-corso.ch
-per-ct.ch
 per-du.ch
 per-form.ch
 per-giustizia.ch
@@ -6279,7 +6280,6 @@ percorsovita.ch
 percos.ch
 percosecurite.ch
 percredea.ch
-perct.ch
 percu.ch
 percula.ch
 percuma.ch
@@ -10065,6 +10065,7 @@ personal-agentur.ch
 personal-agenturen.ch
 personal-ai.ch
 personal-amt.ch
+personal-anbieter.ch
 personal-app.ch
 personal-architektur.ch
 personal-assistance.ch
@@ -10491,7 +10492,6 @@ personalgewinnen.ch
 personalgewinnung-schweiz-international.ch
 personalgewinnung-schweiz.ch
 personalgewinnung.ch
-personalgravur.ch
 personalguardsecurity.ch
 personalguide.ch
 personalhaus-artemis.ch

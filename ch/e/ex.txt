@@ -2113,6 +2113,7 @@ exld.ch
 exleaseauto.ch
 exleiter.ch
 exlence.ch
+exlenzburg.ch
 exler.ch
 exlex.ch
 exliberis.ch
@@ -2751,6 +2752,7 @@ expattaxexpert.ch
 expattaxpro.ch
 expattherapist.ch
 expattherapy.ch
+expattravel.ch
 expattutor.ch
 expatvillage.ch
 expatwealth.ch
@@ -4033,6 +4035,7 @@ explicit.ch
 explicitation.ch
 explicite.ch
 explicity.ch
+explico.ch
 explify.ch
 expliq.ch
 explizit.ch
@@ -6126,7 +6129,6 @@ exzellentersex.ch
 exzellentewerkstatt.ch
 exzellenz-erleben.ch
 exzellenz.ch
-exzellenzditalia.ch
 exzellenzerleben.ch
 exzellenzforum.ch
 exzellenzlokal.ch

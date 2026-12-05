@@ -2002,6 +2002,7 @@ phenyx.ch
 phenyxentertainment.ch
 phenyxmusic.ch
 pheonix-innovation.ch
+pheonixai.ch
 pher.ch
 phera.ch
 pherger.ch
@@ -4868,7 +4869,6 @@ photo-leman.ch
 photo-lenzburg.ch
 photo-lion.ch
 photo-livre.ch
-photo-locations.ch
 photo-lounge.ch
 photo-lovestories.ch
 photo-macro.ch
@@ -5086,7 +5086,6 @@ photobooks-elysee.ch
 photobooks.ch
 photobookselysee.ch
 photobookshop.ch
-photobookstore.ch
 photobooth-a-louer.ch
 photobooth-basel.ch
 photobooth-bern.ch
@@ -5111,7 +5110,9 @@ photobooth24.ch
 photobooth3d.ch
 photoboothalouer.ch
 photoboothapp.ch
+photoboothentreprise.ch
 photoboothforyou.ch
+photoboothgeneve.ch
 photoboothlocation.ch
 photoboothmariage.ch
 photoboothme.ch

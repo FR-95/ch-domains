@@ -395,6 +395,7 @@ plaettlipool.ch
 plaettlirestaurator.ch
 plaettlirestposten.ch
 plaettliservice.ch
+plaettlishop.ch
 plaettlisimu.ch
 plaettliteam.ch
 plaettlitommi.ch
@@ -3368,6 +3369,7 @@ plasmamade.ch
 plasmamonitor.ch
 plasmanorm.ch
 plasmapen.ch
+plasmaplasma.ch
 plasmapolishing.ch
 plasmarecordsandtapes.ch
 plasmaresearch.ch

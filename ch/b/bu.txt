@@ -2572,6 +2572,7 @@ budget3d.ch
 budgeta.ch
 budgetaarau.ch
 budgetadvice.ch
+budgetai.ch
 budgetair.ch
 budgetarier.ch
 budgetassurance.ch
@@ -2782,7 +2783,7 @@ budgetzen.ch
 budgetzigarren.ch
 budgi.ch
 budgie.ch
-budgies.ch
+budgiehood.ch
 budgit.ch
 budgo.ch
 budgt.ch
@@ -6905,7 +6906,6 @@ build-tech.ch
 build-the-future.ch
 build-trust.ch
 build-up.ch
-build-works.ch
 build-x.ch
 build-your-dream.ch
 build-your-future.ch
@@ -9502,7 +9502,6 @@ bureau-relief.ch
 bureau-romand.ch
 bureau-schneider.ch
 bureau-secours.ch
-bureau-service.ch
 bureau-shop.ch
 bureau-solutions.ch
 bureau-spitex.ch
@@ -9657,7 +9656,6 @@ bureausafrane.ch
 bureauschnauz.ch
 bureauschneider.ch
 bureausenn.ch
-bureauservice.ch
 bureausls.ch
 bureausocial-bienne.ch
 bureauspitex.ch
@@ -10354,7 +10352,6 @@ burgers-shakes-glattpark.ch
 burgers-shakes.ch
 burgers-zuerich.ch
 burgers.ch
-burgers3dstudio.ch
 burgersailing.ch
 burgersandbeer.ch
 burgersandbrothers.ch
@@ -10897,6 +10894,7 @@ burkhalterconsulting.ch
 burkhalterfestival.ch
 burkhaltergroup.ch
 burkhaltergruppe.ch
+burkhaltergruppen.ch
 burkhalterhr.ch
 burkhalterlagertechnik.ch
 burkhalterlorenz.ch
@@ -10904,9 +10902,12 @@ burkhaltermalerei.ch
 burkhaltermedia.ch
 burkhalterplayandwin.ch
 burkhalters.ch
+burkhaltersgruppe.ch
 burkhaltersholzofenpizzas.ch
 burkhaltersoehne.ch
+burkhaltersohn.ch
 burkhaltersport.ch
+burkhalterssoehne.ch
 burkhaltertechnics.ch
 burkhalterwassertechnik.ch
 burkhard-ag.ch
@@ -11839,6 +11840,7 @@ busbar-band.ch
 busbar-rock.ch
 busbar.ch
 busbarband.ch
+busbartech.ch
 busbastler.ch
 busbelp.ch
 busbeschriftungen.ch
@@ -15352,6 +15354,7 @@ buynocopods.ch
 buynomics.ch
 buynova.ch
 buynow.ch
+buynowpaylater.ch
 buynowtradeinlater.ch
 buynsell.ch
 buyo.ch

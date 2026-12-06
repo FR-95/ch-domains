@@ -84,7 +84,6 @@ ic74.ch
 ic8.ch
 ic87.ch
 ic87ag.ch
-ic9n.ch
 ica-ag.ch
 ica-architecture.ch
 ica-collab.ch
@@ -741,7 +740,6 @@ iceripper.ch
 icern.ch
 icerobotics.ch
 icerock.ch
-icerocket.ch
 icerocketstudio.ch
 iceroll-delice.ch
 iceroll-lausanne.ch
@@ -1161,7 +1159,6 @@ ich-will-zukunft.ch
 ich-will-zur-jvm-academy.ch
 ich-will.ch
 ich-wir-uns.ch
-ich-wissen.ch
 ich-wissensmagazin.ch
 ich-wohne-in-deinem-da.ch
 ich-wuensche-dir-bern.ch
@@ -2183,6 +2180,7 @@ iconiqenergy.ch
 iconique-erfahrungen.ch
 iconique-skin.ch
 iconique.ch
+iconiqueskin.ch
 iconiqworld.ch
 iconis.ch
 iconish.ch

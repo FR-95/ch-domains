@@ -3555,6 +3555,7 @@ ecole-maturite.ch
 ecole-mdm.ch
 ecole-medica.ch
 ecole-menuiserie.ch
+ecole-minerva.ch
 ecole-moderne-geneve.ch
 ecole-moderne.ch
 ecole-mont-olivet.ch
@@ -3643,7 +3644,6 @@ ecole-sofia.ch
 ecole-sonotherapie.ch
 ecole-sss.ch
 ecole-st-paul.ch
-ecole-steiner.ch
 ecole-stmartin.ch
 ecole-studiotheatre.ch
 ecole-suisse-de-ski-villars.ch
@@ -3837,6 +3837,8 @@ ecoledelarche.ch
 ecoledelaroute.ch
 ecoledelavente.ch
 ecoledeleau.ch
+ecoledelegerete.ch
+ecoledelegerte.ch
 ecoledelintuition.ch
 ecoledelongle-formations.ch
 ecoledelongle.ch
@@ -3994,7 +3996,6 @@ ecolemetaljura.ch
 ecolemoderne.ch
 ecolemontani.ch
 ecolemontessori-rivedroite.ch
-ecolemontessori.ch
 ecolemontessorinations.ch
 ecolemontetan.ch
 ecolemontolivet.ch
@@ -4787,6 +4788,7 @@ economed.ch
 econometrics.ch
 econometriq.ch
 econometry.ch
+economi.ch
 economia-domestica.ch
 economia-pro-bilaterali.ch
 economia-sostenibile.ch
@@ -6377,6 +6379,7 @@ ecus.ch
 ecuschweiz.ch
 ecuskids.ch
 ecuskull.ch
+ecusoft.ch
 ecussleep.ch
 ecusson-rances.ch
 ecusson-vaudois.ch

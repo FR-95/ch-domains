@@ -1987,6 +1987,7 @@ koerperatelier.ch
 koerperatem.ch
 koerperbalance-conte.ch
 koerperbalance-luzern.ch
+koerperbalance-massage.ch
 koerperbalance-yfrey.ch
 koerperbalance.ch
 koerperbau.ch
@@ -2704,6 +2705,7 @@ kohler-psychotherapie.ch
 kohler-roman.ch
 kohler-schweiz.ch
 kohler-sdmo.ch
+kohler-simon.ch
 kohler-so.ch
 kohler-software.ch
 kohler-solutions.ch
@@ -2844,7 +2846,6 @@ kohlplatzgarten.ch
 kohlrabi.ch
 kohlraus.ch
 kohlroeschen.ch
-kohls.ch
 kohlsalbe.ch
 kohlschein.ch
 kohlstaedt.ch
@@ -3150,7 +3151,6 @@ koko-press-start.ch
 koko-shop.ch
 koko-swiss.ch
 koko-trading.ch
-koko-uk.ch
 koko-wa.ch
 koko-wai.ch
 koko.ch
@@ -4570,6 +4570,7 @@ komfort-zone.ch
 komfort.ch
 komfortabel-heizen.ch
 komfortabel.ch
+komfortabelhaus.ch
 komfortabelheizen.ch
 komfortbau.ch
 komfortbeikrebs.ch
@@ -4796,6 +4797,7 @@ komminoth-weine.ch
 komminoth.ch
 kommint.ch
 kommisarpetkovic.ch
+kommissar-marti.ch
 kommissar-panowski.ch
 kommissarbitterli.ch
 kommissarblau.ch
@@ -4974,7 +4976,6 @@ kommunikation-und-coaching.ch
 kommunikation-weiterbildung.ch
 kommunikation-winterthur.ch
 kommunikation.ch
-kommunikation24.ch
 kommunikation30.ch
 kommunikation360.ch
 kommunikationaufkurs.ch
@@ -5083,7 +5084,6 @@ kommunikationsstudio.ch
 kommunikationssystem.ch
 kommunikationstafel.ch
 kommunikationstag.ch
-kommunikationstage.ch
 kommunikationstechnik.ch
 kommunikationstrainer.ch
 kommunikationstraining.ch
@@ -6035,6 +6035,7 @@ komunitas.ch
 komuniti.ch
 komuno.ch
 komurcu.ch
+komuto.ch
 komvalis.ch
 komvent.ch
 komvet.ch
@@ -6495,7 +6496,6 @@ konfliktdebriefing.ch
 konfliktdesign.ch
 konfliktdialog.ch
 konflikte-ade.ch
-konflikte-im-kmu.ch
 konflikte.ch
 konfliktemanagen.ch
 konflikteverhandeln.ch
@@ -7721,6 +7721,7 @@ kontaktvorschlag.ch
 kontaktwerk.ch
 kontaktzeile.ch
 kontalis.ch
+kontanza.ch
 kontaq.ch
 kontara.ch
 kontaro.ch
@@ -9407,6 +9408,7 @@ korbschaukel.ch
 korbstoren.ch
 korbue.ch
 korbundstuhl.ch
+korbuno.ch
 korbwaren-bern.ch
 korbwaren-gloor.ch
 korbwaren-shop.ch
@@ -9540,6 +9542,7 @@ korekio.ch
 korekontrol.ch
 korektur.ch
 korel.ch
+korela.ch
 koreli.ch
 korell-sa.ch
 korell.ch
@@ -10058,6 +10061,7 @@ korreva.ch
 korrex.ch
 korrexapp.ch
 korrext.ch
+korrhealth.ch
 korridor.ch
 korridoranalytics.ch
 korridorbernsuedost.ch
@@ -11353,8 +11357,6 @@ kossmann-media.ch
 kossmann.ch
 kossmanndachtechnik.ch
 kossme.ch
-kosso-lodges-club.ch
-kossolodgesclub.ch
 kossovsky.ch
 kost-academy.ch
 kost-ag.ch

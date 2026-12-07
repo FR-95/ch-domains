@@ -321,6 +321,7 @@ fmc-warensicherung.ch
 fmc.ch
 fmca.ch
 fmcarrelage.ch
+fmcartech.ch
 fmcb.ch
 fmcenter.ch
 fmcg.ch
@@ -841,7 +842,6 @@ fmtpa.ch
 fmtporsche.ch
 fmtproma.ch
 fmtrading.ch
-fmtradingsagl.ch
 fmtradingswiss.ch
 fmtraining.ch
 fmtsa.ch

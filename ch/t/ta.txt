@@ -514,6 +514,7 @@ tablar-run.ch
 tablar.ch
 tablard.ch
 tablare.ch
+tablaro.ch
 tablarregale.ch
 tablart.ch
 tablaschool.ch
@@ -1851,6 +1852,7 @@ taf-taucharbeiten.ch
 taf-taucherarbeiten.ch
 taf-truss.ch
 taf.ch
+tafa-schreinerei.ch
 tafa.ch
 tafaas.ch
 tafabau.ch
@@ -1922,7 +1924,6 @@ tafelrunde-der-marke.ch
 tafelrunde.ch
 tafelrundebasel.ch
 tafelrunden.ch
-tafelrundeschweiz.ch
 tafelsalz.ch
 tafelschoggi.ch
 tafelservice.ch
@@ -3155,6 +3156,7 @@ taibhse.ch
 taibolo.ch
 taibra.ch
 taic.ch
+taicha.ch
 taichi-academy.ch
 taichi-basel.ch
 taichi-bern.ch
@@ -5662,6 +5664,7 @@ talviora.ch
 talviorlongevity.ch
 talviorswiss.ch
 talviorswissmedical.ch
+talvisio.ch
 talvo-swiss.ch
 talvo.ch
 talvogne.ch
@@ -6240,7 +6243,6 @@ tami-dogbox.ch
 tami-komai.ch
 tami-online.ch
 tami-tobi.ch
-tami-umzuege.ch
 tami.ch
 tamia.ch
 tamianddomi.ch
@@ -6249,6 +6251,7 @@ tamiart.ch
 tamibi-relax.ch
 tamico.ch
 tamiero.ch
+tamifin.ch
 tamiflu.ch
 tamiforfit.ch
 tamigo.ch
@@ -6803,6 +6806,7 @@ tandempilot.ch
 tandemploy.ch
 tandemplus.ch
 tandemprojectmanagement.ch
+tandemrun.ch
 tandems.ch
 tandemschule.ch
 tandemschweiz.ch
@@ -7324,9 +7328,7 @@ tanja-luki.ch
 tanja-maag.ch
 tanja-makeup-art.ch
 tanja-makeupart.ch
-tanja-marcel.ch
 tanja-marco.ch
-tanja-mayer.ch
 tanja-miljanovic.ch
 tanja-millius.ch
 tanja-mueller.ch
@@ -7657,6 +7659,7 @@ tankbierbar.ch
 tankbillig.ch
 tankblanketing.ch
 tankbon.ch
+tankcheck.ch
 tankclearing.ch
 tankcon.ch
 tankdeckelalarm.ch
@@ -14129,6 +14132,7 @@ taverne-evolenarde.ch
 taverne-grecque.ch
 taverne-jaunpass.ch
 taverne-kloten.ch
+taverne-krone.ch
 taverne-nohlbuck.ch
 taverne-susten.ch
 taverne-timoni.ch
@@ -16890,7 +16894,6 @@ tazz-oerlikon.ch
 tazz.ch
 tazza.ch
 tazzabianca.ch
-tazzadigi.ch
 tazzaferillis.ch
 tazzanera.ch
 tazzari-zero.ch

@@ -2198,7 +2198,6 @@ peer-sa.ch
 peer-sg.ch
 peer-span.ch
 peer-support.ch
-peer-systems.ch
 peer-tandem.ch
 peer-tech.ch
 peer-to-peer-coaching.ch
@@ -2287,7 +2286,6 @@ peersuna.ch
 peersunited.ch
 peersupport.ch
 peersupporter.ch
-peersystems.ch
 peertandem.ch
 peertea.ch
 peertech.ch
@@ -2335,6 +2333,7 @@ pefam.ch
 pefc.ch
 peffer.ch
 pefi.ch
+pefilux.ch
 pefl.ch
 pefriedrich.ch
 pefsol.ch
@@ -3502,6 +3501,7 @@ pellos.ch
 pelloti.ch
 pellouchoud.ch
 pellrex.ch
+pellstrada.ch
 pelltec-anima.ch
 pelltec.ch
 pelltecanima.ch
@@ -4991,7 +4991,6 @@ pentapay.ch
 pentapersonality.ch
 pentapharm.ch
 pentapi.ch
-pentaplayer.ch
 pentaprim.ch
 pentapro.ch
 pentaproject.ch
@@ -6333,7 +6332,6 @@ perdu.ch
 perdu2020.ch
 perdue.ch
 perdues.ch
-perdumescles.ch
 perdura.ch
 perdus.ch
 perduzis.ch
@@ -7575,6 +7573,7 @@ perhann.ch
 perhanncoaching.ch
 perheattransfer.ch
 perhome.ch
+peri-gal.ch
 peri-it.ch
 peri-kork.ch
 peri-menopause.ch
@@ -11184,6 +11183,7 @@ perspectiveai.ch
 perspectivebiodiversite.ch
 perspectivecatholique.ch
 perspectivecc.ch
+perspectiveco.ch
 perspectivecoaching.ch
 perspectivecomm.ch
 perspectivecommunications.ch
@@ -14164,6 +14164,7 @@ petitebouteille.ch
 petitebrise.ch
 petitebulle.ch
 petitecave.ch
+petitecentauree.ch
 petitecnc.ch
 petitecuisine.ch
 petiteculotte.ch
@@ -14925,7 +14926,6 @@ petranix.ch
 petranyi.ch
 petraoggenfuss.ch
 petraohnsorg.ch
-petrapanholzer.ch
 petrapatzen.ch
 petrapaul.ch
 petrapeters.ch
@@ -15145,6 +15145,7 @@ petriseidon.ch
 petrissage.ch
 petristar.ch
 petrisuisse.ch
+petriswiss.ch
 petrit.ch
 petritberisha.ch
 petriti-bau.ch

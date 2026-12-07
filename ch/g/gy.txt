@@ -469,7 +469,6 @@ gymi-test.ch
 gymi-trainer.ch
 gymi-training.ch
 gymi-tutor.ch
-gymi-twist.ch
 gymi-vorbereitung-kurs.ch
 gymi-vorbereitung-winterthur.ch
 gymi-vorbereitung.ch
@@ -562,12 +561,12 @@ gymistar.ch
 gymistart.ch
 gymistuermer.ch
 gymit.ch
+gymitest.ch
 gymitools.ch
 gymitracker.ch
 gymitrainer.ch
 gymitraining.ch
 gymitutor.ch
-gymitwist.ch
 gymiuebungen.ch
 gymivorbereitung-360.ch
 gymivorbereitung-basel.ch

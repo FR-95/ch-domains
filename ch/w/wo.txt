@@ -1547,7 +1547,6 @@ wohnen-grillenpark-kleinandelfingen.ch
 wohnen-grossmatt.ch
 wohnen-gruezenstrasse.ch
 wohnen-gruezi.ch
-wohnen-hegnau.ch
 wohnen-heizen.ch
 wohnen-heute.ch
 wohnen-hirschen.ch
@@ -1703,6 +1702,7 @@ wohnen-shop.ch
 wohnen-solaris.ch
 wohnen-sonnhalde.ch
 wohnen-sonnmatt.ch
+wohnen-spangeln.ch
 wohnen-spezial.ch
 wohnen-studen-montlingen.ch
 wohnen-suhr.ch
@@ -3995,7 +3995,6 @@ wolfat.ch
 wolfau-druck.ch
 wolfau-medien.ch
 wolfau.ch
-wolfautomobile.ch
 wolfavocat.ch
 wolfbach-verlag.ch
 wolfbach-zh.ch
@@ -4106,7 +4105,6 @@ wolferweinfelden.ch
 wolfes-of-time-chodskypes.ch
 wolfesoftime.ch
 wolfestate.ch
-wolfex.ch
 wolfextra.ch
 wolfey.ch
 wolfeye.ch
@@ -5648,7 +5646,6 @@ womotec.ch
 womoto.ch
 womotop.ch
 womotour.ch
-womotravel.ch
 womouri.ch
 womoverkauf-shop.ch
 womoverkauf.ch
@@ -9512,6 +9509,8 @@ worldwidelinks.ch
 worldwidelocal.ch
 worldwidemoving.ch
 worldwideparking.ch
+worldwiderts.ch
+worldwidesaga.ch
 worldwideseating.ch
 worldwideshine.ch
 worldwidespirits.ch
@@ -9802,7 +9801,6 @@ wortgestaltung2020.ch
 wortgetreu.ch
 wortgewagt.ch
 wortgewaltig.ch
-wortgewand.ch
 wortgewandt-media.ch
 wortgewandt.ch
 wortgewandtexter.ch

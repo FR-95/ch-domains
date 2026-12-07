@@ -493,7 +493,6 @@ gebaeudechecker.ch
 gebaeudecheckexperte.ch
 gebaeudecheckspezialist.ch
 gebaeudeconsulting.ch
-gebaeudedaemmung.ch
 gebaeudedaten.ch
 gebaeudedatenbank.ch
 gebaeudedatenstandard.ch
@@ -4779,6 +4778,7 @@ gelchess.ch
 gelclair.ch
 gelcompany.ch
 gelcon.ch
+gelconsulting.ch
 geld--verdienen.ch
 geld-akademie.ch
 geld-anlage.ch
@@ -5649,6 +5649,7 @@ gemedi.ch
 gemedical.ch
 gemedis.ch
 gemein.ch
+gemeindapp.ch
 gemeinde-aarau.ch
 gemeinde-adligenswil.ch
 gemeinde-ag-ennetbaden.ch
@@ -6329,7 +6330,6 @@ gemeinsam-wo.ch
 gemeinsam-wohnen-zug.ch
 gemeinsam-zukunft-gestalten.ch
 gemeinsam.ch
-gemeinsam24.ch
 gemeinsamaktiv.ch
 gemeinsamamberg.ch
 gemeinsambauen.ch
@@ -6354,7 +6354,6 @@ gemeinsamentscheiden.ch
 gemeinsamepflege.ch
 gemeinsamerfolgreich.ch
 gemeinsamerinnern.ch
-gemeinsamerleben.ch
 gemeinsamerwachen.ch
 gemeinsames-pflegen.ch
 gemeinsames-pruefen.ch
@@ -7305,7 +7304,6 @@ gencoop.ch
 gencore.ch
 gencos-sa.ch
 gencos-sarl.ch
-gencos.ch
 gencsek.ch
 gency.ch
 gend.ch
@@ -7803,7 +7801,6 @@ generation-carbon.ch
 generation-conscience.ch
 generation-curious.ch
 generation-deutschland.ch
-generation-e.ch
 generation-energy.ch
 generation-entrepreneurs.ch
 generation-espace.ch
@@ -8517,7 +8514,6 @@ geneva-immobilier.ch
 geneva-impact.ch
 geneva-impacts.ch
 geneva-indoors.ch
-geneva-info.ch
 geneva-institute.ch
 geneva-intelligence.ch
 geneva-internet-disputes.ch
@@ -10218,7 +10214,6 @@ geniessensiegesund.ch
 geniesserei-ennetbaden.ch
 geniesserei.ch
 geniesserfest.ch
-geniesserfreunde.ch
 geniesserhotel.ch
 geniesserhotels.ch
 geniesserportal.ch
@@ -11004,6 +10999,7 @@ gentlebalance.ch
 gentlebands.ch
 gentlebeast.ch
 gentlebird.ch
+gentlebreath.ch
 gentlebreeze.ch
 gentlebureau.ch
 gentlecath.ch
@@ -15103,6 +15099,7 @@ germaine-ott.ch
 germaine-und-oli.ch
 germaine.ch
 germaineandmarkus.ch
+germaineblum-legal.ch
 germainecousin.ch
 germainedecapuccini.ch
 germainegindrat.ch
@@ -17714,7 +17711,6 @@ gestaltnatur.ch
 gestaltpraxis-graubuenden.ch
 gestaltpraxis.ch
 gestaltpsy.ch
-gestaltpsychologie.ch
 gestaltraum.ch
 gestaltsache.ch
 gestaltsam.ch
@@ -18112,7 +18108,6 @@ gestionimmobiliere.ch
 gestionistabili.ch
 gestionjuridique.ch
 gestionlatina.ch
-gestionmedicaleduleman.ch
 gestionmobilite.ch
 gestionnaire-de-service.ch
 gestionnaire.ch
@@ -20191,6 +20186,7 @@ get-a-teacher.ch
 get-a-truck.ch
 get-advisor.ch
 get-all.ch
+get-ampl.ch
 get-and-stay-fit.ch
 get-and-use.ch
 get-arisa.ch
@@ -20941,7 +20937,6 @@ getlean.ch
 getlearning24.ch
 getlecka.ch
 getleedz.ch
-getlegalhigh.ch
 getlegatia.ch
 getlenses.ch
 getlev.ch
@@ -21114,6 +21109,7 @@ getnutrion.ch
 getnuts.ch
 geto.ch
 getoct.ch
+getodede.ch
 getoepfert.ch
 getoff.ch
 getoffer.ch

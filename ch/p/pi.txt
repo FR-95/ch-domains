@@ -1603,7 +1603,6 @@ pickfords.ch
 pickforu.ch
 pickforyou.ch
 pickfrog.ch
-pickgun.ch
 pickheads.ch
 pickhub.ch
 picki.ch
@@ -2008,7 +2007,6 @@ picone.ch
 piconereinigung.ch
 piconeservice.ch
 piconet.ch
-piconey.ch
 piconier.ch
 piconnect.ch
 piconseils.ch
@@ -2473,6 +2471,7 @@ pieces-voitures.ch
 pieces.ch
 piecesaconviction.ch
 piecesandpearls.ch
+piecesauto.ch
 piecesauto24.ch
 piecesautomobiles.ch
 piecesbyhand.ch
@@ -6087,6 +6086,7 @@ pineal.ch
 pinealetravel.ch
 pinealin.ch
 pineandapple.ch
+pineandplate.ch
 pineandseastudio.ch
 pineapple-friends.ch
 pineapple-host.ch
@@ -12872,7 +12872,6 @@ pizzeriakoenig.ch
 pizzeriakoniz.ch
 pizzeriakrone.ch
 pizzeriakronemarbach.ch
-pizzerialabellanapoli.ch
 pizzerialacasa.ch
 pizzerialacasetta.ch
 pizzerialacorona.ch

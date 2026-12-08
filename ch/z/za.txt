@@ -436,6 +436,7 @@ zaeme-fuer-muur.ch
 zaeme-fuer-oberdiessbach.ch
 zaeme-fuer-zueri.ch
 zaeme-fuers-dorf.ch
+zaeme-jasse.ch
 zaeme-johle.ch
 zaeme-kreativ.ch
 zaeme-ned-ganz-100.ch
@@ -468,6 +469,7 @@ zaemegolaufe.ch
 zaemehalt.ch
 zaemehappy.ch
 zaemehuus.ch
+zaemejasse.ch
 zaemekreativ.ch
 zaemelaebe-freiamt.ch
 zaemelernklar.ch
@@ -763,6 +765,7 @@ zahlenburo.ch
 zahlencoach.ch
 zahlencoaching.ch
 zahlendatenfakten.ch
+zahlendoc.ch
 zahlendoktor.ch
 zahlendynamik.ch
 zahlenfabrik.ch
@@ -806,6 +809,7 @@ zahlenmeisterei.ch
 zahlenmentor.ch
 zahlenmuehle.ch
 zahlenoase.ch
+zahlenpaare.ch
 zahlenpartner.ch
 zahlenpiraten.ch
 zahlenpraxis.ch
@@ -858,6 +862,7 @@ zahlerholzbau-lenk.ch
 zahlerholzbau.ch
 zahlewasduwillst.ch
 zahlex.ch
+zahlfuchs.ch
 zahli.ch
 zahlig.ch
 zahligo.ch
@@ -2854,6 +2859,7 @@ zahnarztnotfall-bern.ch
 zahnarztnotfall.ch
 zahnarztnotfallluzern.ch
 zahnarztnotfallzentrale.ch
+zahnarztnotfallzuerich.ch
 zahnarztoberentfelden.ch
 zahnarztoberglatt.ch
 zahnarztoberkirch.ch
@@ -5668,6 +5674,7 @@ zao-cafe.ch
 zao.ch
 zaochur.ch
 zaoo.ch
+zaoris.ch
 zaostrovnykh.ch
 zaotec.ch
 zaouia-sophia.ch
@@ -5872,6 +5879,7 @@ zapper-clark.ch
 zapper-swiss.ch
 zapper.ch
 zapperbusch.ch
+zapperlot-festival.ch
 zapperlot.ch
 zapperlott.ch
 zappi.ch
@@ -6137,7 +6145,6 @@ zarol.ch
 zarola.ch
 zaroliestal.ch
 zaromaler.ch
-zaron.ch
 zaronews.ch
 zaros.ch
 zarosa.ch

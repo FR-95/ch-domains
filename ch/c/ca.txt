@@ -681,7 +681,6 @@ cabinet-dentaire-montreux-riviera.ch
 cabinet-dentaire-niho.ch
 cabinet-dentaire-octodure.ch
 cabinet-dentaire-orsieres.ch
-cabinet-dentaire-paquis.ch
 cabinet-dentaire-penon.ch
 cabinet-dentaire-penthalaz.ch
 cabinet-dentaire-pestalozzi.ch
@@ -753,6 +752,7 @@ cabinet-ergo.ch
 cabinet-ergotherapie.ch
 cabinet-espace-temps.ch
 cabinet-esperance.ch
+cabinet-espiegle.ch
 cabinet-esplanade.ch
 cabinet-estelle.ch
 cabinet-ethique.ch
@@ -1193,7 +1193,6 @@ cabinetdentairedumontblanc.ch
 cabinetdentairedusentier.ch
 cabinetdentairefarel.ch
 cabinetdentairelancy.ch
-cabinetdentairelanderon.ch
 cabinetdentairelausanne.ch
 cabinetdentairemast.ch
 cabinetdentaireneuchatel.ch
@@ -2202,6 +2201,7 @@ cad-bauzeichnungen.ch
 cad-box.ch
 cad-buero.ch
 cad-cdf.ch
+cad-chablais-bim.ch
 cad-configuration.ch
 cad-configurator.ch
 cad-connect.ch
@@ -2624,6 +2624,7 @@ cadixholding.ch
 cadiz-music.ch
 cadiz.ch
 cadizier.ch
+cadj-pilotage.ch
 cadjura.ch
 cadkabel.ch
 cadkern.ch
@@ -2954,6 +2955,7 @@ caeli-wind.ch
 caeli.ch
 caelia.ch
 caeliag.ch
+caelimp.ch
 caelinova.ch
 caelis-hypnose-coaching.ch
 caelis-hypnotherapie.ch
@@ -3507,7 +3509,6 @@ cafe-zauberwerk.ch
 cafe-zentrum.ch
 cafe-zimt.ch
 cafe-zschaler.ch
-cafe-zueri.ch
 cafe-zum-hoheneck.ch
 cafe-zumstein.ch
 cafe-zwerg.ch
@@ -5170,6 +5171,7 @@ caisseunique.ch
 caissevaudoise.ch
 caissevolante.ch
 caissier.ch
+caissimo.ch
 caissio.ch
 caisson.ch
 caistein.ch
@@ -5524,6 +5526,7 @@ calafrisca.ch
 calafurios.ch
 calag.ch
 calagifts.ch
+calaguard.ch
 calaie.ch
 calais.ch
 calajo.ch
@@ -5795,6 +5798,7 @@ calcocid.ch
 calcolaris.ch
 calcolastipendionetto.ch
 calcolatore-ambientale-trasporti.ch
+calcolatore-asi-infoalloggio.ch
 calcolatore-bilancio-ecologico-gazenergie.ch
 calcolatore-detenzione-animali.ch
 calcolatore-fotovoltaico.ch
@@ -5847,10 +5851,12 @@ calcul-tva.ch
 calcul.ch
 calcula.ch
 calculanda.ch
+calculano.ch
 calcularis.ch
 calculat.ch
 calculate.ch
 calculateur-3eme-pilier.ch
+calculateur-asloca.ch
 calculateur-avs.ch
 calculateur-co2.ch
 calculateur-credit.ch
@@ -6312,6 +6318,7 @@ caliente-bar.ch
 caliente.ch
 calientebar.ch
 calientecasino.ch
+calientefestival.ch
 caliequipment.ch
 calieschmartinoni.ch
 califahrer.ch
@@ -6420,7 +6427,6 @@ calikswiss.ch
 calilalimacedemer.ch
 calilazer-epilation.ch
 calileo.ch
-calilhanna.ch
 calilove.ch
 calilux.ch
 calim-ge.ch
@@ -7193,6 +7199,7 @@ calmer.ch
 calmera.ch
 calmere.ch
 calmerlechaos.ch
+calmero.ch
 calmes.ch
 calmessence.ch
 calmeyn.ch
@@ -7693,7 +7700,6 @@ cam-sex.ch
 cam-shop.ch
 cam-strategy.ch
 cam-sz.ch
-cam-teens.ch
 cam-view.ch
 cam-zg.ch
 cam-zh.ch
@@ -7736,7 +7742,6 @@ camadinicasa.ch
 camado.ch
 camadu.ch
 camae.ch
-camael.ch
 camaeleon-box.ch
 camaeleon.ch
 camaexs.ch
@@ -7952,8 +7957,6 @@ cambridge-esol-thurgau.ch
 cambridge-exam.ch
 cambridge-examinations.ch
 cambridge-exams-sg.ch
-cambridge-exams-stgallen.ch
-cambridge-exams-thurgau.ch
 cambridge-exams.ch
 cambridge-express.ch
 cambridge-luzern.ch
@@ -7975,17 +7978,12 @@ cambridgeconsultants.ch
 cambridgecu.ch
 cambridgeenglish-basel.ch
 cambridgeenglish-bern.ch
-cambridgeenglish-examinations-stgallen.ch
-cambridgeenglish-exams-stgallen.ch
-cambridgeenglish-exams.ch
 cambridgeenglish-geneva.ch
 cambridgeenglish-jura.ch
 cambridgeenglish-stgallen.ch
 cambridgeenglish.ch
-cambridgeenglishexams.ch
 cambridgeenglishskills.ch
 cambridgeenglishskillstest.ch
-cambridgeenglishteacher.ch
 cambridgeenglishvalais.ch
 cambridgeesol-appenzell.ch
 cambridgeesol-chur.ch
@@ -9737,7 +9735,6 @@ camping-hasenweide.ch
 camping-haus-schweiz.ch
 camping-heidiland.ch
 camping-heubach.ch
-camping-hoepfli.ch
 camping-hopfraeben.ch
 camping-hostetten.ch
 camping-hub.ch
@@ -10745,6 +10742,7 @@ camposplans.ch
 camposradiologie.ch
 camposradiology.ch
 camposrx.ch
+camposwerk.ch
 campotencia.ch
 campovallemaggia.ch
 campoverde.ch
@@ -11366,7 +11364,6 @@ camtec-swiss.ch
 camtec.ch
 camtech.ch
 camtek.ch
-camtest.ch
 camtfix.ch
 camtissimo.ch
 camtocam-chat.ch
@@ -13988,6 +13985,7 @@ canton-du-valais.ch
 canton-fourrures.ch
 canton-surpoids.ch
 canton-swiss.ch
+canton-tax.ch
 canton-ticino.ch
 canton.ch
 canton26.ch
@@ -14051,6 +14049,7 @@ cantons26suisses.ch
 cantonsalpins.ch
 cantonsevoit.ch
 cantonssuisses.ch
+cantontax.ch
 cantonticino.ch
 cantonvaud.ch
 cantonwilliams.ch
@@ -15252,7 +15251,6 @@ capitalofculture.ch
 capitalolympique.ch
 capitalone.ch
 capitaloneshopping.ch
-capitalontap.ch
 capitalpartenaires.ch
 capitalpartners.ch
 capitalparx.ch
@@ -15456,8 +15454,6 @@ capo-ernesto.ch
 capo-san-martino.ch
 capo-spin-casino.ch
 capo-spin.ch
-capo-spinbonus.ch
-capo-spincasino.ch
 capo-strom.ch
 capo.ch
 capobarber.ch
@@ -15573,7 +15569,6 @@ capospin-casino.ch
 capospin.ch
 capospin1.ch
 capospin7-casino.ch
-capospinbet.ch
 capospincasino.ch
 capospins.ch
 capossi.ch
@@ -16637,7 +16632,6 @@ car-display.ch
 car-division.ch
 car-doc.ch
 car-dock.ch
-car-doctor.ch
 car-dress.ch
 car-drive-in.ch
 car-drive.ch
@@ -17015,12 +17009,17 @@ cara-boutique.ch
 cara-capital.ch
 cara-collection.ch
 cara-concept.ch
+cara-dep.ch
+cara-epd.ch
+cara-epr.ch
 cara-fleet.ch
 cara-global.ch
 cara-immobilien.ch
 cara-immobilier.ch
+cara-login.ch
 cara-mia.ch
 cara-mobiliare.ch
+cara-portal.ch
 cara-verein.ch
 cara-vida.ch
 cara.ch
@@ -17631,6 +17630,7 @@ carbidding.ch
 carbide.ch
 carbids.ch
 carbigo.ch
+carbindo.ch
 carbine.ch
 carbinox.ch
 carbio.ch
@@ -18854,7 +18854,6 @@ cardress24.ch
 cardridge.ch
 cardrive.ch
 cardrop.ch
-cardry.ch
 cards-dhl.ch
 cards.ch
 cards4u.ch
@@ -18976,6 +18975,7 @@ care-drive.ch
 care-edu.ch
 care-elite.ch
 care-events3.ch
+care-expo.ch
 care-fair.ch
 care-farming.ch
 care-finance.ch
@@ -19060,6 +19060,7 @@ care-studie.ch
 care-study.ch
 care-suisse.ch
 care-support.ch
+care-swiss.ch
 care-system.ch
 care-systems.ch
 care-taker.ch
@@ -19540,7 +19541,6 @@ careertrix.ch
 careerup.ch
 careervision.ch
 careerway.ch
-careerwerk.ch
 careerwizard.ch
 careerwomensforum.ch
 careerworld.ch
@@ -19571,6 +19571,8 @@ careflex.ch
 careflow-swiss.ch
 careflow.ch
 carefluencer.ch
+carefocus.ch
+carefokus.ch
 carefolio.ch
 carefolioathome.ch
 carefood.ch
@@ -20100,6 +20102,7 @@ carewerk.ch
 carewerth.ch
 carewin24.ch
 carewise.ch
+carewizard.ch
 carework-plus.ch
 carework.ch
 careworkunite.ch
@@ -21656,6 +21659,7 @@ carlson.ch
 carlsonbar.ch
 carlsongracie-affoltern.ch
 carlsongracie.ch
+carlsonwagonlit.ch
 carlspeglitz.ch
 carlspitteler-netzwerk.ch
 carlspitteler.ch
@@ -22381,6 +22385,7 @@ carnetssecrets.ch
 carnetsuisse.ch
 carnettisteshelvetiques.ch
 carnetto.ch
+carnevaadafait.ch
 carnevaadicavri.ch
 carneval-shop.ch
 carneval.ch
@@ -24185,7 +24190,6 @@ carrosserie-athena.ch
 carrosserie-atlas.ch
 carrosserie-auto24.ch
 carrosserie-autoform.ch
-carrosserie-autospritzwerk.ch
 carrosserie-auvernier.ch
 carrosserie-ayme-bussigny-crissier.ch
 carrosserie-ayme.ch
@@ -24518,7 +24522,6 @@ carrosserie-mastrullo.ch
 carrosserie-matkovic.ch
 carrosserie-matos.ch
 carrosserie-maurer.ch
-carrosserie-mayor.ch
 carrosserie-mayoral.ch
 carrosserie-meier.ch
 carrosserie-mendes.ch
@@ -25170,7 +25173,6 @@ carrozzeriadellacasa.ch
 carrozzeriadeltacar.ch
 carrozzeriadiamante.ch
 carrozzeriadiascenzo.ch
-carrozzeriaeclipse.ch
 carrozzeriaelf.ch
 carrozzeriaeverycar.ch
 carrozzeriaferrari.ch
@@ -25292,6 +25294,7 @@ cars-techgmbh.ch
 cars-top-deal.ch
 cars-trader.ch
 cars-trailers4rent.ch
+cars-with-buttons.ch
 cars.ch
 cars1.ch
 cars123.ch
@@ -25620,6 +25623,7 @@ carszug.ch
 cart-electronique.ch
 cart-giess.ch
 cart.ch
+cart2sheet.ch
 carta-castelli.ch
 carta-clima-energia.ch
 carta-climatica.ch
@@ -25674,7 +25678,6 @@ cartandoshop.ch
 cartantrade.ch
 cartapacking.ch
 cartapiuma.ch
-cartapulse.ch
 cartapura.ch
 cartaregalo-migros.ch
 cartaregalo-tp.ch
@@ -25819,7 +25822,6 @@ cartelier.ch
 cartell.ch
 cartella-diabete.ch
 cartella-paziente.ch
-cartella.ch
 cartelladelpaziente.ch
 cartellamedica.ch
 cartellamia.ch
@@ -25947,6 +25949,7 @@ carthago-reisemobile.ch
 carthago-swiss.ch
 carthago-wohnmobile.ch
 carthago.ch
+carthagoart.ch
 carthagomed.ch
 carthagoswiss.ch
 carthair.ch
@@ -26399,6 +26402,7 @@ carvalhoferreira.ch
 carvalhoforage.ch
 carvalhogartenbau.ch
 carvalhopaysagiste.ch
+carvalhosignature.ch
 carvalia.ch
 carvalo.ch
 carvalue.ch
@@ -27223,7 +27227,6 @@ casa-jolimont.ch
 casa-jrma.ch
 casa-kaelin.ch
 casa-kasko.ch
-casa-kids.ch
 casa-koch.ch
 casa-kohler.ch
 casa-kueng.ch
@@ -27634,7 +27637,6 @@ casaalva.ch
 casaambiente.ch
 casaamea.ch
 casaamigoz.ch
-casaampa.ch
 casaandre.ch
 casaandrea.ch
 casaangela.ch
@@ -27938,12 +27940,8 @@ casacura.ch
 casacurae.ch
 casacuraplus.ch
 casacurtinpign.ch
-casada-essen.ch
 casada-flims.ch
-casada-polster.ch
-casada-schlafen.ch
 casada-schweiz.ch
-casada-wohnen.ch
 casada.ch
 casadachziegel.ch
 casadahorgen.ch
@@ -28104,7 +28102,6 @@ casaditalialucerna.ch
 casadmin.ch
 casado-ing.ch
 casado.ch
-casadobe-gc.ch
 casadolcecasa.ch
 casadolcecura.ch
 casadolis.ch
@@ -28496,7 +28493,6 @@ casalina.ch
 casalinda-laax.ch
 casalinda.ch
 casalindalaax.ch
-casaline.ch
 casaling.ch
 casalinga.ch
 casalingacreativa.ch
@@ -28600,7 +28596,6 @@ casamango.ch
 casamanolo.ch
 casamap.ch
 casamarangi.ch
-casamarcello.ch
 casamarchesi.ch
 casamarcuno.ch
 casamare.ch
@@ -30588,6 +30583,7 @@ casino-crissier.ch
 casino-crown-green.ch
 casino-crowngreen.ch
 casino-crypto.ch
+casino-dailly-bim.ch
 casino-dating.ch
 casino-davos.ch
 casino-de-geneve-club.ch
@@ -30753,7 +30749,6 @@ casino-online-ag.ch
 casino-online-ch.ch
 casino-online-poker.ch
 casino-online-schweiz.ch
-casino-online-suisse.ch
 casino-online-suisses.ch
 casino-online-svizzera.ch
 casino-online.ch
@@ -30845,7 +30840,6 @@ casino-tipps.ch
 casino-together.ch
 casino-tonyspins.ch
 casino-trino.ch
-casino-unibet.ch
 casino-unique.ch
 casino-unterwallis.ch
 casino-valais.ch
@@ -31400,7 +31394,6 @@ casinonine.ch
 casinonline.ch
 casinonlinegames.ch
 casinonomini.ch
-casinonotiz.ch
 casinonow.ch
 casinonowschweiz.ch
 casinonv-ch.ch
@@ -32241,7 +32234,6 @@ cassius-store.ch
 cassix.ch
 casso.ch
 cassoli.ch
-cassone.ch
 cassonicolor.ch
 cassons.ch
 cassos.ch
@@ -32692,11 +32684,13 @@ castores.ch
 castoretpollux.ch
 castorgroup.ch
 castorien.ch
+castorimmo.ch
 castorimmobilier.ch
 castoris.ch
 castorlab.ch
 castorm.ch
 castormasterlabs.ch
+castormeuble.ch
 castoro-informatico.ch
 castoro.ch
 castoropus.ch
@@ -32708,6 +32702,7 @@ castorscugy.ch
 castorsgmbh.ch
 castorsms.ch
 castorsuisse.ch
+castorworld.ch
 castosarl.ch
 castr.ch
 castra.ch
@@ -32983,6 +32978,7 @@ cat-garden.ch
 cat-gloor.ch
 cat-group.ch
 cat-holding.ch
+cat-home.ch
 cat-hosting.ch
 cat-life.ch
 cat-lover.ch
@@ -34107,6 +34103,7 @@ catiazanini.ch
 catibeauty.ch
 catibio.ch
 caticabeauty.ch
+caticapital.ch
 caticket.ch
 catidepo.ch
 catify.ch
@@ -34840,7 +34837,6 @@ cavalermedia.ch
 cavalet.ch
 cavalethic.ch
 cavaletti-eu.ch
-cavaletti.ch
 cavalier-basel.ch
 cavalier-conscient.ch
 cavalier-hundezucht.ch
@@ -35619,6 +35615,7 @@ caviarn1.ch
 caviarnoir.ch
 caviarofswitzerland.ch
 caviarpetrossian.ch
+caviarsalmon.ch
 caviarship.ch
 caviarshop.ch
 caviarstroganoff.ch
@@ -35695,6 +35692,7 @@ cavioli.ch
 cavion.ch
 cavip.ch
 cavipa.ch
+caviro.ch
 cavis-consulting.ch
 cavis.ch
 caviservices.ch

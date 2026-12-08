@@ -131,6 +131,7 @@ fm-services-consulting.ch
 fm-services-secretariat.ch
 fm-services.ch
 fm-shop.ch
+fm-side.ch
 fm-sinovo.ch
 fm-solutions.ch
 fm-source.ch
@@ -462,7 +463,6 @@ fmg-oberwil.ch
 fmg-oetwil.ch
 fmg-ruethi.ch
 fmg-saas-grund.ch
-fmg-schwyz.ch
 fmg-stansstad.ch
 fmg-ui.ch
 fmg-uster.ch
@@ -484,6 +484,7 @@ fmgferry.ch
 fmggroup.ch
 fmgh.ch
 fmginformatik.ch
+fmgipsbau.ch
 fmgl.ch
 fmglt.ch
 fmgmuer.ch
@@ -888,6 +889,7 @@ fmw-gs.ch
 fmw-reinigungen.ch
 fmw-technik.ch
 fmw.ch
+fmweb.ch
 fmweer.ch
 fmwerkstatt.ch
 fmwerte.ch

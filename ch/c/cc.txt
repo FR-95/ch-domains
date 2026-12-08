@@ -209,6 +209,7 @@ cca-fr.ch
 cca-ge.ch
 cca-geneve.ch
 cca-gzk.ch
+cca-international.ch
 cca-invest.ch
 cca-lab.ch
 cca-sa.ch
@@ -652,7 +653,6 @@ ccie.ch
 cciel.ch
 ccif-hikf.ch
 ccif.ch
-ccifr.ch
 ccifs.ch
 ccig-iccg.ch
 ccig-membres.ch
@@ -1037,7 +1037,6 @@ ccs-ag.ch
 ccs-agso.ch
 ccs-be.ch
 ccs-bern.ch
-ccs-beschriftungen.ch
 ccs-bodensee.ch
 ccs-charts.ch
 ccs-cruising.ch

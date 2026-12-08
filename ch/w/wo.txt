@@ -1655,6 +1655,7 @@ wohnen-mit-genuss.ch
 wohnen-mit-glas.ch
 wohnen-mit-musik.ch
 wohnen-mit-optionen.ch
+wohnen-mit-schloss.ch
 wohnen-mit-service-appenzell.ch
 wohnen-mit-service.ch
 wohnen-mit-stil.ch
@@ -3444,7 +3445,6 @@ wohnungsreinigungbern24.ch
 wohnungsreinigungen.ch
 wohnungsreinigungluzern.ch
 wohnungsreinigungsolothurn.ch
-wohnungsreinigungzuerich.ch
 wohnungsreinigungzuerich24.ch
 wohnungsrenovation-zuerich.ch
 wohnungsrenovation.ch
@@ -3834,7 +3834,6 @@ wokus-pokus.ch
 wokuspokus.ch
 wokvelo.ch
 wokvietnam.ch
-wokwok.ch
 wokyo.ch
 wol-edu.ch
 wol-lan.ch
@@ -3950,6 +3949,7 @@ wolf-reto.ch
 wolf-seebachtal.ch
 wolf-service.ch
 wolf-sistems.ch
+wolf-software.ch
 wolf-solutions.ch
 wolf-spirit.ch
 wolf-storen.ch
@@ -4042,7 +4042,6 @@ wolfcycling.ch
 wolfdavid.ch
 wolfden.ch
 wolfdesign.ch
-wolfdietri.ch
 wolfdog.ch
 wolfdruck.ch
 wolfe.ch
@@ -4984,7 +4983,6 @@ wollreste.ch
 wollring-weinfelden.ch
 wollring.ch
 wollsau.ch
-wollschaf.ch
 wollschlaeger.ch
 wollschlegel-technic.ch
 wollschlegel.ch
@@ -5906,6 +5904,7 @@ wonderware.ch
 wonderwater.ch
 wonderwave.ch
 wonderway.ch
+wonderwear.ch
 wonderweb.ch
 wonderwed.ch
 wonderwedding.ch
@@ -6566,7 +6565,6 @@ woodshaper.ch
 woodshaping.ch
 woodshine.ch
 woodshop.ch
-woodsigns.ch
 woodsmoke.ch
 woodsmoked.ch
 woodsnap.ch
@@ -7492,6 +7490,7 @@ work-planner.ch
 work-pool.ch
 work-power.ch
 work-press.ch
+work-profi.ch
 work-psa.ch
 work-realsport.ch
 work-rebels.ch
@@ -8051,7 +8050,6 @@ workinmoms.ch
 workinone.ch
 workinprogres.ch
 workinprogress.ch
-workinsights.ch
 workinswiss.ch
 workinswitzerland.ch
 workinthewoods.ch
@@ -9929,6 +9927,7 @@ wortrei.ch
 wortreich-glarus.ch
 wortreich-gmbh.ch
 wortreich.ch
+wortresonanz.ch
 wortrotor.ch
 wortsachen.ch
 wortsalon.ch

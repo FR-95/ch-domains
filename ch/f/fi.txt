@@ -3275,7 +3275,6 @@ fifty-shades.ch
 fifty.ch
 fifty1.ch
 fifty2.ch
-fifty5.ch
 fifty50.ch
 fifty5blue.ch
 fiftycards.ch
@@ -4864,6 +4863,7 @@ filmefuerdieberge.ch
 filmefuerdieerde.ch
 filmeins.ch
 filmeinwurf.ch
+filmela.ch
 filmelangenthal.ch
 filmemachen.ch
 filmemacher-zuerich.ch
@@ -5569,7 +5569,6 @@ filterbox.ch
 filterbuddy.ch
 filtercoffee.ch
 filtercoffeenotpeople.ch
-filterdirekt.ch
 filterdiscount.ch
 filterduesen.ch
 filterduschkopf.ch
@@ -6661,7 +6660,6 @@ financial-analytica.ch
 financial-architects.ch
 financial-architectures.ch
 financial-aspects.ch
-financial-atlantic.ch
 financial-bytes.ch
 financial-capital.ch
 financial-center-initiative-no.ch
@@ -9719,6 +9717,7 @@ finimo.ch
 finimpuls.ch
 finimval.ch
 finimver.ch
+finindex.ch
 fininfluence.ch
 fininfluencer.ch
 fininfo.ch
@@ -12400,6 +12399,7 @@ firmenfussball.ch
 firmengaerten.ch
 firmengarten.ch
 firmengebet.ch
+firmengedaechtnis.ch
 firmengeschenk-ideen.ch
 firmengeschenk-kaufen.ch
 firmengeschenk-schutzengeli.ch
@@ -13481,9 +13481,11 @@ firstmatic.ch
 firstmed.ch
 firstmedconsult.ch
 firstmedia-solutions.ch
+firstmedia-studios.ch
 firstmedia.ch
 firstmediacore.ch
 firstmediasolutions.ch
+firstmediastudios.ch
 firstmedical.ch
 firstmile.ch
 firstminute.ch
@@ -15438,7 +15440,6 @@ fisiosportbiasca.ch
 fisiosportchiasso.ch
 fisiosporttrevalli.ch
 fisiostein.ch
-fisiostudio.ch
 fisiosummit.ch
 fisiosuter.ch
 fisiotaverne.ch
@@ -15571,6 +15572,7 @@ fiskli.ch
 fiskmanagement.ch
 fisko.ch
 fiskonto.ch
+fiskora.ch
 fiskskaldjur.ch
 fiskundol.ch
 fiskus.ch
@@ -15881,7 +15883,6 @@ fit-promo.ch
 fit-quality.ch
 fit-queen.ch
 fit-r.ch
-fit-rate.ch
 fit-rebuplik.ch
 fit-reisen.ch
 fit-relax.ch
@@ -16486,7 +16487,6 @@ fitglow-and-grow.ch
 fitgmbh.ch
 fitgo.ch
 fitgrade.ch
-fitgrowthlab.ch
 fitgsund.ch
 fitguide.ch
 fitgun.ch
@@ -16548,6 +16548,7 @@ fitindustry.ch
 fitinfoline.ch
 fitinform.ch
 fitininverno.ch
+fitinjar.ch
 fitinjedemalter.ch
 fitinminutes.ch
 fitinn.ch
@@ -16967,7 +16968,6 @@ fitness-supplements.ch
 fitness-sursee.ch
 fitness-swiss.ch
 fitness-systems.ch
-fitness-temple.ch
 fitness-tg.ch
 fitness-thun.ch
 fitness-tim.ch
@@ -17455,7 +17455,6 @@ fitnesssuisseromande.ch
 fitnesssupps24.ch
 fitnessswiss.ch
 fitnesstech.ch
-fitnesstemple.ch
 fitnesstest-app.ch
 fitnesstest.ch
 fitnessthun.ch

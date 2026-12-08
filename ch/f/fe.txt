@@ -995,6 +995,7 @@ feedmyanimal.ch
 feedmychi.ch
 feedmydog.ch
 feednofood.ch
+feedo.ch
 feedodo.ch
 feedor.ch
 feedosa.ch
@@ -2463,7 +2464,6 @@ feinschmegger.ch
 feinschmelzer.ch
 feinschmiede.ch
 feinschmocker.ch
-feinschmoecker.ch
 feinschneiden.ch
 feinschnitt-bandsaege.ch
 feinschnitt-kreativ.ch
@@ -3498,6 +3498,7 @@ felgenklinik.ch
 felgenkoenig.ch
 felgenkonfigurator.ch
 felgenkunst.ch
+felgenlacke.ch
 felgenlackieren.ch
 felgenladen24.ch
 felgenland.ch
@@ -4342,6 +4343,7 @@ fellerei.ch
 fellerfamily.ch
 fellerframes.ch
 fellergruppe.ch
+fellergut-quartier-bern.ch
 fellergut.ch
 fellerhoefli.ch
 fellerhs.ch
@@ -5969,6 +5971,7 @@ fenomenals.ch
 fenomeni.ch
 fenomeno.ch
 fenomenon.ch
+fenor.ch
 fenou.ch
 fenouil.ch
 fenouillet.ch
@@ -6962,6 +6965,7 @@ feraxam.ch
 feraxit.ch
 feraxoft.ch
 feraz.ch
+ferb.ch
 ferba.ch
 ferbaltis-couverture.ch
 ferbattu.ch
@@ -6983,7 +6987,6 @@ ferblanterie-couverture-genzoni.ch
 ferblanterie-couverture-lombard.ch
 ferblanterie-couverture-villeneuve.ch
 ferblanterie-couverture.ch
-ferblanterie-du-dragon.ch
 ferblanterie-du-leman.ch
 ferblanterie-nendaz.ch
 ferblanterie-sanitaire.ch
@@ -9978,6 +9981,8 @@ fernsehwoche.ch
 fernseminare.ch
 fernsicht-ag.ch
 fernsicht-architektur.ch
+fernsicht-aufstellungen.ch
+fernsicht-coaching.ch
 fernsicht-heiden.ch
 fernsicht-immobilien.ch
 fernsicht.ch
@@ -11464,7 +11469,6 @@ festival-cajoue.ch
 festival-cdt.ch
 festival-chf.ch
 festival-cite.ch
-festival-city.ch
 festival-cliches.ch
 festival-corbeyrier.ch
 festival-da-jazz.ch
@@ -11582,7 +11586,6 @@ festivalcinemasdafrique.ch
 festivalcinemasdafriquelausanne.ch
 festivalcite-cloud.ch
 festivalcite.ch
-festivalcity.ch
 festivalclassics.ch
 festivalclassiquelyrique.ch
 festivalcommedia.ch
@@ -12213,6 +12216,7 @@ fetedelafraise.ch
 fetedelaliberte.ch
 fetedelamadeleine.ch
 fetedelamusique-bielbienne.ch
+fetedelamusique-cdf.ch
 fetedelamusique.ch
 fetedelamusiquecossonay.ch
 fetedelamusiqueorsieres.ch
@@ -13369,7 +13373,6 @@ feuerwehr-raw.ch
 feuerwehr-regensdorf.ch
 feuerwehr-regio-belp.ch
 feuerwehr-regio-laupen.ch
-feuerwehr-region-muenchwilen.ch
 feuerwehr-regionleuk.ch
 feuerwehr-reichenbach.ch
 feuerwehr-reinach-bl.ch

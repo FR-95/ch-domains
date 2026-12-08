@@ -238,6 +238,7 @@ it-crowd.ch
 it-csm.ch
 it-ct.ch
 it-culture.ch
+it-d.ch
 it-dad.ch
 it-daten-schutz.ch
 it-datenschutz.ch
@@ -417,9 +418,7 @@ it-handel.ch
 it-handwerk.ch
 it-happens.ch
 it-haus.ch
-it-head.ch
 it-headhunter.ch
-it-heads.ch
 it-health.ch
 it-heart.ch
 it-heartbeat.ch
@@ -466,7 +465,6 @@ it-innovation.ch
 it-innovation4u.ch
 it-innovation4you.ch
 it-innovations.ch
-it-innovationsforum.ch
 it-inside.ch
 it-insourcing.ch
 it-installationshilfe.ch
@@ -639,7 +637,6 @@ it-nachfolge.ch
 it-nachwuchs.ch
 it-nautic.ch
 it-navigator.ch
-it-nearshoring.ch
 it-negele.ch
 it-neighbour.ch
 it-neo.ch
@@ -688,7 +685,6 @@ it-offerte.ch
 it-offerten.ch
 it-office.ch
 it-officium.ch
-it-offshoring.ch
 it-ok.ch
 it-on-demand.ch
 it-on.ch
@@ -1742,7 +1738,6 @@ itallife.ch
 itallround.ch
 itallrounder.ch
 itallstartswiththeeveryday.ch
-itallstartswithyou.ch
 itally.ch
 italma.ch
 italmeccatronica.ch
@@ -1922,6 +1917,7 @@ itaswiss.ch
 itaswissbag.ch
 itatbusiness.ch
 itathome.ch
+itatlas.ch
 itattendant.ch
 itattoo.ch
 itau-unibanco.ch
@@ -2758,7 +2754,6 @@ itgfinance.ch
 itgirl.ch
 itglicence.ch
 itglobal.ch
-itglobe.ch
 itgm.ch
 itgo.ch
 itgoals.ch
@@ -2804,7 +2799,6 @@ ithb.ch
 ithconseils.ch
 ithdev.ch
 ithead.ch
-itheads.ch
 itheart.ch
 itheartbeat.ch
 itheaven.ch
@@ -3078,6 +3072,7 @@ itklinik.ch
 itknowledgebase.ch
 itko.ch
 itkom.ch
+itkompass.ch
 itkomplizen.ch
 itkonzepte.ch
 itkostenrechner.ch
@@ -3230,7 +3225,6 @@ itnamix.ch
 itnb.ch
 itnc.ch
 itne.ch
-itnearshoring.ch
 itneo.ch
 itnerd.ch
 itnerds.ch
@@ -3292,7 +3286,6 @@ itoffers.ch
 itofferte.ch
 itofferten.ch
 itoffice.ch
-itoffshoring.ch
 itohkampo.ch
 itoit.ch
 itoiyashi.ch
@@ -3792,6 +3785,7 @@ itscout.ch
 itscreative.ch
 itscrunchtime.ch
 itscs.ch
+itscyber.ch
 itsd.ch
 itsdatacenter.ch
 itsdelicioustobesquare.ch
@@ -4041,6 +4035,7 @@ itsp.ch
 itspace.ch
 itsparring.ch
 itsparrow.ch
+itspartner.ch
 itspat.ch
 itspatz.ch
 itspecialist.ch

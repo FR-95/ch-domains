@@ -255,6 +255,7 @@ pmbe.ch
 pmbgerance.ch
 pmbildungsmedien.ch
 pmbl.ch
+pmbmotors.ch
 pmborn.ch
 pmboutique.ch
 pmbox.ch
@@ -463,7 +464,6 @@ pme-transmissions.ch
 pme-vente.ch
 pme-vision.ch
 pme-vital.ch
-pme-web.ch
 pme-webpromo.ch
 pme-website.ch
 pme.ch

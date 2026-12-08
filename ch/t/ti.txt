@@ -124,7 +124,6 @@ ti-malcantone.ch
 ti-mangio.ch
 ti-manno.ch
 ti-mask.ch
-ti-me.ch
 ti-medix.ch
 ti-melezza.ch
 ti-mendrisio.ch
@@ -1060,7 +1059,6 @@ ticinoescort.ch
 ticinoevent.ch
 ticinoeventi.ch
 ticinoevents.ch
-ticinoexclusiv.ch
 ticinoexecutivedrive.ch
 ticinoexperience.ch
 ticinoexplore.ch
@@ -1176,6 +1174,7 @@ ticinolove.ch
 ticinolovers.ch
 ticinoluce.ch
 ticinomail.ch
+ticinomailing.ch
 ticinomanagement.ch
 ticinomania.ch
 ticinomarcio.ch
@@ -1796,7 +1795,6 @@ tickettoparadise-lefilm.ch
 tickettoparis.ch
 tickettothemoon.ch
 tickettracker.ch
-tickettrade.ch
 tickettune.ch
 ticketutils.ch
 ticketvault.ch
@@ -2813,6 +2811,7 @@ tierarzt-enge.ch
 tierarzt-estermann.ch
 tierarzt-fehraltorf.ch
 tierarzt-feulner.ch
+tierarzt-finder.ch
 tierarzt-frauenfeld.ch
 tierarzt-frey-thun-steffisburg.ch
 tierarzt-frutigen.ch
@@ -3406,7 +3405,6 @@ tiere-im-heim.ch
 tiere-im-notstand.ch
 tiere-in-balance.ch
 tiere-in-not.ch
-tiere-koennen-sprechen.ch
 tiere-malen.ch
 tiere-natuerlich-heilen.ch
 tiere-retten.ch
@@ -4483,6 +4481,7 @@ tierpraxis-gerber.ch
 tierpraxis-gutmann.ch
 tierpraxis-majoleth.ch
 tierpraxis-poweroflife.ch
+tierpraxis-rheinblick.ch
 tierpraxis-rhenus.ch
 tierpraxis-rigi-nord.ch
 tierpraxis-shop.ch
@@ -4531,7 +4530,6 @@ tierranch-selina.ch
 tierranch.ch
 tierranueva.ch
 tierraparatodos.ch
-tierrapatagonica.ch
 tierrapura.ch
 tierrastudio.ch
 tierraviva.ch
@@ -5456,6 +5454,7 @@ tigermucken.ch
 tigermuecke.ch
 tigermuecken.ch
 tigermueckenfalle.ch
+tigermueckenschutz.ch
 tigermus.ch
 tigernet.ch
 tigerno.ch
@@ -7724,10 +7723,8 @@ timewave.ch
 timewaver-anwender.ch
 timewaver-bl-bs.ch
 timewaver-frequency.ch
-timewaver-thurgau.ch
 timewaver-ursachenanalyse.ch
 timewaver4business.ch
-timewaverthurgau.ch
 timeweb.ch
 timewellspent.ch
 timewinner.ch
@@ -8003,6 +8000,7 @@ timoember.ch
 timofahrenbruch.ch
 timofausch.ch
 timofeeva.ch
+timofeicruzsidorenkov.ch
 timofej.ch
 timofejkazakov.ch
 timofelder.ch
@@ -8930,7 +8928,6 @@ tinkercave.ch
 tinkercow.ch
 tinkered.ch
 tinkerer.ch
-tinkerers.ch
 tinkerforge.ch
 tinkerfoxy.ch
 tinkerhof.ch
@@ -9095,7 +9092,6 @@ tinoprivati.ch
 tinora.ch
 tinoroellin.ch
 tinoromer.ch
-tinos-premiumservice.ch
 tinos.ch
 tinoscherer.ch
 tinose.ch
@@ -9467,6 +9463,7 @@ tinydotsbrewing.ch
 tinydream.ch
 tinydreams.ch
 tinydreamz.ch
+tinydtp.ch
 tinyeden.ch
 tinyempire.ch
 tinyerp.ch
@@ -9492,6 +9489,7 @@ tinyglow.ch
 tinygreen.ch
 tinyguard.ch
 tinyguardian.ch
+tinyguests.ch
 tinyhabits.ch
 tinyhaeuser.ch
 tinyhairhouse.ch
@@ -10381,7 +10379,6 @@ tir-vd.ch
 tir-veveyse.ch
 tir-veyrier.ch
 tir-villeneuve.ch
-tir-volson.ch
 tir-yvonand.ch
 tir.ch
 tir300m-courroux.ch
@@ -11043,6 +11040,7 @@ tischleuchte.ch
 tischleuchten.ch
 tischli.ch
 tischliebe.ch
+tischlii.ch
 tischline.ch
 tischly.ch
 tischmacherei.ch
@@ -11458,7 +11456,6 @@ titan-shipping.ch
 titan-shop.ch
 titan-sicherheit.ch
 titan-solutions.ch
-titan-sport.ch
 titan-test.ch
 titan-ti.ch
 titan-trampolin.ch
@@ -11593,7 +11590,6 @@ titansolution.ch
 titansolutions.ch
 titanspartners.ch
 titanspezialbewachungen.ch
-titansport.ch
 titanssphere.ch
 titanstore.ch
 titanstore24.ch

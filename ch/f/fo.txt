@@ -360,6 +360,7 @@ focus-trail.ch
 focus-training.ch
 focus-treuhand.ch
 focus-tva.ch
+focus-valves.ch
 focus-verlag.ch
 focus-vs.ch
 focus-water.ch
@@ -435,6 +436,7 @@ focusdialog.ch
 focusdigital.ch
 focusdiscount.ch
 focusdocus.ch
+focusdog.ch
 focusdogs.ch
 focusdrink.ch
 focusdrive.ch
@@ -4115,7 +4117,6 @@ fondssuissedesecours.ch
 fondssupermarkt.ch
 fondstool.ch
 fondstotal.ch
-fondstrends.ch
 fondsuisse.ch
 fondsupermarkt.ch
 fondsvertrieb.ch
@@ -4137,7 +4138,6 @@ fondue-au-fromage.ch
 fondue-automat.ch
 fondue-bacchus.ch
 fondue-baden.ch
-fondue-bar.ch
 fondue-baracca.ch
 fondue-baracke.ch
 fondue-barake.ch
@@ -9764,7 +9764,6 @@ formtex.ch
 formtextilien.ch
 formtowin.ch
 formtraum.ch
-formtreu.ch
 formtune.ch
 formtwint.ch
 formula-1.ch
@@ -9806,7 +9805,6 @@ formulal.ch
 formulance.ch
 formulaofficinalis.ch
 formulaoffroad.ch
-formulaone.ch
 formulaonestore.ch
 formular-barrierefrei.ch
 formular-forst-lyss.ch
@@ -11164,6 +11162,7 @@ fortpflanzungsmedizingesetz-nein.ch
 fortprop.ch
 fortrancon.ch
 fortreal.ch
+fortress-sasm.ch
 fortress-security.ch
 fortress-switzerland.ch
 fortress.ch
@@ -11192,7 +11191,6 @@ fortsensemble.ch
 fortsetzung-folgt.ch
 fortsetzung.ch
 fortsetzungsbegehren.ch
-fortskins.ch
 fortsumter.ch
 fortti.ch
 forttis-courtage.ch
@@ -11861,7 +11859,6 @@ forumculturalnaziunal.ch
 forumculture.ch
 forumculturel.ch
 forumculturelnational.ch
-forumcuratori.ch
 forumdd.ch
 forumdechets.ch
 forumdelecologie.ch
@@ -13271,6 +13268,7 @@ fotobox-aargau.ch
 fotobox-baden.ch
 fotobox-basel.ch
 fotobox-bern.ch
+fotobox-berneroberland.ch
 fotobox-biel.ch
 fotobox-blitz-schnauz.ch
 fotobox-buchen.ch
@@ -13280,6 +13278,7 @@ fotobox-caravan.ch
 fotobox-check.ch
 fotobox-chur.ch
 fotobox-deluxe.ch
+fotobox-emmental.ch
 fotobox-engadin.ch
 fotobox-event.ch
 fotobox-events.ch
@@ -13293,7 +13292,6 @@ fotobox-kaufen.ch
 fotobox-kreuzlingen.ch
 fotobox-laax.ch
 fotobox-luzern.ch
-fotobox-meetpoint.ch
 fotobox-melpic.ch
 fotobox-miete.ch
 fotobox-mieten-aargau.ch
@@ -13321,6 +13319,7 @@ fotobox-solothurn.ch
 fotobox-soundvision.ch
 fotobox-stgallen.ch
 fotobox-swiss.ch
+fotobox-thun.ch
 fotobox-thurgau.ch
 fotobox-total.ch
 fotobox-uri.ch
@@ -13347,11 +13346,14 @@ fotoboxapp.ch
 fotoboxbasel.ch
 fotoboxbauer.ch
 fotoboxbern.ch
+fotoboxberneroberland.ch
 fotoboxbiel.ch
 fotoboxbodensee.ch
+fotoboxbuchen.ch
 fotoboxbus.ch
 fotoboxchur.ch
 fotoboxdeluxe.ch
+fotoboxemmental.ch
 fotoboxen-kaufen.ch
 fotoboxen-mieten.ch
 fotoboxen-schweiz.ch
@@ -13387,6 +13389,7 @@ fotoboxschweiz.ch
 fotoboxsolothurn.ch
 fotoboxsoundvision.ch
 fotoboxstgallen.ch
+fotoboxthun.ch
 fotoboxthurgau.ch
 fotoboxvermietung.ch
 fotoboxwil.ch
@@ -15394,7 +15397,6 @@ foundationproevolution.ch
 foundationresearch.ch
 foundations-for-future.ch
 foundations-lucerne.ch
-foundations.ch
 foundationschool.ch
 foundationsforfuture.ch
 foundationsforlearning.ch
@@ -15483,6 +15485,7 @@ founderspassion.ch
 foundersplace.ch
 foundersroot.ch
 foundertalk.ch
+foundervia.ch
 foundex.ch
 foundher.ch
 foundi.ch
@@ -15629,6 +15632,7 @@ fourdisturbedcivilians.ch
 fourdots.ch
 fourdudes.ch
 fourel.ch
+fourelements-family.ch
 fourelements.ch
 fourelse.ch
 fourena.ch
@@ -15645,7 +15649,6 @@ fourfold.ch
 fourforfore.ch
 fourfortheblues.ch
 fourfortyclub.ch
-fourframe.ch
 fourfriends.ch
 fourfutur.ch
 fourgive.ch
@@ -15911,6 +15914,7 @@ fox-app.ch
 fox-architekten.ch
 fox-auspuff.ch
 fox-automotive.ch
+fox-avocado.ch
 fox-box.ch
 fox-bullets.ch
 fox-capital.ch
@@ -15994,6 +15998,7 @@ foxartscomics.ch
 foxathletes.ch
 foxathletesliestal.ch
 foxatlas.ch
+foxavocado.ch
 foxba.ch
 foxbank.ch
 foxbase.ch

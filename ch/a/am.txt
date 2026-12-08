@@ -815,7 +815,6 @@ amag-soundmixer.ch
 amag-suisse.ch
 amag-svizzera.ch
 amag-technicalservices.ch
-amag-totalmobil.ch
 amag-translationportal.ch
 amag-tv.ch
 amag-tz.ch
@@ -1401,6 +1400,7 @@ amapets.ch
 amapi.ch
 amapianeta.ch
 amapics.ch
+amapola.ch
 amapoladns.ch
 amapoli.ch
 amapolita.ch
@@ -2994,6 +2994,7 @@ ambjl.ch
 ambl.ch
 amblank.ch
 amble.ch
+ambleme.ch
 ambler-management.ch
 ambler.ch
 amblir.ch
@@ -3218,6 +3219,7 @@ ambsora.ch
 ambsox.ch
 ambu-bar.ch
 ambu-basel.ch
+ambu-peintures.ch
 ambu-pflege.ch
 ambu-shop.ch
 ambu-tech.ch
@@ -3516,7 +3518,6 @@ amcarrelage.ch
 amcars.ch
 amcarservice.ch
 amcasa.ch
-amcastudio.ch
 amcc-neuchatel.ch
 amcc.ch
 amccauley.ch
@@ -3661,6 +3662,7 @@ amdecoration.ch
 amdee-reinigungen.ch
 amdee.ch
 amdelemont.ch
+amdelio.ch
 amden-alpakas.ch
 amden-arvenbuel.ch
 amden-retreat.ch
@@ -4122,8 +4124,6 @@ ameluz.ch
 amelya.ch
 amelyne.ch
 amelys.ch
-amelyse.ch
-amelysejewelry.ch
 amema.ch
 amematherapie.ch
 amembrez.ch
@@ -4759,6 +4759,7 @@ amgenbiotech.ch
 amgencare.ch
 amgenpro.ch
 amgenteach.ch
+amgeo.ch
 amgeren.ch
 amgest.ch
 amgestion-concierge.ch
@@ -5199,6 +5200,7 @@ amicis.ch
 amicisandonato.ch
 amicisciaredo.ch
 amiciterzomondo.ch
+amicithun.ch
 amicitia-burgdorf.ch
 amicitia-schiers.ch
 amicitia-solodorensis.ch
@@ -5650,7 +5652,6 @@ amirano.ch
 amirapocher.ch
 amiraprotein.ch
 amiraproteinwater.ch
-amirarose.ch
 amiras-steinbildhauerei.ch
 amiras-toepferkunst.ch
 amirasalzer.ch
@@ -7061,6 +7062,7 @@ amoskuster.ch
 amoslaw.ch
 amosmatter.ch
 amossa.ch
+amosse.ch
 amoswenger.ch
 amotec.ch
 amotech-plus.ch
@@ -8535,6 +8537,7 @@ amuradesign.ch
 amuralab.ch
 amuramassagen.ch
 amurati.ch
+amure.ch
 amuri.ch
 amuris.ch
 amurx.ch

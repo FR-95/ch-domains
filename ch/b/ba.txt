@@ -3279,6 +3279,7 @@ backer.ch
 backerei-hug-zurich.ch
 backerei-jung-altstetten.ch
 backerei-kunz.ch
+backerei.ch
 backereiberlingen.ch
 backereihug-zurich.ch
 backereisoftware.ch
@@ -4496,7 +4497,6 @@ baden4net.ch
 baden5.ch
 badena-info.ch
 badenaktuell.ch
-badenauto.ch
 badenautogarage.ch
 badenbaden.ch
 badenbanditos.ch
@@ -4612,6 +4612,7 @@ badenmasters.ch
 badenmetro.ch
 badenmobil.ch
 badenmobile.ch
+badenmode.ch
 badeno.ch
 badenochandclark.ch
 badenochandclarkinternational.ch
@@ -5444,7 +5445,6 @@ badouxtheque.ch
 badouxvins.ch
 badpanda.ch
 badpennybluesband.ch
-badpfaefers.ch
 badpilot.ch
 badplan.ch
 badplandaten.ch
@@ -6731,7 +6731,6 @@ baerenlodge.ch
 baerenloft.ch
 baerenlogies.ch
 baerenmadiswil.ch
-baerenmameli.ch
 baerenmatt.ch
 baerenmatte.ch
 baerenmeikirch.ch
@@ -6758,6 +6757,7 @@ baerenpost.ch
 baerenpraxis-basel.ch
 baerenpraxis.ch
 baerenproduktion.ch
+baerenpunsch.ch
 baerenrapperswil.ch
 baerenreiter.ch
 baerenrettenleben.ch
@@ -7098,7 +7098,6 @@ baernerli.ch
 baernermamis.ch
 baernermarschmusig.ch
 baernermeitschi.ch
-baernermuempfeli.ch
 baernermuentschi.ch
 baernermutz.ch
 baernermutze.ch
@@ -8348,7 +8347,6 @@ bahn-montagen.ch
 bahn-partner.ch
 bahn-personal.ch
 bahn-photos.ch
-bahn-portal.ch
 bahn-relais.ch
 bahn-shop.ch
 bahn-sicherheit.ch
@@ -8506,7 +8504,6 @@ bahnhof-felsenau.ch
 bahnhof-filisur.ch
 bahnhof-flums.ch
 bahnhof-garage-ebikon.ch
-bahnhof-garage-embrach.ch
 bahnhof-garage.ch
 bahnhof-gare-stazione.ch
 bahnhof-grewe.ch
@@ -10016,7 +10013,6 @@ balance-lab.ch
 balance-leben.ch
 balance-life-coach.ch
 balance-makramee.ch
-balance-management.ch
 balance-massage.ch
 balance-mchair.ch
 balance-me.ch
@@ -10772,6 +10768,7 @@ baleo-erlenmatt.ch
 baleo.ch
 baleoag.ch
 baleoerlenmatt.ch
+balepro.ch
 baleriaghalia.ch
 balerina.ch
 balerna.ch
@@ -11449,6 +11446,7 @@ ballerbier.ch
 ballerbike.ch
 ballerbude.ch
 ballerette.ch
+ballergame.ch
 ballerina-breast.ch
 ballerina-breastaugmentation.ch
 ballerina-brustvergroesserung.ch
@@ -14334,6 +14332,7 @@ bangalore.ch
 bangames.ch
 bangarang.ch
 bangaranga.ch
+bangawin.ch
 bangbang.ch
 bangbangandfriends.ch
 bangbangbrush.ch
@@ -15543,7 +15542,6 @@ banterisholding.ch
 bantes.ch
 banthai-sabai.ch
 banthai.ch
-banthaimassage.ch
 banti.ch
 bantick.ch
 bantify.ch
@@ -15647,7 +15645,6 @@ bao-and-cake.ch
 bao-architectes.ch
 bao-bar.ch
 bao-bun.ch
-bao-genre.ch
 bao.ch
 baoa.ch
 baoab.ch
@@ -15718,7 +15715,6 @@ baos.ch
 baosinterlaken.ch
 baosstest.ch
 baostelle.ch
-baosystem.ch
 baoti.ch
 baouconseil.ch
 baouni.ch
@@ -15992,6 +15988,7 @@ bar-piano.ch
 bar-pub.ch
 bar-quartett.ch
 bar-queens.ch
+bar-relax.ch
 bar-rent.ch
 bar-restaurant-hiho.ch
 bar-restaurant-le-44.ch
@@ -17437,6 +17434,7 @@ barbiegirl.ch
 barbiegirls.ch
 barbieq.ch
 barbier-aga.ch
+barbier-bussigny.ch
 barbier-geneve.ch
 barbier-lausanne.ch
 barbier-mueller.ch
@@ -17543,7 +17541,6 @@ barbundara.ch
 barbur.ch
 barbus.ch
 barbuscia.ch
-barbuto-treuhand.ch
 barbuto.ch
 barbutoverkauf.ch
 barbutter.ch
@@ -18427,6 +18424,7 @@ barinka.ch
 barino.ch
 barinvest.ch
 bariolee.ch
+barion-haustechnik.ch
 barion.ch
 barione.ch
 barios.ch
@@ -20378,6 +20376,7 @@ basebjjschool.ch
 basebuilder.ch
 basec.ch
 basecam.ch
+basecamp-coaching.ch
 basecamp-coworking.ch
 basecamp-event.ch
 basecamp-events.ch
@@ -20956,7 +20955,6 @@ baselbieterfenster.ch
 baselbietergenusswoche.ch
 baselbietergunfi.ch
 baselbieterhuettengaudi.ch
-baselbieterkalender.ch
 baselbieterkirsch.ch
 baselbieterkulturszene.ch
 baselbieterleserbrief.ch
@@ -24574,6 +24572,7 @@ batterienversand.ch
 batteriepartner.ch
 batteriepass.ch
 batteriepoint.ch
+batteriepool.ch
 batteriepower.ch
 batteriepro.ch
 batterieprofi.ch
@@ -24874,6 +24873,7 @@ batyo.ch
 batyr.ch
 batyservices.ch
 batz-burgel.ch
+batz-compta.ch
 batz.ch
 batzberg-shop.ch
 batzberg-wind.ch
@@ -27632,7 +27632,6 @@ baulabor.ch
 baulackierung.ch
 baulackierungen.ch
 bauladen.ch
-baulaerm.ch
 bauland-aeby.ch
 bauland-altstaetten.ch
 bauland-auktion.ch
@@ -29736,6 +29735,7 @@ baur-keller.ch
 baur-maler.ch
 baur-motor.ch
 baur-privat.ch
+baur-re.ch
 baur-sa.ch
 baur-solutions.ch
 baur-treuhand.ch
@@ -29896,6 +29896,7 @@ baurekursgericht-zh.ch
 baurekursgericht.ch
 baurelia.ch
 baureliab2b.ch
+baurelio.ch
 baurenggli.ch
 baurenggliag.ch
 baureno-allianz.ch
@@ -29969,6 +29970,7 @@ bauron.ch
 baurora.ch
 bauround.ch
 baurpartner.ch
+baurrealestate.ch
 baurs-zuerich.ch
 baurs-zurich.ch
 baurs.ch
@@ -30337,6 +30339,7 @@ baustellen-signaletik.ch
 baustellen-signalisation.ch
 baustellen-strom.ch
 baustellen-videoueberwachung.ch
+baustellen-wc.ch
 baustellen-webcam.ch
 baustellen-webcams.ch
 baustellen-zaun.ch
@@ -31114,6 +31117,7 @@ bauzeitung.ch
 bauzeitversicherung.ch
 bauzeitversicherungen.ch
 bauzen.ch
+bauzento.ch
 bauzentrale.ch
 bauzentrix.ch
 bauzentro.ch

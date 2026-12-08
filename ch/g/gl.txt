@@ -266,6 +266,7 @@ glacierexpressreservierung.ch
 glaciergin.ch
 glacierguarantee.ch
 glacierhazards.ch
+glacierhorizon.ch
 glacierhotel.ch
 glacierlanding.ch
 glacierlandings.ch
@@ -819,7 +820,6 @@ glanz-hochzeit.ch
 glanz-mafia.ch
 glanz-mann.ch
 glanz-manufaktur-fm.ch
-glanz-manufaktur.ch
 glanz-max.ch
 glanz-meister.ch
 glanz-moment-reinigung.ch
@@ -1658,6 +1658,7 @@ glasblaeserei-emmental.ch
 glasblaeserei.ch
 glasblaesereien.ch
 glasblitz.ch
+glasblumen.ch
 glasboden-mit-sichtschutz.ch
 glasboden.ch
 glasboder.ch
@@ -3089,6 +3090,7 @@ glb.ch
 glbag.ch
 glbandersihl.ch
 glbasel.ch
+glbautomotive.ch
 glbcapital.ch
 glbernina.ch
 glbgreenline.ch
@@ -4054,7 +4056,6 @@ glisch.ch
 glischteler.ch
 glischura.ch
 gliscoiattoli.ch
-gliscom.ch
 glise.ch
 glisenti-travel.ch
 gliser-chor.ch
@@ -4709,7 +4710,6 @@ globalart.ch
 globalartconnection.ch
 globalartis.ch
 globalartregistry.ch
-globalartsource.ch
 globalass.ch
 globalasset.ch
 globalassistant.ch
@@ -4987,7 +4987,6 @@ globalfund.ch
 globalfunding.ch
 globalfunds.ch
 globalfunsports.ch
-globalfuture.ch
 globalfuzion.ch
 globalgamecard.ch
 globalgamejam.ch
@@ -5042,7 +5041,6 @@ globalhealthcampus.ch
 globalhealthcare.ch
 globalhealtheducationsportfoundation.ch
 globalhealthgroup.ch
-globalhealthsource.ch
 globalheart.ch
 globalhelp.ch
 globalhive.ch
@@ -5212,8 +5210,6 @@ globalnetsystem.ch
 globalnetwork.ch
 globalnetworks.ch
 globalnetzero.ch
-globalnewmobility.ch
-globalnewmobilityfund.ch
 globalnews24.ch
 globalnexus.ch
 globalng-bouchir.ch
@@ -6927,6 +6923,8 @@ glowmood.ch
 glowmory4you.ch
 glowmotion.ch
 glowmusic.ch
+glowmycar.ch
+glowmyhome.ch
 glownail.ch
 glownailart.ch
 glownails.ch

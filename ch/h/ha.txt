@@ -783,8 +783,6 @@ haarpracht.ch
 haarpraxis.ch
 haarpro.ch
 haarprobleme.ch
-haarprodukt.ch
-haarprodukte.ch
 haarprodukteshop.ch
 haarprothese.ch
 haarpunkt.ch
@@ -1588,7 +1586,6 @@ habicht.ch
 habico.ch
 habicom.ch
 habidere.ch
-habidruck.ch
 habifix.ch
 habigrid.ch
 habiimmo.ch
@@ -1927,6 +1924,7 @@ habsburgpark.ch
 habsch.ch
 habschiexpress.ch
 habschiservice.ch
+habseeligkeiten.ch
 habselig.ch
 habspass.ch
 habste.ch
@@ -2890,7 +2888,6 @@ haei.ch
 haejns.ch
 haek.ch
 haekec.ch
-haekel-tante.ch
 haekelbienchen.ch
 haekelbiene.ch
 haekelfee.ch
@@ -2907,7 +2904,6 @@ haekeln.ch
 haekelobjekt.ch
 haekelschmuck.ch
 haekelshop.ch
-haekeltante.ch
 haekeltiere.ch
 haekeltierli.ch
 haekeltwist.ch
@@ -4655,7 +4651,6 @@ hahaha.ch
 hahahactualite.ch
 hahai.ch
 hahajami.ch
-hahaspin.ch
 hahaspin1.ch
 hahatoko.ch
 hahaustechnik.ch
@@ -4871,6 +4866,7 @@ hailoschweiz.ch
 hailperin.ch
 hailprofessional.ch
 hailrepairswiss.ch
+hailsatan.ch
 hailstorm.ch
 hailte.ch
 hailtec.ch
@@ -5110,7 +5106,6 @@ hair-world.ch
 hair-zero.ch
 hair-zlich.ch
 hair.ch
-hair11.ch
 hair2beclinic.ch
 hair2go.ch
 hair2plaire.ch
@@ -5259,7 +5254,6 @@ hairbytaylor.ch
 haircare-group.ch
 haircare-professional.ch
 haircare.ch
-haircare4you.ch
 haircarebasel.ch
 haircarebk.ch
 haircarebydaniela.ch
@@ -5646,6 +5640,7 @@ hairmony.ch
 hairmonyheadspa.ch
 hairmosa.ch
 hairmotion.ch
+hairmoura.ch
 hairnail-andri.ch
 hairness-coiffeur.ch
 hairness.ch
@@ -8401,6 +8396,7 @@ hamasil.ch
 hamasilnet.ch
 hamasoft.ch
 hamaspeedtec.ch
+hamasystems.ch
 hamat.ch
 hamatec-preise.ch
 hamatec.ch
@@ -10281,7 +10277,6 @@ handlaufbeschriftung.ch
 handlaufpro.ch
 handlaufprofis.ch
 handlaufshop.ch
-handle-bar.ch
 handle-jetzt.ch
 handle.ch
 handled.ch
@@ -10493,6 +10488,7 @@ handorgele-flickerei.ch
 handorgelklub.ch
 handorgelschule.ch
 handoura.ch
+handova.ch
 handover-cleaning.ch
 handover.ch
 handovr.ch
@@ -10627,7 +10623,6 @@ handrehabilitationluzern.ch
 handrehaplus.ch
 handreichen-beratung.ch
 handreiniger.ch
-handreiniger24.ch
 handreinigungstuch.ch
 handrent.ch
 handri.ch
@@ -13017,7 +13012,6 @@ hans-leutwyler.ch
 hans-liechti.ch
 hans-lisibach.ch
 hans-made.ch
-hans-maeder.ch
 hans-marti.ch
 hans-marugg.ch
 hans-mazenauer.ch
@@ -14089,6 +14083,7 @@ happy-alma.ch
 happy-alpaka.ch
 happy-and-healthy.ch
 happy-animal.ch
+happy-animals.ch
 happy-art.ch
 happy-arts.ch
 happy-at-work-campus.ch
@@ -14691,6 +14686,7 @@ happyclothing.ch
 happyclown.ch
 happyclub.ch
 happycoach.ch
+happycoaching.ch
 happycode.ch
 happycoder.ch
 happycoders.ch
@@ -15539,6 +15535,7 @@ happyumzug.ch
 happyunderwear.ch
 happyundpartner.ch
 happyunicorn.ch
+happyuniforms.ch
 happyuniquegenius.ch
 happyunterwegs.ch
 happyuntil100.ch
@@ -15649,6 +15646,7 @@ haptiq.ch
 haptis.ch
 haptisch.ch
 haptix.ch
+hapto-rebozo.ch
 hapto.ch
 haptonaissance.ch
 haptoneo.ch
@@ -15994,7 +15992,6 @@ hardercuts.ch
 harderdates.ch
 hardereck.ch
 harderfit.ch
-harderfoto.ch
 harderfruende.ch
 hardergarage-hilber.ch
 hardergrat.ch
@@ -16333,6 +16330,7 @@ harfanglab.ch
 harfe-bestattung.ch
 harfe-bestattungen.ch
 harfe-bestattungsinstitut.ch
+harfe-familientreff.ch
 harfe-lernen.ch
 harfe.ch
 harfebestattung.ch
@@ -17135,6 +17133,7 @@ harmonybible.ch
 harmonybot.ch
 harmonybreath.ch
 harmonycare.ch
+harmonycoaching.ch
 harmonycompass.ch
 harmonycraft.ch
 harmonydays.ch
@@ -17404,7 +17403,6 @@ harrisdistillerycom.ch
 harrisfamily.ch
 harrishandwerk.ch
 harrismoor.ch
-harrison-prizreni.ch
 harrison.ch
 harrisonbea.ch
 harrisoncloud.ch
@@ -17800,7 +17798,6 @@ hartmanns.ch
 hartmannschedel.ch
 hartmannshofmetzg.ch
 hartmanntransport.ch
-hartmanntresore-greenity.ch
 hartmanntresore.ch
 hartmanntreuhand.ch
 hartmannumzuege.ch
@@ -19550,6 +19547,7 @@ hauptstrasse-staad.ch
 hauptstrasse.ch
 hauptstrasse12.ch
 hauptstrasse27b.ch
+hauptstrasse58-boeckten.ch
 hauptstrasse6.ch
 hauptstrasse9.ch
 hauptstross100.ch
@@ -19584,7 +19582,6 @@ hauri-engineering.ch
 hauri-gartenpflege.ch
 hauri-immobilien.ch
 hauri-informatik.ch
-hauri-kahriman.ch
 hauri-pferde.ch
 hauri-reinigungen.ch
 hauri-reisen.ch
@@ -21458,7 +21455,6 @@ hausfeen.ch
 hausfelsenau.ch
 hausfelsenfest.ch
 hausferien.ch
-hausfilter.ch
 hausfinanzieren.ch
 hausfinanzierung.ch
 hausfinanzierungen.ch
@@ -22076,6 +22072,7 @@ hauskreise.ch
 hauskreismagazin.ch
 hauskrieg.ch
 hauskroketten.ch
+hauskronenwiese.ch
 hauskultur.ch
 hauskunft.ch
 hauskunterbunt.ch
@@ -22121,6 +22118,7 @@ hausmagazin-news.ch
 hausmagazin.ch
 hausmagnolia.ch
 hausmaigold.ch
+hausmail.ch
 hausmakler.ch
 hausmanag.ch
 hausmanagement.ch
@@ -22519,6 +22517,7 @@ hausspeicher-shop.ch
 hausspeicher-umweltfreundlich.ch
 hausspezi.ch
 hausspezialitaeten.ch
+hausspielraum.ch
 hausspitex.ch
 haussponagel.ch
 hausstaging.ch
@@ -24258,6 +24257,7 @@ havredore.ch
 havren.ch
 havrilla.ch
 havroc.ch
+havryliuk.ch
 havrylovych.ch
 havsg.ch
 havstudio.ch

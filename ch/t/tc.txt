@@ -604,7 +604,6 @@ tcg-schweiz.ch
 tcg-shop.ch
 tcg-streamhelper.ch
 tcg-suisse.ch
-tcg-swiss.ch
 tcg-tournaments.ch
 tcg-trading-card.ch
 tcg-treasure.ch
@@ -616,7 +615,6 @@ tcg.ch
 tcg07.ch
 tcg24.ch
 tcg3dprints-shop.ch
-tcgaehwil.ch
 tcgalena.ch
 tcgalerts.ch
 tcgames.ch
@@ -839,6 +837,7 @@ tchin.ch
 tchinergie.ch
 tchinspirit.ch
 tchintcharauli.ch
+tchintchin.ch
 tchintchingin.ch
 tchinwil.ch
 tchiorny-terrier.ch
@@ -891,6 +890,7 @@ tchoum.ch
 tchoupisclic.ch
 tchoutchou.ch
 tchoutta.ch
+tchp.ch
 tchristen.ch
 tchu.ch
 tchuba.ch

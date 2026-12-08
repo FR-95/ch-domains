@@ -2309,6 +2309,7 @@ event-tram.ch
 event-traumgarten.ch
 event-trend.ch
 event-truck.ch
+event-und-catering.ch
 event-unibe.ch
 event-unibern.ch
 event-union.ch
@@ -3890,6 +3891,7 @@ eventuell.ch
 eventuelle.ch
 eventum-gmbh.ch
 eventum.ch
+eventundcatering.ch
 eventundkultur.ch
 eventundso.ch
 eventundwerken.ch
@@ -4170,6 +4172,7 @@ everfjord.ch
 everflake.ch
 everflow-marketing.ch
 everflow.ch
+everform.ch
 everfrost.ch
 everfuel.ch
 evergabe.ch
@@ -4326,7 +4329,6 @@ everlife.ch
 everlifeprevoyance.ch
 everlight.ch
 everlightradiology.ch
-everline-consulting.ch
 everlink.ch
 everlisten.ch
 everlive.ch
@@ -4681,6 +4683,7 @@ everything-matcha.ch
 everything.ch
 everythingaboutlabels.ch
 everythingbranded.ch
+everythingbutnew.ch
 everythingcheaper.ch
 everythingconnects.ch
 everythingdisg.ch
@@ -5941,7 +5944,6 @@ evolving.ch
 evolvingfinance.ch
 evolvinglab.ch
 evolvinglanguage.ch
-evolvingmobility.ch
 evolvingspirit.ch
 evolvio.ch
 evolviq.ch
@@ -6081,6 +6083,7 @@ evoreporting.ch
 evores.ch
 evorest.ch
 evorev.ch
+evoreza.ch
 evorg.ch
 evorgn8n.ch
 evori.ch
@@ -6356,6 +6359,7 @@ evp-sg.ch
 evp-sh.ch
 evp-so.ch
 evp-stadtzuerich.ch
+evp-staefa-hombrechtikon.ch
 evp-steffisburg.ch
 evp-sz.ch
 evp-thalwil.ch
@@ -6412,7 +6416,6 @@ evpzuerich.ch
 evq.ch
 evr-ag.ch
 evr-bigband.ch
-evr-coaching.ch
 evr-hundeausbildung.ch
 evr.ch
 evra-revolution.ch

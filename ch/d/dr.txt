@@ -190,6 +190,7 @@ dr-directory.ch
 dr-dmrheims.ch
 dr-doebeli.ch
 dr-doenitz.ch
+dr-doerr.ch
 dr-doettingen.ch
 dr-dog.ch
 dr-dolenc.ch
@@ -568,7 +569,6 @@ dr-meier-medien.ch
 dr-meier.ch
 dr-meiertobler.ch
 dr-mel.ch
-dr-melaxin.ch
 dr-meli.ch
 dr-melsiseferi.ch
 dr-mercadier.ch
@@ -1319,6 +1319,7 @@ dragoljevic.ch
 dragomago.ch
 dragomanovi.ch
 dragomed.ch
+dragomedia.ch
 dragomocambo.ch
 dragon-adventure.ch
 dragon-arrow.ch
@@ -5758,7 +5759,6 @@ driveelektro.ch
 driveelite.ch
 driveemotions.ch
 driveexpert.ch
-drivefactory.ch
 drivefair.ch
 drivefit.ch
 driveflow.ch
@@ -6358,7 +6358,6 @@ drkleeb.ch
 drkleffel.ch
 drklein.ch
 drkleindoettingen.ch
-drkleinluetzel.ch
 drklotz.ch
 drkmu.ch
 drknallhart.ch
@@ -6447,6 +6446,7 @@ drlehner.ch
 drleisebach.ch
 drleissing.ch
 drlemmer.ch
+drleonard.ch
 drlerch.ch
 drleu.ch
 drleuenberger.ch
@@ -8259,7 +8259,6 @@ dropvault.ch
 dropview.ch
 dropvital.ch
 dropwat.ch
-dropwater.ch
 dropwise.ch
 dropwize.ch
 dropwonder.ch
@@ -9017,7 +9016,6 @@ drucker-doktor.ch
 drucker-fachmann.ch
 drucker-kaufen.ch
 drucker-marktplatz.ch
-drucker-onlineshop.ch
 drucker-papier.ch
 drucker-patrone.ch
 drucker-patronen-abo.ch
@@ -9580,7 +9578,6 @@ drueblatt.ch
 druechoenge.ch
 drueck-mi.ch
 drueck-top.ch
-drueckdich.ch
 druecken.ch
 drueckenfuersleben.ch
 drueckerin.ch
@@ -10119,6 +10116,7 @@ drya.ch
 dryad-interior.ch
 dryade.ch
 dryades.ch
+dryadis.ch
 dryadmar.ch
 dryage.ch
 dryaged.ch

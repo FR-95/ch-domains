@@ -2798,7 +2798,6 @@ praxis-gaja.ch
 praxis-galal.ch
 praxis-gammeter.ch
 praxis-gantenbein.ch
-praxis-gantner.ch
 praxis-ganz-gesund.ch
 praxis-ganzgesund.ch
 praxis-ganzheitlich.ch
@@ -4216,6 +4215,7 @@ praxis-samedan.ch
 praxis-samya.ch
 praxis-sana.ch
 praxis-sanare.ch
+praxis-sanatio.ch
 praxis-sanavia.ch
 praxis-sanavida.ch
 praxis-sanbao.ch
@@ -5911,6 +5911,7 @@ praxisgemeinschaft-thusis.ch
 praxisgemeinschaft-untertor.ch
 praxisgemeinschaft-vita.ch
 praxisgemeinschaft-viva.ch
+praxisgemeinschaft-winterthur.ch
 praxisgemeinschaft-witikon.ch
 praxisgemeinschaft-zentrum.ch
 praxisgemeinschaft-zentweg.ch
@@ -6404,6 +6405,7 @@ praxislink.ch
 praxislinth.ch
 praxislivingcare.ch
 praxislochmatter.ch
+praxisloesung.ch
 praxisloesungen.ch
 praxisloesungswerk.ch
 praxisloewenherz.ch
@@ -8555,7 +8557,6 @@ preiswert-bauen.ch
 preiswert-bestatter.ch
 preiswert-bestattung.ch
 preiswert-bestattungen.ch
-preiswert-kaufen.ch
 preiswert-mieten.ch
 preiswert-ubernachten.ch
 preiswert-uebernachten.ch
@@ -8668,6 +8669,7 @@ preludio.ch
 preludioeventi.ch
 preludium.ch
 preluna.ch
+preluxury.ch
 prem-access.ch
 prem-ium.ch
 prem.ch
@@ -10932,7 +10934,6 @@ presstory.ch
 presstourism.ch
 presstrade.ch
 presstv.ch
-pressum.ch
 pressur-by-anita.ch
 pressur-therapie.ch
 pressure-test.ch
@@ -10990,7 +10991,6 @@ prestahosting.ch
 prestaleader.ch
 prestalidaire.ch
 prestamaniak.ch
-prestamo.ch
 prestamos.ch
 prestampa.ch
 prestanet.ch
@@ -11104,6 +11104,7 @@ prestige-line.ch
 prestige-living-ag.ch
 prestige-living-assets.ch
 prestige-living.ch
+prestige-luxury.ch
 prestige-mobility-medcare.ch
 prestige-mode.ch
 prestige-news.ch
@@ -11453,7 +11454,6 @@ pretegino.ch
 pretel.ch
 pretelli.ch
 pretemoitonchat.ch
-pretend.ch
 pretendco.ch
 pretender.ch
 pretentreparticuliers.ch
@@ -12547,7 +12547,6 @@ pridi.ch
 pridikt.ch
 pridis.ch
 pridix.ch
-pridomo.ch
 pridomus.ch
 pridortraining.ch
 prids.ch
@@ -13329,6 +13328,7 @@ prime-crowd.ch
 prime-cycles.ch
 prime-day.ch
 prime-deluxe.ch
+prime-demolition.ch
 prime-dent.ch
 prime-desk.ch
 prime-detailing.ch
@@ -15112,7 +15112,6 @@ printech.ch
 printech3d.ch
 printecks.ch
 printect.ch
-printed-circuit-boards.ch
 printed-circuits.ch
 printed-in-aarau.ch
 printed-in-switzerland.ch
@@ -15121,7 +15120,6 @@ printed-lamp.ch
 printed.ch
 printedbyleon.ch
 printedcircuitboard.ch
-printedcircuitboards.ch
 printedelectronics.ch
 printedesign.ch
 printedinaarau.ch
@@ -16214,7 +16212,6 @@ prisma-traffix-solutions.ch
 prisma-trainer.ch
 prisma-wealth.ch
 prisma-werbetechnik.ch
-prisma-wil.ch
 prisma-world.ch
 prisma-zentrum.ch
 prisma.ch
@@ -16945,7 +16942,6 @@ private-affairs.ch
 private-ai.ch
 private-alpha.ch
 private-altersvorsorge.ch
-private-amateurluder.ch
 private-angels.ch
 private-anlageberatung.ch
 private-apartments.ch
@@ -17245,6 +17241,7 @@ privatebankingmagazine.ch
 privatebankingschool.ch
 privatebankingschweiz.ch
 privatebankingswitzerland.ch
+privatebankswiss.ch
 privatebankswitzerland.ch
 privatebea.ch
 privateberatung-bernaugmbh.ch
@@ -17700,6 +17697,7 @@ privatespa-sg.ch
 privatespa.ch
 privatespace.ch
 privatesparadies.ch
+privatespazurich.ch
 privatesphere.ch
 privatespitex.ch
 privatesport.ch
@@ -18301,6 +18299,7 @@ privera.ch
 priverion.ch
 priverionservices.ch
 priverna.ch
+privero.ch
 prives-ventes.ch
 privesc.ch
 privest.ch
@@ -19027,6 +19026,9 @@ pro-canalba.ch
 pro-cane.ch
 pro-canto.ch
 pro-car.ch
+pro-care-luzern.ch
+pro-care-schweiz.ch
+pro-care-swiss.ch
 pro-care.ch
 pro-cargo.ch
 pro-carrelage.ch
@@ -19654,6 +19656,7 @@ pro-raumentwicklung.ch
 pro-raumplanung.ch
 pro-re.ch
 pro-rea.ch
+pro-realxpert.ch
 pro-regio-bern.ch
 pro-regio.ch
 pro-region.ch
@@ -20106,6 +20109,7 @@ proadiabatic.ch
 proadicta.ch
 proadmin.ch
 proadministration.ch
+proadmis.ch
 proads.ch
 proads24.ch
 proadultus.ch
@@ -20979,7 +20983,6 @@ procarona.ch
 procarosa.ch
 procarpets.ch
 procarrelage.ch
-procarreweb.ch
 procarro.ch
 procars-swiss.ch
 procars.ch
@@ -22297,7 +22300,6 @@ produkte-fotograf.ch
 produkte-glarnerland.ch
 produkte-haftung.ch
 produkte-innovativ.ch
-produkte-nachhaltig.ch
 produkte-pr.ch
 produkte-shop.ch
 produkte-videos.ch
@@ -22519,6 +22521,7 @@ produxion.ch
 produze.ch
 produzent.ch
 produzenten-berner-oberland.ch
+produzenten.ch
 produzentenschule.ch
 produzierende-landwirtschaft.ch
 produziertausschweizerholz.ch
@@ -22617,7 +22620,6 @@ proequishop.ch
 proequitrans.ch
 proequity.ch
 proerigo.ch
-proero.ch
 proerp.ch
 proes.ch
 proescort.ch
@@ -24701,7 +24703,6 @@ programyouthandmusic.ch
 prograna.ch
 prograndsaintbernard.ch
 prograndson.ch
-prograss.ch
 progravur.ch
 progredi.ch
 progredia.ch
@@ -24948,6 +24949,7 @@ prohospservice.ch
 prohost-networks.ch
 prohost.ch
 prohosting.ch
+prohotel.ch
 prohr.ch
 prohuf.ch
 prohug.ch
@@ -25226,6 +25228,7 @@ project-talents.ch
 project-telesca.ch
 project-think-twice.ch
 project-turnaround.ch
+project-uap.ch
 project-vanlife.ch
 project-wildlife.ch
 project-x.ch
@@ -25578,6 +25581,7 @@ projectteam.ch
 projecttech.ch
 projecttempo.ch
 projecttrajectory.ch
+projectuap.ch
 projectum-one.ch
 projectum.ch
 projectumone.ch
@@ -25635,7 +25639,6 @@ projekt-coeurdor.ch
 projekt-consulting.ch
 projekt-d-portal.ch
 projekt-datenbank.ch
-projekt-demo.ch
 projekt-design.ch
 projekt-dreilinden.ch
 projekt-eicher.ch
@@ -26363,7 +26366,6 @@ projet-event.ch
 projet-fly.ch
 projet-franxini.ch
 projet-gc.ch
-projet-horaire.ch
 projet-i.ch
 projet-immo.ch
 projet-impact.ch
@@ -27418,6 +27420,8 @@ prometriq.ch
 promevent.ch
 promevia.ch
 promex.ch
+promexis-group.ch
+promexis.ch
 promfr.ch
 promi-baden.ch
 promi-beizer.ch
@@ -27783,7 +27787,6 @@ promolac.ch
 promold.ch
 promoleader.ch
 promoleather.ch
-promolid.ch
 promolink-seo.ch
 promolink.ch
 promolino.ch
@@ -28335,6 +28338,7 @@ promptproof.ch
 promptr.ch
 promptrea.ch
 prompts.ch
+prompts4teachers.ch
 promptscout.ch
 promptseal.ch
 promptseo.ch
@@ -29589,7 +29593,6 @@ proprietairesmag.ch
 proprietaperpiani.ch
 proprietario-della-migros.ch
 proprietas.ch
-proprietasag.ch
 propriete-industrielle.ch
 propriete-intellectuelle.ch
 propriete-magnolia.ch
@@ -33324,7 +33327,6 @@ prsc.ch
 prscooterparts.ch
 prsdepot.ch
 prsdh.ch
-prsdv.ch
 prsearch.ch
 prservice.ch
 prses.ch

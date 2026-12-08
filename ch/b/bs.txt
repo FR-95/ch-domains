@@ -42,6 +42,7 @@ bs-biberist.ch
 bs-birs.ch
 bs-bl-nein-zu-nobillag.ch
 bs-bl.ch
+bs-blacksheep.ch
 bs-bodenbau.ch
 bs-bodenschleifen.ch
 bs-broker.ch
@@ -290,7 +291,6 @@ bsa-ag.ch
 bsa-akademie.ch
 bsa-architecture.ch
 bsa-basel.ch
-bsa-bau.ch
 bsa-bern.ch
 bsa-ch.ch
 bsa-classic.ch

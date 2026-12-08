@@ -46,7 +46,6 @@ ag-ent.ch
 ag-fiduciaire.ch
 ag-forensik.ch
 ag-frisch.ch
-ag-fs.ch
 ag-fuer-innenausbau.ch
 ag-fuer-landschaft.ch
 ag-fuer-steuerberatung.ch
@@ -187,7 +186,6 @@ ag-zurzach.ch
 ag.ch
 ag0.ch
 ag1.ch
-ag11summits.ch
 ag13.ch
 ag17.ch
 ag2.ch
@@ -675,6 +673,7 @@ age-care.ch
 age-check.ch
 age-coaching.ch
 age-coin.ch
+age-conseils.ch
 age-elements.ch
 age-en-ciel.ch
 age-engineering.ch
@@ -794,11 +793,13 @@ agelec.ch
 agelektrotechnik.ch
 agelem.ch
 ageless-cosmedics.ch
+ageless-dating.ch
 ageless-performance.ch
 ageless-society.ch
 ageless.ch
 ageless4you.ch
 agelessbeauty.ch
+agelessdating.ch
 agelesslacure.ch
 agelessretinol.ch
 agelesswoman.ch
@@ -1667,6 +1668,7 @@ agendae.ch
 agendaenergie.ch
 agendaenligne.ch
 agendaeventi.ch
+agendafacile.ch
 agendafcv-vwg.ch
 agendafor.ch
 agendaforestier.ch
@@ -2471,7 +2473,6 @@ agenturkoch.ch
 agenturkontur.ch
 agenturkristig.ch
 agenturleistungsvertrag.ch
-agenturleiter.ch
 agenturliste.ch
 agenturlos.ch
 agenturmarkt.ch
@@ -2777,7 +2778,6 @@ agg-architecture.ch
 agg-ge.ch
 agg-geneve.ch
 agg.ch
-agga.ch
 aggarchitects.ch
 aggarwal-food.ch
 aggarwal-foods.ch
@@ -4027,7 +4027,6 @@ agora-kolleg.ch
 agora-learning.ch
 agora-magazin.ch
 agora-market.ch
-agora-media.ch
 agora-music.ch
 agora-nbh.ch
 agora-neo.ch

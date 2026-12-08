@@ -124,6 +124,7 @@ place4music.ch
 place4you.ch
 placealessentiel.ch
 placeapprentissage.ch
+placeasia.ch
 placeauspectacle.ch
 placeauxenfants.ch
 placeauxfamilles.ch
@@ -286,6 +287,7 @@ placetwist.ch
 placeup.ch
 placeview.ch
 placevisiteurs.ch
+placewise.ch
 placeworkers.ch
 placex.ch
 placeyourorder.ch
@@ -543,6 +545,7 @@ plaiplus.ch
 plaique.ch
 plair-server-1.ch
 plair.ch
+plaisance-yverdon.ch
 plaisance.ch
 plaisir-des-saveurs.ch
 plaisir-et-sante.ch
@@ -613,7 +616,6 @@ plakat-online.ch
 plakat-pro.ch
 plakat-raum-gesellschaft.ch
 plakat-service.ch
-plakat-shop.ch
 plakat-verkauft.ch
 plakat-wahlwerbung.ch
 plakat-werbung.ch
@@ -682,7 +684,6 @@ plakatscout.ch
 plakatscout24.ch
 plakatselect.ch
 plakatservice.ch
-plakatshop.ch
 plakatshop24.ch
 plakatstaender-miete.ch
 plakatstaender.ch
@@ -800,7 +801,6 @@ plan-cul-berne.ch
 plan-cul-beurette.ch
 plan-cul-black.ch
 plan-cul-cougar.ch
-plan-cul-en-suisse.ch
 plan-cul-facile.ch
 plan-cul-fribourg.ch
 plan-cul-gay.ch
@@ -1386,6 +1386,7 @@ plandolt-home.ch
 plandrive.ch
 plandruck.ch
 plandujeu.ch
+plandunsoir.ch
 plandurgence.ch
 plandurion.ch
 plane-b.ch
@@ -2275,6 +2276,7 @@ planmax.ch
 planme.ch
 planmeca.ch
 planmeister.ch
+planmentor.ch
 planmetric.ch
 planmi.ch
 planmitkonzept.ch
@@ -2441,6 +2443,7 @@ planq-geneve.ch
 planq-jura.ch
 planq-management.ch
 planq-neuchatel.ch
+planq-suisse.ch
 planq-valais.ch
 planq-vaud.ch
 planq.ch
@@ -3471,7 +3474,6 @@ plastic.ch
 plastica.ch
 plastical.ch
 plasticant-mobilo.ch
-plasticard.ch
 plasticaremballages.ch
 plasticase.ch
 plasticavenir.ch
@@ -3587,7 +3589,6 @@ plastikhaus.ch
 plastikkarten-bedrucken.ch
 plastikkarten.ch
 plastikkartendruck.ch
-plastikkartenshop.ch
 plastikkompass.ch
 plastikleuchten.ch
 plastiklos.ch
@@ -3946,6 +3947,7 @@ platform-hub.ch
 platform-human-trafficking.ch
 platform-j.ch
 platform-of-switzerland.ch
+platform-tunes.ch
 platform-x.ch
 platform.ch
 platform01a.ch
@@ -4459,6 +4461,7 @@ plattenleger-wil.ch
 plattenleger-winterthur.ch
 plattenleger-wmp.ch
 plattenleger-zuerich.ch
+plattenleger-zuerichsee.ch
 plattenleger-zuzwil.ch
 plattenleger.ch
 plattenleger24.ch
@@ -5932,7 +5935,6 @@ pleasuresound.ch
 pleasurespots.ch
 pleasurewithkaterina.ch
 pleasureyachts.ch
-pleasy.ch
 pleasypay.ch
 pleat.ch
 pleatco.ch
@@ -6855,6 +6857,7 @@ plomberiesanitaire.ch
 plomberiesuisse.ch
 plombier--geneve.ch
 plombier-a-lausanne.ch
+plombier-bellevue.ch
 plombier-carouge.ch
 plombier-chauffagiste-geneve.ch
 plombier-chauffagiste.ch
@@ -7712,6 +7715,7 @@ plugandautomate.ch
 plugandbar.ch
 plugandblog.ch
 plugandcall.ch
+plugandgame.ch
 plugandgo.ch
 plugandhire.ch
 plugandphone.ch

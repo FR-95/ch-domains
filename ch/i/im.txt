@@ -14,7 +14,6 @@ im-alter-zuhause-leben.ch
 im-alter.ch
 im-althaus.ch
 im-amerika.ch
-im-angebot.ch
 im-angelrain.ch
 im-annagarten.ch
 im-architektur.ch
@@ -345,7 +344,6 @@ im-trauerfall.ch
 im-tuell.ch
 im-unterdorf.ch
 im-unterstein.ch
-im-verkauf.ch
 im-viadukt.ch
 im-vs.ch
 im-wald-baden.ch
@@ -458,6 +456,9 @@ imadeo.ch
 imaderm.ch
 imadev.ch
 imadhasan.ch
+imadis-groupe.ch
+imadis-ts.ch
+imadis.ch
 imadix.ch
 imadjane.ch
 imadmd.ch
@@ -535,7 +536,6 @@ image-rad.ch
 image-s.ch
 image-schrift.ch
 image-schweiz.ch
-image-seminare.ch
 image-skincare.ch
 image-stacking.ch
 image-stilberatung.ch
@@ -1668,7 +1668,6 @@ imecon.ch
 imecup.ch
 imed-basel.ch
 imed-experts.ch
-imed-jarrar.ch
 imed-massage.ch
 imed-medical.ch
 imed-schweiz.ch
@@ -1676,6 +1675,7 @@ imed.ch
 imeda.ch
 imedaille.ch
 imedasarl.ch
+imedbern.ch
 imedco.ch
 imedcoshielding.ch
 imeddent.ch
@@ -3146,6 +3146,7 @@ immersivtheater.ch
 immerso.ch
 immersommer.ch
 immerstaubli.ch
+immerstrom.ch
 immersuchend.ch
 immersvisio.ch
 immertag.ch
@@ -3321,7 +3322,6 @@ immo-allegra.ch
 immo-alliance.ch
 immo-allianz.ch
 immo-allrounding.ch
-immo-almanach.ch
 immo-alpes.ch
 immo-alpin.ch
 immo-alpine.ch
@@ -3508,7 +3508,6 @@ immo-com.ch
 immo-commercial.ch
 immo-community.ch
 immo-compare.ch
-immo-compendium.ch
 immo-compta.ch
 immo-con.ch
 immo-concept-sa.ch
@@ -4571,6 +4570,7 @@ immo24app.ch
 immo24invest.ch
 immo24scout.ch
 immo24spanien.ch
+immo24swiss.ch
 immo25.ch
 immo26.ch
 immo27.ch
@@ -4716,7 +4716,6 @@ immoall.ch
 immoallianz.ch
 immoallroundcare.ch
 immoallrounding.ch
-immoalmanach.ch
 immoalp.ch
 immoalpes.ch
 immoalpha.ch
@@ -5132,7 +5131,6 @@ immobilien-ai.ch
 immobilien-aktiengesellschaft.ch
 immobilien-albanien.ch
 immobilien-aletsch.ch
-immobilien-almanach.ch
 immobilien-am-balaton.ch
 immobilien-am-bodensee.ch
 immobilien-ambord.ch
@@ -5827,7 +5825,6 @@ immobilienagenturbern.ch
 immobilienagenturen.ch
 immobilienagenturprofi.ch
 immobilienakte.ch
-immobilienalmanach.ch
 immobilienambodensee.ch
 immobilienambord.ch
 immobilienamsee.ch
@@ -6481,6 +6478,7 @@ immobilienrente-luzern.ch
 immobilienrente-plus.ch
 immobilienrente-schweiz.ch
 immobilienrente-zuerich.ch
+immobilienrente.ch
 immobilienrente24.ch
 immobilienrenteplus.ch
 immobilienreport.ch
@@ -7330,7 +7328,6 @@ immocolor.ch
 immocom.ch
 immocomfort.ch
 immocomm.ch
-immocommercial.ch
 immocommerciaus.ch
 immocommerciaux.ch
 immocommunication.ch
@@ -7341,7 +7338,6 @@ immocompare.ch
 immocomparis.ch
 immocompas.ch
 immocompass.ch
-immocompendium.ch
 immocompta.ch
 immocon.ch
 immoconcept-immobilier.ch
@@ -7805,7 +7801,6 @@ immofrontiere.ch
 immofruend.ch
 immofuchs.ch
 immofuchs24.ch
-immofuchsbau-bewertung.ch
 immofuchsbau.ch
 immofuchsgruppe.ch
 immofuchslin.ch
@@ -8365,6 +8360,7 @@ immologo.ch
 immoloi.ch
 immolon.ch
 immolook.ch
+immoloom.ch
 immoloop.ch
 immolos.ch
 immolotse.ch
@@ -9814,6 +9810,7 @@ immovision5.ch
 immovision79.ch
 immovisionaire.ch
 immovisionbauag.ch
+immovisionen.ch
 immovisiongeneva.ch
 immovisiongeneve.ch
 immovisionplus.ch
@@ -11871,7 +11868,6 @@ importeur.ch
 importeure.ch
 importexa.ch
 importexpert.ch
-importexperts.ch
 importexport.ch
 importexportcracchiolo.ch
 importfahrzeuge.ch
@@ -12641,7 +12637,6 @@ improved-reading.ch
 improved.ch
 improveit.ch
 improvelife.ch
-improvement-group.ch
 improvement.ch
 improvementgroup.ch
 improvemyprofile.ch
@@ -13282,6 +13277,7 @@ imschachenhof49.ch
 imschattenderinsel.ch
 imschattenderpyramiden.ch
 imschaufenster.ch
+imschiff.ch
 imschild.ch
 imschlagerhimmel.ch
 imschmatt.ch

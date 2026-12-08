@@ -116,7 +116,6 @@ ns.alpnach-tourismus.ch
 ns.alto.ch
 ns.amipeonweb.ch
 ns.anidrom.ch
-ns.antifeu.ch
 ns.apnee.ch
 ns.aps-it.ch
 ns.aps.ch
@@ -588,7 +587,6 @@ ns01.pst-smartcity.ch
 ns01.pyle.ch
 ns01.rifit.ch
 ns01.rymedia.ch
-ns01.schulen-huenenberg.ch
 ns01.sednait.ch
 ns01.server-base.ch
 ns01.skvnet.ch
@@ -1362,7 +1360,6 @@ ns1.darkink.ch
 ns1.darryl.ch
 ns1.dasch.ch
 ns1.daskaufich.ch
-ns1.dasource.ch
 ns1.datahosting.ch
 ns1.datalizard.ch
 ns1.datanethosting.ch
@@ -2750,7 +2747,6 @@ ns1.obdtest.ch
 ns1.obicom.ch
 ns1.obilic.ch
 ns1.oblecta.ch
-ns1.ocartu.ch
 ns1.occschop.ch
 ns1.ochm.ch
 ns1.oeles-webdesign.ch
@@ -2852,6 +2848,7 @@ ns1.paus.ch
 ns1.paymentspro.ch
 ns1.payroll-24.ch
 ns1.paysanssuisses.ch
+ns1.pbem.ch
 ns1.pc-fritz.ch
 ns1.pc-peinture-renovation.ch
 ns1.pcdog.ch
@@ -3748,7 +3745,6 @@ ns1.webagentur-website4u.ch
 ns1.webauftritt.ch
 ns1.webbooster.ch
 ns1.webcan.ch
-ns1.webcare.ch
 ns1.webcom-system.ch
 ns1.webcom-systems.ch
 ns1.webconcepts.ch
@@ -5962,7 +5958,6 @@ ns2.obicom.ch
 ns2.obilic.ch
 ns2.oblcom.ch
 ns2.oblecta.ch
-ns2.ocartu.ch
 ns2.occschop.ch
 ns2.ochm.ch
 ns2.oeles-webdesign.ch
@@ -6022,6 +6017,7 @@ ns2.overrea.ch
 ns2.ovx.ch
 ns2.owcd.ch
 ns2.owebdesign.ch
+ns2.owlet.ch
 ns2.owmit-dns.ch
 ns2.ownspace.ch
 ns2.oxyhelp.ch
@@ -6055,6 +6051,7 @@ ns2.paus.ch
 ns2.paymentspro.ch
 ns2.payroll-24.ch
 ns2.paysanssuisses.ch
+ns2.pbem.ch
 ns2.pc-fritz.ch
 ns2.pc-peinture-renovation.ch
 ns2.pcdog.ch
@@ -6933,7 +6930,6 @@ ns2.webagentur-website4u.ch
 ns2.webauftritt.ch
 ns2.webbooster.ch
 ns2.webcan.ch
-ns2.webcare.ch
 ns2.webcom-system.ch
 ns2.webcom-systems.ch
 ns2.webconcepts.ch

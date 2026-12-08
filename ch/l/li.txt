@@ -1231,7 +1231,6 @@ librairielacolombe.ch
 librairielalchemist.ch
 librairielameridienne.ch
 librairielamusiquedesmots.ch
-librairielecerisier.ch
 librairielevalentin.ch
 librairiemorges.ch
 librairiensanda.ch
@@ -1812,7 +1811,6 @@ licht-symphonie.ch
 licht-symposium.ch
 licht-tage.ch
 licht-tanz.ch
-licht-team.ch
 licht-technik.ch
 licht-tempel.ch
 licht-therapie.ch
@@ -1834,6 +1832,7 @@ licht-wandel.ch
 licht-wecker.ch
 licht-weg.ch
 licht-wege.ch
+licht-wellen.ch
 licht-welten.ch
 licht-werbung.ch
 licht-werk.ch
@@ -1966,8 +1965,6 @@ lichtbringer.ch
 lichtbruecke-thurgau.ch
 lichtbruecke.ch
 lichtbrunnen.ch
-lichtbuero.ch
-lichtbureau.ch
 lichtburg.ch
 lichtbus.ch
 lichtcenter.ch
@@ -2764,6 +2761,7 @@ lichtwert.ch
 lichtwerte.ch
 lichtwesen.ch
 lichtwinkel.ch
+lichtwirken.ch
 lichtwirkung.ch
 lichtwissen.ch
 lichtwissenrs.ch
@@ -4706,6 +4704,7 @@ liegenschaftsunterhalt.ch
 liegenschaftsverkauf.ch
 liegenschaftsvermarkter.ch
 liegenschaftsvermarktung.ch
+liegenschaftsvermittler.ch
 liegenschaftsvermittlung.ch
 liegenschaftsvermittlungen.ch
 liegenschaftsverwalter-luzern.ch
@@ -6030,7 +6029,6 @@ lifepointe.ch
 lifepointreinach.ch
 lifepointreinachreinach.ch
 lifepoints.ch
-lifeporn.ch
 lifeportal.ch
 lifeposhop.ch
 lifepospeicher.ch
@@ -10771,6 +10769,7 @@ lina-boegli.ch
 lina-cosmetics.ch
 lina-cura.ch
 lina-emilia.ch
+lina-frisch.ch
 lina-heintel.ch
 lina-hundekurse.ch
 lina-hundeshop.ch
@@ -12327,6 +12326,7 @@ lineaverde.ch
 lineavi.ch
 lineavita.ch
 lineavitae.ch
+lineavivapavimenti.ch
 lineavocats.ch
 lineaweb.ch
 linebak.ch
@@ -13389,7 +13389,6 @@ linkplace.ch
 linkplan.ch
 linkplanet.ch
 linkpoint.ch
-linkpou.ch
 linkpro.ch
 linkqr.ch
 linkquay.ch
@@ -13671,6 +13670,7 @@ linopinee.ch
 linoplex.ch
 linoq.ch
 linoqworkwear.ch
+linor.ch
 linora-familienbegleitung.ch
 linora-familienberatung.ch
 linora-health.ch
@@ -16116,6 +16116,7 @@ lisadeste.ch
 lisadiethelm.ch
 lisadumermuth.ch
 lisae.ch
+lisaecclesie.ch
 lisaeclore.ch
 lisaecoelegance.ch
 lisaedels.ch
@@ -17745,7 +17746,6 @@ littlebobrand.ch
 littlebohem.ch
 littlebookworms.ch
 littlebox.ch
-littlebrazil.ch
 littlebricklane.ch
 littlebroadway.ch
 littlebubba.ch
@@ -18083,6 +18083,7 @@ littlescientists.ch
 littleseasons.ch
 littlesecrets.ch
 littlesem.ch
+littleshadowdefenders.ch
 littleshoeatelier.ch
 littleshoes.ch
 littleshop.ch
@@ -19037,6 +19038,7 @@ livemarketing.ch
 livemarketingservices.ch
 livemarkets.ch
 livemask.ch
+livemasking.ch
 livemaster.ch
 livematch.ch
 livematters.ch
@@ -19187,6 +19189,7 @@ liver-viewer-3d.ch
 liver.ch
 livera-agency.ch
 livera.ch
+liveradar.ch
 liveradio.ch
 liverail.ch
 liveramp.ch
@@ -20432,6 +20435,7 @@ livotido.ch
 livox.ch
 livplus.ch
 livq.ch
+livr.ch
 livra-epicerie.ch
 livra-kiosque.ch
 livra-magasin.ch
@@ -20440,6 +20444,7 @@ livra.ch
 livrables.ch
 livraeber.ch
 livraison-bois-romandie.ch
+livraison-bois.ch
 livraison-bouquet-roses-geneve.ch
 livraison-de-fleurs.ch
 livraison-express.ch
@@ -20447,7 +20452,6 @@ livraison-fleurs-geneve.ch
 livraison-mondiale.ch
 livraison-oxygene.ch
 livraison.ch
-livraisonavelo.ch
 livraisondecannabis.ch
 livraisondo.ch
 livraisonexpress.ch
@@ -20462,7 +20466,6 @@ livrano-group.ch
 livrano.ch
 livranotax.ch
 livrapharma.ch
-livraria-camoes.ch
 livrariaeloah.ch
 livrariamoria.ch
 livras.ch

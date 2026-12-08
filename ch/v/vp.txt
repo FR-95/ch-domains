@@ -36,6 +36,7 @@ vp-spitex.ch
 vp-srf.ch
 vp-summer-camp.ch
 vp-summercamp.ch
+vp-systems.ch
 vp-tpa.ch
 vp-voyage.ch
 vp-voyages.ch
@@ -187,7 +188,6 @@ vpk-zh.ch
 vpk.ch
 vpkh.ch
 vpki.ch
-vpkonkret.ch
 vpkre.ch
 vpkv.ch
 vpl-langnau.ch

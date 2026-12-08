@@ -482,7 +482,6 @@ sp-zh.ch
 sp-zofingen-mail.ch
 sp-zofingen.ch
 sp-zollikofen.ch
-sp-zollikon.ch
 sp-zuchwil.ch
 sp-zuerich.ch
 sp-zug-wahlen.ch
@@ -1404,6 +1403,7 @@ spaeter-ticino.ch
 spaeter-vorfabrikation.ch
 spaeter.ch
 spaeterzahlen.ch
+spaetglueck.ch
 spaetgotik.ch
 spaeth-coaching.ch
 spaeth-holding.ch
@@ -1876,6 +1876,7 @@ spange-duebendorf.ch
 spange-frauenfeld.ch
 spange-horgen.ch
 spange-lyss.ch
+spange-oensingen.ch
 spange-ost.ch
 spange-stans.ch
 spange-wetzikon.ch
@@ -3292,7 +3293,6 @@ spatialcomputing.ch
 spatialdatahub.ch
 spatialdatascience.ch
 spatialdesign.ch
-spatialfinance.ch
 spatialforces.ch
 spatialidentity.ch
 spatialintelligence.ch
@@ -3939,7 +3939,6 @@ spear.ch
 spearbit.ch
 speare.ch
 spearhead-ag.ch
-spearhead-project.ch
 spearhead.ch
 spearheadag.ch
 spearman.ch
@@ -4390,6 +4389,7 @@ specksteinoefen.ch
 specksteinofen.ch
 specksteinofenbau.ch
 specksteinprodukte.ch
+speckstube.ch
 specktakel.ch
 specktreuhand.ch
 specktrum.ch
@@ -5476,6 +5476,7 @@ speicherbox.ch
 speichercheck.ch
 speichercheminee.ch
 speicherdiagnostik.ch
+speicherertrag.ch
 speicherguide.ch
 speicherheizung.ch
 speicherheizungen.ch
@@ -5512,6 +5513,7 @@ speichersysteme.ch
 speichert.ch
 speichertechnik.ch
 speicherung.ch
+speichervermarktung.ch
 speichervirtualisierung.ch
 speicherwerk.ch
 speichinger.ch
@@ -6325,6 +6327,7 @@ spesag.ch
 spesalute.ch
 spesan.ch
 spesaonline.ch
+spesaquit.ch
 spesasicura.ch
 spesaversdirect.ch
 spescha-ag.ch
@@ -8964,7 +8967,6 @@ spielmitraum.ch
 spielmitverantwortung.ch
 spielmix.ch
 spielmobil-dornach.ch
-spielmobil-miracolux.ch
 spielmobil-uster.ch
 spielmobil.ch
 spielmogul.ch
@@ -9365,6 +9367,7 @@ spielwetten.ch
 spielwiese.ch
 spielwiese24.ch
 spielwitz.ch
+spielwolke.ch
 spielwuerfel.ch
 spielwurm.ch
 spielxl.ch
@@ -9924,7 +9927,6 @@ spinalflow-schweiz.ch
 spinalflow-suisse.ch
 spinalflow-swiss.ch
 spinalflow-technique.ch
-spinalflow.ch
 spinalfloweaux-vives.ch
 spinalfloweauxvives.ch
 spinalflowgeneva.ch
@@ -10497,6 +10499,7 @@ spinnhirni.ch
 spinni-event.ch
 spinni-jona.ch
 spinni.ch
+spinniareal.ch
 spinning-bike.ch
 spinning.ch
 spinningflow.ch
@@ -10659,6 +10662,7 @@ spinshot.ch
 spinshotsports.ch
 spinsi-wedding.ch
 spinsi.ch
+spinsilo.ch
 spinsino-casino.ch
 spinsino-online.ch
 spinsino.ch
@@ -10683,7 +10687,6 @@ spinstar.ch
 spinstation.ch
 spinstations.ch
 spinstationx.ch
-spinstein-casino.ch
 spinstein-ch.ch
 spinstein.ch
 spinsteincasino.ch
@@ -10764,6 +10767,7 @@ spinyrush.ch
 spinyrushcasino.ch
 spinz.ch
 spinzcasino.ch
+spinzeen.ch
 spinzen-casino.ch
 spinzen-ch.ch
 spinzen.ch
@@ -12487,7 +12491,6 @@ spitex-horgen.ch
 spitex-horw.ch
 spitex-hotline.ch
 spitex-hp.ch
-spitex-hsap.ch
 spitex-huber.ch
 spitex-huenenberg.ch
 spitex-huettikon.ch
@@ -14404,6 +14407,7 @@ splocarnese.ch
 sploit.ch
 sploitguard.ch
 splom.ch
+splonk.ch
 sploob.ch
 sploomy.ch
 splot.ch
@@ -17530,7 +17534,6 @@ sports-ce.ch
 sports-check.ch
 sports-chrono.ch
 sports-club-support.ch
-sports-club.ch
 sports-connect.ch
 sports-connection.ch
 sports-corporate-geneva.ch
@@ -19804,7 +19807,6 @@ sprecher23.ch
 sprecherag.ch
 sprecheragentur.ch
 sprecheraufnahmen.ch
-sprecherausbildung.ch
 sprecherbaumanagement.ch
 sprecherbiohof.ch
 sprecherbude.ch
@@ -19826,6 +19828,7 @@ sprecherschmid.ch
 sprecherschneider.ch
 sprecherschuh.ch
 sprecherschule.ch
+sprechersecurity.ch
 sprechersport.ch
 sprecherstimme.ch
 sprechersuche.ch
@@ -20377,7 +20380,6 @@ sprinklerplaner.ch
 sprinklerplanung.ch
 sprinklerschule.ch
 sprinklerschutz.ch
-sprinklersystem.ch
 sprinklertank.ch
 sprinklertechnik.ch
 sprinklerventil.ch

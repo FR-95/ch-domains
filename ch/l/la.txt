@@ -129,7 +129,6 @@ la-boite-de-couleurs.ch
 la-boite-de-pandore.ch
 la-boite-immo.ch
 la-boite-o-services.ch
-la-boite-pizza.ch
 la-boite-sauvage.ch
 la-boite.ch
 la-bomboniera.ch
@@ -594,6 +593,7 @@ la-fayette.ch
 la-fb.ch
 la-fe.ch
 la-fed.ch
+la-fee-beaute.ch
 la-fee-du-petit-chien.ch
 la-fee-o-pattes.ch
 la-fem.ch
@@ -2854,7 +2854,6 @@ labernetz.ch
 laberni.ch
 labernoise.ch
 laberochale.ch
-laberoche.ch
 laberon.ch
 laberra.ch
 laberry.ch
@@ -2995,6 +2994,7 @@ labilletterielive.ch
 labilmitstil.ch
 labimmo.ch
 labimmoa.ch
+labimmobilien.ch
 labin.ch
 labinch.ch
 labinda.ch
@@ -3027,7 +3027,6 @@ labiquette.ch
 labirinto.ch
 labirolande.ch
 labirraria.ch
-labirse.ch
 labis.ch
 labiscoteca.ch
 labiscotte.ch
@@ -3137,7 +3136,6 @@ labo-life.ch
 labo-longevite.ch
 labo-meb.ch
 labo-mgd.ch
-labo-miki.ch
 labo-o-kloth.ch
 labo-o-kult.ch
 labo-one.ch
@@ -6067,6 +6065,7 @@ lacouturelecho.ch
 lacouverturelestee.ch
 lacovi.ch
 lacpoltrona.ch
+lacpost.ch
 lacproduction.ch
 lacpure.ch
 lacq.ch
@@ -9861,6 +9860,7 @@ lagrimadeouro.ch
 lagrimasnegras.ch
 lagrimpe.ch
 lagrio.ch
+lagrion.ch
 lagriotte-villars.ch
 lagriottiere.ch
 lagrippe.ch
@@ -11005,7 +11005,6 @@ lakesidecab.ch
 lakesidecafe.ch
 lakesidecapital.ch
 lakesidecars.ch
-lakesidechapel.ch
 lakesideclassics.ch
 lakesidecollection.ch
 lakesideconcierge.ch
@@ -17445,7 +17444,6 @@ lanzarchitekten.ch
 lanzaro.ch
 lanzarocco.ch
 lanzarogroup.ch
-lanzarone.ch
 lanzarote-finca.ch
 lanzarote-investments.ch
 lanzarote-villa.ch
@@ -17806,6 +17804,7 @@ lapattedor.ch
 lapattedubonheur.ch
 lapattepositive.ch
 lapauline.ch
+lapausa.ch
 lapause.ch
 lapausebeaute.ch
 lapausegourmande.ch
@@ -17941,7 +17940,6 @@ laperlerart.ch
 laperleswiss.ch
 laperlina.ch
 laperlita.ch
-lapermanence.ch
 lapermanencephysio.ch
 lapero-aulac.ch
 lapero-bar.ch
@@ -18431,6 +18429,7 @@ laporteducoeur.ch
 laporteduscex.ch
 laporteouverte.ch
 laportineria.ch
+laportion.ch
 laposch.ch
 lapose.ch
 lapost.ch
@@ -20907,6 +20906,7 @@ laser-printer.ch
 laser-processing-head.ch
 laser-proktologie.ch
 laser-promed.ch
+laser-pur.ch
 laser-rapide.ch
 laser-reiniger.ch
 laser-reinigung-schweiz.ch
@@ -21442,6 +21442,8 @@ laserproktologie.ch
 laserpuls.ch
 laserpuncture.ch
 laserpunkt.ch
+laserpur.ch
+laserpure.ch
 laserqueens.ch
 laserquellen.ch
 laserra.ch
@@ -21595,6 +21597,7 @@ laserteil4you.ch
 laserteile-247.ch
 laserteile-online.ch
 laserteile.ch
+laserteile24.ch
 laserteile247.ch
 laserteile4you.ch
 laserteileonline.ch
@@ -21791,7 +21794,6 @@ lashextensions.ch
 lashezurich.ch
 lashfee.ch
 lashflash.ch
-lashfood.ch
 lashgala.ch
 lashicon.ch
 lashilebeauty.ch
@@ -23037,7 +23039,6 @@ lateliercomptable.ch
 latelierconfidentieldelimmobilier.ch
 latelierconseil.ch
 lateliercosmethique.ch
-lateliercosmetique.ch
 lateliercossonay.ch
 lateliercotonfil.ch
 lateliercrealuce.ch
@@ -23919,6 +23920,7 @@ latsissette.ch
 latsminute.ch
 latsos.ch
 lattafa-europe.ch
+lattaque-transports.ch
 lattarulo.ch
 lattbach.ch
 latte-art.ch
@@ -24498,6 +24500,7 @@ laufbahnplaner.ch
 laufbahnplanung-online.ch
 laufbahnplanung.ch
 laufbahnpolizei.ch
+laufbahnportal.ch
 laufbahnpraxis-rj.ch
 laufbahnpraxis.ch
 laufbahnprofi.ch
@@ -24837,7 +24840,6 @@ laugging.ch
 laugh.ch
 laughandlearn.ch
 laughing.ch
-laughinglemon.ch
 laughly.ch
 laughter-yoga.ch
 laughteryoga.ch
@@ -25021,6 +25023,7 @@ lauper-ag.ch
 lauper-art.ch
 lauper-beratung.ch
 lauper-computing.ch
+lauper-consulting.ch
 lauper-dev.ch
 lauper-ducret.ch
 lauper-immobilien.ch
@@ -26086,6 +26089,7 @@ laurinzoellig.ch
 laurio.ch
 lauriola.ch
 laurion.ch
+laurique.ch
 lauriramaj.ch
 lauris.ch
 laurisilva-health.ch
@@ -26189,6 +26193,7 @@ lausanne-dentistes.ch
 lausanne-discgolf.ch
 lausanne-divorce.ch
 lausanne-domiciliations.ch
+lausanne-drone.ch
 lausanne-eau-solidaire.ch
 lausanne-eau.ch
 lausanne-email.ch
@@ -27253,6 +27258,7 @@ lavella.ch
 lavelle.ch
 lavellesuisse.ch
 lavelli.ch
+lavelo.ch
 lavelopostale-calculateur.ch
 lavelopostale-commande.ch
 lavelopostale.ch
@@ -27905,6 +27911,7 @@ lavori.ch
 lavoria.ch
 lavoricreativi.ch
 lavoridicostruzione.ch
+lavoriedili.ch
 lavoriedilisb.ch
 lavoriforestali.ch
 lavoriingessoepittura.ch
@@ -28668,7 +28675,6 @@ layer8problem.ch
 layer8security.ch
 layer9.ch
 layera.ch
-layerart.ch
 layerbuilds.ch
 layerbylayer.ch
 layercake-consulting.ch

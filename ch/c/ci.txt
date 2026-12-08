@@ -1846,7 +1846,6 @@ cindycandrian.ch
 cindychurch.ch
 cindycina.ch
 cindycofano.ch
-cindycollaud.ch
 cindycrawford.ch
 cindydavid.ch
 cindydavies.ch
@@ -2738,6 +2737,7 @@ cinquep.ch
 cinquequarti.ch
 cinquequartiband.ch
 cinquequattro.ch
+cinquerosso.ch
 cinquerrui.ch
 cinquesensi-vinotecario.ch
 cinquesensi.ch
@@ -3490,6 +3490,7 @@ circularmattress.ch
 circularminds.ch
 circularmonday.ch
 circularplace.ch
+circularplaceswiss.ch
 circularplatform.ch
 circularplattform.ch
 circularquest.ch
@@ -5660,7 +5661,6 @@ cityoutlet.ch
 cityoutlook.ch
 citypadel.ch
 citypadellugano.ch
-citypages.ch
 cityparcour.ch
 cityparcours.ch
 citypark.ch

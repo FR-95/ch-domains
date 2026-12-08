@@ -63,6 +63,8 @@ my-amag.ch
 my-amc.ch
 my-ame.ch
 my-amygdala.ch
+my-ana-pro.ch
+my-ana.ch
 my-angebot.ch
 my-angel.ch
 my-animal-sitting.ch
@@ -1078,6 +1080,7 @@ my-lunch-card.ch
 my-lunch-check.ch
 my-lunch.ch
 my-luxury.ch
+my-luzern.ch
 my-lyft.ch
 my-m-cumulus.ch
 my-madness.ch
@@ -2141,6 +2144,7 @@ myaboabo.ch
 myabu.ch
 myac.ch
 myacademypmi.ch
+myacalendar.ch
 myacc.ch
 myaccelerator.ch
 myaccendo.ch
@@ -2262,7 +2266,6 @@ myaiwritting.ch
 myajilon.ch
 myakkupoint.ch
 myaksapac.ch
-myaktienfonds.ch
 myal.ch
 myalabor.ch
 myaladdingroup.ch
@@ -2333,6 +2336,7 @@ myamericanshop.ch
 myamino.ch
 myammo.ch
 myana.ch
+myanapro.ch
 myanarrative.ch
 myandermatt.ch
 myandermattguide.ch
@@ -4982,7 +4986,6 @@ myengineer.ch
 myengineerjob.ch
 myengitec.ch
 myenglish.ch
-myenglishbookshop.ch
 myenglishdrill.ch
 myenglishschool.ch
 myenglishtutor.ch
@@ -5466,7 +5469,6 @@ myfollowapp.ch
 myfollower.ch
 myfollowers.ch
 myfon.ch
-myfond.ch
 myfondation-suisa.ch
 myfonds.ch
 myfondue.ch
@@ -5490,6 +5492,7 @@ myfoodimpact.ch
 myfoodlife.ch
 myfoodoffice.ch
 myfoodpics.ch
+myfoodplan.ch
 myfoodprillyprilly.ch
 myfoodprofile.ch
 myfoods-eventplaner.ch
@@ -7313,6 +7316,7 @@ mylife-online.ch
 mylife.ch
 mylife24.ch
 mylife2go.ch
+mylife365.ch
 mylife72.ch
 mylifeag.ch
 mylifeapp.ch
@@ -8271,6 +8275,7 @@ mynethalb.ch
 mynetoffice.ch
 mynetstream.ch
 mynetversity.ch
+mynetwork.ch
 mynetworks.ch
 mynetworksupervisor.ch
 myneuro-nutrition.ch
@@ -8423,6 +8428,7 @@ mynttree.ch
 mynudgeplan.ch
 mynudgeplanbyxls.ch
 mynuface.ch
+mynumber.ch
 mynumberone.ch
 mynurse.ch
 mynursecare.ch
@@ -9613,6 +9619,7 @@ myr-ame.ch
 myr-digital.ch
 myr-iam.ch
 myr-milola.ch
+myr-or.ch
 myr.ch
 myra-designs.ch
 myra-maas.ch
@@ -10247,7 +10254,6 @@ myscaut.ch
 myscb.ch
 myscene.ch
 myscentcloud.ch
-myscents.ch
 mysch.ch
 myscha-chronicles.ch
 myscha.ch
@@ -11253,7 +11259,6 @@ mystorm.ch
 mystory.ch
 mystorymyshow.ch
 mystorytherapy.ch
-mystp.ch
 mystral.ch
 mystratolabs.ch
 mystrausak.ch
@@ -11268,7 +11273,6 @@ mystrius.ch
 mystrix.ch
 mystrohmeier.ch
 mystrom.ch
-mystromer.ch
 mystruki.ch
 mystruppi.ch
 mysts.ch
@@ -11479,7 +11483,6 @@ myswisscheese.ch
 myswisschoco.ch
 myswisschocolate.ch
 myswissclean.ch
-myswissclothing.ch
 myswisscloud.ch
 myswisscoin.ch
 myswisscom.ch
@@ -12574,6 +12577,7 @@ myveo.ch
 myveohire.ch
 myveonis.ch
 myver-sellerie.ch
+myvera.ch
 myverbier.ch
 myvergleich.ch
 myverilog.ch
@@ -13021,6 +13025,7 @@ myworkweare.ch
 myworld-lts.ch
 myworld-luxurytravelservices.ch
 myworld.ch
+myworld365.ch
 myworldisyours.ch
 myworldofcycling.ch
 myworldofjomalonelondon.ch

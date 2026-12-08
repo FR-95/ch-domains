@@ -162,6 +162,7 @@ pocketagency.ch
 pocketalk.ch
 pocketapp.ch
 pocketashtray.ch
+pocketbag.ch
 pocketbar.ch
 pocketbeef.ch
 pocketbike-shop.ch
@@ -307,13 +308,11 @@ pocol.ch
 pocoloco-casa-vacanza.ch
 pocoloco-lausanne.ch
 pocoloco-movida.ch
-pocoloco-shop.ch
 pocoloco-stars.ch
 pocoloco.ch
 pocoloco49.ch
 pocolocobike.ch
 pocolocofood.ch
-pocolocoshop.ch
 pocom.ch
 pocosport.ch
 pocotrading.ch
@@ -1467,6 +1466,7 @@ poestler.ch
 poestli-baltenswil.ch
 poestli-damammalisetta.ch
 poestli-dml.ch
+poestli-flums.ch
 poestli-lachen.ch
 poestli-langenthal.ch
 poestli-langnau.ch
@@ -2093,7 +2093,6 @@ pois.ch
 poischi.ch
 poischic.ch
 poischiche.ch
-poischiches.ch
 poise.ch
 poisehome.ch
 poisel.ch
@@ -2410,7 +2409,6 @@ poker-clock.ch
 poker-davos.ch
 poker-dealer.ch
 poker-en-ligne.ch
-poker-face.ch
 poker-faces.ch
 poker-haus.ch
 poker-helden.ch
@@ -5542,8 +5540,6 @@ polsterreinigung-zuerich.ch
 polsterreinigung-zurich.ch
 polsterreinigung.ch
 polsterreinigungen.ch
-polsterreinigungs.ch
-polsterreinigungsfirma.ch
 polsterreparatur.ch
 polsterschneiderei.ch
 polsterschopf.ch
@@ -5877,7 +5873,6 @@ polydesign.ch
 polydesign3d.ch
 polydesigner.ch
 polydesigner3d.ch
-polydesigns.ch
 polydesire.ch
 polydesk.ch
 polydias.ch
@@ -7059,6 +7054,7 @@ pomsky.ch
 pomskyswiss.ch
 pomsolution.ch
 pomsolutions.ch
+pomstudio.ch
 pomtava.ch
 pomu.ch
 pomucky.ch
@@ -9182,6 +9178,7 @@ porcelain-chronicles.ch
 porcelain.ch
 porcelainchronicles.ch
 porcelaine.ch
+porcelainedenyon.ch
 porcelainedeparis.ch
 porcelainfantasy.ch
 porcelanosa-suisse.ch
@@ -9582,7 +9579,6 @@ porsche-otv.ch
 porsche-ozs-anmeldung.ch
 porsche-ozs.ch
 porsche-parts.ch
-porsche-passionday-poster.ch
 porsche-passionday.ch
 porsche-racing.ch
 porsche-reisen.ch
@@ -11855,6 +11851,7 @@ post-reexpedition.ch
 post-relay.ch
 post-restaurant.ch
 post-roethenbach.ch
+post-ruettenen.ch
 post-safe.ch
 post-sanela.ch
 post-save.ch
@@ -12203,6 +12200,7 @@ posterfrizze.ch
 posterfuchs.ch
 posterguru.ch
 posterhase.ch
+posterhaus.ch
 posterino.ch
 posteriori.ch
 posteriq.ch
@@ -13529,6 +13527,7 @@ pourleclimat.ch
 pourlecollectif.ch
 pourlefutur.ch
 pourlegourmet.ch
+pourlelogement.ch
 pourlemeilleur.ch
 pourleplaisir.ch
 pourlesenfants.ch
@@ -14768,9 +14767,7 @@ powerofdevops.ch
 powerofelectricity.ch
 powerofengineering.ch
 powerofessence.ch
-poweroffice-shop.ch
 poweroffice.ch
-powerofficeshop.ch
 poweroffreedom.ch
 poweroffunk.ch
 powerofhumanity.ch

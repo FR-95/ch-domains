@@ -49,6 +49,7 @@ vi-vace.ch
 vi-valdi.ch
 vi-vert.ch
 vi-vest.ch
+vi-vo.ch
 vi-work.ch
 vi1x1.ch
 vi2.ch
@@ -411,7 +412,6 @@ viafier.ch
 viafix.ch
 viaflava.ch
 viafliesen.ch
-viaflux.ch
 viafoppettas.ch
 viafora.ch
 viaform.ch
@@ -803,6 +803,7 @@ viane.ch
 vianect.ch
 vianello.ch
 vianelo.ch
+vianelvo.ch
 vianero.ch
 vianesse-lingerie-swiss.ch
 vianesse.ch
@@ -1064,7 +1065,6 @@ viatypik.ch
 viatypique.ch
 viaud.ch
 viauni.ch
-viaurschweiz.ch
 viavac-services.ch
 viavac-vacuumlifting.ch
 viavac-vermietung.ch
@@ -1209,6 +1209,7 @@ vibe-studio.ch
 vibe.ch
 vibe4school.ch
 vibea.ch
+vibeable.ch
 vibeagency.ch
 vibeagent.ch
 vibeandcode.ch
@@ -1980,6 +1981,7 @@ victorfischer.ch
 victorgianella.ch
 victorgillioz.ch
 victorgiordani.ch
+victorgirardet.ch
 victorgoldschmidt.ch
 victorguillen.ch
 victorhugo.ch
@@ -1992,6 +1994,7 @@ victoria-avila.ch
 victoria-award.ch
 victoria-basel.ch
 victoria-bathory.ch
+victoria-bern.ch
 victoria-bleu.ch
 victoria-brig.ch
 victoria-ceramique.ch
@@ -3279,7 +3282,6 @@ videoreportage.ch
 videoreportagen.ch
 videorepublic.ch
 videoresume.ch
-videorockt.ch
 videos-a-la-demande.ch
 videos-auf-dvd.ch
 videos-box.ch
@@ -3301,7 +3303,6 @@ videoscope.ch
 videosdigitalisieren.ch
 videosduvalais.ch
 videosear.ch
-videosecrets.ch
 videoseite.ch
 videoselbsthilfe.ch
 videoselbsthilfegruppen.ch
@@ -5819,6 +5820,7 @@ villa12.ch
 villa1203.ch
 villa1566.ch
 villa166.ch
+villa1878.ch
 villa1905.ch
 villa1a-rueschlikon.ch
 villa1a.ch
@@ -6699,6 +6701,7 @@ villaunspunnen.ch
 villavals.ch
 villavaria.ch
 villavassereule.ch
+villavazerol.ch
 villavella.ch
 villavelvet.ch
 villaventana.ch
@@ -6759,6 +6762,7 @@ villaz2023.ch
 villaz24.ch
 villazen-spa.ch
 villazentara.ch
+villazita.ch
 villba-consulting.ch
 ville-au.ch
 ville-cyclable.ch
@@ -7048,7 +7052,6 @@ villotti.ch
 villoz-concept-bois.ch
 villoz-construction-bois.ch
 villoz.ch
-villozarchitecture.ch
 villringer-steuerberater.ch
 villstar.ch
 villtrans.ch
@@ -7164,7 +7167,6 @@ vimade-it.ch
 vimade.ch
 vimadeit.ch
 vimadent.ch
-vimage.ch
 vimagency.ch
 vimago-immo.ch
 vimago-immobilier.ch
@@ -9493,6 +9495,7 @@ vintrek.ch
 vintrica.ch
 vintrika.ch
 vintrolo.ch
+vintrop.ch
 vintropfin.ch
 vintrouvables.ch
 vintry.ch
@@ -10669,7 +10672,6 @@ vipret.ch
 viprey.ch
 viprins.ch
 viprint.ch
-viprivy.ch
 vipro.ch
 viprodesign.ch
 viproduction.ch
@@ -10731,6 +10733,7 @@ viptaxi24.ch
 viptaxiinterlaken.ch
 viptaxirheintal.ch
 viptaxiservice.ch
+viptgo.ch
 vipticket.ch
 viptickets.ch
 viptip.ch
@@ -11124,6 +11127,7 @@ virginievirginia.ch
 virginieweyermann.ch
 virginiewitz.ch
 virginip.ch
+virginlands.ch
 virginlive.ch
 virginmedia.ch
 virginmobile.ch
@@ -11627,7 +11631,6 @@ virtualedge.ch
 virtualeffect.ch
 virtualelements.ch
 virtualementvotre.ch
-virtualenes.ch
 virtualescaperoom.ch
 virtualestate.ch
 virtualetix.ch
@@ -12010,7 +12013,6 @@ virtuelles-haus.ch
 virtuelles-home-staging.ch
 virtuelles-kaufhaus.ch
 virtuelles-magenband.ch
-virtuelles-netzwerk.ch
 virtuelles-theater.ch
 virtuelles-verkaufen.ch
 virtuellesbuero-schweiz.ch
@@ -12023,7 +12025,6 @@ virtuelleshaus.ch
 virtuellesklassenzimmer.ch
 virtuellesmagenband.ch
 virtuellesmanagement.ch
-virtuellesnetzwerk.ch
 virtuellestheater.ch
 virtuelletelefonanlage.ch
 virtuelletour.ch
@@ -13488,6 +13489,7 @@ visionclinique.ch
 visioncloud.ch
 visioncoach.ch
 visioncoaching.ch
+visioncoiffure.ch
 visioncolor.ch
 visioncommune.ch
 visioncompliance.ch
@@ -14717,7 +14719,6 @@ vistacredit.ch
 vistacron.ch
 vistadelsole.ch
 vistadesign.ch
-vistadetailing.ch
 vistadeveloppement.ch
 vistadiagnostics.ch
 vistadigital.ch
@@ -14870,6 +14871,7 @@ visteril.ch
 vistero.ch
 visterrano.ch
 vistex.ch
+visth.ch
 visthena.ch
 vistho.ch
 visthogmbh.ch
@@ -15771,7 +15773,6 @@ vitaagrar.ch
 vitaalpin.ch
 vitaaltera.ch
 vitaamoris.ch
-vitaanlagestiftung.ch
 vitaarbor.ch
 vitaassist.ch
 vitaaudio.ch
@@ -15837,7 +15838,6 @@ vitacanis-workingdogs.ch
 vitacanis.ch
 vitacap.ch
 vitacapita.ch
-vitacard.ch
 vitacare-schweiz.ch
 vitacare.ch
 vitacarepro.ch
@@ -16097,12 +16097,9 @@ vitahoy.ch
 vitahub.ch
 vitahus-cottage-garten.ch
 vitahus.ch
-vitahypo.ch
-vitahypothek.ch
 vitai.ch
 vitaia.ch
 vitaify.ch
-vitaimmobilien.ch
 vitaimmun.ch
 vitainfluxu.ch
 vitainoxgroup.ch
@@ -16859,6 +16856,7 @@ vitaloe.ch
 vitaloel.ch
 vitaloffice.ch
 vitaloft.ch
+vitalog.ch
 vitalogic.ch
 vitalogie-bern.ch
 vitalogie.ch
@@ -17552,7 +17550,6 @@ vitarama.ch
 vitarando.ch
 vitarbo.ch
 vitarcas.ch
-vitareal.ch
 vitarealis.ch
 vitarefit.ch
 vitareflex.ch
@@ -17982,6 +17979,7 @@ vito-wenger.ch
 vito-witikon.ch
 vito.ch
 vitobanterle.ch
+vitobest.ch
 vitocadonau.ch
 vitocamper.ch
 vitocento.ch
@@ -19120,6 +19118,7 @@ vivamind.ch
 vivaminerals.ch
 vivamio.ch
 vivamitierra.ch
+vivamobil.ch
 vivamobilier.ch
 vivamos.ch
 vivamosmejor.ch

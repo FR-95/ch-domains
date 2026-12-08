@@ -1172,7 +1172,6 @@ nullbarriere.ch
 nullbit.ch
 nullbock.ch
 nullbockshirts.ch
-nullbox.ch
 nullbran.ch
 nullbyte.ch
 nullcloud.ch
@@ -1534,7 +1533,6 @@ numeria-solutions.ch
 numeria.ch
 numeric-gmbh.ch
 numeric-transition.ch
-numeric.ch
 numerical-devices.ch
 numerical-engineering.ch
 numericaldevices.ch
@@ -1585,7 +1583,6 @@ numerisation-suisse.ch
 numerisation-valais.ch
 numerisation-video.ch
 numerisation.ch
-numerise.ch
 numeriser.ch
 numeriservosphotos.ch
 numerisfootwear.ch
@@ -2798,6 +2795,7 @@ nussbaumerskitchen.ch
 nussbaumersports.ch
 nussbaumertruessel.ch
 nussbaumerundpartner.ch
+nussbaumerweddings.ch
 nussbaumfarm.ch
 nussbaumholz.ch
 nussbaumli.ch
@@ -3078,6 +3076,7 @@ nutri-harmony.ch
 nutri-kine.ch
 nutri-kompass.ch
 nutri-ks.ch
+nutri-l.ch
 nutri-leni.ch
 nutri-lifestyle.ch
 nutri-memento.ch
@@ -4050,6 +4049,7 @@ nuv.ch
 nuva-raumzeitberatung.ch
 nuva.ch
 nuvado.ch
+nuvagreen.ch
 nuvai.ch
 nuvaily.ch
 nuvamera.ch

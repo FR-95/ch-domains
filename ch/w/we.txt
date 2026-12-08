@@ -237,7 +237,6 @@ we-power.ch
 we-practice.ch
 we-practise.ch
 we-print-it.ch
-we-print-with-love.ch
 we-process.ch
 we-progress.ch
 we-project.ch
@@ -1049,7 +1048,6 @@ web-4u.ch
 web-abc.ch
 web-abo.ch
 web-abteilung.ch
-web-acad.ch
 web-academy.ch
 web-access.ch
 web-accessibility.ch
@@ -1078,7 +1076,6 @@ web-agentur.ch
 web-agentur24.ch
 web-agenturen.ch
 web-ai.ch
-web-akad.ch
 web-akte.ch
 web-akzent.ch
 web-alm.ch
@@ -1974,7 +1971,6 @@ webabo.ch
 webabteilung.ch
 webac.ch
 webaca.ch
-webacad.ch
 webacademia.ch
 webacademie.ch
 webacademy.ch
@@ -2121,6 +2117,7 @@ webagenturmaik.ch
 webagenturschmid.ch
 webagenturschweiz.ch
 webagenturseefeld.ch
+webagenturstgallen.ch
 webagenturthun.ch
 webagenturvergleich.ch
 webagenturvergleichen.ch
@@ -2137,7 +2134,6 @@ webai.ch
 webaid.ch
 webaios.ch
 webair.ch
-webakad.ch
 webakademie.ch
 webakeit.ch
 webakrobat.ch
@@ -2560,7 +2556,6 @@ webcamwaldkirch.ch
 webcamwengen.ch
 webcamwiedersehen.ch
 webcamwiz.ch
-webcamxxx.ch
 webcamzermatt.ch
 webcan.ch
 webcandy.ch
@@ -2961,7 +2956,6 @@ webdesign-oehler.ch
 webdesign-oesch.ch
 webdesign-offerte.ch
 webdesign-olten.ch
-webdesign-onelook.ch
 webdesign-online-marketing.ch
 webdesign-online.ch
 webdesign-ostschweiz.ch
@@ -2975,7 +2969,6 @@ webdesign-profi.ch
 webdesign-project.ch
 webdesign-projekte.ch
 webdesign-rapperswil.ch
-webdesign-rappi.ch
 webdesign-recht.ch
 webdesign-redesign.ch
 webdesign-referenzen.ch
@@ -3515,7 +3508,6 @@ weber-kamer.ch
 weber-kleiner.ch
 weber-klg.ch
 weber-lackierwerk.ch
-weber-laminage.ch
 weber-langenthal.ch
 weber-law.ch
 weber-legal.ch
@@ -3612,7 +3604,6 @@ weber-training.ch
 weber-transport.ch
 weber-transporte.ch
 weber-treuhand.ch
-weber-verlag.ch
 weber-verwaltung.ch
 weber-verwaltungen.ch
 weber-vonesch-ag.ch
@@ -3760,7 +3751,6 @@ webergarten.ch
 webergartenbau.ch
 webergartencenter.ch
 webergasgrill.ch
-webergasse-sh.ch
 webergasse.ch
 webergebaeudetechnik.ch
 webergesellinnen.ch
@@ -6340,6 +6330,7 @@ websiteticino.ch
 websitetogo.ch
 websitetouchpoint.ch
 websitetouchpoints.ch
+websitetracker.ch
 websiteturbo.ch
 websiteupdate.ch
 websitevorsprung.ch
@@ -8431,7 +8422,6 @@ weekendly.ch
 weekendmovers.ch
 weekendnautique.ch
 weekendo.ch
-weekendpackage.ch
 weekendpauschalen.ch
 weekendpfoten.ch
 weekendphantom.ch
@@ -10332,7 +10322,6 @@ weihnachtsdorf.ch
 weihnachtsdruckerei.ch
 weihnachtsecke.ch
 weihnachtselfen.ch
-weihnachtsengel-auf-reisen.ch
 weihnachtserlebnis.ch
 weihnachtsessen-biel.ch
 weihnachtsessen-luzern.ch
@@ -10424,6 +10413,7 @@ weihnachtskugel.ch
 weihnachtskugeln-glas.ch
 weihnachtskugeln.ch
 weihnachtskugelshop.ch
+weihnachtskurier.ch
 weihnachtskutsche.ch
 weihnachtslachs.ch
 weihnachtsladen.ch
@@ -11728,6 +11718,7 @@ weinig.ch
 weiniggroup.ch
 weiniggruppe.ch
 weinigvital.ch
+weinimohr.ch
 weinimporteur.ch
 weinimweb.ch
 weininderbox.ch
@@ -12851,7 +12842,6 @@ weisser-salbei.ch
 weisser-stock.ch
 weisser-traum.ch
 weisser-vorhang.ch
-weisser-wind.ch
 weisser.ch
 weisserag.ch
 weisserbalsam.ch
@@ -14324,6 +14314,7 @@ wellcometrading.ch
 wellcomm.ch
 wellcompassana.ch
 wellcompost.ch
+wellcompta.ch
 wellcomsup.ch
 wellcon.ch
 wellconess.ch
@@ -16491,7 +16482,6 @@ wematik.ch
 wemawe.ch
 wemax.ch
 wembleyrasen.ch
-wemby.ch
 weme.ch
 wemec.ch
 wemed.ch
@@ -17065,7 +17055,6 @@ wenigersteuern-mehrleben.ch
 wenigerstress-mehrenergie.ch
 wenigerstressmehrenergie.ch
 wenigertanken.ch
-wenigertrinken-zuerich.ch
 wenigertrinken.ch
 wenigerzement.ch
 wenigfarbenfotos.ch
@@ -18713,6 +18702,7 @@ wereukraine.ch
 werewolf.ch
 werewolfi.ch
 werewolfmedia.ch
+werfbar.ch
 werfeli-kamer.ch
 werfeli.ch
 werfelis.ch
@@ -19716,6 +19706,7 @@ werkvertrag.ch
 werkvertragsrecht-anwalt.ch
 werkvertragsrecht.ch
 werkverzeichnis.ch
+werkvier.ch
 werkvoll.ch
 werkvollag.ch
 werkvolles.ch
@@ -19899,7 +19890,6 @@ werliebtdich.ch
 werliefert.ch
 werlieferts.ch
 werliefertwas.ch
-werliestwo.ch
 werlisoft.ch
 werlitz.ch
 werlydesign.ch
@@ -21136,6 +21126,8 @@ wespen-bern.ch
 wespen-entfernen-lassen.ch
 wespen-entfernen-zuerich.ch
 wespen-entfernen.ch
+wespen-entfernung-aargau.ch
+wespen-entfernung-basel.ch
 wespen-entfernung-zuerich.ch
 wespen-experte.ch
 wespen-experten.ch
@@ -21349,7 +21341,6 @@ west-immo.ch
 west-insight.ch
 west-landtechnik.ch
 west-log.ch
-west-management.ch
 west-metal.ch
 west-motoren.ch
 west-net.ch
@@ -22484,7 +22475,6 @@ wettervorhersage.ch
 wettervorhersagen.ch
 wetterwald.ch
 wetterwandel.ch
-wetterwangen.ch
 wetterwarnung.ch
 wetterwebcam.ch
 wetterwebcams.ch

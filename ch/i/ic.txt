@@ -876,7 +876,6 @@ icf-romandie.ch
 icf-sdk.ch
 icf-sg.ch
 icf-sh.ch
-icf-social.ch
 icf-solothurn.ch
 icf-technics.ch
 icf-thun.ch
@@ -978,6 +977,7 @@ ich-bin-rei.ch
 ich-bin-root.ch
 ich-bin-schoen.ch
 ich-bin-schulkind.ch
+ich-bin-stark.ch
 ich-bin-tantra.ch
 ich-bin-vaudoise.ch
 ich-bin-wertvoll.ch
@@ -2105,6 +2105,7 @@ iconic-cars.ch
 iconic-ceramics.ch
 iconic-cervin.ch
 iconic-cruises.ch
+iconic-food.ch
 iconic-form.ch
 iconic-forms.ch
 iconic-hair.ch
@@ -2135,6 +2136,7 @@ iconiccapitalgroup.ch
 iconicclub.ch
 iconiccruises.ch
 iconicfitness.ch
+iconicfood.ch
 iconicform.ch
 iconicforms.ch
 iconichair.ch

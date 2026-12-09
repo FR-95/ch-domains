@@ -1027,7 +1027,6 @@ ns1.bislin.ch
 ns1.bitcode.ch
 ns1.bitpoint-hosting.ch
 ns1.bitwork.ch
-ns1.bizbase.ch
 ns1.bizsoftware.ch
 ns1.bkb.ch
 ns1.bkw.ch
@@ -1360,6 +1359,7 @@ ns1.darkink.ch
 ns1.darryl.ch
 ns1.dasch.ch
 ns1.daskaufich.ch
+ns1.dasource.ch
 ns1.datahosting.ch
 ns1.datalizard.ch
 ns1.datanethosting.ch
@@ -1598,6 +1598,7 @@ ns1.enovo.ch
 ns1.ensi.ch
 ns1.epfltest.ch
 ns1.epicte.ch
+ns1.eqipe.ch
 ns1.erdbeerpflanzen.ch
 ns1.erdgeist.ch
 ns1.ergia.ch
@@ -4316,7 +4317,6 @@ ns2.bislin.ch
 ns2.bitcode.ch
 ns2.bitpoint-hosting.ch
 ns2.bitwork.ch
-ns2.bizbase.ch
 ns2.bizsoftware.ch
 ns2.bkw.ch
 ns2.blanc-architekten.ch
@@ -4864,6 +4864,7 @@ ns2.ensim.ch
 ns2.eol.ch
 ns2.epfltest.ch
 ns2.epicte.ch
+ns2.eqipe.ch
 ns2.erdbeerpflanzen.ch
 ns2.erdgeist.ch
 ns2.ergia.ch
@@ -8167,7 +8168,6 @@ ns4.sumasoft.ch
 ns4.sunrise.ch
 ns4.swisslink.ch
 ns4.swissquake.ch
-ns4.swissrack.ch
 ns4.therivervillage.ch
 ns4.theswissdigital.ch
 ns4.tilosub.ch
@@ -8253,7 +8253,6 @@ ns5.serverhouse.ch
 ns5.sigint.ch
 ns5.stylebeauty.ch
 ns5.swissquake.ch
-ns5.swissrack.ch
 ns5.threema.ch
 ns5.uhot.ch
 ns50.kbsd.ch
@@ -8287,7 +8286,6 @@ ns6.sanctuario.ch
 ns6.serverhouse.ch
 ns6.stylebeauty.ch
 ns6.sunbeam.ch
-ns6.swissrack.ch
 ns60.tophost.ch
 ns7.avaloqsourcing.ch
 ns7.b-source.ch
@@ -8306,7 +8304,6 @@ ns7.networking.ch
 ns7.nth.ch
 ns7.nuvw.ch
 ns7.paycon.ch
-ns7.swissrack.ch
 ns7.theswissdigital.ch
 ns8.avaloqsourcing.ch
 ns8.b-source.ch

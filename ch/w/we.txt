@@ -802,6 +802,7 @@ weareoutrea.ch
 weareoval.ch
 wearepadly.ch
 wearepants.ch
+wearepar.ch
 weareparallel.ch
 wearepepper.ch
 wearepilates.ch
@@ -1448,7 +1449,6 @@ web-labs.ch
 web-lacote.ch
 web-land.ch
 web-laun.ch
-web-launch.ch
 web-law.ch
 web-lead4swiss.ch
 web-lehmann.ch
@@ -1813,6 +1813,7 @@ web-zone.ch
 web-zutritt.ch
 web.ch
 web.duck-e.ch
+web0-group.ch
 web0.ch
 web01.ch
 web01.opentag.ch
@@ -1880,7 +1881,6 @@ web3000.ch
 web30ag.ch
 web314.ch
 web360.ch
-web365.ch
 web365pro.ch
 web3advisor.ch
 web3awards.ch
@@ -3241,6 +3241,7 @@ webdigi.ch
 webdigital.ch
 webdigitalseo.ch
 webdime.ch
+webdings.ch
 webdiplom.ch
 webdirect.ch
 webdirekt.ch
@@ -4690,7 +4691,6 @@ webkreditag.ch
 webkredite.ch
 webkrediteag.ch
 webkrediti.ch
-webkreditt.ch
 webku.ch
 webkuku.ch
 webkult.ch
@@ -5309,6 +5309,7 @@ webphone.ch
 webphysio.ch
 webpics.ch
 webpier.ch
+webpilot-mail.ch
 webpilot.ch
 webpilot24.ch
 webpin.ch
@@ -6982,6 +6983,7 @@ webwalchwil.ch
 webwald.ch
 webwalden.ch
 webwallet.ch
+webwandel.ch
 webwandern.ch
 webware.ch
 webwaren.ch
@@ -7647,7 +7649,6 @@ wedding-snap.ch
 wedding-speaker.ch
 wedding-stories.ch
 wedding-story.ch
-wedding-storys.ch
 wedding-straws.ch
 wedding-studio.ch
 wedding-style.ch
@@ -7874,7 +7875,6 @@ weddingstmoritz.ch
 weddingstore.ch
 weddingstories.ch
 weddingstory.ch
-weddingstorys.ch
 weddingstraws.ch
 weddingstudio.ch
 weddingstuff.ch
@@ -8886,6 +8886,7 @@ wegenast.ch
 wegenci.ch
 wegencie.ch
 wegener.ch
+wegeneration.ch
 wegenerlab.ch
 wegenstein-beratung.ch
 wegenstein-coaching.ch
@@ -10303,6 +10304,7 @@ weihnachtsbilder.ch
 weihnachtsblues.ch
 weihnachtsboutique.ch
 weihnachtsbox.ch
+weihnachtsbrauch.ch
 weihnachtsbriefkasten.ch
 weihnachtsbriefpapier.ch
 weihnachtsbuch.ch
@@ -10644,6 +10646,7 @@ weil-wir-maedchen-sind.ch
 weil-wir-schuhe-lieben.ch
 weil.ch
 weilag.ch
+weilai.ch
 weiland.ch
 weilba.ch
 weilbuecher.ch
@@ -10689,6 +10692,8 @@ weilesunswichtigist.ch
 weilharter.ch
 weilichbesseressenwill.ch
 weilichbrotliebe.ch
+weilichmeerwill.ch
+weilichmehrwill.ch
 weilichskann.ch
 weilig.ch
 weilinger.ch
@@ -12322,7 +12327,6 @@ weinundwild.ch
 weinundwort.ch
 weinunplugged.ch
 weinunterfreunden.ch
-weinveranstaltung.ch
 weinverbund.ch
 weinverein-fislisbach.ch
 weinverein.ch
@@ -14732,6 +14736,7 @@ wellness-ideen.ch
 wellness-im-wald.ch
 wellness-inklusive-scuol.ch
 wellness-inklusive.ch
+wellness-interlaken.ch
 wellness-jbs.ch
 wellness-jobs.ch
 wellness-kinesiologie.ch
@@ -14935,6 +14940,7 @@ wellnessbuerste.ch
 wellnesscar.ch
 wellnesscard.ch
 wellnesscenter.ch
+wellnesscentreinterlaken.ch
 wellnesschoice.ch
 wellnesschweiz.ch
 wellnessclinic.ch
@@ -15047,6 +15053,7 @@ wellnessimwald.ch
 wellnessinappenzell.ch
 wellnessinfo.ch
 wellnessino.ch
+wellnessinterlaken.ch
 wellnessintourism.ch
 wellnessisdope.ch
 wellnessity.ch
@@ -19461,6 +19468,7 @@ werkstatt-ritz.ch
 werkstatt-rorguet.ch
 werkstatt-rotondo.ch
 werkstatt-saladin.ch
+werkstatt-schenkenbergertal.ch
 werkstatt-schuler.ch
 werkstatt-shop.ch
 werkstatt-so-und-so.ch
@@ -19575,7 +19583,6 @@ werkstattkonzerte.ch
 werkstattkrane.ch
 werkstattkulinarik.ch
 werkstattkultur.ch
-werkstattkunterbunt.ch
 werkstattleben.ch
 werkstattlicht.ch
 werkstattmanager.ch
@@ -19733,6 +19740,7 @@ werkx.ch
 werkxpert.ch
 werky.ch
 werkzahn.ch
+werkzauber.ch
 werkzeichnerei.ch
 werkzeit-zeitschrift.ch
 werkzeit.ch
@@ -20444,6 +20452,7 @@ wertanlagen.ch
 wertarbyte.ch
 wertasyl.ch
 wertatelier.ch
+wertauskunft.ch
 wertbank.ch
 wertbau.ch
 wertbeere.ch
@@ -20747,6 +20756,7 @@ wertsicherungswaechter.ch
 wertsicht.ch
 wertsinn.ch
 wertspeicher.ch
+wertspiegel.ch
 wertsprung.ch
 wertspur.ch
 wertstaette.ch
@@ -21936,6 +21946,7 @@ wesupporthandball.ch
 wesupportmsf.ch
 wesupportstartups.ch
 wesupportyou.ch
+wesura.ch
 wesure.ch
 wesurf.ch
 wesuro.ch

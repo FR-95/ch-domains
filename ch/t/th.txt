@@ -1393,7 +1393,6 @@ tharakan.ch
 tharankekrishnathas.ch
 tharathai.ch
 tharathaimassage.ch
-tharba.ch
 tharcars.ch
 thardigital.ch
 tharice.ch
@@ -2395,6 +2394,7 @@ the-hey.ch
 the-hi-bus.ch
 the-hideout.ch
 the-hill-crete.ch
+the-hive-laax.ch
 the-hive.ch
 the-hockey-academy.ch
 the-hof.ch
@@ -2873,6 +2873,7 @@ the-rolling-coach.ch
 the-rolling-stocks.ch
 the-romantic-flute.ch
 the-roof.ch
+the-room-bern.ch
 the-room-music.ch
 the-room.ch
 the-root-brands-schweiz.ch
@@ -3051,7 +3052,6 @@ the-swiss-education-group.ch
 the-swiss-experience.ch
 the-swiss-forex-bank.ch
 the-swiss-hemp.ch
-the-swiss-makers.ch
 the-swiss-marble.ch
 the-swiss-medtech-hub.ch
 the-swiss-moving-company.ch
@@ -3509,6 +3509,7 @@ thealpia.ch
 thealpinagstaad.ch
 thealpinalab.ch
 thealpine.ch
+thealpinecapitalcircle.ch
 thealpinecellar.ch
 thealpinechalet.ch
 thealpinecompound.ch
@@ -5453,7 +5454,6 @@ theboycompany.ch
 theboys.ch
 theboysgang.ch
 theboywhodrewmonsters.ch
-thebp.ch
 thebpm.ch
 thebproject.ch
 thebracompany.ch
@@ -5972,6 +5972,7 @@ thecirculator.ch
 thecircus-zurich.ch
 thecircus.ch
 theciso.ch
+thecisopath.ch
 thecitigroupprivatebank.ch
 thecitroenist.ch
 thecity.ch
@@ -9796,7 +9797,6 @@ themost.ch
 themostbeautifulswissbooks.ch
 themostbeautifulvillages.ch
 themostwanted.ch
-themosty.ch
 themotheragency.ch
 themothership-universe.ch
 themotionfactory.ch
@@ -9815,6 +9815,7 @@ themountainstudio.ch
 themountaintrain.ch
 themountainzermatt.ch
 themounten.ch
+themove.ch
 themovehub.ch
 themovement-arena.ch
 themovement-chur.ch
@@ -10530,6 +10531,7 @@ theoriefahrpruefung.ch
 theorieheft.ch
 theoriekarten.ch
 theoriekritik.ch
+theoriekurs-zuerich.ch
 theoriekurse.ch
 theorielinien.ch
 theorielkw.ch
@@ -10847,6 +10849,7 @@ thephenomenal.ch
 thephilanthropist.ch
 thephilartist.ch
 thephillots.ch
+thephillytruck.ch
 thephilogzs.ch
 thephintagecollector.ch
 thephoenicianscheme-film.ch
@@ -12703,6 +12706,8 @@ theresawagner.ch
 theresawidmerkunst.ch
 theresazanganeh.ch
 theresberka.ch
+therescue-derfilm.ch
+therescue-lefilm.ch
 therese-amstutz.ch
 therese-dietiker.ch
 therese-isch.ch
@@ -14377,6 +14382,7 @@ thestanleys.ch
 thestar.ch
 thestarbox.ch
 thestarbugs.ch
+thestardust.ch
 thestarknetwork.ch
 thestarposter.ch
 thestartaxi.ch
@@ -14661,7 +14667,6 @@ theswisslimousine.ch
 theswisslofts.ch
 theswisslong.ch
 theswissmade.ch
-theswissmakers.ch
 theswissmaltwhiskytrail.ch
 theswissmarkethub.ch
 theswissmate.ch
@@ -14756,7 +14761,6 @@ theta-photonics.ch
 theta-reading.ch
 theta-rho-engineering.ch
 theta-rho.ch
-theta-scanning.ch
 theta-schweiz.ch
 theta-swiss.ch
 theta-tete.ch
@@ -15154,6 +15158,7 @@ theupgrade.ch
 theuplift.ch
 theupliftproject.ch
 theupperclub.ch
+theupperfloor.ch
 theupscaler.ch
 theupsstore.ch
 theurban.ch

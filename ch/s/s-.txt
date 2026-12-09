@@ -79,7 +79,6 @@ s-b-i.ch
 s-b-institut.ch
 s-b-lab.ch
 s-b-s.ch
-s-b-u.ch
 s-b.ch
 s-bacpro.ch
 s-bag.ch
@@ -436,7 +435,6 @@ s-its.ch
 s-j.ch
 s-juillerat.ch
 s-k-a.ch
-s-k-b.ch
 s-k-c.ch
 s-k-design.ch
 s-k-i.ch
@@ -682,7 +680,6 @@ s-r-c.ch
 s-r-d.ch
 s-r-e.ch
 s-r-engineering.ch
-s-r-k.ch
 s-r-l.ch
 s-r-m.ch
 s-r-s.ch
@@ -838,7 +835,6 @@ s-trp.ch
 s-trust.ch
 s-tt.ch
 s-u-a.ch
-s-u-b.ch
 s-u-n.ch
 s-u-p-e-r.ch
 s-u-p.ch
@@ -859,6 +855,7 @@ s-v-c.ch
 s-v-e-n.ch
 s-v-h.ch
 s-v-o.ch
+s-v-s.ch
 s-v.ch
 s-va.ch
 s-value.ch

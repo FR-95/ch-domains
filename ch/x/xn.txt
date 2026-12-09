@@ -798,6 +798,7 @@ xn--alberthrlimann-msb.ch
 xn--alberti-partnerumzge-6ec.ch
 xn--albertmller-zhb.ch
 xn--albinmchler-q8a.ch
+xn--albisgrten-v5a.ch
 xn--albisgtli-country-72b.ch
 xn--albisgtli-v9a.ch
 xn--albishornkse-pcb.ch
@@ -4709,6 +4710,7 @@ xn--berwinderkinder-yvb.ch
 xn--berwinterung-clb.ch
 xn--berzeugen-p9a.ch
 xn--berzeugend-8db.ch
+xn--berzeugung-8db.ch
 xn--berzeugungskraft-izb.ch
 xn--beschattungslsung-c0b.ch
 xn--beschattungslsungen-26b.ch
@@ -8200,14 +8202,12 @@ xn--broschre-c6a.ch
 xn--broschre24-feb.ch
 xn--broschredrucken-4vb.ch
 xn--broschren-deal-lsb.ch
-xn--broschren-guru-lsb.ch
 xn--broschren-kleinauflagen-hpc.ch
 xn--broschren-v9a.ch
 xn--broschren24-yhb.ch
 xn--broschrendeal-1ob.ch
 xn--broschrendruck-lsb.ch
 xn--broschrendrucken-ozb.ch
-xn--broschrenguru-1ob.ch
 xn--broschrenprofi-lsb.ch
 xn--broschrenprofis-4vb.ch
 xn--broschrnke-w5a5z.ch
@@ -8480,6 +8480,7 @@ xn--brttspiugnuss-cfb.ch
 xn--brtzelibuebe-hcb.ch
 xn--bru-qla.ch
 xn--bru-rla.ch
+xn--bruche-cua.ch
 xn--bruchinme-w9a.ch
 xn--bruchstcke-geb.ch
 xn--bruderschaftlarsa-e0b.ch
@@ -11611,7 +11612,6 @@ xn--dbys-0ra.ch
 xn--dcaissement-bbb.ch
 xn--dcal-bpad.ch
 xn--dcami-bsa.ch
-xn--dcap-laser-b7a.ch
 xn--dcapagelaser-beb.ch
 xn--dcaperchalet-beb.ch
 xn--dcarbonisation-bkb.ch
@@ -14456,6 +14456,7 @@ xn--energiebro-heb.ch
 xn--energiebro-jenninger-wec.ch
 xn--energiefhrungen-6vb.ch
 xn--energiefilmzri-rsb.ch
+xn--energiefrderung-gtb.ch
 xn--energiefrsleben-6vb.ch
 xn--energiegesetz-zrich-kbc.ch
 xn--energiegrndach-osb.ch
@@ -15028,6 +15029,7 @@ xn--erzhlmirmehr-icb.ch
 xn--erzhlnacht-s5a.ch
 xn--erzhlnochmal-icb.ch
 xn--erzhlponkt-s5a.ch
+xn--erzhlraum-x2a.ch
 xn--erzhlsalon-s5a.ch
 xn--erzhlt-dua.ch
 xn--erzhltal-2za.ch
@@ -21151,6 +21153,7 @@ xn--glcksmnzen-bebe.ch
 xn--glcksmobil-beb.ch
 xn--glcksmoment-mit-blidur-tlc.ch
 xn--glcksmomente-elb.ch
+xn--glcksmomente-kohler-69b.ch
 xn--glcksmomente-mit-blidur-dpc.ch
 xn--glcksmomente-sh-0vb.ch
 xn--glcksmomente-tg-0vb.ch
@@ -21940,7 +21943,6 @@ xn--goldschmiedzrich-uzb.ch
 xn--goldschrfen-zhb.ch
 xn--goldstck-c6a.ch
 xn--goldstcke-v9a.ch
-xn--goldstrn-5za.ch
 xn--goldtrff-5za.ch
 xn--goldverkauf-zrich-f3b.ch
 xn--goldwaschzubehr-mtb.ch
@@ -23165,6 +23167,7 @@ xn--gsnderbasel-uhb.ch
 xn--gsngli-cua.ch
 xn--gsondheitsstbli-bwb.ch
 xn--gspr-ooa6la.ch
+xn--gspri-mva.ch
 xn--gsprig-5ya.ch
 xn--gsprschmi-s9a.ch
 xn--gssi-carreisen-vpb.ch
@@ -26048,6 +26051,7 @@ xn--horizontjger-verlag-owb.ch
 xn--horloge-de-genve-6pb.ch
 xn--horlogedegenve-6jb.ch
 xn--hormoncoach-zrich-f3b.ch
+xn--hormone-zrich-4ob.ch
 xn--hormonfreies-verhtungsmittel-i7c.ch
 xn--hornblser-beckenried-gzb.ch
 xn--hornbru-bxa.ch
@@ -29017,6 +29021,7 @@ xn--karnstor-e1a.ch
 xn--karos-services-wmb.ch
 xn--karrierefralle-osb.ch
 xn--karriereglck-mlb.ch
+xn--karteikrtli-r8a.ch
 xn--karten-grsse-llb.ch
 xn--kartenglck-heb.ch
 xn--kartengrssli-klb.ch
@@ -32323,6 +32328,8 @@ xn--kruterfritz-m8a.ch
 xn--krutergarten-hcb.ch
 xn--kruterglck-r5a80a.ch
 xn--krutergrosshandel-rqb.ch
+xn--krutergrtner-hcbf.ch
+xn--krutergrtnerei-6hbf.ch
 xn--krutergutes-m8a.ch
 xn--kruterhandel-hcb.ch
 xn--kruterhandwerk-6hb.ch
@@ -36105,6 +36112,7 @@ xn--maschinenbau-graubnden-9lc.ch
 xn--maschinenfhrer-psb.ch
 xn--maschinenschtzung-1qb.ch
 xn--maschng-trgg-kcb55a.ch
+xn--mascotte-grchen-blb.ch
 xn--maserati-genve-6jb.ch
 xn--maserati-znith-kkb.ch
 xn--maseratigenve-6gb.ch
@@ -37369,6 +37377,7 @@ xn--mentaltraining-fr-musiker-uwc.ch
 xn--mentaltraining-zrich-4ec.ch
 xn--mentaltrainingfrmusiker-qpc.ch
 xn--menuiserie-crative-nwb.ch
+xn--menzi-gebudehlle-3nb05b.ch
 xn--mer-rna.ch
 xn--mercedes-stfa-lfb.ch
 xn--mercedes-zrich-psb.ch
@@ -38860,6 +38869,7 @@ xn--mobilehllen-zhb.ch
 xn--mobileklimagerte-8nb.ch
 xn--mobileknig-kcb.ch
 xn--mobilelrmschutzwand-mwb.ch
+xn--mobiler-hraukustiker-cbc.ch
 xn--mobiler-hrgerteakustiker-schweiz-xyc12d.ch
 xn--mobiler-hrservice-7zb.ch
 xn--mobiler-werbeanhnger-qzb.ch
@@ -40281,6 +40291,7 @@ xn--naturgrn-energie-pzb.ch
 xn--naturgrn-strom-msb.ch
 xn--naturgrten-v5a.ch
 xn--naturgrtner-q8a.ch
+xn--naturgrtner-sh-bib.ch
 xn--naturgrtnerei-gfb.ch
 xn--naturgrtnerronner-vqb.ch
 xn--naturhaarbrste-psb.ch
@@ -40427,6 +40438,7 @@ xn--ndsogrn-9wa1n.ch
 xn--ndu-pla.ch
 xn--ndus-koa.ch
 xn--ndy-pla.ch
+xn--nealskrcherservice-qtb.ch
 xn--neambergli-p5a.ch
 xn--nebenbhne-v9a.ch
 xn--nebenschilddrse-cwb.ch
@@ -45768,6 +45780,7 @@ xn--rduc-orale-b7aa.ch
 xn--rducation-main-bkba.ch
 xn--rduction-b1a.ch
 xn--rduirelesprimes-bnb.ch
+xn--rduit-bsa.ch
 xn--real-3ra.ch
 xn--real-zrich-feb.ch
 xn--real-zrich-sdb.ch
@@ -46516,6 +46529,7 @@ xn--rgbgig-buab7n.ch
 xn--rgbog-grabd.ch
 xn--rgbog-praxis-gcbbd.ch
 xn--rge-hoa.ch
+xn--rge-sna.ch
 xn--rgebgig-5wa9n.ch
 xn--rgeboge-brgg-gcb95a.ch
 xn--rgeboge-garage-5hb.ch
@@ -47174,6 +47188,7 @@ xn--rparons-bya.ch
 xn--rpe-brner-b2a8t.ch
 xn--rpebrner-iza7r.ch
 xn--rport-fra.ch
+xn--rppler-bua.ch
 xn--rpplerknig-q5a6t.ch
 xn--rppli-gra.ch
 xn--rppli-schoggi-bfb.ch
@@ -47525,6 +47540,7 @@ xn--rtliches-telefon-lwb.ch
 xn--rtlichestelefon-7sb.ch
 xn--rtligastroserviceag-59b.ch
 xn--rtlikombi-q9a.ch
+xn--rtlirapport-thb.ch
 xn--rtlirock-65a.ch
 xn--rtlisaal-baselland-m6b.ch
 xn--rtlischwur-9db.ch
@@ -50162,6 +50178,7 @@ xn--schnpplibrse-jcb1x.ch
 xn--schnpplijger-jcbf.ch
 xn--schnpplino-t5a.ch
 xn--schnpplioptik-efb.ch
+xn--schnppliradar-efb.ch
 xn--schnpreis-27a.ch
 xn--schnpse-8wa.ch
 xn--schnpunkt-27a.ch
@@ -57915,6 +57932,7 @@ xn--umschlge-5za.ch
 xn--umsetzungslcke-qsb.ch
 xn--umstandsmode-zrich-z6b.ch
 xn--umszg-nva.ch
+xn--umtriebsentschdigung-ozb.ch
 xn--umweltanwlte-ocb.ch
 xn--umweltanwltin-jfb.ch
 xn--umweltbro-riesen-pzb.ch
@@ -59580,6 +59598,7 @@ xn--vwt6multivanzubehrkatalog-fsc.ch
 xn--vwt6zubehr-mcb.ch
 xn--vwt6zubehrcamping-7zb.ch
 xn--vwzubehrcamping-ftb.ch
+xn--vz-brse-d1a.ch
 xn--vz-freizgigkeitsstiftung-2sc.ch
 xn--vz-vermgenszentrum-j3b.ch
 xn--vzbrse-yxa.ch
@@ -61771,6 +61790,7 @@ xn--wschhus-90a.ch
 xn--wschi-jua.ch
 xn--wschify-90a.ch
 xn--wschle-bua.ch
+xn--wschmeister-rfb.ch
 xn--wschmi-bua.ch
 xn--wschmittel-ecb.ch
 xn--wschner-n2a.ch

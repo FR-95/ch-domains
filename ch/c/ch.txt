@@ -2387,7 +2387,6 @@ chalet-uszyt.ch
 chalet-vac.ch
 chalet-valais.ch
 chalet-valaisia.ch
-chalet-valbella.ch
 chalet-valeria.ch
 chalet-vaudoise.ch
 chalet-venti3.ch
@@ -3378,6 +3377,7 @@ chalu.ch
 chaluet.ch
 chaluet17.ch
 chalumeau.ch
+chalune.ch
 chalupny.ch
 chalut-greenservice.ch
 chalut.ch
@@ -3555,6 +3555,7 @@ chambrehomme.ch
 chambrehote.ch
 chambrehyperbare.ch
 chambrelan.ch
+chambremadeleine.ch
 chambrenationalemode.ch
 chambreneuch.ch
 chambrenoire.ch
@@ -4524,6 +4525,7 @@ changeons-de-cap.ch
 changeonsdecap.ch
 changeonslecole.ch
 changeorange.ch
+changeos.ch
 changeownerdomain.ch
 changepain.ch
 changeperspective.ch
@@ -4787,6 +4789,7 @@ chantal-lecomble.ch
 chantal-leuenberger.ch
 chantal-leupi.ch
 chantal-locher.ch
+chantal-mario.ch
 chantal-meier.ch
 chantal-nutrition.ch
 chantal-paolo.ch
@@ -5009,6 +5012,7 @@ chantico.ch
 chantier-360.ch
 chantier-admin.ch
 chantier-berteau.ch
+chantier-direct.ch
 chantier-magazine.ch
 chantier-naval-bailly.ch
 chantier-naval-desrois.ch
@@ -5200,7 +5204,6 @@ chaosmitliebe.ch
 chaosmonger.ch
 chaosmos.ch
 chaosmusic.ch
-chaosnein.ch
 chaosnet.ch
 chaosnoemi.ch
 chaosnon.ch
@@ -6656,6 +6659,7 @@ charona.ch
 charonconsulting.ch
 charongmbh.ch
 charops.ch
+charotel.ch
 charox.ch
 charpa.ch
 charpali.ch
@@ -6885,6 +6889,7 @@ chartreusefleurs.ch
 chartreux.ch
 charts.ch
 chartsoftware.ch
+chartt.ch
 chartuncut.ch
 chartvalor-ag.ch
 chartvalor.ch
@@ -7933,7 +7938,6 @@ chatin.ch
 chatinchur.ch
 chatitalinda.ch
 chatitorial.ch
-chatitright.ch
 chatjob24.ch
 chatki.ch
 chatkonzept.ch
@@ -9056,6 +9060,7 @@ check-in-roulette.ch
 check-in-system.ch
 check-in-wil.ch
 check-in.ch
+check-inkasso.ch
 check-it.ch
 check-krankenkasse.ch
 check-lab.ch
@@ -9261,6 +9266,7 @@ checking.ch
 checkingo.ch
 checkingout.ch
 checkinhelper.ch
+checkinkasso.ch
 checkinleman.ch
 checkinpay.ch
 checkins.ch
@@ -9579,7 +9585,6 @@ cheer.ch
 cheeracademy.ch
 cheerair.ch
 cheeramkunnel.ch
-cheerdate.ch
 cheerful.ch
 cheerfulpainting.ch
 cheerfuls.ch
@@ -10727,6 +10732,8 @@ chenandalex.ch
 chenapans.ch
 chenarlier.ch
 chenaudiere.ch
+chenault.ch
+chenaultwatches.ch
 chenaux-administration.ch
 chenaux-prin.ch
 chenaux-repond.ch
@@ -11511,6 +11518,7 @@ chessnet.ch
 chessodysseus.ch
 chessparty.ch
 chesspoint.ch
+chessprunescu.ch
 chessrek.ch
 chesss.ch
 chesstiger.ch
@@ -11771,6 +11779,7 @@ chevilly24.ch
 chevilo.ch
 chevin.ch
 chevis.ch
+chevo.ch
 chevoniq.ch
 chevr.ch
 chevraltitude.ch
@@ -11932,7 +11941,6 @@ chez-baptiste.ch
 chez-be.ch
 chez-beni.ch
 chez-bepa.ch
-chez-bernard.ch
 chez-bibi.ch
 chez-blanc.ch
 chez-boswell.ch
@@ -12144,7 +12152,6 @@ chezbea.ch
 chezbebelle.ch
 chezbegs.ch
 chezbeny.ch
-chezbernard.ch
 chezbertille.ch
 chezbertrand.ch
 chezbess-fribourg.ch
@@ -12255,7 +12262,6 @@ chezgabriella.ch
 chezgaby.ch
 chezgaby1670.ch
 chezgani.ch
-chezgarry.ch
 chezgaspi23-hombrechtikon.ch
 chezgaspi23.ch
 chezgauthier.ch
@@ -12654,7 +12660,6 @@ chfcoin.ch
 chfd-infrastruktur.ch
 chfd-wallet.ch
 chfd.ch
-chfdigital.ch
 chfdltfund.ch
 chfeiertage.ch
 chfernsehen.ch
@@ -13359,7 +13364,6 @@ chickenfarm.ch
 chickenfarmer.ch
 chickenfisher.ch
 chickenfrenchie.ch
-chickenfried.ch
 chickengg.ch
 chickengo.ch
 chickengold.ch
@@ -14575,7 +14579,6 @@ chillyvanilly.ch
 chillz.ch
 chillzone.ch
 chiloe.ch
-chiloma.ch
 chilometro-zero.ch
 chilon.ch
 chilperic.ch
@@ -14978,7 +14981,6 @@ chinder-apothek.ch
 chinder-arzt.ch
 chinder-chleider-knirps.ch
 chinder-ergo.ch
-chinder-ergotherapie.ch
 chinder-geburtstag.ch
 chinder-lager.ch
 chinder-lieder.ch
@@ -17062,6 +17064,7 @@ chlt.ch
 chlu-music.ch
 chlu.ch
 chlu63.ch
+chlub-sites.ch
 chlub.ch
 chluba-engineering.ch
 chlubna.ch
@@ -17685,7 +17688,6 @@ chocolateriedubugnon.ch
 chocolateriegenthod.ch
 chocolateriemage.ch
 chocolaterieperrier.ch
-chocolateries.ch
 chocolateriesuisse.ch
 chocolaterieverbier.ch
 chocolateriewalder.ch
@@ -19806,7 +19808,6 @@ chrisdubflow.ch
 chrisdylan.ch
 chrisebi.ch
 chrisecardiaque.ch
-chriseco.ch
 chriseggenberger.ch
 chriseggli.ch
 chriseh.ch
@@ -23506,6 +23507,7 @@ chromy-vault.ch
 chromy.ch
 chron-os.ch
 chrona.ch
+chronagora.ch
 chronanimus.ch
 chronapp.ch
 chronarch.ch

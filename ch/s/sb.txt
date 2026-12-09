@@ -54,7 +54,6 @@ sb-entervo.ch
 sb-ernaehrung.ch
 sb-fid.ch
 sb-g.ch
-sb-gestion.ch
 sb-global.ch
 sb-gmbh.ch
 sb-gr.ch
@@ -304,6 +303,7 @@ sbauto.ch
 sbautohaus.ch
 sbautomobile.ch
 sbav.ch
+sbava.ch
 sbaw.ch
 sbawsh.ch
 sbaysag.ch
@@ -523,6 +523,7 @@ sbc-geneve.ch
 sbc-gmbh.ch
 sbc-gonzen.ch
 sbc-group.ch
+sbc-hsg.ch
 sbc-international.ch
 sbc-law.ch
 sbc-lw.ch

@@ -5,6 +5,7 @@ nh-audit-tax.ch
 nh-automobiles.ch
 nh-autostyling.ch
 nh-cars.ch
+nh-cartec.ch
 nh-coaching.ch
 nh-concept.ch
 nh-conseils.ch
@@ -57,6 +58,7 @@ nhabit.ch
 nhabitus.ch
 nhacaiuytin.ch
 nhadat.ch
+nhadvisory.ch
 nhaefeli.ch
 nhafala.ch
 nhag.ch
@@ -330,7 +332,6 @@ nhung.ch
 nhuser.ch
 nhuvo.ch
 nhuynh.ch
-nhv.ch
 nhve.ch
 nhw-services.ch
 nhw.ch

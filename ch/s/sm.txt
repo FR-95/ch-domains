@@ -1416,7 +1416,6 @@ smart-steuer.ch
 smart-steuern.ch
 smart-stitch.ch
 smart-stop.ch
-smart-storage.ch
 smart-store.ch
 smart-streaming.ch
 smart-study.ch
@@ -1786,6 +1785,7 @@ smartbiz.ch
 smartbleiben.ch
 smartblinds.ch
 smartblocks.ch
+smartblog.ch
 smartblogs.ch
 smartbloom.ch
 smartbluenature.ch
@@ -2130,7 +2130,6 @@ smartcooling.ch
 smartcoop.ch
 smartcopro.ch
 smartcopter.ch
-smartcore.ch
 smartcorkindustrial.ch
 smartcorp.ch
 smartcorporate.ch
@@ -2836,6 +2835,7 @@ smarthome-baumarkt.ch
 smarthome-beratung.ch
 smarthome-bricolage.ch
 smarthome-competence.ch
+smarthome-digitalstrom.ch
 smarthome-eimsig.ch
 smarthome-elmiger.ch
 smarthome-engineer.ch
@@ -4616,6 +4616,8 @@ smatoo.ch
 smatrics.ch
 smatrix.ch
 smatson.ch
+smatte.ch
+smattech.ch
 smatter.ch
 smatterconsulting.ch
 smatterhorn.ch
@@ -5938,7 +5940,6 @@ smilingelephant.ch
 smilingfarm.ch
 smilingflats.ch
 smilinggecko.ch
-smilinghearts.ch
 smilinghome.ch
 smilinghook.ch
 smilinghorse.ch
@@ -7349,7 +7350,6 @@ smuuf.ch
 smuufi.ch
 smuun.ch
 smuusy.ch
-smuuv.ch
 smuv.ch
 smuzey.ch
 smv-asloca-asi.ch

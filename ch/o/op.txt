@@ -719,6 +719,7 @@ open-system.ch
 open-systems.ch
 open-table.ch
 open-talk.ch
+open-tax.ch
 open-tec.ch
 open-tees.ch
 open-thurgau.ch
@@ -3063,6 +3064,7 @@ oppler-goldschmied.ch
 oppletis.ch
 opplex.ch
 oppli.ch
+opplia.ch
 oppligen.ch
 oppligen24.ch
 oppligen50plus.ch
@@ -3240,6 +3242,7 @@ opsandpeople.ch
 opsario.ch
 opsautomation.ch
 opsb-management.ch
+opsbase.ch
 opsbots.ch
 opsbridge.ch
 opsc.ch

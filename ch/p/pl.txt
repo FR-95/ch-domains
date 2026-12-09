@@ -77,6 +77,7 @@ place-a.ch
 place-au-spectacle.ch
 place-aux-jeux.ch
 place-b.ch
+place-bistrot.ch
 place-branding.ch
 place-de-jeu.ch
 place-de-jeux.ch
@@ -132,6 +133,8 @@ placeauxjeunes.ch
 placeauxreves.ch
 placeb-workspace.ch
 placeb.ch
+placebistro.ch
+placebistrot.ch
 placebo-shop.ch
 placebo-world.ch
 placebo.ch
@@ -2072,6 +2075,7 @@ plangrid.ch
 plangruen.ch
 plangrundlage.ch
 plangrundlagen.ch
+planguardai.ch
 planguide.ch
 plangut.ch
 planh.ch
@@ -3394,7 +3398,6 @@ plasmidseq.ch
 plasmirna.ch
 plasmodio.ch
 plasmoheal.ch
-plasmolifting.ch
 plasoianu.ch
 plaspaq.ch
 plass-mc.ch
@@ -3743,7 +3746,6 @@ plata-mondo.ch
 plata.ch
 plataforma-systems.ch
 plataforma.ch
-plataformainternacional.ch
 plataformeindigo.ch
 platal.ch
 plataluna.ch
@@ -6593,6 +6595,7 @@ plintheschauffantes.ch
 plinv.ch
 plinvest.ch
 plio.ch
+pliora.ch
 plip.ch
 plipac.ch
 plipp.ch

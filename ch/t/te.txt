@@ -1242,7 +1242,6 @@ teamdress.ch
 teamdrive.ch
 teamdrivecenter.ch
 teamdrjoseph.ch
-teamdrop.ch
 teamdu12.ch
 teamdupont.ch
 teamdustry.ch
@@ -1625,6 +1624,7 @@ teamnorth.ch
 teamnutrilite.ch
 teamnutrition.ch
 teamo.ch
+teamoasi.ch
 teamober.ch
 teamoberaargauemmental.ch
 teamoberflachs.ch
@@ -3324,7 +3324,6 @@ techlab.ch
 techlabaloise.ch
 techlabor.ch
 techlabs.ch
-techlabsgiving.ch
 techladies.ch
 techlam.ch
 techlan.ch
@@ -8354,7 +8353,6 @@ telethon-oron.ch
 telethon.ch
 telethongeneve.ch
 telethonoron.ch
-telethonsuissegaming.ch
 telethurgau.ch
 telethyon.ch
 teleticino.ch
@@ -8974,6 +8972,7 @@ telly.ch
 tellyhd.ch
 tellyou.ch
 tellyourart.ch
+tellytrix.ch
 tellz.ch
 telma.ch
 telmabeauty.ch
@@ -9684,6 +9683,7 @@ tempoflex.ch
 tempofor.ch
 tempoindigo.ch
 tempojob.ch
+tempolab.ch
 tempolibero.ch
 tempolimit.ch
 tempolimo.ch
@@ -10227,7 +10227,6 @@ tenderdol.ch
 tenderengine.ch
 tenderflame.ch
 tenderflow.ch
-tenderfuel.ch
 tendergenie.ch
 tendergirl.ch
 tendergpt.ch
@@ -12794,7 +12793,6 @@ terra-durabilis.ch
 terra-elanie.ch
 terra-elements.ch
 terra-energy.ch
-terra-entertainment.ch
 terra-expo.ch
 terra-fabrica.ch
 terra-factory.ch
@@ -13246,6 +13244,7 @@ terrajus-anwaltskanzlei.ch
 terrakeramik.ch
 terrakerzers.ch
 terrako.ch
+terrakompass.ch
 terrakompost.ch
 terrakosmos.ch
 terrakottagefaesse.ch
@@ -13534,6 +13533,7 @@ terraristik.ch
 terraristika.ch
 terraristikshop.ch
 terraritualia.ch
+terrarium-bausatz.ch
 terrarium-beleuchtung.ch
 terrarium-shop.ch
 terrarium.ch
@@ -14117,6 +14117,7 @@ terredesiennecoiffure.ch
 terredeslegendes.ch
 terredesmanants.ch
 terredesours.ch
+terredespoir.ch
 terredessens-acupuncture.ch
 terredessens.ch
 terredesuisse.ch
@@ -14525,6 +14526,7 @@ terva.ch
 terval.ch
 tervalion.ch
 tervan.ch
+tervana.ch
 tervani-association.ch
 terve.ch
 tervene.ch
@@ -14628,7 +14630,6 @@ tesbaux.ch
 tesbseb20240930.ch
 tesc.ch
 tesca.ch
-tescan.ch
 tescar.ch
 tescari.ch
 tescco2co2es.ch
@@ -14674,6 +14675,7 @@ teserv.ch
 teservices.ch
 tesewa.ch
 tesfa-ilg.ch
+tesfa.ch
 tesfagiorgis-fs.ch
 tesfagms.ch
 tesfahun.ch
@@ -15113,6 +15115,7 @@ tesseractconsulting.ch
 tesseractstudio.ch
 tesseradassicurato.ch
 tesserae.ch
+tesseraedesk.ch
 tesseraict.ch
 tesserakt.ch
 tesserastampa.ch
@@ -15437,7 +15440,6 @@ test-force.ch
 test-formationpro.ch
 test-formular.ch
 test-formulare.ch
-test-forster.ch
 test-francais.ch
 test-fuchspartner.ch
 test-gcs.ch
@@ -16135,7 +16137,6 @@ testfigu.ch
 testfirma.ch
 testflight-distribution.ch
 testflug.ch
-testfn.ch
 testfnjuni.ch
 testfootball.ch
 testforaftercartpromo.ch
@@ -17367,7 +17368,6 @@ texelschafe.ch
 texelsheep.ch
 texeo.ch
 texep.ch
-texera.ch
 texercises.ch
 texere.ch
 texerio.ch
@@ -18010,6 +18010,7 @@ textilflamme.ch
 textilfolien.ch
 textilforum.ch
 textilfox.ch
+textilfrei.ch
 textilfresh.ch
 textilfreude.ch
 textilgalerie.ch

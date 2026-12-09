@@ -541,6 +541,7 @@ table-de-physio.ch
 table-dor.ch
 table-elevatrice.ch
 table-epoxy.ch
+table-for-one.ch
 table-haute.ch
 table-hotes-fribourg.ch
 table-massage.ch
@@ -641,6 +642,8 @@ tablee.ch
 tableflip.ch
 tableflow.ch
 tablefootball-shop.ch
+tablefor1.ch
+tableforone.ch
 tablegame.ch
 tablegames.ch
 tablegastro.ch
@@ -808,6 +811,7 @@ tablex.ch
 tablexio.ch
 tablez.ch
 tableza.ch
+tabli.ch
 tablia.ch
 tablica.ch
 tablier.ch
@@ -1748,7 +1752,6 @@ taellerwaescher.ch
 taelli.ch
 taem.ch
 taembrig.ch
-taemi-und-joni-huerate.ch
 taemi.ch
 taemis-atelier.ch
 taemper.ch
@@ -2919,7 +2922,6 @@ tagpipe.ch
 tagprivateoffice.ch
 tagprivateservices.ch
 tagpro.ch
-tagr.ch
 tagra.ch
 tagranita.ch
 tagrecon.ch
@@ -5734,7 +5736,6 @@ tamagni.ch
 tamagniaviation.ch
 tamagnifornara.ch
 tamagnipartner.ch
-tamago.ch
 tamagosan.ch
 tamagotchi.ch
 tamagote.ch
@@ -5833,6 +5834,7 @@ tamaraalveshairstylist.ch
 tamaraangele.ch
 tamaraarnold.ch
 tamaraart.ch
+tamaraathira.ch
 tamarabader.ch
 tamarabaumann.ch
 tamarabaumgartner.ch
@@ -6946,6 +6948,7 @@ tanghero.ch
 tanghetti.ch
 tanghettiweb.ch
 tangi.ch
+tangible-rep.ch
 tangibleart-project.ch
 tangibleart.ch
 tangiblecapital.ch
@@ -10999,6 +11002,7 @@ tark.ch
 tarka-bau.ch
 tarka.ch
 tarkan.ch
+tarkanbaysal.ch
 tarkankarabag.ch
 tarkanoezkan.ch
 tarkansenpt.ch
@@ -11082,6 +11086,7 @@ tarocchidellacartomante.ch
 tarocchieamore.ch
 tarocchionline.ch
 tarocco.ch
+taroccocastellana.ch
 taroetter.ch
 tarog.ch
 tarohaus.ch
@@ -11673,6 +11678,7 @@ taska.ch
 taskabel.ch
 taskagent.ch
 taskagotchi.ch
+taskala.ch
 taskandtool.ch
 taskapan.ch
 taskaps.ch
@@ -12148,7 +12154,6 @@ tasteofsuccess.ch
 tasteofswitzerland.ch
 tasteoftamil.ch
 tasteoftea.ch
-tasteoftexas.ch
 tasteoftheregion.ch
 tasteoftheworld.ch
 tasteoftibet.ch
@@ -13289,6 +13294,10 @@ taubertconsult.ch
 taubex.ch
 taubheit.ch
 taubi69.ch
+taubib.ch
+taubibok.ch
+taubibook.ch
+taubibookpro.ch
 taubitz.ch
 taubmann.ch
 taubuch.ch
@@ -14534,7 +14543,6 @@ taxalis.ch
 taxalisconsulting.ch
 taxalliance.ch
 taxally.ch
-taxaly.ch
 taxalys.ch
 taxanalyse.ch
 taxanalyst.ch
@@ -15817,7 +15825,6 @@ taxilatour.ch
 taxilattecaldo.ch
 taxilausanne.ch
 taxilausanne24.ch
-taxilausanneexpress.ch
 taxilausannepro.ch
 taxilausen.ch
 taxilavaux.ch
@@ -15851,7 +15858,6 @@ taxilocarnese.ch
 taxilocarno.ch
 taxilocarno24.ch
 taxilocarnoservice.ch
-taxilorisgmbh.ch
 taxilouest.ch
 taxiloz.ch
 taxilsn.ch

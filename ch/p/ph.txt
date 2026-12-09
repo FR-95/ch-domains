@@ -224,6 +224,7 @@ phalcon.ch
 phalene.ch
 phalenes.ch
 phalentir.ch
+phalex.ch
 phallbun.ch
 phallomax.ch
 phalloplastik.ch
@@ -1841,7 +1842,6 @@ phconcept.ch
 phconsult.ch
 phconsulting.ch
 phcosmetics.ch
-phctech.ch
 phcxtc.ch
 phd-ag.ch
 phd-ch.ch
@@ -4415,6 +4415,7 @@ phoneandsurf.ch
 phoneapp.ch
 phoneapps.ch
 phonearena.ch
+phoneassistant.ch
 phonebase.ch
 phonebasic.ch
 phonebay.ch
@@ -8063,6 +8064,7 @@ physio-station-ag.ch
 physio-station.ch
 physio-staudacher.ch
 physio-stauffacher.ch
+physio-stcergue.ch
 physio-steffisburg.ch
 physio-stegen.ch
 physio-steiner.ch
@@ -8181,6 +8183,7 @@ physio-unicum.ch
 physio-unique.ch
 physio-unteraegeri.ch
 physio-up.ch
+physio-urbaine.ch
 physio-urdorf.ch
 physio-uttwil.ch
 physio-vadian.ch
@@ -9870,6 +9873,7 @@ physiostaefa.ch
 physiostans.ch
 physiostar.ch
 physiostation.ch
+physiostcergue.ch
 physiostefanie.ch
 physiosteffisburg.ch
 physiostegen.ch
@@ -10156,6 +10160,7 @@ physiotherapie-dihei.ch
 physiotherapie-direkt.ch
 physiotherapie-doerr.ch
 physiotherapie-domicile-geneve.ch
+physiotherapie-domicile-vevey.ch
 physiotherapie-domicile.ch
 physiotherapie-domizil.ch
 physiotherapie-domleschg.ch
@@ -10837,6 +10842,7 @@ physiotherapiesole.ch
 physiotherapiesolothurn.ch
 physiotherapiespeck.ch
 physiotherapiestadtzuerich.ch
+physiotherapiestcergue.ch
 physiotherapiesteffisburg.ch
 physiotherapiesteinen.ch
 physiotherapiesteinhausen.ch
@@ -10863,6 +10869,7 @@ physiotherapievanhoef.ch
 physiotherapievergleich.ch
 physiotherapieverlinden.ch
 physiotherapievethaak.ch
+physiotherapievevey.ch
 physiotherapievillmergen.ch
 physiotherapievolketswil.ch
 physiotherapiewabern.ch

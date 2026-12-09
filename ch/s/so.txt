@@ -629,7 +629,6 @@ soc-saxon.ch
 soc-services.ch
 soc.ch
 soc2.ch
-soc88.ch
 soca-festival.ch
 soca-kajakschule.ch
 soca.ch
@@ -751,7 +750,6 @@ soccergolf.ch
 soccerground.ch
 soccerholic.ch
 soccerity.ch
-soccerkids-academy.ch
 soccerkids.ch
 soccerkings.ch
 soccerlino.ch
@@ -839,6 +837,7 @@ sochial.ch
 sochic-onglerie.ch
 sochicboutique.ch
 sochice.ch
+sochimey.ch
 sochinn.ch
 sochl.ch
 socho.ch
@@ -5238,7 +5237,6 @@ sokolabs.ch
 sokolbioconsulting.ch
 sokolconsulting.ch
 sokoli-c.ch
-sokoli-coiffure.ch
 sokoli-webdesign.ch
 sokoli.ch
 sokolka.ch
@@ -5675,6 +5673,7 @@ solanyaproperties.ch
 solao.ch
 solaplaner.ch
 solapoint.ch
+solapp.ch
 solapradella.ch
 solapse.ch
 solapsys.ch
@@ -5923,7 +5922,6 @@ solar-heimspeicher.ch
 solar-held.ch
 solar-helden.ch
 solar-help-point.ch
-solar-hero.ch
 solar-heute.ch
 solar-hirsch.ch
 solar-hoefe.ch
@@ -6148,7 +6146,6 @@ solar-sicherheitskamera.ch
 solar-sichtschutz.ch
 solar-skilift.ch
 solar-slr.ch
-solar-smart.ch
 solar-sofort-offerte.ch
 solar-solution-edf.ch
 solar-solutions-edf.ch
@@ -6522,7 +6519,6 @@ solarbildung.ch
 solarbildungschweiz.ch
 solarbilliger.ch
 solarbilling.ch
-solarbiz.ch
 solarblatt.ch
 solarblitz-shop.ch
 solarblitz.ch
@@ -8101,6 +8097,7 @@ solarwissen.ch
 solarwork.ch
 solarworks.ch
 solarworld.ch
+solarworld24.ch
 solarx.ch
 solarxpert.ch
 solarxperts.ch
@@ -9644,6 +9641,7 @@ solisbruecke.ch
 soliscare.ch
 solisclean.ch
 solisdev.ch
+solisfield.ch
 solishaus.ch
 solishirt.ch
 solishop.ch
@@ -10823,6 +10821,7 @@ solution-benefit.ch
 solution-bois.ch
 solution-cafe.ch
 solution-caisse.ch
+solution-calcaire.ch
 solution-carrelage.ch
 solution-circle.ch
 solution-cloud.ch
@@ -10832,6 +10831,7 @@ solution-concept.ch
 solution-consult.ch
 solution-consulting.ch
 solution-corona.ch
+solution-corrosion.ch
 solution-crm.ch
 solution-de-caisse.ch
 solution-de-paiement.ch
@@ -10841,6 +10841,7 @@ solution-digital.ch
 solution-digitale.ch
 solution-digitales.ch
 solution-direct.ch
+solution-eau.ch
 solution-ecologique.ch
 solution-elearning.ch
 solution-engineering.ch
@@ -10857,7 +10858,6 @@ solution-grischun.ch
 solution-guide.ch
 solution-h.ch
 solution-hub.ch
-solution-ia.ch
 solution-immo.ch
 solution-immobiliere.ch
 solution-impots.ch
@@ -11048,6 +11048,7 @@ solutions-crossweb.ch
 solutions-digital.ch
 solutions-digitales.ch
 solutions-dokhane.ch
+solutions-eau.ch
 solutions-ecologiques.ch
 solutions-energie.ch
 solutions-engineering.ch
@@ -11059,7 +11060,6 @@ solutions-gastronomiques.ch
 solutions-gov.ch
 solutions-group.ch
 solutions-ia-pme.ch
-solutions-ia.ch
 solutions-immobilieres.ch
 solutions-in-clean.ch
 solutions-informatique.ch
@@ -11333,6 +11333,7 @@ solvares-fsm.ch
 solvares.ch
 solvaresfieldservice.ch
 solvari.ch
+solvaria.ch
 solvaris.ch
 solvaro.ch
 solvas.ch
@@ -12167,6 +12168,7 @@ sometimes-reality-imitates-the-idea.ch
 sometimes.ch
 somets.ch
 someurl.ch
+somewhere-together.ch
 somewhere.ch
 somewhereelse.ch
 somewhereinmexico.ch
@@ -14045,6 +14047,7 @@ sonjaburgener.ch
 sonjaburger.ch
 sonjacaduff.ch
 sonjacaruso.ch
+sonjachica.ch
 sonjacranio.ch
 sonjacrosby.ch
 sonjadaenzer.ch
@@ -16220,6 +16223,7 @@ sophiamurer.ch
 sophianeff.ch
 sophianidecker.ch
 sophianoa.ch
+sophianorth.ch
 sophianutrition.ch
 sophiaobrist.ch
 sophiapartners.ch
@@ -17467,7 +17471,6 @@ sorokawojcie.ch
 sorola-storen.ch
 sorola.ch
 soron.ch
-soroomcreation.ch
 sorop-ressources.ch
 soroptimist-aarau.ch
 soroptimist-badragaz.ch
@@ -18179,6 +18182,7 @@ sos-sauvons-les-faons.ch
 sos-sc.ch
 sos-schlafapnoe.ch
 sos-schlossservice.ch
+sos-schluesseldienst.ch
 sos-schluesselservice.ch
 sos-schreiner-service.ch
 sos-schreiner.ch
@@ -18713,6 +18717,7 @@ sospuledro.ch
 sospunaise.ch
 sospunaises.ch
 sosrail.ch
+sosrayonnages.ch
 sosrazzismo.ch
 sosredaction.ch
 sosreifen.ch
@@ -19828,6 +19833,7 @@ soulpromises.ch
 soulpun.ch
 soulqueen.ch
 soulranch.ch
+soulrays.ch
 soulreader.ch
 soulreading.ch
 soulrebel.ch
@@ -20277,7 +20283,6 @@ soundboxen.ch
 soundbran.ch
 soundbranding.ch
 soundbrausa.ch
-soundbubble.ch
 soundbuster.ch
 soundbutler.ch
 soundcapital.ch
@@ -21108,6 +21113,7 @@ souscription-lamal-frontalier.ch
 souscription-lamal.ch
 souscription-rc-professionnelle.ch
 souscription.ch
+souscrire-lamal.ch
 souse.ch
 sousgaredaddy.ch
 soushiant.ch
@@ -21705,6 +21711,7 @@ soviso-immobilien.ch
 soviso.ch
 sovista.ch
 sovisto.ch
+sovisual.ch
 sovital.ch
 sovitec.ch
 sovitechnology.ch
@@ -21739,6 +21746,8 @@ sovranita-svizzera.ch
 sovranoelibero.ch
 sovrante.ch
 sovranty.ch
+sovraphi.ch
+sovraphy.ch
 sovrappeso-aiuto.ch
 sovrarag.ch
 sovren.ch

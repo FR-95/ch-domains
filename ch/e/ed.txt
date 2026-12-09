@@ -409,7 +409,6 @@ edel-shirt.ch
 edel-ski.ch
 edel-skull.ch
 edel-source.ch
-edel-spirituosen.ch
 edel-steine.ch
 edel-suess.ch
 edel-switzerland.ch
@@ -1485,7 +1484,6 @@ edelwerk-schreinerei.ch
 edelwerk.ch
 edelwerkmedia.ch
 edelwerkz.ch
-edelwert.ch
 edelwet.ch
 edelwheel.ch
 edelwheels.ch
@@ -1506,6 +1504,7 @@ edelwiss.ch
 edelwohnen.ch
 edelwolf.ch
 edelwood.ch
+edelworld.ch
 edelwys.ch
 edelwyss-akkord.ch
 edelwyss-companies.ch
@@ -3232,6 +3231,7 @@ editionsmaison.ch
 editionsmangetsu.ch
 editionsmarabout.ch
 editionsmarchesnoires.ch
+editionsmarcom.ch
 editionsmariaharmonie.ch
 editionsmerciadulac.ch
 editionsmetropolis.ch
@@ -4561,6 +4561,7 @@ educationrobotics.ch
 educationroutiere.ch
 educations.ch
 educationservices.ch
+educationservicesmanagement.ch
 educationsexuelle-ecole.ch
 educationsexuelle-parents.ch
 educationsexuelle-vd.ch
@@ -5341,6 +5342,7 @@ edvinwein.ch
 edvinweine.ch
 edvinwine.ch
 edvinwineclub.ch
+edvision.ch
 edvjobs.ch
 edvkeller.ch
 edvkellergmbh.ch

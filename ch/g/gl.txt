@@ -4417,7 +4417,6 @@ global-expats.ch
 global-expert-link.ch
 global-expert.ch
 global-expertises.ch
-global-export.ch
 global-facility.ch
 global-feedback.ch
 global-fiber.ch
@@ -5319,6 +5318,7 @@ globalrefund.ch
 globalreinigung.ch
 globalrelay.ch
 globalrelocation.ch
+globalrenovation.ch
 globalrenovations.ch
 globalrent.ch
 globalresearch.ch
@@ -6782,7 +6782,6 @@ glowbeautydevices.ch
 glowbeginshere.ch
 glowbela.ch
 glowbirdie.ch
-glowboard-shop.ch
 glowboard.ch
 glowbox.ch
 glowboys.ch
@@ -7545,6 +7544,7 @@ gluecksmobil.ch
 gluecksmoment-mit-blidur.ch
 gluecksmoment.ch
 gluecksmomente-by-julia.ch
+gluecksmomente-kohler.ch
 gluecksmomente-mit-blidur.ch
 gluecksmomente-natur.ch
 gluecksmomente-sh.ch

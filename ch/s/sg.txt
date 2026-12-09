@@ -1121,7 +1121,6 @@ sgmecanique.ch
 sgmedia.ch
 sgmediaproduction.ch
 sgmedical.ch
-sgmenzingen.ch
 sgmenznau.ch
 sgmetallbaudesign.ch
 sgmev.ch
@@ -1450,6 +1449,7 @@ sgsh.ch
 sgshop.ch
 sgsi.ch
 sgsir.ch
+sgsites.ch
 sgsl.ch
 sgslex.ch
 sgslps.ch

@@ -200,6 +200,7 @@ mtaxi.ch
 mtb-adapter.ch
 mtb-ag.ch
 mtb-challenge.ch
+mtb-check.ch
 mtb-chur.ch
 mtb-club-egg.ch
 mtb-coach.ch
@@ -238,6 +239,7 @@ mtb-zh.ch
 mtb.ch
 mtb2013.ch
 mtb21.ch
+mtb4kids.ch
 mtbadvisory.ch
 mtbaldinger.ch
 mtbarbershop.ch
@@ -401,6 +403,7 @@ mtds.ch
 mtdschweiz.ch
 mtdxh.ch
 mte-automotive.ch
+mte-barber.ch
 mte-georgia.ch
 mte-naturo.ch
 mte.ch

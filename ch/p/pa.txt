@@ -1172,6 +1172,7 @@ packetautomat.ch
 packetdienst.ch
 packete.ch
 packetfachanlage.ch
+packetflow.ch
 packetlevel.ch
 packetloss.ch
 packetra.ch
@@ -4946,6 +4947,7 @@ palm-island.ch
 palm-jewelry.ch
 palm-jumeirah.ch
 palm-media.ch
+palm-nail.ch
 palm-network.ch
 palm-rock.ch
 palm-shop.ch
@@ -6600,7 +6602,6 @@ panettone-poli.ch
 panettone-project.ch
 panettone-shop.ch
 panettone.ch
-panettone2005.ch
 panettoneappenzello.ch
 panettoneartigianale.ch
 panettonebasilea.ch
@@ -8013,6 +8014,7 @@ panzertueren.ch
 panzerwagen.ch
 panzerweeb.ch
 panzerweekend.ch
+panzerwelt.ch
 panzh.ch
 panzica.ch
 panzini.ch
@@ -9147,6 +9149,7 @@ papierrechner.ch
 papierrecycling.ch
 papierrestaurierung.ch
 papierrolle.ch
+papierrollen.ch
 papiers-decoupes.ch
 papiers.ch
 papiersaal-loc.ch
@@ -9889,6 +9892,7 @@ paradermologist.ch
 paradermologo.ch
 paradermologue.ch
 paradermology.ch
+paradestin.ch
 paradeyes.ch
 paradeyez.ch
 paradice-biel-bienne.ch
@@ -12279,6 +12283,7 @@ parka.ch
 parkabo.ch
 parkabos.ch
 parkacar.ch
+parkadmin.ch
 parkadom.ch
 parkaero.ch
 parkag.ch
@@ -13355,6 +13360,7 @@ parkour-schweiz.ch
 parkour-series.ch
 parkour-store.ch
 parkour-swiss-series.ch
+parkour-valais.ch
 parkour-workshop.ch
 parkour-zuerich.ch
 parkour-zurich.ch
@@ -14885,7 +14891,6 @@ partisanleder.ch
 partisans.ch
 partiscientifiquecitoyen.ch
 partisocialiste.ch
-partist.ch
 partisuisse.ch
 partisuissenumerique.ch
 partita.ch
@@ -19929,6 +19934,7 @@ path-ai.ch
 path-coaching.ch
 path-gate.ch
 path-holding.ch
+path-labs.ch
 path-luzern.ch
 path-of-dao-qigong.ch
 path-of-freedom.ch
@@ -21814,7 +21820,6 @@ patricvogel.ch
 patricworks.ch
 patriczia.ch
 patridiot.ch
-patridiotenshop.ch
 patrie.ch
 patrifond.ch
 patrigest.ch
@@ -21852,6 +21857,8 @@ patrik-walter.ch
 patrik-widmer.ch
 patrik-willi.ch
 patrik-wirth.ch
+patrik-ziegler-immobilien.ch
+patrik-ziegler.ch
 patrik.ch
 patrikalvarez.ch
 patrikbachmann.ch
@@ -21953,6 +21960,8 @@ patrikwirth.ch
 patrikwolf.ch
 patrikwyss.ch
 patrikzeller.ch
+patrikziegler-immobilien.ch
+patrikziegler.ch
 patrilys.ch
 patrima.ch
 patrimetrie.ch
@@ -24084,6 +24093,7 @@ pavurutamab.ch
 pavy-art.ch
 pavy-lounge.ch
 paw-academy.ch
+paw-bets.ch
 paw-coffee.ch
 paw-distribution.ch
 paw-dream.ch

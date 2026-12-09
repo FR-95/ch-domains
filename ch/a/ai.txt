@@ -1,6 +1,5 @@
 ai-1.ch
 ai-21datas.ch
-ai-24.ch
 ai-360.ch
 ai-4-life-sciences.ch
 ai-aas.ch
@@ -125,6 +124,7 @@ ai-bizsolution.ch
 ai-bizsolutions.ch
 ai-blinddate.ch
 ai-blog.ch
+ai-bold.ch
 ai-bonsai.ch
 ai-book-generator.ch
 ai-booster.ch
@@ -246,7 +246,6 @@ ai-consulting-group.ch
 ai-consulting-schweiz.ch
 ai-consulting-zug.ch
 ai-consulting.ch
-ai-consulting24.ch
 ai-consultingagency.ch
 ai-content-creation.ch
 ai-content.ch
@@ -883,6 +882,7 @@ ai-signal.ch
 ai-simple.ch
 ai-site.ch
 ai-sites.ch
+ai-skill-check.ch
 ai-skillbase.ch
 ai-skills.ch
 ai-skunkworks.ch
@@ -1584,6 +1584,7 @@ aicoach.ch
 aicoaching.ch
 aicoachingzug.ch
 aicoachzug.ch
+aicockpit.ch
 aicodex.ch
 aicodexch.ch
 aicoffeehouse.ch
@@ -1637,7 +1638,6 @@ aiconsultancy.ch
 aiconsultant.ch
 aiconsultants.ch
 aiconsulting.ch
-aiconsulting24.ch
 aiconsultingagent.ch
 aiconsultinggroup.ch
 aiconsultingschweiz.ch
@@ -2692,6 +2692,7 @@ aiguilles-rouges.ch
 aiguillesrouges.ch
 aiguilleur.ch
 aiguillon.ch
+aiguisage-couteaux.ch
 aiguiseai.ch
 aiguiseur.ch
 aigul.ch
@@ -2717,6 +2718,7 @@ aihi.ch
 aihito.ch
 aihive.ch
 aihk-aarau.ch
+aihk-brugg.ch
 aihk.ch
 aihome.ch
 aihorizons.ch
@@ -3331,6 +3333,7 @@ aima-innovation.ch
 aima.ch
 aima1.ch
 aimaas.ch
+aimab.ch
 aimable.ch
 aimachina.ch
 aimade.ch
@@ -6578,6 +6581,7 @@ aiswd.ch
 aiswds.ch
 aiswebdev.ch
 aiswiss.ch
+aiswisscloud.ch
 aiswissgarage.ch
 aiswissgroup.ch
 aiswissinstitute.ch
@@ -6652,6 +6656,7 @@ aitek.ch
 aitelatifi.ch
 aitelier.ch
 aitelligence.ch
+aitemp.ch
 aiten.ch
 aitentics.ch
 aitentix.ch

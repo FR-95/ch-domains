@@ -871,6 +871,7 @@ ceelogistics.ch
 ceemage.ch
 ceememergency.ch
 ceen.ch
+ceenne.ch
 ceentek.ch
 ceer.ch
 ceermotors.ch
@@ -1120,6 +1121,7 @@ celario.ch
 celaris-talent.ch
 celarna.ch
 celasign.ch
+celata.ch
 celatep.ch
 celatum-gateway.ch
 celatum.ch
@@ -6693,6 +6695,7 @@ cersia.ch
 cersus.ch
 cert-dfi.ch
 cert-eau.ch
+cert-fluica.ch
 cert-grep.ch
 cert-infra.ch
 cert-mail.ch
@@ -6816,6 +6819,7 @@ certificat-vs.ch
 certificat.ch
 certificat2007.ch
 certificatdetravail.ch
+certificate-validator.ch
 certificate.ch
 certificate24.ch
 certificateclaim.ch

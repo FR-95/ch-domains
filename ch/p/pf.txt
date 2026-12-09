@@ -3,6 +3,7 @@ pf-ag.ch
 pf-arc.ch
 pf-architekten.ch
 pf-architektur.ch
+pf-automotive.ch
 pf-bern.ch
 pf-buergler.ch
 pf-carwrapping.ch
@@ -239,6 +240,7 @@ pfadi-toolbox.ch
 pfadi-uri.ch
 pfadi-uro.ch
 pfadi-uster-greifensee.ch
+pfadi-vennes.ch
 pfadi-visp.ch
 pfadi-walenstadt.ch
 pfadi-wallis.ch
@@ -4758,6 +4760,7 @@ pflitsch.ch
 pflkbaumanagement.ch
 pflock.ch
 pflopf.ch
+pflotsch.ch
 pflotschdaeppeler.ch
 pflotschhoger.ch
 pflotschi.ch

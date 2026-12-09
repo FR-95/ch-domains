@@ -2331,7 +2331,6 @@ geeins.ch
 geek-a-vapeur.ch
 geek-blog.ch
 geek-culture.ch
-geek-cultures.ch
 geek-empire.ch
 geek-event.ch
 geek-humain.ch
@@ -12149,6 +12148,7 @@ geobio-habitat.ch
 geobio-immo.ch
 geobio-logis.ch
 geobio-naturo.ch
+geobio-plantes.ch
 geobio-resonance.ch
 geobio.ch
 geobioalpes.ch
@@ -13860,6 +13860,7 @@ gepflegtmitherz.ch
 gepflegtspitex.ch
 gepflegtunterwegs.ch
 gepflegtwohnen.ch
+gepflogenheit.ch
 gepfluecktesglueck.ch
 gepfor.ch
 gephi.ch
@@ -20208,7 +20209,6 @@ get-bluetens.ch
 get-checked.ch
 get-clean.ch
 get-cloud.ch
-get-coached.ch
 get-code.ch
 get-concrete.ch
 get-control.ch
@@ -20708,6 +20708,7 @@ getema-gmbh.ch
 getema.ch
 getemailerais.ch
 getemotional.ch
+getenabled.ch
 getencube.ch
 getenergy.ch
 getenergystorage.ch
@@ -20741,6 +20742,7 @@ getfirst.ch
 getfit.ch
 getfitbylina.ch
 getfitjanine.ch
+getfitly.ch
 getfitstayfit.ch
 getfitsuisse.ch
 getfitt.ch
@@ -20765,6 +20767,7 @@ getforme.ch
 getfound.ch
 getfounded.ch
 getfragments.ch
+getfranko.ch
 getfresh.ch
 getfruits.ch
 getftp.ch
@@ -21102,6 +21105,7 @@ getnordane.ch
 getnori.ch
 getnorman.ch
 getnorva.ch
+getnorvia.ch
 getnot.ch
 getnota.ch
 getnova.ch
@@ -21133,6 +21137,7 @@ getonejob.ch
 getonline.ch
 getonthelist.ch
 getonweb.ch
+getonyx.ch
 getopenclaw.ch
 getopenit.ch
 getoperio.ch

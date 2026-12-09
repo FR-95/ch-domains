@@ -1,4 +1,5 @@
 of-aarau.ch
+of-aeva.ch
 of-ag.ch
 of-agency.ch
 of-agentur.ch
@@ -1102,7 +1103,6 @@ office-type.ch
 office-ullrich.ch
 office-und-mehr.ch
 office-valais.ch
-office-vaud.ch
 office-vavu.ch
 office-verardo.ch
 office-veritas.ch
@@ -2233,6 +2233,7 @@ offroadwohnmobil.ch
 offroadwohnmobile.ch
 offroadzentrum.ch
 offrod.ch
+offroll.ch
 offroom.ch
 offroud-schweiz.ch
 offscreen.ch
@@ -2348,6 +2349,7 @@ offthecuff.ch
 offthedome.ch
 offthegrid.ch
 offthehook.ch
+offthemap.ch
 offtherecord.ch
 offtherecordbar.ch
 offtherecords.ch

@@ -1106,6 +1106,7 @@ dst-automotive.ch
 dst-c.ch
 dst-combitrans.ch
 dst-energie.ch
+dst-evo.ch
 dst-immobilien.ch
 dst-locarno.ch
 dst-physio.ch

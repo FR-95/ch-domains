@@ -438,6 +438,7 @@ it-hero.ch
 it-heroes.ch
 it-herrmann.ch
 it-hildebrand.ch
+it-hilfe-baselland.ch
 it-hilfe-direkt.ch
 it-hilfe-sg.ch
 it-hilfe-zuerich.ch
@@ -1154,6 +1155,7 @@ it-voellmin.ch
 it-vogt.ch
 it-voice.ch
 it-voney.ch
+it-vs-zd.ch
 it-w.ch
 it-wachdienst.ch
 it-wagner.ch
@@ -3343,6 +3345,7 @@ itost.ch
 itosukai.ch
 itot-advice.ch
 itot.ch
+itotcircle.ch
 itothermie.ch
 itotsecu.ch
 itou.ch
@@ -3575,6 +3578,7 @@ itris.ch
 itriscloud.ch
 itrisgruppe.ch
 itrisk.ch
+itrislab.ch
 itrisone.ch
 itritt.ch
 itrj.ch

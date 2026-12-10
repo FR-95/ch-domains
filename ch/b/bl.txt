@@ -2140,6 +2140,7 @@ blanchiment.ch
 blanchimentdentaire.ch
 blanchimentdentairegeneve.ch
 blanchisserie-aquablue.ch
+blanchisserie-aubeausoleil.ch
 blanchisserie-bcs.ch
 blanchisserie-bourg.ch
 blanchisserie-leman.ch
@@ -2373,6 +2374,8 @@ blarer-holzbau.ch
 blarer-reber.ch
 blarer-zug.ch
 blarer.ch
+blarerbasel.ch
+blarerbs.ch
 blarg.ch
 blarima.ch
 blas-air.ch
@@ -2753,6 +2756,7 @@ blatten-2030.ch
 blatten-belalp.ch
 blatten-elektrisiert.ch
 blatten-forever.ch
+blatten-galgenen.ch
 blatten-panthers.ch
 blatten-vs.ch
 blatten-zermatt.ch
@@ -3118,6 +3122,7 @@ blauewelt.ch
 blauewiese.ch
 blauezitrone.ch
 blauezone.ch
+blauezonen.ch
 blaufahne.ch
 blaufarn.ch
 blaufeder.ch
@@ -3143,6 +3148,7 @@ blauhut.ch
 blauibuebe.ch
 blauinvest.ch
 blauisummer.ch
+blaukast.ch
 blauklee.ch
 blaukreuz-brockenstube.ch
 blaukreuz-brocki.ch
@@ -3786,7 +3792,6 @@ blechenachmass.ch
 blecher.ch
 blechersatzziegel.ch
 blechexperten.ch
-blechexpress-arlesheim.ch
 blechexpress.ch
 blechfabrik.ch
 blechfink.ch
@@ -4283,7 +4288,6 @@ blendworks.ch
 blendx.ch
 blendy.ch
 blendyx.ch
-blendz.ch
 blenergiepaket.ch
 blenergieswiss.ch
 blengi.ch
@@ -6257,6 +6261,7 @@ blockmind.ch
 blockminer.ch
 blockmountaincapital.ch
 blockmurder.ch
+blocknaht.ch
 blocknarr.ch
 blocknest.ch
 blocknet.ch
@@ -6679,6 +6684,7 @@ blogzz.ch
 bloie.ch
 bloise.ch
 blok-club.ch
+blok-sarl.ch
 blok.ch
 blokbar.ch
 blokchain-advisors.ch
@@ -6890,6 +6896,7 @@ bloom-ch.ch
 bloom-coaching.ch
 bloom-coffee.ch
 bloom-collective.ch
+bloom-concept.ch
 bloom-effect.ch
 bloom-energy.ch
 bloom-eventhaus.ch
@@ -9571,6 +9578,7 @@ blueskyblackrain.ch
 blueskyco.ch
 blueskydive.ch
 blueskyeleven.ch
+blueskyenergy.ch
 blueskyfinance.ch
 blueskygroup.ch
 blueskyholding.ch
@@ -10103,7 +10111,6 @@ blueyetech.ch
 blueyeti.ch
 blueyonder.ch
 blueyou.ch
-bluez.ch
 bluezack.ch
 bluezballz.ch
 bluezebra.ch
@@ -11821,6 +11828,7 @@ blvckart-tattoo.ch
 blvckart.ch
 blvckboxcybersec.ch
 blvcknoir.ch
+blvckpoint.ch
 blvd-club.ch
 blvd-group.ch
 blvd.ch

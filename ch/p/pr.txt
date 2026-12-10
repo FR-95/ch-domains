@@ -453,8 +453,6 @@ praemienradar.ch
 praemienrechner-konsumentenschutz.ch
 praemienrechner-krankenkasse.ch
 praemienrechner.ch
-praemienrechner24.ch
-praemienrechnerschweiz.ch
 praemienshop.ch
 praemiensparen.ch
 praemienverbilligung-ag.ch
@@ -480,10 +478,8 @@ praemienverbilligung.ch
 praemienverbilligungen.ch
 praemienvergleich.ch
 praemienvergleich24.ch
-praemienvergleich365.ch
 praemienvergleiche.ch
 praemienvergleichen.ch
-praemienvergleichschweiz.ch
 praemienvorteil24.ch
 praemienwelt.ch
 praemieschweiz.ch
@@ -686,6 +682,7 @@ praevention-sucht.ch
 praevention-tagung.ch
 praevention-zh.ch
 praevention-zo.ch
+praevention-zu.ch
 praevention.ch
 praevention24.ch
 praeventionaargau.ch
@@ -9038,6 +9035,7 @@ premium-bc.ch
 premium-beef.ch
 premium-bets.ch
 premium-blade.ch
+premium-blanks.ch
 premium-blick.ch
 premium-blog.ch
 premium-boxspringbett.ch
@@ -9388,6 +9386,7 @@ premiumbiere.ch
 premiumbike.ch
 premiumbildschirmbrille.ch
 premiumbiltong.ch
+premiumblanks.ch
 premiumblick.ch
 premiumblog.ch
 premiumbox.ch
@@ -9916,6 +9915,7 @@ prendetv.ch
 prendi-parektt.ch
 prendi.ch
 prendia.ch
+prendila.ch
 prendina.ch
 prendocasa.ch
 prendre-rdv.ch
@@ -10015,7 +10015,6 @@ preop.ch
 preopening.ch
 preoplan.ch
 preorder.ch
-preordine.ch
 preotact.ch
 preotec.ch
 preovert.ch
@@ -12994,6 +12993,7 @@ primaris-group.ch
 primaris.ch
 primarium.ch
 primark.ch
+primarkplus.ch
 primarladen.ch
 primarlaufen.ch
 primarlehrer.ch
@@ -14153,6 +14153,7 @@ primesupport.ch
 primesurance.ch
 primeswiss.ch
 primeswisscapital.ch
+primeswisslimo.ch
 primeswissmedic.ch
 primeswisstime.ch
 primeswit.ch
@@ -14736,6 +14737,7 @@ princessofdarkness.ch
 princessofpersia.ch
 princessoutlet.ch
 princesspea.ch
+princesspolly.ch
 princesstours.ch
 princesstransfers.ch
 princesswishes.ch
@@ -15369,6 +15371,7 @@ printmagazin.ch
 printmagic.ch
 printmail.ch
 printmaileasy.ch
+printmailing.ch
 printmailings.ch
 printmanagement-sg.ch
 printmanagement-zh.ch
@@ -17136,7 +17139,6 @@ private-safari.ch
 private-safaris.ch
 private-sale.ch
 private-sales.ch
-private-school-switzerland.ch
 private-school.ch
 private-schools.ch
 private-schuldensanierung.ch
@@ -17345,7 +17347,6 @@ privatedelightss.ch
 privatedeligjts.ch
 privatedetective.ch
 privatedetectiveswitzerland.ch
-privatedetektiv.ch
 privatedetoxbox.ch
 privatedialogue.ch
 privatedining-thetwins.ch
@@ -21312,6 +21313,7 @@ proclade.ch
 proclaim.ch
 proclaimedapparel.ch
 proclamation.ch
+proclaris.ch
 proclarity.ch
 proclarix.ch
 proclassica.ch
@@ -22128,6 +22130,7 @@ productoftheyear.ch
 productofus.ch
 productorigin.ch
 productos-argentinos.ch
+productos.ch
 productosargentinos.ch
 productosdelbarrio.ch
 productostropicales.ch
@@ -22781,6 +22784,7 @@ profecta.ch
 profection.ch
 profectiongroup.ch
 profectis.ch
+profecto.ch
 profectum.ch
 profectus-immo.ch
 profectus.ch
@@ -28414,6 +28418,7 @@ pron.ch
 prona-gmbh.ch
 prona-romandie.ch
 prona.ch
+pronachsuche.ch
 pronails-academy.ch
 pronails-basel.ch
 pronails-schweiz.ch
@@ -28918,6 +28923,7 @@ propartners-k.ch
 propartners.ch
 proparts.ch
 propass.ch
+propat.ch
 propatex.ch
 propath.ch
 propatient.ch
@@ -29048,6 +29054,7 @@ propertize.ch
 propertum.ch
 property-24.ch
 property-360.ch
+property-auctions-switzerland.ch
 property-br.ch
 property-brothers.ch
 property-butler.ch
@@ -29372,6 +29379,7 @@ prophylaxe-zentrum-biel.ch
 prophylaxe.ch
 prophylaxeakademie.ch
 prophylaxeguenstiger.ch
+prophylaxeplus.ch
 prophylaxeprofi.ch
 prophylaxeshop.ch
 prophylaxezentrum-biel.ch
@@ -29976,6 +29984,7 @@ proscar.ch
 proscene.ch
 proscenia.ch
 proschal.ch
+proschaler.ch
 proschermen.ch
 proschifflaendi.ch
 proschlieren.ch
@@ -30337,6 +30346,7 @@ prospectionb2b.ch
 prospectis.ch
 prospectiv.ch
 prospectiva.ch
+prospectival.ch
 prospective-concepts.ch
 prospective-life.ch
 prospective-living.ch
@@ -31319,6 +31329,7 @@ proteine-shop.ch
 proteine-suisse.ch
 proteine.ch
 proteinery.ch
+proteines.ch
 proteinfarm.ch
 proteinfasten.ch
 proteinfeedhaircare.ch
@@ -32661,7 +32672,6 @@ proweld-ag.ch
 proweld.ch
 prowell-gmbh.ch
 prowell-shop.ch
-prowell.ch
 prowellness.ch
 proweltek.ch
 prowema.ch
@@ -32681,6 +32691,7 @@ prowig.ch
 prowil.ch
 prowildtier.ch
 prowildtiere.ch
+prowildtierschutz.ch
 prowimed.ch
 prowin-aadorf.ch
 prowin-barbieri.ch

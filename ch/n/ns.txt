@@ -77,7 +77,6 @@ ns-logistic.ch
 ns-maler-reinigung.ch
 ns-media.ch
 ns-network.ch
-ns-orion.orbstheorem.ch
 ns-primary.confirm.ch
 ns-property.ch
 ns-propertyag.ch
@@ -2261,7 +2260,6 @@ ns1.kinali.ch
 ns1.kinaxag.ch
 ns1.kinderbackstube.ch
 ns1.kinderohnerechte.ch
-ns1.kinet.ch
 ns1.kinoexil.ch
 ns1.kirchenweb.ch
 ns1.kirtz.ch
@@ -2610,6 +2608,7 @@ ns1.mx-academy.ch
 ns1.mxcloud.ch
 ns1.my-doctor.ch
 ns1.my-soft.ch
+ns1.my-transporteur.ch
 ns1.myalpineshop.ch
 ns1.mybluesun.ch
 ns1.mychameleon.ch
@@ -3285,7 +3284,6 @@ ns1.showcookingpaellas.ch
 ns1.si-informatik.ch
 ns1.siag.ch
 ns1.sicherbern.ch
-ns1.sichtbaroptik.ch
 ns1.sichtwerk.ch
 ns1.sidarion.ch
 ns1.sideline.ch
@@ -5511,7 +5509,6 @@ ns2.kiku.ch
 ns2.kinali.ch
 ns2.kinaxag.ch
 ns2.kinderbackstube.ch
-ns2.kinet.ch
 ns2.kinoexil.ch
 ns2.kirchenweb.ch
 ns2.kirtz.ch
@@ -5834,6 +5831,7 @@ ns2.mw-design.ch
 ns2.mx-academy.ch
 ns2.my-doctor.ch
 ns2.my-soft.ch
+ns2.my-transporteur.ch
 ns2.myalpineshop.ch
 ns2.mybluesun.ch
 ns2.mychameleon.ch
@@ -5996,7 +5994,6 @@ ns2.opticoach.ch
 ns2.optimasolutions.ch
 ns2.option-hebergement.ch
 ns2.opus-8.ch
-ns2.orbstheorem.ch
 ns2.orca-online.ch
 ns2.orcasystems.ch
 ns2.orcatec.ch
@@ -6477,7 +6474,6 @@ ns2.showcookingpaellas.ch
 ns2.si-informatik.ch
 ns2.siag.ch
 ns2.sicherbern.ch
-ns2.sichtbaroptik.ch
 ns2.sichtfeld.ch
 ns2.sichtwerk.ch
 ns2.sidarion.ch
@@ -7513,7 +7509,6 @@ ns3.kaminbau-oswald.ch
 ns3.kappelergastro.ch
 ns3.kappes.ch
 ns3.kempel.ch
-ns3.kinet.ch
 ns3.kirchenweb.ch
 ns3.kirtz.ch
 ns3.kmu-datacenter.ch
@@ -7862,7 +7857,6 @@ ns3.veloroyal.ch
 ns3.verapet.ch
 ns3.vfadmin.ch
 ns3.virtualhosts.ch
-ns3.viseca.ch
 ns3.visionunit.ch
 ns3.vivanet.ch
 ns3.vneko.ch
@@ -8051,7 +8045,6 @@ ns4.jdns.ch
 ns4.jpu.eraw.ch
 ns4.kamber-hosting.ch
 ns4.kappes.ch
-ns4.kinet.ch
 ns4.kirchenweb.ch
 ns4.kirtz.ch
 ns4.kmu-datacenter.ch
@@ -8177,7 +8170,6 @@ ns4.triwdata.ch
 ns4.uhot.ch
 ns4.unique-hosting.ch
 ns4.virtualhosts.ch
-ns4.viseca.ch
 ns4.waly.ch
 ns4.webland.ch
 ns4.webwer.ch

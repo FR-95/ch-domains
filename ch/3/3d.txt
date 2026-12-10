@@ -382,6 +382,7 @@
 3d-puzzle.ch
 3d-puzzles.ch
 3d-radio.ch
+3d-raum.ch
 3d-relief.ch
 3d-rendering.ch
 3d-rise.ch
@@ -498,6 +499,7 @@
 3d-webdesign.ch
 3d-werbetechnik.ch
 3d-werk.ch
+3d-wohnung.ch
 3d-work.ch
 3d-works.ch
 3d-workshop.ch
@@ -626,6 +628,7 @@
 3dcities.ch
 3dcity.ch
 3dclean.ch
+3dclick.ch
 3dcloud.ch
 3dco.ch
 3dcoaching.ch
@@ -1148,6 +1151,7 @@
 3dracelog.ch
 3dracesystems.ch
 3dradio.ch
+3draum.ch
 3dreams.ch
 3dreforge.ch
 3dreforged.ch
@@ -1337,6 +1341,7 @@
 3dwerkstatt.ch
 3dwindowdressing.ch
 3dwizard.ch
+3dwohnung.ch
 3dwolf.ch
 3dwood.ch
 3dworkbench.ch
@@ -1352,4 +1357,3 @@
 3dzauber.ch
 3dzeichnen.ch
 3dzone.ch
-3dzz.ch

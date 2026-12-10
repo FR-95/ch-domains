@@ -760,6 +760,7 @@ doclab.ch
 doclabricole.ch
 docleader-event.ch
 docleader.ch
+doclean-reinigung.ch
 docleandro.ch
 doclease.ch
 docledwoch.ch
@@ -1219,6 +1220,7 @@ doctorbook24.ch
 doctorbox.ch
 doctorcar.ch
 doctorcare.ch
+doctorchoice.ch
 doctorchris.ch
 doctorclean.ch
 doctorclip.ch
@@ -1921,7 +1923,6 @@ doenicke.ch
 doenihus.ch
 doenitz.ch
 doeniz.ch
-doenle.ch
 doenni-bedachungen.ch
 doenni-solar.ch
 doenni.ch
@@ -5733,6 +5734,7 @@ domainportal.ch
 domainportfolio.ch
 domainpost.ch
 domainpreis.ch
+domainpreise.ch
 domainpreisvergleich.ch
 domainpremium.ch
 domainprivacy.ch
@@ -7989,6 +7991,7 @@ domus-switzerland.ch
 domus-valere.ch
 domus-vendo.ch
 domus-vivendi.ch
+domus-werk.ch
 domus-widnau.ch
 domus.ch
 domus360.ch
@@ -8183,6 +8186,7 @@ don-quijote.ch
 don-rosa-collection.ch
 don-s.ch
 don-sans-fin.ch
+don-smash.ch
 don-transport.ch
 don-ugo.ch
 don-urgence.ch
@@ -10274,6 +10278,7 @@ dorfgarage-aesch.ch
 dorfgarage-andwil.ch
 dorfgarage-appenzell.ch
 dorfgarage-automobile.ch
+dorfgarage-bertschikon.ch
 dorfgarage-buchs.ch
 dorfgarage-bunt.ch
 dorfgarage-emruli.ch
@@ -11336,7 +11341,6 @@ dormitool.ch
 dormitory.ch
 dormium.ch
 dormo-novo.ch
-dormond-massage-bioresonance.ch
 dormond.ch
 dormonovo.ch
 dormouse.ch
@@ -11648,6 +11652,7 @@ dorsaz-menuiserie.ch
 dorsaz-sol.ch
 dorsaz-sport.ch
 dorsaz.ch
+dorsazapiculture.ch
 dorsazimmo.ch
 dorsazimmobilier.ch
 dorsazsa.ch
@@ -11681,6 +11686,7 @@ dortoir.ch
 dortoirs.ch
 dortsein.ch
 dortwodiesonnescheint.ch
+doru.ch
 doruhari.ch
 doruk.ch
 dorukpower.ch
@@ -12198,6 +12204,7 @@ dothedew.ch
 dothematology.ch
 dotherightmove.ch
 dotherm.ch
+dothermhaustechnik.ch
 dothis.ch
 dotholiday.ch
 dothome.ch
@@ -12292,8 +12299,10 @@ dotrent.ch
 dotreuhand.ch
 dotro.ch
 dotrpc.ch
+dots-agent.ch
 dots.ch
 dotsa.ch
+dotsagent.ch
 dotsagents.ch
 dotsandfoxes.ch
 dotsandlines.ch
@@ -12550,6 +12559,7 @@ doubleforce.ch
 doubleforestranch.ch
 doublefun.ch
 doublegame.ch
+doublegoose.ch
 doubleh.ch
 doublehappiness.ch
 doublehbrands.ch
@@ -13053,6 +13063,7 @@ dousomssine.ch
 doussard.ch
 dousse-immobilien.ch
 dousse-ramonage.ch
+dousse-solutions.ch
 dousse.ch
 doussealchimie.ch
 dousseconstructions.ch

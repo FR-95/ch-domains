@@ -415,7 +415,6 @@ bababbak.ch
 bababeauty.ch
 bababee.ch
 bababens.ch
-bababistro.ch
 bababobo.ch
 bababolo.ch
 bababunda.ch
@@ -624,7 +623,6 @@ babelbehome.ch
 babelbuild.ch
 babelchat.ch
 babelchats.ch
-babelebau.ch
 babelette.ch
 babelfilm.ch
 babelfis.ch
@@ -2265,6 +2263,7 @@ bachata-sensual.ch
 bachata-solothurn.ch
 bachata-stgallen.ch
 bachata-swiss.ch
+bachata-tanzkurs.ch
 bachata-zug.ch
 bachata-zurich.ch
 bachata.ch
@@ -2712,6 +2711,7 @@ bachmann-welt.ch
 bachmann-wiederkehr.ch
 bachmann.ch
 bachmann1.ch
+bachmann3d.ch
 bachmann4800.ch
 bachmannag.ch
 bachmannarchitekten.ch
@@ -4264,6 +4264,8 @@ badbank.ch
 badbanks.ch
 badbasel.ch
 badbau.ch
+badbau3.ch
+badbauhoch3.ch
 badbea.ch
 badbean.ch
 badbear.ch
@@ -7638,6 +7640,7 @@ bagco.ch
 bagcorner.ch
 bagdadi.ch
 bagdadjan.ch
+bagdasarianz.ch
 bagdasarjanz.ch
 bagdat.ch
 bagdev.ch
@@ -8579,6 +8582,7 @@ bahnhofbruggen.ch
 bahnhofbuffet-andermatt.ch
 bahnhofbuffet-oberwald.ch
 bahnhofbuffet.ch
+bahnhofbuffetolten.ch
 bahnhofcenter.ch
 bahnhofchur.ch
 bahnhofcity.ch
@@ -11034,7 +11038,6 @@ balivoyages.ch
 baliwellnessmassage.ch
 balix.ch
 baliz.ch
-balize.ch
 balizio.ch
 balja.ch
 baljashop.ch
@@ -11142,6 +11145,7 @@ balkanswiss.ch
 balkantex.ch
 balkantour.ch
 balkantravel.ch
+balkantreff.ch
 balkantreuhand.ch
 balkanvibez.ch
 balkanweinexpo.ch
@@ -13896,6 +13900,7 @@ bancphilro.ch
 bancphloro.ch
 bancrafter.ch
 bancroftfoundation.ch
+bancroftsc.ch
 bancrowd.ch
 bancs.ch
 bancspublics.ch
@@ -15019,6 +15024,7 @@ bankon-bet.ch
 bankon.ch
 bankonbet-casino.ch
 bankonbet.ch
+bankonbet1.ch
 bankonbetcas.ch
 bankonbetcasino.ch
 bankonbetch.ch
@@ -15558,6 +15564,7 @@ bantigerpost.ch
 bantigerverein.ch
 bantigerweb.ch
 bantigerzahnarzt.ch
+bantingbiotech.ch
 bantis.ch
 bantle.ch
 bantlecoaching.ch
@@ -16197,6 +16204,7 @@ baramarquette.ch
 baramberg.ch
 baramee.ch
 baramegge.ch
+baramericano.ch
 baramir.ch
 baramo.ch
 baramomes.ch
@@ -17197,6 +17205,7 @@ barbeque.ch
 barber-academy.ch
 barber-ali.ch
 barber-angels-brotherhood.ch
+barber-avanchets.ch
 barber-badran.ch
 barber-burhan.ch
 barber-center.ch
@@ -17356,6 +17365,7 @@ barbershopadam.ch
 barbershopanor.ch
 barbershopbaki.ch
 barbershopbasel.ch
+barbershopburim.ch
 barbershopchableverbier.ch
 barbershopedi.ch
 barbershopfinder.ch
@@ -17973,7 +17983,6 @@ barentsre.ch
 barentsrm.ch
 barentz-sander.ch
 bareo.ch
-bareoils.ch
 barepliance.ch
 barequinoxe.ch
 bares.ch
@@ -19057,6 +19066,7 @@ barometroospedali.ch
 baromi.ch
 baron-and-kendrick.ch
 baron-bern.ch
+baron-catering.ch
 baron-de-monte-carlo.ch
 baron-devouz.ch
 baron-empain.ch
@@ -19388,6 +19398,7 @@ barrierecollectiongstaad.ch
 barriereegal.ch
 barrierefrei-check.ch
 barrierefrei-design.ch
+barrierefrei-intim.ch
 barrierefrei-kompass.ch
 barrierefrei-reisen.ch
 barrierefrei-unterwegs.ch
@@ -19703,6 +19714,7 @@ barte.ch
 bartec.ch
 bartecautoid.ch
 bartech.ch
+bartektattoo.ch
 bartel-immobilier.ch
 bartel-partner.ch
 bartel.ch
@@ -20919,6 +20931,7 @@ baselbass.ch
 baselbauen.ch
 baselbaut.ch
 baselbautzukunft.ch
+baselbbb.ch
 baselbc.ch
 baselbeat.ch
 baselbeautycenter.ch
@@ -22964,6 +22977,7 @@ bassani.ch
 bassanini.ch
 bassaniniconcept.ch
 bassano.ch
+bassanstalt.ch
 bassarah.ch
 bassart.ch
 bassbariton.ch
@@ -23502,6 +23516,7 @@ bastionsconseils.ch
 bastionsecurity.ch
 bastionspartners.ch
 bastis-fotobox.ch
+bastis.ch
 bastiun.ch
 bastkranz.ch
 bastl.ch
@@ -24202,7 +24217,6 @@ batisseur.ch
 batisseurexpertises.ch
 batisseurs-partenaires.ch
 batisseurs-project.ch
-batisseurs.ch
 batisseursdelaube.ch
 batissimmo.ch
 batissimo.ch
@@ -25786,6 +25800,7 @@ bauch-geburt-baby.ch
 bauch-gefluester.ch
 bauch-hypnose.ch
 bauch-im-zentrum.ch
+bauch-laden.ch
 bauch-liebe.ch
 bauch-liege.ch
 bauch-massage.ch
@@ -26292,7 +26307,6 @@ bauen-renovieren.ch
 bauen-sanieren-wohnen.ch
 bauen-sanieren.ch
 bauen-schweiz.ch
-bauen-so.ch
 bauen-statt-anwenden.ch
 bauen-tiere.ch
 bauen-umbauen.ch
@@ -26323,7 +26337,6 @@ bauenaktuell.ch
 bauenausserhalb.ch
 bauenausserhalbbauzone.ch
 bauenboltigen.ch
-bauendigital.ch
 bauendigitalschweiz.ch
 bauendreinigung.ch
 bauendreinigungbern.ch
@@ -26986,6 +26999,7 @@ baufugenabdichtungen.ch
 baufunk.ch
 baufux.ch
 baufuzzi.ch
+baufy.ch
 baug.ch
 baugango.ch
 baugarant.ch
@@ -27617,6 +27631,7 @@ baukulturen-schweiz.ch
 baukulturerbe.ch
 baukulturgespraeche.ch
 baukulturhaus.ch
+baukulturlabor.ch
 baukulturlandschaft.ch
 baukulturmitbestand.ch
 baukulturschweiz.ch
@@ -28539,7 +28554,6 @@ baumediation-zentralschweiz.ch
 baumediation.ch
 baumediator.ch
 baumedusherpa.ch
-baumedusiam.ch
 baumeetmercier.ch
 baumeier.ch
 baumeise.ch

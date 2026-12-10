@@ -439,7 +439,6 @@ gymi-champ.ch
 gymi-champion.ch
 gymi-check.ch
 gymi-coach.ch
-gymi-coaching.ch
 gymi-dojo.ch
 gymi-exam.ch
 gymi-fernkurs.ch
@@ -455,7 +454,6 @@ gymi-ki.ch
 gymi-king.ch
 gymi-kurs.ch
 gymi-kurse.ch
-gymi-lernen.ch
 gymi-ninja.ch
 gymi-prep.ch
 gymi-profi.ch
@@ -1158,6 +1156,7 @@ gynecologie-bienne.ch
 gynecologie-champel.ch
 gynecologie-comparatif.ch
 gynecologie-coppet.ch
+gynecologie-dreher-nyon.ch
 gynecologie-etessamipour.ch
 gynecologie-geneve.ch
 gynecologie-hfr.ch

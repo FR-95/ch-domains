@@ -53,6 +53,7 @@ wo0lf.ch
 wo12.ch
 wo24.ch
 wo6.ch
+wo7.ch
 woa-group.ch
 woa-studio.ch
 woa.ch
@@ -649,6 +650,7 @@ woesch-point.ch
 woesch-post.ch
 woesch-ringoldingen.ch
 woesch.ch
+woeschbaer.ch
 woeschbar.ch
 woeschbox.ch
 woeschgang.ch
@@ -958,6 +960,7 @@ wohlfuehltipps.ch
 wohlfuehlurlaub.ch
 wohlfuehlwasser.ch
 wohlfuehlweg.ch
+wohlfuehlwelt.ch
 wohlfuehlwerkstatt.ch
 wohlfuehlwohnen.ch
 wohlfuehlzauber-ak.ch
@@ -1915,6 +1918,7 @@ wohnexperten.ch
 wohnexpress.ch
 wohnfabrik-azmoos.ch
 wohnfabrik.ch
+wohnfach.ch
 wohnfachberatung.ch
 wohnfachleute.ch
 wohnfair.ch
@@ -2181,6 +2185,7 @@ wohnkantonaargau.ch
 wohnkapital.ch
 wohnkapitel.ch
 wohnkapsel.ch
+wohnkauf.ch
 wohnkiosk.ch
 wohnklamotte.ch
 wohnklar.ch
@@ -5385,7 +5390,6 @@ womenmed.ch
 womenmentoring.ch
 womenmoms.ch
 womenmovingmountains.ch
-womenofcolor.ch
 womenofgrace.ch
 womenofkurdistan.ch
 womenoftheworld.ch
@@ -5805,7 +5809,6 @@ wondergrip.ch
 wondergroupstudio.ch
 wonderguide.ch
 wonderhair.ch
-wonderhand.ch
 wonderhost.ch
 wonderia.ch
 wonderideas.ch
@@ -7583,6 +7586,7 @@ work4youag.ch
 work4youglobal.ch
 work4youpayroll.ch
 work50.ch
+work720.ch
 work7you.ch
 work8.ch
 worka.ch
@@ -8441,7 +8445,6 @@ workspace4home.ch
 workspace4office.ch
 workspace4one.ch
 workspace4you.ch
-workspace50plus.ch
 workspace9000.ch
 workspaceaffoltern.ch
 workspaceag.ch
@@ -10124,6 +10127,7 @@ wosh.ch
 woshio.ch
 woshy.ch
 woshycarwash.ch
+wosieben.ch
 wosindwir.ch
 wosisndes.ch
 woskop.ch

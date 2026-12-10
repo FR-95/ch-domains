@@ -100,7 +100,6 @@ ks-office.ch
 ks-payroll.ch
 ks-pinstriping.ch
 ks-pneuservice.ch
-ks-pro.ch
 ks-produktion.ch
 ks-project.ch
 ks-realestate.ch
@@ -466,6 +465,7 @@ ksia.ch
 ksiag.ch
 ksibauphysik.ch
 ksibrandschutz.ch
+ksicasino.ch
 ksich.ch
 ksiem.ch
 ksig-cams.ch
@@ -676,6 +676,7 @@ ksr-cpr.ch
 ksr-group.ch
 ksr-kubler.ch
 ksr-lu.ch
+ksr-maler.ch
 ksr-sb.ch
 ksr-sg.ch
 ksr-swiss.ch

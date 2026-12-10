@@ -82,7 +82,6 @@ id-helvetica-ag.ch
 id-helvetica.ch
 id-hypnose.ch
 id-identite.ch
-id-identity.ch
 id-illustredimanche.ch
 id-immo.ch
 id-immobilien.ch
@@ -2592,6 +2591,7 @@ iduoti.ch
 idup.ch
 idupe.ch
 idustbin.ch
+iduwa.ch
 idux.ch
 iduzkia.ch
 idv-bau.ch

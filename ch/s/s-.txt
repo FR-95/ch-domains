@@ -404,6 +404,7 @@ s-ilence.ch
 s-imm.ch
 s-immo.ch
 s-immobilien.ch
+s-immobiliengarantie.ch
 s-immobilier.ch
 s-imp.ch
 s-in-l.ch
@@ -475,7 +476,6 @@ s-leos.ch
 s-leutenegger-oberholzer.ch
 s-lic.ch
 s-liechti.ch
-s-line.ch
 s-lines.ch
 s-live.ch
 s-living.ch

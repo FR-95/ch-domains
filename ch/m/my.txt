@@ -1391,7 +1391,6 @@ my-poulet.ch
 my-pp.ch
 my-ppa.ch
 my-practice.ch
-my-practise.ch
 my-pressing.ch
 my-price.ch
 my-print.ch
@@ -1835,6 +1834,7 @@ my-trainer.ch
 my-training.ch
 my-transfer.ch
 my-translate.ch
+my-transporteur.ch
 my-travel.ch
 my-traveladventures.ch
 my-travelbook.ch
@@ -2734,7 +2734,6 @@ mybeauty-center.ch
 mybeauty-clinic.ch
 mybeauty.ch
 mybeauty24.ch
-mybeauty247.ch
 mybeautyart.ch
 mybeautyatelier.ch
 mybeautyboutik.ch
@@ -3336,6 +3335,7 @@ mycador.ch
 mycados.ch
 mycadservice.ch
 mycadservices.ch
+mycadsuite.ch
 mycadwork.ch
 mycafina.ch
 mycaipi.ch
@@ -3688,6 +3688,7 @@ mychiro.ch
 mychloris.ch
 mycho.ch
 mychoc.ch
+mychocks.ch
 mychocolate.ch
 mychocolatfrey.ch
 mychoice.ch
@@ -5426,6 +5427,7 @@ myflorida.ch
 myflorist.ch
 myflottengps.ch
 myflow.ch
+myflowapp.ch
 myflower.ch
 myflowerpower.ch
 myflowers.ch
@@ -5653,6 +5655,7 @@ myfuxx.ch
 myfw.ch
 myfx.ch
 myfxall.ch
+myfxbook.ch
 myfy.ch
 myfynza.ch
 myg.ch
@@ -6199,6 +6202,7 @@ myherba-shop.ch
 myherba.ch
 myherbal.ch
 myherbalife.ch
+myherbalprodukte.ch
 myherbalstore.ch
 myherbashop.ch
 myhercules.ch
@@ -8349,7 +8353,6 @@ mynivrelis.ch
 mynivula.ch
 mynkd.ch
 mynkt.ch
-mynmz.ch
 mynna.ch
 myno-world.ch
 myno.ch
@@ -8418,6 +8421,7 @@ myntrocollect.ch
 myntrosavings.ch
 myntshop.ch
 mynttree.ch
+mynubi.ch
 mynudgeplan.ch
 mynudgeplanbyxls.ch
 mynuface.ch
@@ -10851,6 +10855,7 @@ mysportapp.ch
 mysportbrand.ch
 mysportbrands.ch
 mysportcover.ch
+mysportdesk.ch
 mysportfood.ch
 mysporti.ch
 mysporties.ch
@@ -11082,6 +11087,7 @@ mysteryman.ch
 mysterymind.ch
 mysterymoment.ch
 mysterynomad.ch
+mysteryofgod.ch
 mysteryout.ch
 mysterypack24.ch
 mysterypark.ch
@@ -12241,7 +12247,6 @@ mytradegroup.ch
 mytrader.ch
 mytradeswiss.ch
 mytrading-swiss.ch
-mytradingmethod.ch
 mytradingswiss.ch
 mytraffic.ch
 mytrail.ch
@@ -12557,6 +12562,7 @@ myveliora.ch
 myvelo.ch
 myveloplan.ch
 myvelora.ch
+myvelvetmoon.ch
 myvelvetpaw.ch
 myvelvetpaws.ch
 myvenita.ch

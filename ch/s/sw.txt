@@ -1864,6 +1864,7 @@ swiftrea.ch
 swiftsbea.ch
 swiftservice.ch
 swiftshift.ch
+swiftsite.ch
 swiftsport.ch
 swifttax.ch
 swifttaxi-zurich.ch
@@ -2680,6 +2681,7 @@ swiserver.ch
 swiservice.ch
 swisesthetic.ch
 swisetanche.ch
+swisfay.ch
 swisfin.ch
 swisforwin.ch
 swisfourwin.ch
@@ -3369,6 +3371,7 @@ swiss-bautechnik.ch
 swiss-bauwerke.ch
 swiss-bazaar.ch
 swiss-bbq.ch
+swiss-bbs.ch
 swiss-bdsm.ch
 swiss-bea.ch
 swiss-beaches.ch
@@ -3831,6 +3834,7 @@ swiss-car-trade.ch
 swiss-car-trader.ch
 swiss-car-trading.ch
 swiss-car-wash-tec.ch
+swiss-car-workshop.ch
 swiss-car-wrap.ch
 swiss-car.ch
 swiss-carbide.ch
@@ -7220,6 +7224,7 @@ swiss-nauticdrive.ch
 swiss-nauticschool.ch
 swiss-nautisme.ch
 swiss-nav.ch
+swiss-navigandi.ch
 swiss-ne.ch
 swiss-nego-renovation.ch
 swiss-neobank.ch
@@ -8098,6 +8103,7 @@ swiss-realty.ch
 swiss-rebel-design.ch
 swiss-reboard.ch
 swiss-rebreather-diving.ch
+swiss-recipe.ch
 swiss-reco.ch
 swiss-recon.ch
 swiss-recording.ch
@@ -8495,6 +8501,7 @@ swiss-secure-drive.ch
 swiss-secure-safety.ch
 swiss-secure-seal.ch
 swiss-secure.ch
+swiss-secureguardlink.ch
 swiss-securework.ch
 swiss-securitas-group.ch
 swiss-securitas.ch
@@ -9572,6 +9579,7 @@ swiss-umzugsreinigung.ch
 swiss-unfiltered.ch
 swiss-uni.ch
 swiss-uniherba.ch
+swiss-unihockey.ch
 swiss-union.ch
 swiss-unions.ch
 swiss-uniq.ch
@@ -9683,6 +9691,7 @@ swiss-videos.ch
 swiss-vielflieger.ch
 swiss-view.ch
 swiss-views.ch
+swiss-viewstours.ch
 swiss-vignette.ch
 swiss-vikes.ch
 swiss-viking.ch
@@ -9701,6 +9710,7 @@ swiss-vipcars.ch
 swiss-viral.ch
 swiss-virtual-academy.ch
 swiss-virtual-clinic.ch
+swiss-virtual-office.ch
 swiss-virtual.ch
 swiss-virtualjet.ch
 swiss-virtualstaging.ch
@@ -9860,6 +9870,7 @@ swiss-whiskey-selection.ch
 swiss-whiskies.ch
 swiss-whisky-selection.ch
 swiss-whisky.ch
+swiss-white-spirit.ch
 swiss-whiteboards.ch
 swiss-wholesale-cbd.ch
 swiss-wiki.ch
@@ -10994,6 +11005,7 @@ swissappz.ch
 swissaprentist.ch
 swissapresski.ch
 swissaq.ch
+swissaqua.ch
 swissaquadays.ch
 swissaquadreamer.ch
 swissaquafarming.ch
@@ -12821,6 +12833,7 @@ swisscampbox.ch
 swisscamper-vs.ch
 swisscamper.ch
 swisscamper4rent.ch
+swisscamperrent.ch
 swisscampers.ch
 swisscamping.ch
 swisscampingbox.ch
@@ -14939,6 +14952,7 @@ swissdatalab.ch
 swissdatalabs.ch
 swissdataleaks.ch
 swissdatalink.ch
+swissdatamcp.ch
 swissdatanet.ch
 swissdataplus.ch
 swissdataprivacy.ch
@@ -18383,7 +18397,6 @@ swisshealer.ch
 swisshealing.ch
 swisshealix.ch
 swisshealtclinic.ch
-swisshealth-ag.ch
 swisshealth-ai.ch
 swisshealth-con.ch
 swisshealth-events.ch
@@ -20576,6 +20589,7 @@ swisslifeplus.ch
 swisslifepower.ch
 swisslifes.ch
 swisslifesavingtrophy.ch
+swisslifesci.ch
 swisslifescience.ch
 swisslifesciences.ch
 swisslifeselect.ch
@@ -22591,7 +22605,6 @@ swissnetizen.ch
 swissnetlife.ch
 swissnetmedia.ch
 swissnetpool.ch
-swissnetpro.ch
 swissnetsalary.ch
 swissnetservices.ch
 swissnetsolution.ch
@@ -22696,6 +22709,7 @@ swissngmnet.ch
 swissnhg.ch
 swissnic.ch
 swissnice.ch
+swissnigerian.ch
 swissnight-escort.ch
 swissnight.ch
 swissnightmares.ch
@@ -28251,6 +28265,7 @@ swissvanlife.ch
 swissvanlifefestival.ch
 swissvanrental.ch
 swissvans.ch
+swissvant.ch
 swissvanteam.ch
 swissvantour-limo.ch
 swissvap.ch
@@ -28423,6 +28438,7 @@ swissview.ch
 swissviewer.ch
 swissviewpoint.ch
 swissviews.ch
+swissviewstours.ch
 swissvigilo.ch
 swissvignette.ch
 swissvikes.ch
@@ -28885,7 +28901,6 @@ swisswelding.ch
 swissweldingfactory.ch
 swissweldingsolution.ch
 swissweldsolutions.ch
-swissweldtech.ch
 swisswell.ch
 swisswellbeingconcierge.ch
 swisswellbotanicals.ch

@@ -607,6 +607,7 @@ vialox.ch
 vialpax.ch
 vialpro.ch
 vials.ch
+vialta.ch
 vialtavallemaggia.ch
 vialtec.ch
 vialtera.ch
@@ -978,7 +979,6 @@ viasol.ch
 viasolutions.ch
 viasona-carsonal.ch
 viaspaces.ch
-viaspitex.ch
 viaspluga.ch
 viasplugalodge.ch
 viastazione.ch
@@ -2417,7 +2417,6 @@ vidalux.ch
 vidalverlag.ch
 vidalx.ch
 vidalxl.ch
-vidalyn.ch
 vidam.ch
 vidamar.ch
 vidamas.ch
@@ -2435,6 +2434,7 @@ vidananda.ch
 vidanaturgarten.ch
 vidanea.ch
 vidange-express.ch
+vidangeur.ch
 vidangeurs.ch
 vidano.ch
 vidanova.ch
@@ -4579,7 +4579,6 @@ vigand.ch
 viganello.ch
 viganellocaimans.ch
 vigani-catering.ch
-vigani.ch
 viganicatering.ch
 vigano.ch
 viganzuka.ch
@@ -6135,7 +6134,6 @@ villaissima.ch
 villaj87.ch
 villajenal.ch
 villajoie.ch
-villajoye.ch
 villajoyosa.ch
 villajugend.ch
 villakafibohne.ch
@@ -7897,6 +7895,7 @@ vindur.ch
 vindustrie-aerovision.ch
 vinduterroir.ch
 vinduvalais.ch
+vindverk.ch
 vine-vision.ch
 vine4friends.ch
 vinea-cressier.ch
@@ -8326,10 +8325,10 @@ vinland-studios.ch
 vinland.ch
 vinlantis.ch
 vinlavaux.ch
-vinlibre.ch
 vinlist.ch
 vinlove.ch
 vinlovesmat.ch
+vinlovintage.ch
 vinly.ch
 vinma.ch
 vinmar.ch
@@ -12176,6 +12175,7 @@ virusgraffiti.ch
 virushpv.ch
 virusolidaire.ch
 virusprotect.ch
+viruspunkz.ch
 virusscan-switzerland.ch
 virusscan.ch
 virusschnelltest.ch
@@ -12698,8 +12698,10 @@ visenti-appenzellausserrhoden.ch
 visenti-appenzellerland.ch
 visenti-appenzellinnerrhoden.ch
 visenti-ar.ch
+visenti-basel-landschaft.ch
 visenti-basel.ch
 visenti-baselland.ch
+visenti-basellandschaft.ch
 visenti-baselstadt.ch
 visenti-be.ch
 visenti-bern.ch
@@ -12839,6 +12841,7 @@ visezlexcellence.ch
 visfoto.ch
 visg.ch
 visglas.ch
+visgradus.ch
 visha.ch
 vishal.ch
 vishaya-art.ch
@@ -12950,6 +12953,9 @@ visicare.ch
 visicasa.ch
 visico.ch
 visicon.ch
+visicrea-referencement.ch
+visicrea-seo.ch
+visicrea-suisse.ch
 visicrea.ch
 visido.ch
 visidoo.ch
@@ -13354,7 +13360,6 @@ vision4u.ch
 vision4ugandakids.ch
 vision4web.ch
 vision4x.ch
-vision4you.ch
 vision5.ch
 vision50plus.ch
 vision51.ch
@@ -13599,7 +13604,6 @@ visioneye-booking.ch
 visioneye.ch
 visionfacilityservices.ch
 visionfactory.ch
-visionfairy.ch
 visionfamilie.ch
 visionfenster.ch
 visionfestival.ch
@@ -16515,6 +16519,7 @@ vitalgeneva.ch
 vitalgenial.ch
 vitalgerber.ch
 vitalgesundfit.ch
+vitalglanz.ch
 vitalglobal.ch
 vitalglueck.ch
 vitalgo.ch
@@ -16700,6 +16705,7 @@ vitality-gesundheitspraxis.ch
 vitality-health.ch
 vitality-hub.ch
 vitality-lounge.ch
+vitality-lungenliga.ch
 vitality-nation.ch
 vitality-nutritionals.ch
 vitality-pharmacie.ch
@@ -16805,6 +16811,7 @@ vitallicht.ch
 vitallife.ch
 vitallifedynamics.ch
 vitallifelabs.ch
+vitalliving.ch
 vitalloft.ch
 vitalloid.ch
 vitallook.ch
@@ -17461,6 +17468,7 @@ vitanis.ch
 vitanomics.ch
 vitanor-vital.ch
 vitanorm.ch
+vitanova-langnau.ch
 vitanova-massage.ch
 vitanova-zurich.ch
 vitanova.ch
@@ -17507,6 +17515,7 @@ vitapharma.ch
 vitapharmed.ch
 vitapherese.ch
 vitaphysio.ch
+vitaphyt.ch
 vitapiant.ch
 vitapiedi.ch
 vitapilz.ch
@@ -18053,6 +18062,7 @@ vitotech.ch
 vitotest.ch
 vitours.ch
 vitova.ch
+vitovafood.ch
 vitovaspitex.ch
 vitovawohnen.ch
 vitoversicherungen.ch
@@ -18325,7 +18335,6 @@ vitriq.ch
 vitris.ch
 vitrivius.ch
 vitrivr.ch
-vitrix.ch
 vitro-clean.ch
 vitro-jet.ch
 vitro.ch
@@ -19255,6 +19264,7 @@ vivari-kuechen.ch
 vivario.ch
 vivarion.ch
 vivarionpro.ch
+vivaris.ch
 vivarium-lausanne.ch
 vivarium-tablat.ch
 vivarium-waldrain.ch

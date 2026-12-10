@@ -66,6 +66,7 @@ re-charge.ch
 re-check.ch
 re-child.ch
 re-claim.ch
+re-clean.ch
 re-co.ch
 re-coffee.ch
 re-coin.ch
@@ -369,7 +370,6 @@ re-ts.ch
 re-turn-art.ch
 re-turn.ch
 re-tyre.ch
-re-union.ch
 re-unite.ch
 re-usable-bags.ch
 re-use-it.ch
@@ -511,7 +511,6 @@ reachbird.ch
 reachbitch.ch
 reachbrand.ch
 reachdesk.ch
-reache.ch
 reached-social.ch
 reached.ch
 reachforthecrown.ch
@@ -1458,6 +1457,7 @@ realestate-dubai.ch
 realestate-europe.ch
 realestate-expert.ch
 realestate-experts.ch
+realestate-flow.ch
 realestate-forum.ch
 realestate-fotografie.ch
 realestate-fribourg.ch
@@ -2956,6 +2956,7 @@ rebekka-maeder.ch
 rebekka-ott.ch
 rebekka-spicher.ch
 rebekka-strub.ch
+rebekka-thommen.ch
 rebekka-utzinger.ch
 rebekka-weber.ch
 rebekka-wigger.ch
@@ -3154,6 +3155,7 @@ rebellski.ch
 rebellsocks.ch
 rebelly.ch
 rebelmango.ch
+rebelmaps.ch
 rebelmarketing.ch
 rebelmedia.ch
 rebelmediadesign.ch
@@ -3901,6 +3903,7 @@ recdati.ch
 recdesign.ch
 rececomode.ch
 receipt.ch
+receiptbird.ch
 receiptflow.ch
 receiptly.ch
 receiptpro.ch
@@ -4278,6 +4281,7 @@ rechnungen-schreiben.ch
 rechnungen.ch
 rechnungenschreiben.ch
 rechnungerstellen.ch
+rechnungli.ch
 rechnungo.ch
 rechnungonline.ch
 rechnungplus.ch
@@ -4493,6 +4497,7 @@ rechtdirekt.ch
 rechte-asyl.ch
 rechte-der-lernenden.ch
 rechte-ohne-grenzen.ch
+rechte-schweiz.ch
 rechte.ch
 rechteasy.ch
 rechtecheck.ch
@@ -4884,7 +4889,6 @@ rechtsberatung-mediation-gasser.ch
 rechtsberatung-nikoleit.ch
 rechtsberatung-online.ch
 rechtsberatung-ostschweiz.ch
-rechtsberatung-prager.ch
 rechtsberatung-preisig.ch
 rechtsberatung-schweiz.ch
 rechtsberatung-sh.ch
@@ -4997,7 +5001,6 @@ rechtsinfo-schweiz.ch
 rechtsinfo.ch
 rechtsinformatik.ch
 rechtsinstitut.ch
-rechtskanzlei-fr.ch
 rechtskanzlei.ch
 rechtskanzleien.ch
 rechtskasse.ch
@@ -5036,6 +5039,7 @@ rechtso.ch
 rechtsoeffnung.ch
 rechtsoeffnungen.ch
 rechtsozial.ch
+rechtspartei.ch
 rechtspartner.ch
 rechtspflege-zh.ch
 rechtspflege-zuerich.ch
@@ -5617,7 +5621,6 @@ recordjet.ch
 recordland.ch
 recordmaintenance.ch
 recordmanagement.ch
-recordmat.ch
 recordng.ch
 recordo.ch
 recordon.ch
@@ -7251,7 +7254,6 @@ redemption.ch
 redemptionchur.ch
 redemptorismaterfribourg.ch
 redemptoristen.ch
-reden-hilft.ch
 reden-ist-silber.ch
 reden-kann-retten.ch
 reden-mit-tieren.ch
@@ -7262,7 +7264,6 @@ reden-wir.ch
 reden.ch
 reden24.ch
 redenchef.ch
-redenhilft.ch
 redenistgold.ch
 redenistsilber.ch
 redenkannretten.ch
@@ -8458,7 +8459,6 @@ redzonearts.ch
 redzonecoaching.ch
 redzonefitness.ch
 redzonemoto.ch
-redzonemotos.ch
 redzoneteam.ch
 redzovic.ch
 ree-ag.ch
@@ -10153,6 +10153,7 @@ reforma24.ch
 reformaction.ch
 reformagenda.ch
 reformanda.ch
+reformaplus.ch
 reformare-interiors.ch
 reformareinteriors.ch
 reformasthlm.ch
@@ -10996,6 +10997,7 @@ regelmaessige-reinigung.ch
 regelmann.ch
 regelmonitor.ch
 regeln.ch
+regelquiz.ch
 regelrecht.ch
 regelschmerzen.ch
 regelsysteme.ch
@@ -11289,6 +11291,7 @@ regensdorf-zahnarztpraxis.ch
 regensdorf.ch
 regensdorf24.ch
 regensdorfer-musikwoche.ch
+regensdorffahrschule.ch
 regensdorftaxi.ch
 regenseries.ch
 regenskin.ch
@@ -11721,6 +11724,7 @@ regimecarnivore.ch
 regimed.ch
 regimegaps.ch
 regimehr.ch
+regiment.ch
 regimes.ch
 regimmo.ch
 regimmobilier.ch
@@ -12007,7 +12011,6 @@ regio-imker.ch
 regio-immo.ch
 regio-immo24.ch
 regio-immobilien.ch
-regio-immobilier.ch
 regio-info.ch
 regio-infomagazin.ch
 regio-informatik.ch
@@ -13449,6 +13452,7 @@ regnauer.ch
 regnault.ch
 regne.ch
 regner.ch
+regnet.ch
 regnew.ch
 regnews.ch
 regniet.ch
@@ -13865,6 +13869,7 @@ regulatiq.ch
 regulative-schmerztherapie.ch
 regulativeschmerztherapie.ch
 regulator.ch
+regulatory-ai-readiness.ch
 regulatory-analytics.ch
 regulatory-quality.ch
 regulatory-services.ch
@@ -13873,6 +13878,7 @@ regulatory-watch.ch
 regulatory.ch
 regulatoryaffairs.ch
 regulatoryai.ch
+regulatoryaireadiness.ch
 regulatoryconsulting.ch
 regulatoryhub.ch
 regulatorymadness.ch
@@ -14398,6 +14404,7 @@ rehetobel-tourismus.ch
 rehetobel.ch
 rehetobel24.ch
 reheusser.ch
+rehey.ch
 rehf.ch
 rehfeld-pm.ch
 rehfels.ch
@@ -18158,7 +18165,6 @@ reitenimjura.ch
 reitenindenfreibergen.ch
 reiteninderschweiz.ch
 reiteninhorw.ch
-reitenjura.ch
 reitenlernen.ch
 reitenluzern-equivista.ch
 reitenmitbibi.ch
@@ -20090,7 +20096,6 @@ relire.ch
 relis.ch
 relisag.ch
 relish.ch
-relishguitars.ch
 reliso.ch
 relistor.ch
 relisweb.ch
@@ -20157,6 +20162,7 @@ rellissima.ch
 rellm.ch
 rellmacom.ch
 rellmann.ch
+rello.ch
 rellog.ch
 rellok.ch
 rellox.ch
@@ -21335,6 +21341,7 @@ remondis-nws.ch
 remondis-recycling.ch
 remondis-remed.ch
 remondis-schweiz.ch
+remondis-shop.ch
 remondis-suisse.ch
 remondis-svizra.ch
 remondis-svizzera.ch
@@ -21958,7 +21965,6 @@ renaissance.ch
 renaissance21.ch
 renaissance69.ch
 renaissanceai.ch
-renaissanceatelier.ch
 renaissanceaudio.ch
 renaissancebois.ch
 renaissancecoaching.ch
@@ -22642,7 +22648,6 @@ rencontrecoquinegeneve.ch
 rencontrecoquineromandie.ch
 rencontrecoquines.ch
 rencontrecoquinevaud.ch
-rencontrecoquinex.ch
 rencontrecougar.ch
 rencontrecougar24.ch
 rencontrecougars.ch
@@ -23139,7 +23144,6 @@ renedubois.ch
 renedubs.ch
 reneduerr.ch
 reneduesel.ch
-renee-art-newborn.ch
 renee-art.ch
 renee-bar.ch
 renee-devaux.ch
@@ -23206,9 +23210,11 @@ renegisler.ch
 renego.ch
 renegraf.ch
 renegrob.ch
+renegroebli.ch
 renegrosse.ch
 renegrunder.ch
 reneguerrakunst.ch
+reneguldimann.ch
 renegy.ch
 renegygax.ch
 renehadorn.ch
@@ -25809,6 +25815,7 @@ rentava.ch
 rentavan.ch
 rentavespa.ch
 rentavette.ch
+rentavia.ch
 rentaviper.ch
 rentavoice.ch
 rentawake.ch
@@ -27368,7 +27375,6 @@ repereduyeti.ch
 repereliondor.ch
 reperes-vd.ch
 reperes.ch
-reperesbyenseignaidant.ch
 reperesdouleur.ch
 reperesdouleurs.ch
 reperesentinelles.ch
@@ -28142,6 +28148,7 @@ repwarning.ch
 repwerk.ch
 repwerkstatt.ch
 repwise.ch
+repworld.ch
 repx.ch
 repxpert.ch
 repy.ch
@@ -28244,7 +28251,6 @@ rerforme-retraites.ch
 reri.ch
 reriag.ch
 rericcardo.ch
-reride.ch
 rerig.ch
 rerilight.ch
 reriri.ch
@@ -29271,6 +29277,7 @@ residence-du-chateau.ch
 residence-du-couchant.ch
 residence-du-leman.ch
 residence-du-marche.ch
+residence-du-parc.ch
 residence-du-puits.ch
 residence-du-soleil.ch
 residence-du-vallon.ch
@@ -32295,7 +32302,6 @@ restaurant-hirschberg.ch
 restaurant-hirschen-grub.ch
 restaurant-hirschen-lenk.ch
 restaurant-hirschen-steinerberg.ch
-restaurant-hirschen-worb.ch
 restaurant-hirschen.ch
 restaurant-hirschfarm.ch
 restaurant-hirschthal.ch
@@ -33223,6 +33229,7 @@ restaurant-sole.ch
 restaurant-soleil.ch
 restaurant-soleildor.ch
 restaurant-solemio.ch
+restaurant-soliva.ch
 restaurant-solothurn.ch
 restaurant-sonne-buehler.ch
 restaurant-sonne-lyss.ch
@@ -34085,7 +34092,6 @@ restaurantguillaumetell.ch
 restaurantgustav-waedenswil.ch
 restaurantgustavwaedenswil.ch
 restaurantgutschein.ch
-restaurantgutscheine.ch
 restaurantgypsera.ch
 restauranthabesha.ch
 restauranthacks.ch
@@ -34556,7 +34562,6 @@ restaurantrheinfall.ch
 restaurantrheingarten-dachsen.ch
 restaurantrheingerbe.ch
 restaurantrheinhafen.ch
-restaurantrhypark.ch
 restaurantried.ch
 restaurantriedbach.ch
 restaurantriedhof.ch
@@ -34924,7 +34929,6 @@ restauration-responsable.ch
 restauration-tableaux.ch
 restauration-tapis.ch
 restauration.ch
-restaurationautomobile.ch
 restaurationcollective.ch
 restaurationcollectivedurable.ch
 restaurationcollegialeneuchatel.ch
@@ -35025,6 +35029,7 @@ rester-connectes.ch
 rester-libre.ch
 rester-mobile.ch
 rester-raisonnable.ch
+rester-sur-la-voie-bilaterale.ch
 rester.ch
 restera.ch
 resteradomicile.ch
@@ -35661,6 +35666,7 @@ retag.ch
 retaggio.ch
 retahhierholzer.ch
 retahierholzer.ch
+retahvera.ch
 retail-academy.ch
 retail-advisory.ch
 retail-analytics.ch
@@ -39660,6 +39666,7 @@ rewein.ch
 rewel.ch
 reweld.ch
 rewell.ch
+rewelly.ch
 rewelstoke.ch
 rewelwatch.ch
 rewendo.ch

@@ -216,6 +216,7 @@ opam.ch
 opambulant.ch
 opamobil.ch
 opan-care.ch
+opan-media.ch
 opan.ch
 opanag.ch
 opancare.ch
@@ -1174,7 +1175,6 @@ opencontroll.ch
 opencontroller.ch
 openconversation.ch
 opencore.ch
-opencou.ch
 opencourts.ch
 opencow.ch
 opencpm.ch
@@ -1307,6 +1307,7 @@ openess.ch
 openestate.ch
 openet.ch
 openethic.ch
+openeurollm.ch
 openevent.ch
 openeventdata.ch
 openevidence.ch
@@ -1844,6 +1845,7 @@ opensolutions.ch
 opensolutionsgroup.ch
 opensound.ch
 opensource-academy.ch
+opensource-bibliothek.ch
 opensource-challenge.ch
 opensource-dvd.ch
 opensource-evolution.ch
@@ -2278,11 +2280,15 @@ operative.ch
 operativer-einkauf.ch
 operativi.ch
 operativo.ch
+operator-1.ch
+operator-one.ch
 operator-tactix.ch
 operator.ch
+operator1.ch
 operatore-in-automazione.ch
 operatoreetico.ch
 operatoreinformatico.ch
+operatorone.ch
 operators.ch
 operatrice.ch
 operatten.ch
@@ -2840,7 +2846,6 @@ opium-studio.ch
 opium.ch
 opiume.ch
 opiumlove.ch
-opiums.ch
 opix.ch
 opixeno.ch
 opizzi.ch
@@ -2964,6 +2969,7 @@ opooeschger.ch
 opopcorn.ch
 opopharma.ch
 opopop-coachingenimage.ch
+opora.ch
 oporaroots.ch
 opord.ch
 oporis.ch
@@ -4322,6 +4328,7 @@ optimeal.ch
 optimeas.ch
 optimeasy.ch
 optimec.ch
+optimechanix.ch
 optimed.ch
 optimed24.ch
 optimedia.ch

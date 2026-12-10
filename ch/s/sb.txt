@@ -594,6 +594,7 @@ sbcoaching.ch
 sbcoffice.ch
 sbcolor.ch
 sbcompta.ch
+sbcomputing.ch
 sbcon.ch
 sbconcepts.ch
 sbconsulting.ch
@@ -1123,7 +1124,6 @@ sbpg.ch
 sbphoto.ch
 sbphotography.ch
 sbphysio.ch
-sbpi.ch
 sbpictures.ch
 sbplegal.ch
 sbpobox.ch

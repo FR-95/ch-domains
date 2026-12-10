@@ -110,7 +110,6 @@ cb-qr.ch
 cb-racing.ch
 cb-radio.ch
 cb-radioamateur-shop.ch
-cb-renovation.ch
 cb-renovation1.ch
 cb-renovationcarlos.ch
 cb-ruhepol.ch
@@ -497,7 +496,6 @@ cbdch.ch
 cbdchanvre.ch
 cbdcili.ch
 cbdcilishop.ch
-cbdcliniccare.ch
 cbdconsultingltd.ch
 cbdcwallet.ch
 cbddestilate.ch

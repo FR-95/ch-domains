@@ -587,6 +587,7 @@ wachter.ch
 wachterag.ch
 wachterconsulting.ch
 wachterfamily.ch
+wachtergaerten.ch
 wachterrutz.ch
 wachters-meerschweinchen.ch
 wachters.ch
@@ -825,7 +826,6 @@ waechselacher.ch
 waechselziit.ch
 waechter-am-guetsch.ch
 waechter-areal.ch
-waechter-consulting.ch
 waechter-der-wildnis.ch
 waechter-garage.ch
 waechter-guard.ch
@@ -1343,7 +1343,9 @@ waermepumpe-reparieren.ch
 waermepumpe-sanierung.ch
 waermepumpe-schweiz.ch
 waermepumpe-solar.ch
+waermepumpe-stgallen.ch
 waermepumpe-vergleich.ch
+waermepumpe-winterthur.ch
 waermepumpe-zuerich-kosten.ch
 waermepumpe-zuerich.ch
 waermepumpe.ch
@@ -1419,14 +1421,17 @@ waermepumpenheizungen.ch
 waermepumpenhersteller.ch
 waermepumpenkoenig.ch
 waermepumpenkontrolle.ch
+waermepumpenkosten.ch
 waermepumpenkundendienst.ch
 waermepumpenlager.ch
 waermepumpenmanager.ch
 waermepumpenmarkt.ch
 waermepumpenmeister.ch
 waermepumpenofferte.ch
+waermepumpenofferten.ch
 waermepumpenplus.ch
 waermepumpenprofi.ch
+waermepumpenrechner.ch
 waermepumpenriehen.ch
 waermepumpenservice.ch
 waermepumpenshop.ch
@@ -2703,7 +2708,6 @@ wahreworte.ch
 wahrhaft.ch
 wahrhaftig.ch
 wahrhaftigsein.ch
-wahrheit-geist.ch
 wahrheit-ist-pflicht.ch
 wahrheit-klarheit.ch
 wahrheit-oder-pflicht.ch
@@ -2947,7 +2951,6 @@ waithai.ch
 waitiii.ch
 waitime.ch
 waiting-room.ch
-waitingonthebea.ch
 waitingroom.ch
 waitless.ch
 waitlist.ch
@@ -5848,6 +5851,7 @@ walliser-jobs.ch
 walliser-kaese.ch
 walliser-kanne.ch
 walliser-kantonspolizei.ch
+walliser-keller.ch
 walliser-klub-zh.ch
 walliser-koestlichkeiten.ch
 walliser-landschaf.ch
@@ -6503,7 +6507,6 @@ walter-buergi.ch
 walter-buergin.ch
 walter-buetikofer.ch
 walter-cleaningsystems.ch
-walter-coworking.ch
 walter-data.ch
 walter-ehwald.ch
 walter-emmisberger.ch
@@ -7149,6 +7152,7 @@ walzenhausenbahnhof.ch
 walzenschleifen.ch
 walzenservice.ch
 walzer-management.ch
+walzer-tanzkurs.ch
 walzer.ch
 walzercostruzioni.ch
 walzersa.ch
@@ -8426,6 +8430,7 @@ wankdorf-club.ch
 wankdorf-dental.ch
 wankdorf-hub.ch
 wankdorf-ihht.ch
+wankdorf-retro.ch
 wankdorf-zahnarzt.ch
 wankdorf.ch
 wankdorf4ever.ch
@@ -8823,6 +8828,7 @@ waragod.ch
 waranaink.ch
 waranandco.ch
 waranti.ch
+waranto.ch
 warapunga.ch
 waraugarte.ch
 warawa.ch
@@ -10194,7 +10200,6 @@ washer.ch
 washery.ch
 washes.ch
 washexpress.ch
-washfinder.ch
 washflow.ch
 washgo.ch
 washgoat.ch
@@ -12967,6 +12972,7 @@ wattislove.ch
 wattjaeger.ch
 wattka.ch
 wattkeeper.ch
+wattlas.ch
 wattlaw.ch
 wattlens.ch
 wattlensi.ch

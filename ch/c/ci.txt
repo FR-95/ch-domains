@@ -1,4 +1,5 @@
 ci-aarau.ch
+ci-ag.ch
 ci-architecture.ch
 ci-architektur.ch
 ci-artaffairs.ch
@@ -35,6 +36,7 @@ ci-groupe.ch
 ci-harmonie.ch
 ci-hauswartung.ch
 ci-helvetica.ch
+ci-hirn.ch
 ci-hub.ch
 ci-interiors.ch
 ci-isa.ch
@@ -117,6 +119,7 @@ ciaesagranda.ch
 ciafardoni.ch
 ciafj.ch
 ciag-holding.ch
+ciag.ch
 ciagence.ch
 ciai.ch
 ciaj.ch
@@ -747,6 +750,7 @@ cidrealpine.ch
 cidrederaisin.ch
 cidregeneve.ch
 cidrelevulcain.ch
+cidrepeak.ch
 cidrepok.ch
 cidrerie-de-begnins.ch
 cidrerie-de-chesard.ch
@@ -5359,6 +5363,7 @@ citygolfshop.ch
 citygopro.ch
 citygors.ch
 citygoschweiz.ch
+citygourmet.ch
 citygov.ch
 citygox.ch
 citygpt.ch
@@ -6155,7 +6160,6 @@ civis-finanz.ch
 civis-ge.ch
 civis-node.ch
 civis-system.ch
-civis.ch
 civisalteridem.ch
 civisapp.ch
 civisdigitalis.ch

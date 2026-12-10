@@ -1,41 +1,37 @@
 name: Dashboard Stats Build
-
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '15 0 * * *' # run after the zone snapshot workflow
   push:
-    branches:
-      - main
+    branches: [main]
     paths:
-      - ch/**
-      - ch-summary.txt
-      - scripts/build-stats.mjs
-
+      - 'ch/**'
+      - 'ns/**'
+      - 'scripts/**'
+      - '.github/workflows/dashboard-stats.yml'
+permissions:
+  contents: write
+concurrency:
+  group: observatory-data
+  cancel-in-progress: false
 jobs:
   build-stats:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
-
+    timeout-minutes: 30
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v6
+      - uses: actions/checkout@v6
         with:
-          fetch-depth: 2
-
-      - name: Build dashboard stats
+          fetch-depth: 0
+      - name: Verify algorithms
+        run: python3 -m unittest discover -s scripts/tests -v
+      - name: Rebuild from all canonical snapshots
+        run: python3 scripts/build-observatory.py
+      - name: Commit data
         run: |
-          node scripts/build-stats.mjs
-
-      - name: Validate generated JSON
-        run: |
-          node -e "JSON.parse(require('node:fs').readFileSync('site/data/summary.json','utf8')); JSON.parse(require('node:fs').readFileSync('site/data/composition.json','utf8'));"
-
-      - name: Commit and push dashboard data
-        run: |
-          git config --global user.name 'github-actions[bot]'
-          git config --global user.email 'github-actions[bot]@users.noreply.github.com'
-          git add ./site/data
-          git commit -m 'Update dashboard stats' || echo "No stats changes to commit"
-          git push origin HEAD:main
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add site/data
+          if ! git diff --cached --quiet; then
+            git commit -m 'Rebuild return analytics from full snapshot history'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

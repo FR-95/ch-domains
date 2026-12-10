@@ -1,34 +1,40 @@
 name: Daily Zone Snapshot
-
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 0 * * *'  # Runs daily at midnight UTC
+    - cron: '35 1 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: observatory-data
+  cancel-in-progress: false
 jobs:
   snapshot:
-    name: update-zone
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
-
+    timeout-minutes: 30
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v6
+      - uses: actions/checkout@v6
         with:
-          fetch-depth: 2 # need the previous snapshot to diff against
-
-      - name: Run daily update script
+          fetch-depth: 0
+      - name: Verify parser and statistics
+        run: python3 -m unittest discover -s scripts/tests -v
+      - name: Capture validated zone and NS deltas
+        run: ./query.sh
+      - name: Commit source snapshot
         run: |
-          ./query.sh
-
-      - name: Get summary of changes
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add ch ch-summary.txt ns
+          if ! git diff --cached --quiet; then
+            git commit -m 'Capture validated .ch zone and nameserver changes'
+          fi
+      - name: Rebuild complete observation history
+        run: python3 scripts/build-observatory.py
+      - name: Commit and publish derived data
         run: |
-          find ./ch -name '*.txt' | xargs wc -l > ./ch-summary.txt
-
-      - name: Commit and push snapshot
-        run: |
-          git config --global user.name 'github-actions[bot]'
-          git config --global user.email 'github-actions[bot]@users.noreply.github.com'
-          git add ./ch ./ch-summary.txt
-          git commit -m 'Daily update of latest .ch domains' || echo "No changes to commit"
+          git add site/data
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update return analytics and quality labels'
+          fi
+          git pull --rebase origin main
           git push origin HEAD:main

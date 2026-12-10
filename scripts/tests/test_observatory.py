@@ -37,4 +37,26 @@ class ObservatoryTests(unittest.TestCase):
             d=(datetime.date(2026,1,1)+datetime.timedelta(days=i)).isoformat();rows.append({'date':d,'capturedAt':d+'T01:00:00Z','registered':1000+i%5,'deregistered':600+i%5})
         rows[30]['registered']=4000;assess(rows)
         self.assertTrue(rows[30]['quality']['suspect']);self.assertTrue(rows[30]['quality']['intervalValid']);self.assertEqual(rows[30]['registered'],4000)
+
+class HistoryReplayTests(unittest.TestCase):
+    def test_returns_first_seen_and_ns_sets_over_multiple_cycles(self):
+        import os,subprocess,contextlib,io
+        from zone_core import write_json,read_json
+        spec=importlib.util.spec_from_file_location('analyzer',pathlib.Path(__file__).resolve().parents[1]/'build-observatory.py');analyzer=importlib.util.module_from_spec(spec);spec.loader.exec_module(analyzer)
+        with tempfile.TemporaryDirectory() as td:
+            root=pathlib.Path(td);analyzer.ROOT=root
+            def git(*args,env=None):return subprocess.check_output(['git',*args],cwd=root,env=env,stderr=subprocess.PIPE)
+            git('init');git('config','user.email','test@example.invalid');git('config','user.name','Observation test')
+            (root/'scripts').mkdir();(root/'scripts/quality-overrides.json').write_text('{}')
+            for i,names in enumerate([['alpha.ch','beta.ch'],['beta.ch','gamma.ch'],['alpha.ch','beta.ch','gamma.ch'],['beta.ch','gamma.ch'],['alpha.ch','beta.ch','gamma.ch']],1):
+                (root/'ch').mkdir(exist_ok=True);(root/'ch/snapshot.txt').write_text('\n'.join(names)+'\n');git('add','ch');env=dict(os.environ,GIT_AUTHOR_DATE=f'2026-01-{i:02}T01:00:00Z',GIT_COMMITTER_DATE=f'2026-01-{i:02}T01:00:00Z');git('commit','-m','snapshot',env=env)
+            write_json(root/'ns/latest.json',{'baselineAt':'2026-01-01T01:00:00Z','capturedAt':'2026-01-05T01:00:00Z','serial':'5','count':3})
+            for day,before,after,kind in [(2,['ns1.old.net'],None,'removed'),(3,None,['ns1.new.net'],'added'),(4,['ns1.new.net'],None,'removed'),(5,None,['ns1.new.net'],'added')]:
+                at=f'2026-01-{day:02}T01:00:00Z';write_json(root/'ns/events'/f'{day}.json.gz',{'serial':str(day),'capturedAt':at,'changes':[{'domain':'alpha.ch','before':before,'after':after,'kind':kind,'at':at}]})
+            with contextlib.redirect_stdout(io.StringIO()):analyzer.build()
+            summary=read_json(root/'site/data/lifecycle/summary.json');episodes=read_json(root/'site/data/lifecycle/returns.json.gz')
+            self.assertEqual(summary['baselineCount'],2);self.assertEqual(summary['firstSeenCount'],1);self.assertEqual(summary['returnCount'],2);self.assertEqual(summary['reliableReturnCount'],2)
+            self.assertEqual([ep['returnNumber'] for ep in episodes],[1,2]);self.assertEqual([ep['nsStatus'] for ep in episodes],['replaced','unchanged'])
+            self.assertEqual(episodes[0]['observedDays'],1);self.assertEqual(episodes[0]['minDays'],0);self.assertEqual(episodes[0]['maxDays'],2)
+
 if __name__=='__main__':unittest.main()

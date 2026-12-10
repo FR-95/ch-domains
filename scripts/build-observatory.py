@@ -4,13 +4,21 @@ import argparse,datetime,gzip,hashlib,io,json,pathlib,statistics,subprocess,tarf
 from zone_core import domain_name,read_json,write_json,shard,ns_compare
 from quality import assess,timestamp
 ROOT=pathlib.Path(__file__).resolve().parents[1]
-def git(*args):return subprocess.check_output(['git',*args],cwd=ROOT)
+def git(*args):return subprocess.check_output(['git',*args],cwd=ROOT,stderr=subprocess.PIPE)
 def daily_snapshots():
     records={}
     for line in git('log','--reverse','--format=%H\t%cI','--','ch/','ns/latest.json').decode().splitlines():
         sha,at=line.split('\t');date=datetime.datetime.fromtimestamp(timestamp(at),datetime.timezone.utc).date().isoformat()
-        records[date]={'date':date,'commit':sha,'capturedAt':at}
-    return list(records.values())
+        records[date]={'date':date,'commit':sha,'capturedAt':at,'timeSource':'git-commit'}
+    if (ROOT/'ns/latest.json').exists():
+        first=read_json(ROOT/'ns/latest.json')['baselineAt'][:10]
+        for date,r in records.items():
+            if date<first:continue
+            try:
+                meta=json.loads(git('show',r['commit']+':ns/latest.json'))
+                if meta['capturedAt'][:10]==date:r.update(capturedAt=meta['capturedAt'],timeSource='capture')
+            except (subprocess.CalledProcessError,KeyError,ValueError):pass
+    return sorted(records.values(),key=lambda r:r['date'])
 def initial_names(sha):
     p=subprocess.Popen(['git','archive',sha,'ch'],cwd=ROOT,stdout=subprocess.PIPE)
     names=set()
@@ -20,6 +28,7 @@ def initial_names(sha):
                 for line in archive.extractfile(member):
                     d=domain_name(line.decode().strip())
                     if d:names.add(d)
+    p.stdout.close()
     if p.wait()!=0:raise RuntimeError('Failed to read initial snapshot')
     return names
 

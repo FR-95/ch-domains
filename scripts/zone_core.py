@@ -36,3 +36,27 @@ def ns_compare(before,after):
     if before is None or after is None:return {'status':'unknown','added':[],'removed':[]}
     b,a=set(before),set(after)
     return {'status':'unchanged' if a==b else 'partial' if a&b else 'replaced','added':sorted(a-b),'removed':sorted(b-a)}
+
+
+def parse_zone_details(lines):
+    """Retain NS, child DS, available in-zone glue and SOA without doing extra DNS queries."""
+    import ipaddress
+    names={};ds={};glue={};serial=None;soa=None
+    for line in lines:
+        if 'Transfer failed' in line or 'communications error' in line:raise ValueError('Incomplete AXFR')
+        cols=line.split()
+        if len(cols)<5 or cols[2].upper()!='IN':continue
+        owner=cols[0].lower().rstrip('.');kind=cols[3].upper();d=domain_name(owner)
+        if owner=='ch' and kind=='SOA' and len(cols)>=11:serial=cols[6];soa=cols[4:11]
+        if d and kind=='NS':
+            ns=cols[4].lower().rstrip('.')
+            if not HOST.fullmatch(ns):raise ValueError('Invalid NS target')
+            names.setdefault(d,set()).add(ns)
+        elif d and kind=='DS' and len(cols)>=8:
+            record=(int(cols[4]),int(cols[5]),int(cols[6]),cols[7].upper())
+            if not re.fullmatch('[0-9A-F]+',record[3]):raise ValueError('Invalid DS digest')
+            ds.setdefault(d,set()).add(record)
+        elif kind in ('A','AAAA') and HOST.fullmatch(owner):
+            address=str(ipaddress.ip_address(cols[4]));glue.setdefault(owner,set()).add(address)
+    if serial is None:raise ValueError('SOA serial missing')
+    return {d:sorted(ns) for d,ns in names.items()},serial,{d:sorted(records) for d,records in ds.items()},{n:sorted(ips) for n,ips in glue.items()},soa

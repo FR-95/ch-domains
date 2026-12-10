@@ -11,20 +11,24 @@ concurrency:
 jobs:
   snapshot:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v6
         with:
           fetch-depth: 0
       - name: Verify parser and statistics
         run: python3 -m unittest discover -s scripts/tests -v
+      - name: Import published SWITCH files and provenance
+        run: python3 scripts/sync-switch.py
+      - name: Bootstrap older public zone history once
+        run: python3 scripts/bootstrap-history.py
       - name: Capture validated zone and NS deltas
         run: ./query.sh
       - name: Commit source snapshot
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
-          git add ch ch-summary.txt ns
+          git add ch ch-summary.txt ns zone
           if ! git diff --cached --quiet; then
             git commit -m 'Capture validated .ch zone and nameserver changes'
           fi
@@ -32,7 +36,7 @@ jobs:
         run: python3 scripts/build-observatory.py
       - name: Commit and publish derived data
         run: |
-          git add site/data
+          git add site/data open-data archive/zone-history
           if ! git diff --cached --quiet; then
             git commit -m 'Update return analytics and quality labels'
           fi

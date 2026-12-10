@@ -14,13 +14,13 @@ class ObservatoryTests(unittest.TestCase):
         self.assertEqual(ns_compare(None,['ns1.b.ch'])['status'],'unknown')
     def test_failed_transfer_preserves_snapshot(self):
         with tempfile.TemporaryDirectory() as td:
-            root=pathlib.Path(td);(root/'ch').mkdir();old=root/'ch/old.txt';old.write_text('example.ch\n');zone=root/'zone';zone.write_text(';; Transfer failed.\n')
+            root=pathlib.Path(td);(root/'ch').mkdir();old=root/'ch/old.txt';old.write_text('example.ch\n');zone=root/'zone.txt';zone.write_text(';; Transfer failed.\n')
             with self.assertRaises(ValueError):capture.capture(zone,root,minimum=1)
             self.assertEqual(old.read_text(),'example.ch\n');self.assertFalse((root/'ns').exists())
     def test_valid_capture_and_ns_replacement(self):
         from unittest.mock import patch
         with tempfile.TemporaryDirectory() as td:
-            root=pathlib.Path(td);zone=root/'zone'
+            root=pathlib.Path(td);zone=root/'zone.txt'
             for serial,ns in [(2026121000,'ns1.a.net.'),(2026121100,'ns1.b.net.')]:
                 zone.write_text(f'ch. 1 IN SOA a.nic.ch. hostmaster.nic.ch. {serial} 1 1 1 1\nexample.ch. 1 IN NS {ns}\n')
                 capture.capture(zone,root,minimum=1)

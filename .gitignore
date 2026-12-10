@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 ch.previous/
 ch-snapshot-*/
+
+archive/chzone/

@@ -10,8 +10,10 @@ def assess(rows,overrides=None):
         p=rows[i-1] if i else None;reasons=[]
         hours=(timestamp(r['capturedAt'])-timestamp(p['capturedAt']))/3600 if p else None
         gap=(datetime.fromisoformat(r['date'])-datetime.fromisoformat(p['date'])).days if p else None
+        if p and r.get('source') and p.get('source') and r['source']!=p['source']:reasons.append('Quellenwechsel; Tagesvergleich nur eingeschränkt vergleichbar')
         if not p:reasons.append('Erster Bestand; kein Tagesvergleich')
         elif gap!=1:reasons.append(f'Vergleich über {gap} Kalendertage')
+        if p and p.get('total',0)>10000 and (r['registered']+r['deregistered'])/p['total']>.1:reasons.append('Mehr als 10 % des Bestands verändert; möglicher Teilbestand oder Formatwechsel')
         if hours is not None and not 18<=hours<=30:reasons.append(f'Abrufabstand {hours:.1f} Stunden statt ungefähr 24 Stunden')
         if i>1 and rows[i-1]['quality']['gapDays'] and rows[i-1]['quality']['gapDays']>1:reasons.append('Erster Vergleich nach einer Erfassungslücke; Nachlauf möglich')
         r['quality']={'intervalValid':not reasons,'suspect':False,'reasons':reasons,'gapDays':gap,'elapsedHours':round(hours,2) if hours is not None else None,'screening':[]}

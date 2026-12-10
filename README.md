@@ -58,3 +58,19 @@ Return-duration summaries include only comparable closed episodes. 7/30/90-day r
 `query.sh` now validates a complete AXFR via `capture-zone.py` and stores normalized NS sets in `ns/current/<sha256-prefix>.json.gz`, metadata/SOA serial in `ns/latest.json`, and immutable before/after deltas in `ns/events/`. The first capture is a baseline; historical NS values are unknown, never inferred from today's nameservers. Reordering NS entries does not produce a change. Transfers without an SOA, under 2 million delegations, or with a drop over 5% abort before replacing the snapshot. Daily capture runs at 01:35 UTC; it builds and pushes derived data in the same workflow because token-authored pushes do not trigger other workflows.
 
 Python tests: `python3 -m unittest discover -s scripts/tests -v`. The analyzer requires full history (`fetch-depth: 0`). No credentials or personal registrant data are stored.
+
+## Open-data aggregation and older observations (v3)
+
+The observatory combines distinct data families without pretending they measure the same population:
+
+- Published registry stock from November 1999, DNSSEC counts/share from March 2010 and the available a.nic.ch/b.nic.ch query series.
+- Published monthly Top 1000 files from July 2017. The measurement changed from resolver counts to autonomous-system counts in February 2019; the source also reports partial double-counting in that month. Ranking membership is not registration status or website traffic.
+- All currently linked Health Reports, preserved as raw JSONL.GZ plus SHA-256 provenance, aggregates, daily probes and a current per-name index. DOMAIN-DNSSEC individual rows contain failures; population denominators come from the FOOTER. A missing row is not an individual successful test.
+- Public aggregate charts for TLD market share, holder types/countries and dispute resolution. Page retrieval date is kept separate from observation dates; no individual holder data is collected.
+- Earlier daily .ch observations from https://github.com/antoinet/chzone, pinned through 25 January 2026, with a canonical baseline on 2 January 2021. They fill older history and gaps. Existing fork observations take precedence on overlapping UTC dates. Cross-source endpoint differences have explicit provenance and are excluded from daily statements. The frozen event archive is endpoint-validated against the source; no gigantic upstream Git repository is committed here.
+
+`python3 scripts/sync-switch.py` archives available official files, catalogs missing downloads and emits browser-sized indexes. `python3 scripts/bootstrap-history.py` creates the historical archive once using a compiled linear sorted-file comparator. `python3 scripts/build-observatory.py` replays the merged canonical timeline, stores original and quality-filtered cumulative counts and publishes bounded monthly return chunks. The first baseline is not counted as new registrations. Before the earliest snapshot, individual cycles remain unknown; the official stock series is not a substitute for a complete domain list.
+
+The daily AXFR parser now preserves NS, child DS, available in-zone A/AAAA glue, SOA, before/after deltas and a SHA-256 of the received transfer. Full RRSIG/NSEC3 raw histories are not retained. Normalized technical records begin with the first successful new capture; historical values are not invented.
+
+The daily and on-change workflows use full Git history, run parser/history/import tests, maintain the official-source archive and rebuild derived observations. First bootstrap may take longer; subsequent runs reuse the committed frozen archive. The public source-use restrictions are documented at https://portal.switch.ch/pub/open-data/.

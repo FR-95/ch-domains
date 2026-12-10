@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <title>DNS - Statistiken - Internet Domains</title>
+	<link rel="stylesheet" type="text/css" href="/export/system/modules/ch.SWITCH.ocms.www/resources/css/slim.css" />
+	<link rel="stylesheet" type="text/css" href="/export/system/modules/ch.SWITCH.ocms.subsite/resources/css/sub.css" /><link rel="stylesheet" type="text/css" media="all" href="/export/sites/default/styles.css" /><!-- opt-stylesheet -->
+    <script src="/export/system/modules/ch.SWITCH.ocms.subsite/resources/js-slim/sub-slim.js" type="text/javascript" ></script><meta name="description" content="Statistiken rund um die DNS-Abfragen auf den autoritativen Name-Servern für die TLD .ch">    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <link rel="shortcut icon" href="/export/system/modules/ch.SWITCH.ocms.www/resources/images/site_icons/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/export/system/modules/ch.SWITCH.ocms.www/resources/images/site_icons/apple-touch-icon.png" />
+    <link rel="apple-touch-icon" sizes="57x57" href="/export/system/modules/ch.SWITCH.ocms.www/resources/images/site_icons/apple-touch-icon-57x57.png" />
+    <link rel="apple-touch-icon" sizes="72x72" href="/export/system/modules/ch.SWITCH.ocms.www/resources/images/site_icons/apple-touch-icon-72x72.png" />
+    <link rel="apple-touch-icon" sizes="76x76" href="/export/system/modules/ch.SWITCH.ocms.www/resources/images/site_icons/apple-touch-icon-76x76.png" />
+    <link rel="apple-touch-icon" sizes="114x114" href="/export/system/modules/ch.SWITCH.ocms.www/resources/images/site_icons/apple-touch-icon-114x114.png" />
+    <link rel="apple-touch-icon" sizes="120x120" href="/export/system/modules/ch.SWITCH.ocms.www/resources/images/site_icons/apple-touch-icon-120x120.png" />
+    <link rel="apple-touch-icon" sizes="144x144" href="/export/system/modules/ch.SWITCH.ocms.www/resources/images/site_icons/apple-touch-icon-144x144.png" />
+    <link rel="apple-touch-icon" sizes="152x152" href="/export/system/modules/ch.SWITCH.ocms.www/resources/images/site_icons/apple-touch-icon-152x152.png" />
+  </head>
+  <body>
+<div class="container">
+  <div class="swi-subsite-logo-container">
+    <a href="https://www.switch.ch/de/"><img height="46" width="180" src="/export/system/modules/ch.SWITCH.ocms.www/resources/images/logoHi.png" alt=""></a>
+    
+    <!-- language navigation --><!--stopindex-->
+	<ul class="nav nav-pills pull-right swi-nav-pills-app-meta hidden-xs">
+       <li class="dropdown">
+          <a href="#" class="dropdown-toggle" data-toggle="dropdown">DE <span class="swi-link-caret"></span></a>
+          <ul class="dropdown-menu">
+          <li><a href="/statistics/dns/">EN</a></li>
+          
+          <li><a href="/fr/statistics/dns/">FR</a></li>
+          <li><a href="/it/statistics/dns/">IT</a></li>
+          </ul>
+       </li>
+       
+    </ul>
+    <!--startindex-->
+    
+  </div>
+  <nav class="navbar navbar-default swi-navbar-subsite" role="navigation">
+    <div class="container-fluid">
+      <!-- Brand and toggle get grouped for better mobile display -->
+      <div class="navbar-header">
+        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+          <span class="sr-only">Toggle navigation</span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+        <a class="navbar-brand" href="/de/">Internet Domains</a>
+      </div>
+      <!--stopindex-->
+      <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+        <ul class="nav navbar-nav">        
+		  <li class=" "> 
+			  <a href="/de/whois/">Abfrage</a>
+		  		  
+		  </li>        
+		  <li class=" "> 
+			  <a href="/de/registrars/">Registrare</a>
+		  		  
+		  </li>        
+		  <li class=" "> 
+			  <a href="/de/terms/">Rechtliches</a>
+		  		  
+		  </li>        
+		  <li class=" "> 
+			  <a href="/de/security/">Sicherheit</a>
+		  		  
+		  </li>        
+		  <li class=" "> 
+			  <a href="/de/support/">Support</a>
+		  		  
+		  </li>        
+		  <li class="active "> 
+			  <a href="/de/statistics/">Statistiken</a>
+		  		  
+		  </li>        
+		  <li class=" "> 
+			  <a href="/de/about/">Über uns</a>
+		  		  
+		  </li>
+	       <li class="dropdown visible-xs">
+	          <a href="#" class="dropdown-toggle" data-toggle="dropdown">DE <span class="swi-link-caret"></span></a>
+	          <ul class="dropdown-menu">
+	          <li><a href="/statistics/dns/">EN</a></li>
+	          
+	          <li><a href="/fr/statistics/dns/">FR</a></li>
+	          <li><a href="/it/statistics/dns/">IT</a></li>
+	          </ul>
+	       </li>
+		
+        </ul>
+      </div><!--startindex--><!-- /.navbar-collapse -->
+    </div><!-- /.container-fluid -->
+  </nav>
+
+</div>
+    <div  id="jumbotron" >
+<div>
+    <!-- jumbotron img -->
+    <div  class="jumbotron swi-jumbotron swi-jumbotron-bright-text swi-jumbotron-www swi-jumbotron-noimg">
+    
+      <div class="container swi-jumbotron-content">
+          <div class="swi-inner">
+            <h1 >Statistiken zum DNS</h1>
+          
+            <p  class="lead">Statistiken rund um die DNS-Abfragen auf den autoritativen Name-Servern für die TLD .ch</p>
+          </div>
+      </div>
+    </div></div>
+</div>
+    <div class="container swi-container">
+      <div class="row"> 
+        <div class="col-xs-12 col-sm-8">
+     		
+
+    <div class="swi-tree visible-xs">
+	<ul>
+		<li><a href="/de/statistics/">Statistiken</a></li>
+		<li><a href="/de/statistics/domains/">Domain-Namen</a></li>
+		<li><a href="/de/statistics/dnssec/">DNSSEC</a></li>
+		<li><a href="/de/statistics/market/">Marktanteil</a></li>
+		<li><a href="/de/statistics/countries/">Herkunftsländer</a></li>
+		<li><a href="/de/statistics/holders/">Halter von Domain-Namen</a></li>
+		<li><a href="/de/statistics/disputes/">Streitbeilegung</a>
+		</li>
+	</ul>
+	</div>
+
+		    <div  id="content" >
+<div><script type="text/javascript" src="/export/shared/.content/js/highstock_6_0_3.js"></script>
+</div>
+
+<div><script type="text/javascript" src="/export/shared/.content/js/data_6_0_3.js"></script>
+</div>
+
+<div><script type="text/javascript" src="/export/shared/.content/js/exporting_6_0_3.js"></script>
+</div>
+
+<div><script type="text/javascript" src="/export/shared/.content/js/nic_theme_de.js"></script>
+</div>
+
+<div><script type="text/javascript">$.get('/statistics-data/average-queries-ch.csv', function(csv) {
+	Highcharts.setOptions(Highcharts.nic_theme_de); // Einbinden des eigenen Themes in der richtigen Sprachversion
+	Highcharts.setOptions({
+		colors: ['#0d4ba5', '#FF7C00'],
+    });
+        Highcharts.seriesTypes.line.prototype.drawLegendSymbol = 
+     Highcharts.seriesTypes.column.prototype.drawLegendSymbol;
+      
+$('#queries').highcharts({
+		data: {
+			csv: csv,
+dateFormat: 'dd/mm/YYYY'
+		},
+        chart: {
+            type: 'spline',
+            zoomType: 'x',
+		resetZoomButton: {
+			position: {
+			x: -38,
+			y: 6
+			},
+			relativeTo: 'chart'
+		},
+        },
+        title: {
+            text: 'Abfragen auf den autoritativen Name-Servern für .ch'
+        },
+        subtitle: {
+			text: 'Durchschnitt Queries pro Sekunde'
+		},
+        tooltip: {
+			headerFormat: '<b>{point.x:%e. %B %Y}</b><br/>',   // en/fr/it ohne Punkt
+			pointFormat: '{series.name}: {point.y:.0f} Queries/s <br>',
+			crosshairs: true,
+			shared: true
+        },
+        legend: {
+			enabled: true,
+		},
+		yAxis: {
+			title: {
+				text: null
+			},
+			opposite: false,
+			showLastLabel: true,
+			tickInterval: 500,
+			//minorTickInterval: 100,
+			labels: {
+				style: {
+					color: 'black'
+				}
+			}
+		},
+		xAxis: {
+			type: 'datetime',
+			labels: {
+				style: {
+                color: 'black'
+				},
+				format: '{value:%e. %b %Y}'   //Formatierung Datum. en/fr/it ohne Punkt.
+			},
+			
+		},
+		scrollbar: {
+			enabled: true,
+			barBackgroundColor: 'rgba(254, 135, 23, 0.2)',
+		},
+		rangeSelector: {
+			enabled: true,
+			y: 18,
+            allButtonsEnabled: true,
+			buttons: [ {
+				type: 'month',
+				count: 1,
+				text: '1 Monat'
+			},{
+				type: 'month',
+				count: 6,
+				text: '6 Monate'
+			}, {
+				type: 'year',
+				count: 1,
+				text: '1 Jahr'
+			}, {
+				type: 'all',
+				text: 'Alles'
+			}],
+            buttonTheme: {
+                width: 56
+            },
+            selected: 3,
+            inputEnabled: false,
+        },
+		plotOptions: {
+			spline: {
+				lineWidth: 2,
+				marker: {
+					enabled: false,
+					symbol: 'circle',
+					radius: 2,
+					states: {
+						hover: {
+							enabled: true
+						}
+					}
+				}
+			}
+		},
+	exporting: {
+		filename: 'SWITCH_Statistik_DNS-Abfragen_ch',
+       chartOptions: {
+		   	scrollbar: {
+			enabled: false,
+			},
+            plotOptions: {
+                series: {
+                    dataLabels: {
+                        enabled: false
+				  }
+                }
+
+            }
+        }
+    },
+    },
+    function(chart) {
+        chart.series[0].update({name:"Server a.nic.ch"}, false); // Übersetzung für die Seriennamen aus dem CSV
+        chart.series[1].update({name:"Server b.nic.ch"}, false); // Übersetzung für die Seriennamen aus dem CSV
+		chart.redraw();
+	});
+});</script></div>
+<div>
+<div ><p>SWITCH als Registry betreibt die autoritativen Name-Server für die Zone (TLD) .ch. Diese Name-Server geben im Rahmen der sogenannten Namensauflösung Auskunft, welches die zuständigen Name-Server für einen bestimmten .ch-Domain-Namen sind.<br /><a href="/de/support/glossary/#dns">Mehr Information zur Funktionsweise des DNS</a><br /><a href="https://securityblog.switch.ch/category/dns-dnssec/">Artikelsammlung zum Thema DNS im SWITCH Security Blog</a></p>
+<p>Die Statistiken in diesem Bereich werden generiert aus den DNS-Abfragen für die TLD .ch auf zwei unserer Name-Server, den autoritativen Name-Servern a.nic.ch und b.nic.ch. Es handelt sich also jeweils nur um einen Ausschnitt des gesamten DNS-Verkehrs.</p>
+<h3>DNS-Abfragen: Anzahl pro Sekunde</h3>
+<p>Diese Grafik zeigt die durchschnittliche Anzahl der DNS-Abfragen pro Sekunde, jeweils für a.nic.ch und b.nic.ch. Es ist deutlich zu sehen, dass an den Wochenenden weniger Verkehr generiert wird als unter der Woche. Ausserdem erhält a.nic.ch etwa 50% mehr Abfragen als b.nic.ch. <a href="https://securityblog.switch.ch/2018/03/20/a-day-in-the-life-of-nic-ch/">Zum Blog-Artikel mit weiterführenden Informationen</a></p>
+<div id="queries" style="height: 520px;">&nbsp;</div></div></div>
+</div>
+		    
+        </div><!-- /.col.. -->
+        <div class="col-xs-12 col-sm-4 swi-subsite-sidebar">
+		     
+
+    <div class="swi-tree hidden-xs">
+	<ul>
+		<li><a href="/de/statistics/">Statistiken</a></li>
+		<li><a href="/de/statistics/domains/">Domain-Namen</a></li>
+		<li><a href="/de/statistics/dnssec/">DNSSEC</a></li>
+		<li><a href="/de/statistics/market/">Marktanteil</a></li>
+		<li><a href="/de/statistics/countries/">Herkunftsländer</a></li>
+		<li><a href="/de/statistics/holders/">Halter von Domain-Namen</a></li>
+		<li><a href="/de/statistics/disputes/">Streitbeilegung</a>
+		</li>
+	</ul>
+	</div>
+
+			    <div  id="context" ><div>
+          <div class="swi-sidebar-box swi-sidebar-box-author">
+            <div  class="swi-inner">
+            <p><strong>Bedienung der interaktiven Grafiken</strong></p>
+<p>Bewegen Sie die Maus über die Grafiken, um weitere Informationen zu sehen.</p>
+<p>Die Grafiken können in verschiedenen Dateiformaten heruntergeladen werden, dafür auf die Schaltfläche in der Grafik oben rechts klicken.</p>
+<p>Bei den Grafiken mit Zeitachse können Sie einzoomen, indem Sie mit der Maus einen Bereich aufziehen.</p>
+<p>Bei einigen Grafiken mit Zeitachse kann der angezeigte Zeitraum eingeschränkt werden: Entweder durch Schaltflächen oberhalb oder Scroll-Balken unterhalb der Grafik.</p></div>
+          </div>
+</div>
+</div>		    
+			
+        </div><!-- /.col.. -->
+
+
+      </div><!-- /.row -->
+    </div><!-- /.container -->
+    <footer class="swi-footer-bottom swi-footer-bottom-subsite hidden-print">
+    
+      <div class="container clearfix">
+
+        <div class="swi-footer-breadcrumb pull-left">
+          <ol class="breadcrumb">
+            <li><a href="/de/about/disclaimer/">Rechtliches</a></li>
+            <li><a href="/de/about/imprint/">Impressum</a></li>
+          
+          </ol>
+        </div>
+
+        <div class="swi-footer-copyright-subsite pull-right">
+          &copy; 2026&nbsp;für Inhalte bei Switch
+        </div>
+
+      </div><!-- /.container -->
+    </footer>
+
+<!-- Matomo -->
+<script>
+  var _paq = window._paq = window._paq || [];
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="https://tracker.switch.ch/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', 2]);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Matomo Code -->
+
+
+
+  </body>
+</html>

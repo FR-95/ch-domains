@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <title>DNSSEC - Statistiken - Internet Domains</title>
+	<link rel="stylesheet" type="text/css" href="/export/system/modules/ch.SWITCH.ocms.www/resources/css/slim.css" />
+	<link rel="stylesheet" type="text/css" href="/export/system/modules/ch.SWITCH.ocms.subsite/resources/css/sub.css" /><link rel="stylesheet" type="text/css" media="all" href="/export/sites/default/styles.css" /><!-- opt-stylesheet -->
+    <script src="/export/system/modules/ch.SWITCH.ocms.subsite/resources/js-slim/sub-slim.js" type="text/javascript" ></script>    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <link rel="shortcut icon" href="/export/system/modules/ch.SWITCH.ocms.www/resources/images/site_icons/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/export/system/modules/ch.SWITCH.ocms.www/resources/images/site_icons/apple-touch-icon.png" />
+    <link rel="apple-touch-icon" sizes="57x57" href="/export/system/modules/ch.SWITCH.ocms.www/resources/images/site_icons/apple-touch-icon-57x57.png" />
+    <link rel="apple-touch-icon" sizes="72x72" href="/export/system/modules/ch.SWITCH.ocms.www/resources/images/site_icons/apple-touch-icon-72x72.png" />
+    <link rel="apple-touch-icon" sizes="76x76" href="/export/system/modules/ch.SWITCH.ocms.www/resources/images/site_icons/apple-touch-icon-76x76.png" />
+    <link rel="apple-touch-icon" sizes="114x114" href="/export/system/modules/ch.SWITCH.ocms.www/resources/images/site_icons/apple-touch-icon-114x114.png" />
+    <link rel="apple-touch-icon" sizes="120x120" href="/export/system/modules/ch.SWITCH.ocms.www/resources/images/site_icons/apple-touch-icon-120x120.png" />
+    <link rel="apple-touch-icon" sizes="144x144" href="/export/system/modules/ch.SWITCH.ocms.www/resources/images/site_icons/apple-touch-icon-144x144.png" />
+    <link rel="apple-touch-icon" sizes="152x152" href="/export/system/modules/ch.SWITCH.ocms.www/resources/images/site_icons/apple-touch-icon-152x152.png" />
+  </head>
+  <body>
+<div class="container">
+  <div class="swi-subsite-logo-container">
+    <a href="https://www.switch.ch/de/"><img height="46" width="180" src="/export/system/modules/ch.SWITCH.ocms.www/resources/images/logoHi.png" alt=""></a>
+    
+    <!-- language navigation --><!--stopindex-->
+	<ul class="nav nav-pills pull-right swi-nav-pills-app-meta hidden-xs">
+       <li class="dropdown">
+          <a href="#" class="dropdown-toggle" data-toggle="dropdown">DE <span class="swi-link-caret"></span></a>
+          <ul class="dropdown-menu">
+          <li><a href="/statistics/dnssec/">EN</a></li>
+          
+          <li><a href="/fr/statistics/dnssec/">FR</a></li>
+          <li><a href="/it/statistics/dnssec/">IT</a></li>
+          </ul>
+       </li>
+       
+    </ul>
+    <!--startindex-->
+    
+  </div>
+  <nav class="navbar navbar-default swi-navbar-subsite" role="navigation">
+    <div class="container-fluid">
+      <!-- Brand and toggle get grouped for better mobile display -->
+      <div class="navbar-header">
+        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+          <span class="sr-only">Toggle navigation</span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+        <a class="navbar-brand" href="/de/">Internet Domains</a>
+      </div>
+      <!--stopindex-->
+      <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+        <ul class="nav navbar-nav">        
+		  <li class=" "> 
+			  <a href="/de/whois/">Abfrage</a>
+		  		  
+		  </li>        
+		  <li class=" "> 
+			  <a href="/de/registrars/">Registrare</a>
+		  		  
+		  </li>        
+		  <li class=" "> 
+			  <a href="/de/terms/">Rechtliches</a>
+		  		  
+		  </li>        
+		  <li class=" "> 
+			  <a href="/de/security/">Sicherheit</a>
+		  		  
+		  </li>        
+		  <li class=" "> 
+			  <a href="/de/support/">Support</a>
+		  		  
+		  </li>        
+		  <li class="active "> 
+			  <a href="/de/statistics/">Statistiken</a>
+		  		  
+		  </li>        
+		  <li class=" "> 
+			  <a href="/de/about/">Über uns</a>
+		  		  
+		  </li>
+	       <li class="dropdown visible-xs">
+	          <a href="#" class="dropdown-toggle" data-toggle="dropdown">DE <span class="swi-link-caret"></span></a>
+	          <ul class="dropdown-menu">
+	          <li><a href="/statistics/dnssec/">EN</a></li>
+	          
+	          <li><a href="/fr/statistics/dnssec/">FR</a></li>
+	          <li><a href="/it/statistics/dnssec/">IT</a></li>
+	          </ul>
+	       </li>
+		
+        </ul>
+      </div><!--startindex--><!-- /.navbar-collapse -->
+    </div><!-- /.container-fluid -->
+  </nav>
+
+</div>
+    <div  id="jumbotron" >
+<div>
+    <!-- jumbotron img -->
+    <div  class="jumbotron swi-jumbotron swi-jumbotron-bright-text swi-jumbotron-www swi-jumbotron-noimg">
+    
+      <div class="container swi-jumbotron-content">
+          <div class="swi-inner">
+            <h1 >Domain-Namen mit DNSSEC</h1>
+          
+            
+          </div>
+      </div>
+    </div></div>
+</div>
+    <div class="container swi-container">
+      <div class="row"> 
+        <div class="col-xs-12 col-sm-8">
+     		
+
+    <div class="swi-tree visible-xs">
+	<ul>
+		<li><a href="/de/statistics/">Statistiken</a></li>
+		<li><a href="/de/statistics/domains/">Domain-Namen</a></li>
+		<li class="active"><a href="/de/statistics/dnssec/">DNSSEC</a></li>
+		<li><a href="/de/statistics/market/">Marktanteil</a></li>
+		<li><a href="/de/statistics/countries/">Herkunftsländer</a></li>
+		<li><a href="/de/statistics/holders/">Halter von Domain-Namen</a></li>
+		<li><a href="/de/statistics/disputes/">Streitbeilegung</a>
+		</li>
+	</ul>
+	</div>
+
+		    <div  id="content" >
+<div><script type="text/javascript" src="/export/shared/.content/js/highstock_6_0_3.js"></script>
+</div>
+
+<div><script type="text/javascript" src="/export/shared/.content/js/data_6_0_3.js"></script>
+</div>
+
+<div><script type="text/javascript" src="/export/shared/.content/js/exporting_6_0_3.js"></script>
+</div>
+
+<div><script type="text/javascript" src="/export/shared/.content/js/export-data_6_0_3.js"></script>
+</div>
+
+<div><script type="text/javascript" src="/export/shared/.content/js/nic_theme_de.js"></script>
+</div>
+
+<div><script type="text/javascript">$.get('/statistics-data/dnssec_monthly_ch.csv', function(csv) {
+	Highcharts.setOptions(Highcharts.nic_theme_de); // Einbinden des eigenen Themes in der richtigen Sprachversion
+	Highcharts.setOptions({
+    colors: ['#0d4ba5'], // seems it can't use the colors of the theme?? had to define colors here (in setOptions) if I want the gradient to work
+    }); 
+    Highcharts.stockChart('container_dnssec', {
+        data: {
+			csv: csv,
+			dateFormat: 'dd/mm/YY'
+		},
+		chart: {
+			type: 'area',
+			zoomType: 'xy', // works only with zoomType xy if at the same time buttons are enabled
+			resetZoomButton: {
+				position: {
+					x: -38,
+					y: 6
+				},
+				relativeTo: 'chart'
+			},
+        },
+        xAxis: {
+            type: 'datetime',
+            minTickInterval: 28*24*3600*1000,  // tick only every month when zoomed in
+            dateTimeLabelFormats: {
+			month:  '%b %Y',  // shows Full year when zoomed in
+            year: '%Y',
+            gridLineWidth: 1,
+			gridZIndex: 4
+			}
+        },
+		yAxis: {
+			title: {
+				text: null
+			},
+			opposite: false,
+			tickInterval: 100000, 
+minorTickInterval: 50000,
+        },
+		plotOptions: {
+			area: {
+            lineColor: '#2274c1',
+            lineWidth: 1,
+            marker: {
+                    radius: 2,
+                    enabled: false
+                },
+            states: {
+                hover: {
+                       lineWidth: 1
+                    }    
+				},
+			fillColor: {
+                    linearGradient: {
+                        x1: 0,
+                        y1: 0,
+                        x2: 0,
+                        y2: 1
+                    },
+                    stops: [
+                        [0, Highcharts.getOptions().colors[0]],
+                        [1, Highcharts.Color(Highcharts.getOptions().colors[0]).setOpacity(0.3).get('rgba')]
+                    ]
+                },
+
+			}
+		},
+		legend: {
+			enabled: false
+		}, 	
+		title: {
+            text: 'Anzahl .ch-Domain-Namen mit DNSSEC',
+            y: 18,
+            margin: 30,
+        },
+		tooltip: {
+			split: false,
+            headerFormat: '<b>{point.x:%e. %B %Y}</b><br/>',
+            pointFormat: 'DNSSEC-Domain-Namen: {point.y}',
+            crosshairs: true,
+        },
+		rangeSelector: {
+            allButtonsEnabled: true,
+            buttonPosition: {
+				y: -10
+			},
+			buttons: [ {
+				type: 'year',
+				count: 1,
+				text: '1 Jahr'
+			}, {
+				type: 'year',
+				count: 2,
+				text: '2 Jahre'
+			}, {
+				type: 'year',
+				count: 5,
+				text: '5 Jahre'
+			}, {
+				type: 'all',
+				text: 'Alles'
+			}],
+            buttonTheme: {
+                width: 60
+            },
+            inputEnabled: false,
+            selected: 2,
+        },
+        scrollbar: {
+			enabled: true,
+			barBackgroundColor: 'rgba(254, 135, 23, 0.2)',
+		},
+		navigator: {
+			enabled: false
+		},
+        exporting: {
+		sourceWidth: 650,
+		filename: 'Switch_DNSSEC-Domain-Namen_ch',
+	csv: {
+      		dateFormat: '%Y-%m-%d',   // optional: Format für Zeitachsen
+    		columnHeaderFormatter: function (item, key) {
+      			if (item instanceof Highcharts.Axis) {
+        		return 'Datum';
+      			}
+      		return item.name; // zweite Spaltenüberschrift bleibt wie bisher
+    		}
+    	},
+    	buttons: {
+      		contextButton: {
+        		menuItems: [
+          		'viewFullscreen',
+          		'printChart',
+          		'separator',
+          		'downloadPNG',
+          		'downloadJPEG',
+          		'downloadPDF',
+          		'downloadSVG',
+          		'separator',
+          		'downloadCSV'
+        		]
+      		}
+    	},
+			chartOptions: {				
+				labels: {
+                	autoRotation: [0]
+            	},
+            	title: {
+					margin: 6
+				},
+				rangeSelector: {
+					enabled: false
+				},
+				scrollbar: {
+					enabled: false,
+				},
+				yAxis: {
+					title: {
+						text: null
+					},
+					tickInterval: 100000 
+				},		
+			},
+		},
+    });
+});</script></div>
+
+<div><script type="text/javascript">$.get('/statistics-data/dnssec_percent_monthly_ch.csv', function(csv) {
+	Highcharts.setOptions(Highcharts.nic_theme_de); // Einbinden des eigenen Themes in der richtigen Sprachversion
+	Highcharts.setOptions({
+    colors: ['#0d4ba5'], // seems it can't use the colors of the theme?? had to define colors here (in setOptions) if I want the gradient to work
+    }); 
+    Highcharts.stockChart('container_dnssec_percent', {
+        data: {
+			csv: csv,
+			dateFormat: 'dd/mm/YYYY'
+		},
+		chart: {
+			type: 'area',
+			zoomType: 'xy',
+			resetZoomButton: {
+				position: {
+					x: -38,
+					y: 6
+				},
+				relativeTo: 'chart'
+			},
+        },
+        xAxis: {
+            type: 'datetime',
+            dateTimeLabelFormats: {
+			month:  '%b %Y',  // shows Full year when zoomed in
+            year: '%Y',
+            gridLineWidth: 1,
+			gridZIndex: 4
+			}
+        },
+		yAxis: {
+			title: {
+				text: null
+			},
+			opposite: false,
+			labels: {
+				formatter: function () {
+					return this.value + ' %';
+				},
+				style: {
+                color: 'black'
+				},
+			},
+			tickInterval: 5,
+minorTickInterval: 2.5, 
+        },
+		plotOptions: {
+			area: {
+            lineColor: '#2274c1',
+            lineWidth: 1,
+            marker: {
+                    radius: 2,
+                    enabled: false
+                },
+            states: {
+                hover: {
+                       lineWidth: 1
+                    }    
+				},
+			fillColor: {
+                    linearGradient: {
+                        x1: 0,
+                        y1: 0,
+                        x2: 0,
+                        y2: 1
+                    },
+                    stops: [
+                        [0, Highcharts.getOptions().colors[0]],
+                        [1, Highcharts.Color(Highcharts.getOptions().colors[0]).setOpacity(0.3).get('rgba')]
+                    ]
+                },
+
+			}
+		},
+		rangeSelector: {
+            allButtonsEnabled: true,
+            buttonPosition: {
+				y: -10
+			},
+			buttons: [ {
+				type: 'year',
+				count: 1,
+				text: '1 Jahr'
+			}, {
+				type: 'year',
+				count: 2,
+				text: '2 Jahre'
+			}, {
+				type: 'year',
+				count: 5,
+				text: '5 Jahre'
+			}, {
+				type: 'all',
+				text: 'Alles'
+			}],
+            buttonTheme: {
+                width: 70
+            },
+            inputEnabled: false,
+            selected: 2,
+        },
+        scrollbar: {
+			enabled: true,
+			barBackgroundColor: 'rgba(254, 135, 23, 0.2)',
+		},
+		navigator: {
+			enabled: false
+		},
+		legend: {
+			enabled: false
+		}, 	
+		title: {
+            text: 'Prozentualer Anteil .ch-Domain-Namen mit DNSSEC',
+            y: 18,
+            margin: 30  // Platz für Buttons
+        },
+		tooltip: {
+		headerFormat: '<b>{point.x:%e. %B %Y}</b><br/>',
+		pointFormat: 'Anteil DNSSEC-Domain-Namen: {point.y} %', // default formatting for tooltip
+		formatter: function (tooltip) {
+			if (this.point.y == 0) {
+				return '<b>' + Highcharts.dateFormat('%e. %B %Y',this.x) +'</b><br/>Anteil DNSSEC-Domain-Namen: weniger als 0.1 %';
+			}
+			// if y = 0, use formatting in formatter function above
+			// else (i.e y >= 0.1) use default formatting
+			return tooltip.defaultFormatter.call(this, tooltip);
+		},
+		crosshairs: true,
+		split: false,
+    },
+        exporting: {
+		sourceWidth: 650,
+		sourceHeight: 320,
+                buttons: {
+      		    contextButton: {
+        		menuItems: [
+          		'viewFullscreen',
+          		'printChart',
+          		'separator',
+          		'downloadPNG',
+          		'downloadJPEG',
+          		'downloadPDF',
+          		'downloadSVG',
+        		]
+      		        }
+    	        },
+		filename: 'Switch_DNSSEC-Domain-Namen_Anteil_ch',
+			chartOptions: {				
+				labels: {
+                	autoRotation: [0]
+            	},
+            	title: {
+					margin: 6
+				},
+				rangeSelector: {
+					enabled: false
+				},
+				scrollbar: {
+					enabled: false,
+				},
+				yAxis: {
+					title: {
+						text: null
+					},
+					tickInterval: 5 
+				},		
+			},
+		},
+    });
+});</script></div>
+<div>
+<div ><p>DNSSEC ist eine Erweiterung des Domain-Namen-Systems (DNS), die dazu dient, die Echtheit (Authentizität) und die Vollständigkeit (Integrität) der Daten von DNS-Antworten sicherzustellen. <strong><a href="/de/security/dnssec/">Mehr über DNSSEC</a></strong></p>
+<p>Die folgende Grafik zeigt die Anzahl DNSSEC-signierter Domain-Namen jeweils am Ersten jedes Monats seit der Einführung von DNSSEC bei Switch im Jahre 2010. Die starke Zunahme der Zahlen in den Jahren 2021 und 2022 lässt sich damit erklären, dass im Rahmen des <a href="/de/security/resilience/">DNS-Resilienzprogramms</a>&nbsp;viele Registrare ihren ganzen Domain-Namen-Bestand mit DNSSEC signiert haben.</p></div></div>
+<div>
+<div ><div id="container_dnssec" style="height: 450px;">&nbsp;</div></div></div>
+<div>
+<div ><p><br />Die folgende Grafik zeigt den prozentualen Anteil von Domain-Namen mit DNSSEC an der Gesamtzahl der aktiven Domain-Namen (Domain-Namen mit eingetragenen Name-Servern).</p>
+<div id="container_dnssec_percent" style="height: 400px;">&nbsp;</div></div></div>
+</div>
+		    
+        </div><!-- /.col.. -->
+        <div class="col-xs-12 col-sm-4 swi-subsite-sidebar">
+		     
+
+    <div class="swi-tree hidden-xs">
+	<ul>
+		<li><a href="/de/statistics/">Statistiken</a></li>
+		<li><a href="/de/statistics/domains/">Domain-Namen</a></li>
+		<li class="active"><a href="/de/statistics/dnssec/">DNSSEC</a></li>
+		<li><a href="/de/statistics/market/">Marktanteil</a></li>
+		<li><a href="/de/statistics/countries/">Herkunftsländer</a></li>
+		<li><a href="/de/statistics/holders/">Halter von Domain-Namen</a></li>
+		<li><a href="/de/statistics/disputes/">Streitbeilegung</a>
+		</li>
+	</ul>
+	</div>
+
+			    <div  id="context" ><div>
+          <div class="swi-sidebar-box swi-sidebar-box-author">
+            <div  class="swi-inner">
+            <p><strong>Bedienung der interaktiven Grafiken</strong></p>
+<p>Bewegen Sie die Maus über die Grafiken, um weitere Informationen zu sehen.</p>
+<p>Die Grafiken können in verschiedenen Dateiformaten heruntergeladen werden, dafür auf die Schaltfläche in der Grafik oben rechts klicken.</p>
+<p>Bei den Grafiken mit Zeitachse können Sie einzoomen, indem Sie mit der Maus einen Bereich aufziehen.</p>
+<p>Bei einigen Grafiken mit Zeitachse kann der angezeigte Zeitraum eingeschränkt werden: Entweder durch Schaltflächen oberhalb oder Scroll-Balken unterhalb der Grafik.</p></div>
+          </div>
+</div>
+</div>		    
+			
+        </div><!-- /.col.. -->
+
+
+      </div><!-- /.row -->
+    </div><!-- /.container -->
+    <footer class="swi-footer-bottom swi-footer-bottom-subsite hidden-print">
+    
+      <div class="container clearfix">
+
+        <div class="swi-footer-breadcrumb pull-left">
+          <ol class="breadcrumb">
+            <li><a href="/de/about/disclaimer/">Rechtliches</a></li>
+            <li><a href="/de/about/imprint/">Impressum</a></li>
+          
+          </ol>
+        </div>
+
+        <div class="swi-footer-copyright-subsite pull-right">
+          &copy; 2026&nbsp;für Inhalte bei Switch
+        </div>
+
+      </div><!-- /.container -->
+    </footer>
+
+<!-- Matomo -->
+<script>
+  var _paq = window._paq = window._paq || [];
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="https://tracker.switch.ch/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', 2]);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Matomo Code -->
+
+
+
+  </body>
+</html>

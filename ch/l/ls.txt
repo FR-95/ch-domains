@@ -130,8 +130,6 @@ lsa-tools.ch
 lsa.ch
 lsab.ch
 lsacademycamps.ch
-lsadnsp03-prod.lausanne.ch
-lsadnsp04-prod.lausanne.ch
 lsadvisors.ch
 lsadvisory.ch
 lsafe.ch
@@ -230,6 +228,7 @@ lsd-legal.ch
 lsd-museum.ch
 lsd-shop.ch
 lsd.ch
+lsd75.ch
 lsd85.ch
 lsda-allrounder.ch
 lsda.ch

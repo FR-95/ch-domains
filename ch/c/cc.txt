@@ -79,7 +79,6 @@ cc-immo.ch
 cc-immobilien.ch
 cc-immobilier.ch
 cc-invest.ch
-cc-iron.xmelm.ch
 cc-it.ch
 cc-jobs.ch
 cc-kloten.ch
@@ -814,6 +813,7 @@ ccmail.ch
 ccmanoir.ch
 ccmaquillage.ch
 ccmarie.ch
+ccmassage.ch
 ccmath.ch
 ccmatten.ch
 ccmb.ch
@@ -1188,7 +1188,6 @@ cctech.ch
 cctenfance-vaud.ch
 cctextatelier.ch
 cctf.ch
-cctg-gruyere.ch
 cctg.ch
 cctggruyere.ch
 ccthunregio.ch

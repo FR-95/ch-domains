@@ -1833,7 +1833,6 @@ acconseils.ch
 acconsult.ch
 acconsulting-marketing.ch
 acconsulting.ch
-acconsultings.ch
 accontaris-treuhand.ch
 accontaris.ch
 accontax.ch
@@ -2465,7 +2464,6 @@ acdb.ch
 acdc-landwirtschaft.ch
 acdc-mode.ch
 acdc.ch
-acdc.si3t.ch
 acdcgo.ch
 acdchablais.ch
 acdcsolutions.ch
@@ -2991,7 +2989,6 @@ acgpartner.ch
 acgr.ch
 acgraphiste.ch
 acgraphix.ch
-acgross.ch
 acgroup.ch
 acgs-mgs.ch
 acgs.ch
@@ -3852,8 +3849,6 @@ aci-suisse.ch
 aci-vim.ch
 aci-vinifer.ch
 aci.ch
-aci05srv.a-commerce.ch
-aci06srv.a-commerce.ch
 acia.ch
 aciag.ch
 acial-qcentis.ch
@@ -4040,6 +4035,7 @@ ackeradel.ch
 ackerbau.ch
 ackerbauer.ch
 ackerbauring.ch
+ackerbegleitflora.ch
 ackerbohnen.ch
 ackerbox.ch
 ackercoach.ch
@@ -4497,8 +4493,6 @@ acnmedical.ch
 acnmobility.ch
 acnnautic.ch
 acns.ch
-acns1.strateo.ch
-acns2.strateo.ch
 acnt.ch
 acnu.ch
 acnuerensdorf.ch
@@ -6145,6 +6139,7 @@ actimaris.ch
 actimed.ch
 actimedis.ch
 actimel.ch
+actimi.ch
 actimium.ch
 actimmo-ge.ch
 actimonitor.ch
@@ -7061,6 +7056,7 @@ activite.ch
 activitee.ch
 activitees.ch
 activites-de-groupe.ch
+activites-enfants.ch
 activites-hrc.ch
 activites-romandie.ch
 activites-rr.ch
@@ -7259,6 +7255,7 @@ acts-ag.ch
 acts-belmont.ch
 acts-crissier.ch
 acts-echallens.ch
+acts-israel.ch
 acts-taekwondo.ch
 acts.ch
 acts6.ch
@@ -7268,6 +7265,7 @@ actsecure.ch
 actserv.ch
 actservices.ch
 actsevents.ch
+actsisrael.ch
 actsmart.ch
 actsoflove.ch
 actsoftware.ch
@@ -7609,6 +7607,7 @@ acupuncture-robinstaquet.ch
 acupuncture-rolle.ch
 acupuncture-sikora.ch
 acupuncture-sion.ch
+acupuncture-taoiste.ch
 acupuncture-tcm.ch
 acupuncture-valais.ch
 acupuncture-vaud.ch

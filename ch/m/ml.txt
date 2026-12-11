@@ -84,7 +84,6 @@ ml-works.ch
 ml1.ch
 ml105.ch
 ml16.ch
-ml2.magasoft.ch
 ml4.ch
 ml4ed.ch
 ml4t.ch
@@ -308,6 +307,7 @@ mlh-gebaeudetechnik.ch
 mlh-groupe.ch
 mlh-ing.ch
 mlh-services.ch
+mlh.ch
 mlhairdesign.ch
 mlhauswartung.ch
 mlhe.ch
@@ -492,6 +492,7 @@ mlq.ch
 mlqa.ch
 mlr-ch-fotografie.ch
 mlr-radar.ch
+mlr-re.ch
 mlr-sa.ch
 mlr.ch
 mlraggenbass.ch

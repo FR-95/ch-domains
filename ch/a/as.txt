@@ -8,6 +8,7 @@ as-agencement.ch
 as-agency.ch
 as-ai.ch
 as-aktuell.ch
+as-apex.ch
 as-architecturesuisse.ch
 as-architekten.ch
 as-arodems.ch
@@ -179,7 +180,6 @@ as-im.ch
 as-images.ch
 as-immo-feedback.ch
 as-immo-fr.ch
-as-immo-sa.ch
 as-immo-serviceportal.ch
 as-immo-verwaltung.ch
 as-immo.ch
@@ -274,6 +274,7 @@ as-pilatus.ch
 as-piscine.ch
 as-pixx.ch
 as-planwerk.ch
+as-platten.ch
 as-plattenbelaege.ch
 as-plattenleger.ch
 as-pm.ch
@@ -422,7 +423,6 @@ as0.ch
 as001.ch
 as02.ch
 as1.ch
-as10.zweiernet.ch
 as10m-schaffhausen.ch
 as12307.ch
 as12620.ch
@@ -471,7 +471,6 @@ as54.ch
 as55.ch
 as559.ch
 as6.ch
-as80.astro.ch
 as8048.ch
 as93.ch
 as98.ch
@@ -2441,7 +2440,6 @@ ashaveda.ch
 ashayoga.ch
 ashb.ch
 ashbeautyforum.ch
-ashbee.ch
 ashburn-productions.ch
 ashby.ch
 ashbyash.ch
@@ -3697,6 +3695,9 @@ askmax.ch
 askmcdo.ch
 askme.ch
 askmeconsulting.ch
+askmeimfrombasel.ch
+askmeimfromswitzerland.ch
+askmeimfromzurich.ch
 askmel.ch
 askment.ch
 askmewhy.ch
@@ -4780,6 +4781,7 @@ aspro.ch
 asprod.ch
 asproduct.ch
 asprogerakas.ch
+asproject.ch
 asprojects.ch
 asprojekt.ch
 asprolac.ch
@@ -6382,6 +6384,7 @@ association-services.ch
 association-shamsa.ch
 association-shiatsu.ch
 association-silvana-solivella.ch
+association-slab.ch
 association-smarter.ch
 association-soda.ch
 association-solene-lesot.ch
@@ -7810,6 +7813,7 @@ asteria-immobiliare.ch
 asteria-investment-managers.ch
 asteria-investmentmanagers.ch
 asteria-sh.ch
+asteria-yes.ch
 asteria.ch
 asteria13.ch
 asteriamed.ch
@@ -8719,7 +8723,6 @@ astro06.ch
 astro1.ch
 astro101.ch
 astro14.ch
-astro144.ch
 astro2020.ch
 astro24.ch
 astro2go.ch
@@ -9449,7 +9452,6 @@ asum.ch
 asuma.ch
 asumchipharma.ch
 asumi.ch
-asumi.cloud.seto.ch
 asumma.ch
 asumon.ch
 asumu.ch
@@ -9486,7 +9488,6 @@ asurion.ch
 asurit.ch
 asus-parts.ch
 asus-shop.ch
-asus-verlag.ch
 asus.ch
 asustor.ch
 asut.ch
@@ -9674,6 +9675,7 @@ asya-morges.ch
 asya-nyon.ch
 asya.ch
 asyaasena.ch
+asyabarbershop.ch
 asyainstitut.ch
 asyam.ch
 asyamakine.ch

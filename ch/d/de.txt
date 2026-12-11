@@ -308,7 +308,6 @@ de-weck.ch
 de-wild.ch
 de-zaak.ch
 de-zytiga.ch
-de1.martronic.ch
 de10.ch
 de2.ch
 de2ch.ch
@@ -381,6 +380,7 @@ deadletter.ch
 deadline-clo.ch
 deadline.ch
 deadline24.ch
+deadlineflow.ch
 deadlock-negotiation.ch
 deadlock.ch
 deadlydozen.ch
@@ -1053,7 +1053,6 @@ deazol.ch
 deb-drive.ch
 deb-massage.ch
 deb-massages.ch
-deb-srv2.sight-sound.ch
 deb.ch
 deb3.ch
 deba-gmbh.ch
@@ -1540,6 +1539,7 @@ deboraherinparini.ch
 deborahfranzi.ch
 deborahfrey.ch
 deborahfurrer.ch
+deborahgonzalez.ch
 deborahgraber.ch
 deborahhauri.ch
 deborahhein.ch
@@ -1986,7 +1986,6 @@ decembre.ch
 decembreetjuillet.ch
 decemess.ch
 decency.ch
-deceneu.ns.uhlhosting.ch
 decent-consulting.ch
 decent.ch
 decentcircle.ch
@@ -2453,6 +2452,7 @@ decky.ch
 deckzueri.ch
 decl-ar.ch
 decla.ch
+declafacile.ch
 declai.ch
 declaire.ch
 declaparede.ch
@@ -2496,6 +2496,7 @@ declarationaccident.ch
 declarationdeberne.ch
 declarationderevenus.ch
 declarationdimpots.ch
+declarationfacile.ch
 declarationfiscale.ch
 declarationfiscale24.ch
 declarationfiscaleonline.ch
@@ -2609,6 +2610,7 @@ deco-bike.ch
 deco-box.ch
 deco-briefkasten.ch
 deco-casa.ch
+deco-citrouille.ch
 deco-clim.ch
 deco-cuisine.ch
 deco-design.ch
@@ -3405,7 +3407,6 @@ dedalo-am-platform.ch
 dedalo-am.ch
 dedalo.ch
 dedalolab.ch
-dedaloproduction.ch
 dedalos.ch
 dedalservices.ch
 dedalus-group.ch
@@ -3824,7 +3825,6 @@ deepb.ch
 deepband.ch
 deepbar.ch
 deepbarista.ch
-deepbase.ch
 deepbeats.ch
 deepbird.ch
 deepblood.ch
@@ -3893,6 +3893,7 @@ deepdb.ch
 deepdeed.ch
 deepdemocracy.ch
 deepdialog.ch
+deepdiet.ch
 deepdilemma.ch
 deepdinner.ch
 deepdive.ch
@@ -3926,6 +3927,7 @@ deeperblue.ch
 deeperchess.ch
 deeperlearning.ch
 deepermindfulness.ch
+deeperp.ch
 deeperquest.ch
 deeperricherwilder.ch
 deepersleep.ch
@@ -4360,7 +4362,6 @@ deev.ch
 deeva.ch
 deevee.ch
 deevision.ch
-deew.ch
 deewa-massage.ch
 deewave.ch
 deeworks.ch
@@ -4483,6 +4484,7 @@ defence4me.ch
 defenceandsecurity.ch
 defencecyber.ch
 defencekravmaga.ch
+defencelab-basel.ch
 defencelab.ch
 defenceluzern.ch
 defencesecurity.ch
@@ -4620,7 +4622,6 @@ defi300.ch
 defi5jours.ch
 defiaddictions.ch
 defiance.ch
-defiant.443.ch
 defiant.ch
 defib-solutions.ch
 defib.ch
@@ -6647,7 +6648,6 @@ deine.ch
 deine100tage.ch
 deine3a.ch
 deine3b.ch
-deine3dkiste.ch
 deineagentur.ch
 deineaktien.ch
 deinealoevera.ch
@@ -7242,6 +7242,7 @@ deinherzmoment.ch
 deinherzportal.ch
 deinherzraum.ch
 deinhilfsmittel.ch
+deinhimmel.ch
 deinhit.ch
 deinhochbeet.ch
 deinhochzeits-djundsaenger-petar.ch
@@ -7746,7 +7747,6 @@ deinsteuerberater.ch
 deinsteuerexperte.ch
 deinsteuerfuchs.ch
 deinsteuerprofi.ch
-deinsteuersparer.ch
 deinstick.ch
 deinsticker.ch
 deinstoff.ch
@@ -7907,7 +7907,6 @@ deinwhirlpool.ch
 deinwhisky.ch
 deinwichtel.ch
 deinwin.ch
-deinwintergarten.ch
 deinwitz.ch
 deinwochenbett.ch
 deinwochenende.ch
@@ -7924,6 +7923,7 @@ deinwunsch3d.ch
 deinwunschauto.ch
 deinwunschcase.ch
 deinwunschname.ch
+deinwunschsong.ch
 deinyoga.ch
 deinyogaraum.ch
 deinyogaweg.ch
@@ -9302,6 +9302,7 @@ delianiederberger.ch
 delianova.ch
 delianpartners.ch
 deliapfranger.ch
+deliaponte.ch
 deliareichen-hair-and-makeup.ch
 deliaschafer.ch
 deliaschiltknecht.ch
@@ -9630,7 +9631,6 @@ delineo-sa.ch
 delinet.ch
 delinformatique.ch
 delinger.ch
-delingo.ch
 delinia.ch
 delinio.ch
 delink.ch
@@ -10656,7 +10656,6 @@ delta-xx-plus.ch
 delta-y.ch
 delta-zofingen.ch
 delta.ch
-delta.hosteasy.ch
 delta1trader.ch
 delta34.ch
 delta4.ch
@@ -11098,6 +11097,7 @@ delupe.ch
 deluria.ch
 deluro.ch
 delus.ch
+delusion-of-mankind.ch
 delusion.ch
 delusional.ch
 delusionofmankind.ch
@@ -11779,7 +11779,6 @@ demencia.ch
 demenech.ch
 demenet.ch
 demenga-basel.ch
-demenga-galleries.ch
 demenga-glas.ch
 demenga-graniti.ch
 demenga-sound.ch
@@ -12100,10 +12099,12 @@ demfip-ag.ch
 demfip.ch
 demhane.ch
 demhasaj.ch
+demhimmelzunah.ch
 demhosa.ch
 demi-automobile.ch
 demi-bauundimmobilien.ch
 demi-commerce.ch
+demi-fm.ch
 demi-jussy.ch
 demi-knup.ch
 demi-lune.ch
@@ -12381,6 +12382,7 @@ democite.ch
 democloud.ch
 democmxds.ch
 democommaerp.ch
+democracia.ch
 democracy-schweiz.ch
 democracy.ch
 democracyday.ch
@@ -12693,6 +12695,7 @@ demoseite.ch
 demoserv.ch
 demoserver.ch
 demoshapp.ch
+demosheute.ch
 demoshop.ch
 demosite.ch
 demositeinternet.ch
@@ -12734,6 +12737,7 @@ demoussagetoiture.ch
 demousse-toit.ch
 demoussetoit.ch
 demoustier.ch
+demova.ch
 demoveo.ch
 demoverein.ch
 demoversion.ch
@@ -12806,6 +12810,7 @@ den-it.ch
 den-k-bar.ch
 den-kunden-verstehen.ch
 den-menschen-verstehen.ch
+den-otter.ch
 den-richtigen-mann-finden.ch
 den-sanitaire.ch
 den-ti.ch
@@ -13067,7 +13072,6 @@ denis-wick.ch
 denis-witschi.ch
 denis-zen.ch
 denis.ch
-denis.t-l.ch
 denisa.ch
 denisalashes.ch
 denisalija.ch
@@ -13834,6 +13838,7 @@ dennigkofen-border-collies.ch
 dennigkofen.ch
 dennigkofenpark.ch
 denniimusic.ch
+denniku.ch
 dennin.ch
 denninger.ch
 dennis-erni.ch
@@ -13866,6 +13871,7 @@ dennisgrobe.ch
 dennisjensen.ch
 dennisjueni.ch
 denniskeiser-disteli.ch
+dennislab.ch
 dennislenhardt.ch
 dennislueck.ch
 dennismarbacher.ch
@@ -15830,6 +15836,7 @@ deonteq.ch
 deontic.ch
 deontologie-academique.ch
 deontologie.ch
+deontos.ch
 deora-schmuck.ch
 deora.ch
 deorino.ch
@@ -16577,7 +16584,6 @@ depressionundangst.ch
 depressiv.ch
 depressivitaet.ch
 depresso-drink.ch
-depresso.ch
 depretto-geruest.ch
 depretto-maler.ch
 depreux.ch
@@ -23988,6 +23994,7 @@ detective-prive-international.ch
 detective-prive-suisse.ch
 detective-prive.ch
 detective-roc.ch
+detective-stmoritz.ch
 detective-suisse.ch
 detective-trail.ch
 detective-trails.ch
@@ -24411,6 +24418,7 @@ dettoefatto.ch
 dettofatto.ch
 dettofattogroup.ch
 dettol.ch
+dettoscritto.ch
 dettwiler-ag.ch
 dettwiler-architekten.ch
 dettwiler-gomez.ch
@@ -24818,6 +24826,7 @@ deutschkurs-zuerich.ch
 deutschkurs.ch
 deutschkursaarau.ch
 deutschkursbasel.ch
+deutschkursberatung.ch
 deutschkursbern.ch
 deutschkurse-am-see.ch
 deutschkurse-davos.ch
@@ -25118,7 +25127,6 @@ dev-shopware.ch
 dev-sight-sa.ch
 dev-sight.ch
 dev-site.ch
-dev-smartfix.ch
 dev-sol-info.ch
 dev-stbeatus.ch
 dev-studerdigital.ch
@@ -25415,7 +25423,6 @@ developful.ch
 developharma.ch
 developics.ch
 developien.ch
-developimmo.ch
 developing-brands.ch
 developing.ch
 developingtalent.ch
@@ -25493,7 +25500,6 @@ developpeur.ch
 developpeurimmobilier.ch
 developpeurweb.ch
 developptoi.ch
-developr.ch
 developt.ch
 developu.ch
 developweb.ch

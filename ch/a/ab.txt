@@ -1355,7 +1355,6 @@ abboud.ch
 abbox.ch
 abboxsa.ch
 abbr.ch
-abbra.ch
 abbracciaaperte.ch
 abbraccialatuanatura.ch
 abbracciati.ch
@@ -1390,7 +1389,6 @@ abbrucharbeiten-zuerich.ch
 abbrucharbeiten.ch
 abbruchauto-entsorgen.ch
 abbruchbaustelle.ch
-abbruchexperte.ch
 abbruchfirma.ch
 abbruchfirmen.ch
 abbruchfuchs.ch
@@ -1669,7 +1667,6 @@ abc-service.ch
 abc-sion.ch
 abc-soft.ch
 abc-solutions.ch
-abc-sport.ch
 abc-sportdiscount.ch
 abc-sprachcenter.ch
 abc-sprachen.ch
@@ -2420,10 +2417,12 @@ abeilledumiel.ch
 abeillee.ch
 abeillenoire.ch
 abeilleriddes.ch
+abeilleriedern.ch
 abeilles-de-geneve.ch
 abeilles-en-danger.ch
 abeilles-gruyere.ch
 abeilles.ch
+abeilles18.ch
 abeilles23.ch
 abeilles37.ch
 abeillesavoir.ch
@@ -4396,7 +4395,6 @@ abnehmengewicht.ch
 abnehmenhypnose.ch
 abnehmenimliegen-baden.ch
 abnehmenimliegen-basel-landschaft.ch
-abnehmenimliegen-basel.ch
 abnehmenimliegen-liestal.ch
 abnehmenimliegen-oberwil.ch
 abnehmenimliegen-schweiz-bycaro.ch
@@ -5409,6 +5407,7 @@ abridgeinternational.ch
 abridiffusion.ch
 abridudragon-mtc.ch
 abrieb-zuerich.ch
+abriel-famille.ch
 abriel.ch
 abrielpydev.ch
 abriendo-caminos.ch
@@ -5435,6 +5434,7 @@ abrincagenomics.ch
 abrines.ch
 abrinox.ch
 abrio.ch
+abrioli.ch
 abripiscine.ch
 abriprotect.ch
 abris-box-chevaux.ch
@@ -6426,6 +6426,7 @@ absurdbeauty.ch
 absurde.ch
 absurdetmoi.ch
 absurdgross.ch
+absurdie.ch
 absurdistan.ch
 absurdum.ch
 absurdus.ch
@@ -6763,7 +6764,6 @@ abused.ch
 abuseflow.ch
 abusehub.ch
 abuseif.ch
-abuseinfo.nic.ch
 abushkevi.ch
 abusi-catt-info.ch
 abusitz.ch

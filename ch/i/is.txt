@@ -84,8 +84,6 @@ is-vindonissa.ch
 is-webereien.ch
 is-zeichner.ch
 is1-phbecampus.ch
-is1.cdi.ch
-is2.cdi.ch
 is2.ch
 is24.ch
 is24docker.ch
@@ -175,6 +173,7 @@ isaacnova.ch
 isaacreber.ch
 isaacrodriguez.ch
 isaacs.ch
+isaacstar.ch
 isaajewel.ch
 isaak-aluda.ch
 isaak-comp.ch
@@ -1822,7 +1821,6 @@ ishiki.ch
 ishikibudo.ch
 ishine.ch
 iship.ch
-ishkur.aiwana.ch
 isholding.ch
 ishome.ch
 ishoni.ch
@@ -1850,7 +1848,6 @@ ishrd.ch
 ishredder.ch
 ishrid.ch
 ishtar-neuchatel.ch
-ishtar.aiwana.ch
 ishtara.ch
 ishtardobler-member.ch
 ishtardobler.ch
@@ -3009,6 +3006,7 @@ isolare.ch
 isolareora.ch
 isolat.ch
 isolate.ch
+isolated.ch
 isolatedlines.ch
 isolateurs.ch
 isolation-acoustique.ch
@@ -3871,7 +3869,6 @@ issg.ch
 issguet.ch
 issgut.ch
 issh.ch
-isshcomputerclub.ch
 isshiki.ch
 isshilyrics.ch
 isshinsushi.ch

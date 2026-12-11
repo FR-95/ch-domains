@@ -239,7 +239,6 @@ bnbblumenstein.ch
 bnbbodensee.ch
 bnbbrienz.ch
 bnbbutler.ch
-bnbc.ch
 bnbcalanca.ch
 bnbcasabella.ch
 bnbcasaberetta.ch
@@ -344,7 +343,6 @@ bnc-nails.ch
 bnc-pharma.ch
 bnc-taschen.ch
 bnc.ch
-bnc.nic.ch
 bnc1939.ch
 bncchange.ch
 bnccostruzioni.ch
@@ -425,6 +423,7 @@ bngen.ch
 bngestion.ch
 bngm.ch
 bngmedia.ch
+bngmetal.ch
 bngr.ch
 bngraphics.ch
 bngroup.ch
@@ -615,9 +614,6 @@ bns-sanitaer.ch
 bns-software.ch
 bns-support.ch
 bns.ch
-bns1.brainsys.ch
-bns2.brainsys.ch
-bns3.brainsys.ch
 bnsac.ch
 bnscompany.ch
 bnsf-modellbahn.ch

@@ -1074,7 +1074,6 @@ high-value-footwear-designed-to-impress.ch
 high-vibe.ch
 high-voltage-band.ch
 high-voltage.ch
-high-way.ch
 high.ch
 high5-bar.ch
 high5-chur.ch
@@ -1842,7 +1841,6 @@ hikeanddine.ch
 hikeandflower.ch
 hikeandfly-engadin.ch
 hikeandfly-lungern.ch
-hikeandfly-sm.ch
 hikeandfly-suisse.ch
 hikeandfly.ch
 hikeandflyguide.ch
@@ -2751,11 +2749,13 @@ hiloop.ch
 hilos.ch
 hilosports.ch
 hilot-services.ch
+hilot-therapie.ch
 hilot.ch
 hilotec.ch
 hilotecloud.ch
 hilotherm.ch
 hilotswiss.ch
+hilottherapie.ch
 hilowind.ch
 hilp.ch
 hilpart.ch
@@ -4236,7 +4236,6 @@ hire-it.ch
 hire-me-now.ch
 hire-offshore-staff.ch
 hire-remote-staff.ch
-hire-romanians.ch
 hire-sa.ch
 hire-sacha.ch
 hire-samuel.ch
@@ -4282,7 +4281,6 @@ hirely.ch
 hireman.ch
 hiremarkt.ch
 hiremath.ch
-hireme.ch
 hiremit.ch
 hiremydog.ch
 hiremyhusband.ch
@@ -4591,7 +4589,6 @@ hirschen-lichtensteig.ch
 hirschen-linthal.ch
 hirschen-lue.ch
 hirschen-lufingen.ch
-hirschen-luthernbad.ch
 hirschen-lyss.ch
 hirschen-maerwil.ch
 hirschen-meilen.ch
@@ -6345,6 +6342,7 @@ hizgb.ch
 hizgi.ch
 hizh.ch
 hizi.ch
+hizia.ch
 hizmaler.ch
 hizmet-bewegung.ch
 hizmet.ch

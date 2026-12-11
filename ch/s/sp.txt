@@ -1285,7 +1285,6 @@ spacio.ch
 spacioport.ch
 spaciotempo.ch
 spacious.ch
-spaciousag.ch
 spacium.ch
 spaciv.ch
 spack-gartenbau.ch
@@ -1299,6 +1298,7 @@ spacprod.ch
 spacsa.ch
 spacsoft.ch
 spacube.ch
+spaculture.ch
 spacy.ch
 spacymotion.ch
 spacyriders.ch
@@ -2505,6 +2505,7 @@ spark-ai.ch
 spark-app.ch
 spark-atelier.ch
 spark-base.ch
+spark-bildung.ch
 spark-brugg.ch
 spark-club.ch
 spark-coaching.ch
@@ -2513,6 +2514,7 @@ spark-communications.ch
 spark-cyberdefence.ch
 spark-cyberdefense.ch
 spark-cycle.ch
+spark-dpz.ch
 spark-e.ch
 spark-engine.ch
 spark-estate.ch
@@ -2582,6 +2584,7 @@ sparkassenimmobiliengarantie.ch
 sparkasseninitiative.ch
 sparkasseschwyz.ch
 sparkbase.ch
+sparkbildung.ch
 sparkbill.ch
 sparkbox.ch
 sparkbridge.ch
@@ -2655,7 +2658,6 @@ sparklehandmade.ch
 sparkleit.ch
 sparklemuffins.ch
 sparklenshare.ch
-sparkleofjoy.ch
 sparkles-and-more.ch
 sparkles-drinks.ch
 sparkles.ch
@@ -6817,6 +6819,7 @@ spfanker.ch
 spfassaden.ch
 spfb.ch
 spfc.ch
+spfconnect.ch
 spfeusisberg.ch
 spff.ch
 spfg.ch
@@ -6842,8 +6845,6 @@ spfpoker.ch
 spfpsico.ch
 spfr.ch
 spfrauenfeld.ch
-spfrns01.fr.ch
-spfrns02.fr.ch
 spfs-org.ch
 spfsol.ch
 spftesting.ch
@@ -7063,7 +7064,6 @@ sphinx-tattoo.ch
 sphinx-tools.ch
 sphinx-travel.ch
 sphinx.ch
-sphinx.ns.uhlhosting.ch
 sphinxarms.ch
 sphinxchtools.ch
 sphinxcomputer.ch
@@ -8540,6 +8540,7 @@ spielgruppe-wunderlampe.ch
 spielgruppe-wunderland.ch
 spielgruppe-wunderplunder.ch
 spielgruppe-wunderwelt.ch
+spielgruppe-wunderwerk.ch
 spielgruppe-wurzelstock.ch
 spielgruppe-wynau.ch
 spielgruppe-zaeziwil.ch
@@ -9308,6 +9309,7 @@ spielvermietung.ch
 spielvermietungen.ch
 spielvertrauen.ch
 spielvi.ch
+spielviertel.ch
 spielvogel.ch
 spielvolk.ch
 spielvorlagen.ch
@@ -9690,7 +9692,6 @@ spike-academy.ch
 spike-center.ch
 spike-detox.ch
 spike.ch
-spike.strobofeuercyberrei.ch
 spike83.ch
 spiked-seltzer.ch
 spikedseltzer.ch
@@ -10053,6 +10054,7 @@ spinbara.ch
 spinbara1.ch
 spinbaracasino.ch
 spinbaracasinoschweiz.ch
+spinbarach.ch
 spinbaraonline.ch
 spinbaraplay.ch
 spinbarawin.ch
@@ -10639,6 +10641,7 @@ spinrollz.ch
 spinrollz1.ch
 spinrollzcasino.ch
 spinrollzcasinos.ch
+spinrollzch.ch
 spinrollzkasino.ch
 spinrollzonline.ch
 spinrollzs-ch.ch
@@ -11217,7 +11220,6 @@ spiriteco.ch
 spirited.ch
 spiritedchild.ch
 spiritee.ch
-spiritenergyhealing.ch
 spiriteo.ch
 spiritessenz.ch
 spiritexpo.ch
@@ -12760,6 +12762,7 @@ spitex-pflegen.ch
 spitex-pflegeplus.ch
 spitex-pflegeprozess.ch
 spitex-pflegevital.ch
+spitex-pfungen.ch
 spitex-phs.ch
 spitex-physio.ch
 spitex-pia.ch
@@ -18241,6 +18244,8 @@ sportstribunal.ch
 sportstudien.ch
 sportstudio-felben.ch
 sportstudio-oberuzwil.ch
+sportstudio-zuerich.ch
+sportstudio-zurich.ch
 sportstudio.ch
 sportstudioallschwil.ch
 sportstudios.ch
@@ -18520,8 +18525,10 @@ sportwagen-gutscheine.ch
 sportwagen-handel.ch
 sportwagen-kuhn.ch
 sportwagen-kunz.ch
+sportwagen-markt.ch
 sportwagen-miete.ch
 sportwagen-mieten.ch
+sportwagen-schweiz.ch
 sportwagen-service.ch
 sportwagen-verkauf.ch
 sportwagen-vermietung-mieten.ch
@@ -18544,6 +18551,7 @@ sportwagenmarkt.ch
 sportwagenmarktplatz.ch
 sportwagenmieten.ch
 sportwagenprofi.ch
+sportwagenschweiz.ch
 sportwagenspezialist.ch
 sportwagensuche.ch
 sportwagenvergleich.ch
@@ -18715,6 +18723,7 @@ sportzentrumschweiz.ch
 sportzentrumsilenen.ch
 sportzeus.ch
 sportzgym.ch
+sportziit.ch
 sportzino.ch
 sportzman.ch
 sportzone.ch
@@ -18842,6 +18851,7 @@ spotlight-hr.ch
 spotlight-jobs.ch
 spotlight-marketing.ch
 spotlight-moments.ch
+spotlight-passion.ch
 spotlight-talent-contest.ch
 spotlight-talent.ch
 spotlight-treuhand.ch
@@ -21145,7 +21155,6 @@ spueltuch.ch
 spuelung.ch
 spuenktli.ch
 spuer-dich.ch
-spuerbar-fuehlbar.ch
 spuerbar-kosmetik-massage.ch
 spuerbardeinraum.ch
 spuerbarlernen.ch

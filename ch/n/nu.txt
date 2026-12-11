@@ -29,7 +29,6 @@ nu-training.ch
 nu-trition.ch
 nu-vi.ch
 nu-ya.ch
-nu.0xa.ch
 nu11.ch
 nu3-apo.ch
 nu3-apotheke.ch
@@ -1693,6 +1692,7 @@ numerus-clausus.ch
 numerus-ia.ch
 numerus.ch
 numerusapertus.ch
+numerusapp.ch
 numerusclausus.ch
 numes.ch
 numesbesch.ch
@@ -2347,6 +2347,7 @@ nureo.ch
 nureomid.ch
 nureon.ch
 nurep.ch
+nurepstutzag.ch
 nureskireinigungen.ch
 nurestra.ch
 nurettin.ch
@@ -3470,6 +3471,7 @@ nutrisantealimentation.ch
 nutrisave.ch
 nutriscan-ai.ch
 nutriscan.ch
+nutrischweiz.ch
 nutriscience.ch
 nutriscore.ch
 nutriscout.ch
@@ -3589,6 +3591,7 @@ nutrition-supplement.ch
 nutrition-therapie-homoeostase.ch
 nutrition-therapy.ch
 nutrition-valais.ch
+nutrition-vaud.ch
 nutrition-vevey.ch
 nutrition-world.ch
 nutrition-zh.ch
@@ -4195,6 +4198,7 @@ nuvola-catering.ch
 nuvola-it.ch
 nuvola-lausanne.ch
 nuvola-takeaway.ch
+nuvola-technology.ch
 nuvola.ch
 nuvola7.ch
 nuvolabit.ch

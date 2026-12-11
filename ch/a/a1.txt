@@ -58,7 +58,6 @@ a1-webseiten.ch
 a1-wellness.ch
 a1-wheels.ch
 a1-wok.ch
-a1.admineon.ch
 a10-equipement.ch
 a10-equipment.ch
 a10-schmitte.ch
@@ -160,6 +159,7 @@ a1ex.ch
 a1fahrschule.ch
 a1fensterschweiz.ch
 a1foodcourt.ch
+a1garage.ch
 a1girls.ch
 a1grauholz.ch
 a1group.ch

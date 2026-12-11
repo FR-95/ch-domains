@@ -1909,7 +1909,6 @@ secforms.ch
 secfribourg.ch
 secg.ch
 secgate.ch
-secgeoinfo.ch
 secgov.ch
 secgw.ch
 sech.ch
@@ -2195,7 +2194,6 @@ secondalettura.ch
 secondamano.ch
 secondappartment.ch
 secondary.ch
-secondary.ns1.ch
 secondarymarket.ch
 secondaryrawmaterials.ch
 secondas-plus.ch
@@ -2265,6 +2263,7 @@ secondemaman.ch
 secondenature.ch
 secondepic.ch
 secondera.ch
+seconderia.ch
 secondes.ch
 secondevie-it.ch
 secondevie.ch
@@ -2516,7 +2515,6 @@ secondswingclub.ch
 secondtech.ch
 secondthought.ch
 secondthoughtbarbados.ch
-secondthreads.ch
 secondtierleadership.ch
 secondtimearound.ch
 secondtimebeautiful.ch
@@ -2889,6 +2887,7 @@ secretheart.ch
 secrethome.ch
 secrethomes.ch
 secrethouse.ch
+secretia.ch
 secretiar.ch
 secretify.ch
 secretimmo.ch
@@ -3247,7 +3246,6 @@ secundo-atlas.ch
 secundo.ch
 secundoatlas.ch
 secundus.ch
-secundus.tecnolution.ch
 secunet.ch
 secunica.ch
 secunio.ch
@@ -3482,7 +3480,6 @@ secure-zen.ch
 secure-zh.ch
 secure-zurich.ch
 secure.ch
-secure.financiereatlas.ch
 secure24.ch
 secure2go.ch
 secure2work.ch
@@ -4496,6 +4493,7 @@ securitypark.ch
 securityparking.ch
 securitypartner.ch
 securitypartners.ch
+securitypat.ch
 securityplus.ch
 securityportal.ch
 securityprint.ch
@@ -6201,7 +6199,6 @@ seeks.ch
 seeksixsilks.ch
 seekski.ch
 seekthermal.ch
-seekuence.ch
 seekuh.ch
 seekultour.ch
 seekunst.ch
@@ -6769,6 +6766,7 @@ seelenfluss-massagepraxis.ch
 seelenfluss.ch
 seelenfokus.ch
 seelenformel.ch
+seelenforschung.ch
 seelenfotografie.ch
 seelenfotos.ch
 seelenfrequenz-coaching.ch
@@ -6988,6 +6986,7 @@ seelenoase-zuerich.ch
 seelenohr.ch
 seelenoptik.ch
 seelenordnung.ch
+seelenpalast.ch
 seelenparadies.ch
 seelenparadiesakademie.ch
 seelenpause.ch
@@ -7088,6 +7087,7 @@ seelenselfie.ch
 seelenservice.ch
 seelensignatur.ch
 seelensilber.ch
+seelensinne.ch
 seelensnack.ch
 seelensommelier.ch
 seelensonnenschein.ch
@@ -7253,6 +7253,7 @@ seeleundbewusstheit.ch
 seeleundkoerper.ch
 seeleundraum.ch
 seeleundselbst.ch
+seeleunfiltered.ch
 seelewaermerli.ch
 seelewulf.ch
 seelezart.ch
@@ -7429,7 +7430,6 @@ seemedizin.ch
 seemee.ch
 seemeile.ch
 seemeilen.ch
-seemeilensammler.ch
 seemeitli.ch
 seemer-dorfet.ch
 seemer.ch
@@ -7726,6 +7726,7 @@ seeruecken-untersee.ch
 seeruecken.ch
 seerueckeneinachser.ch
 seerueckenpilates.ch
+seerueh.ch
 seeruggefeger.ch
 seerumzuge.ch
 seerundschau.ch
@@ -8296,6 +8297,7 @@ sefe-schweiz.ch
 sefe-supply.ch
 sefe-switzerland.ch
 sefe-tradeandsale.ch
+sefe.ch
 sefecomercial.ch
 sefecommercial.ch
 sefeenergysupply.ch
@@ -9064,6 +9066,7 @@ sehanalyse.ch
 sehart.ch
 sehat.ch
 sehbar.ch
+sehbehindert.ch
 sehbehindertenarbeit.ch
 sehbehindertenhilfe-reinach.ch
 sehbehindertenhilfe.ch
@@ -10331,6 +10334,7 @@ seistabil.ch
 seistolz.ch
 seistudio.ch
 seisui-calligraphy.ch
+seisun.ch
 seisyo.ch
 seit-1559.ch
 seit-1963.ch
@@ -12081,7 +12085,6 @@ selectmed.ch
 selectmove.ch
 selectnutrition.ch
 selector.ch
-selector1._domainkey.nic.ch
 selectpeople.ch
 selectportal.ch
 selectpr.ch
@@ -12550,7 +12553,6 @@ selfimade.ch
 selfimaton.ch
 selfimmo.ch
 selfimprovement.ch
-selfinfluencejourney.ch
 selfinkasso.ch
 selfinmotion.ch
 selfino.ch
@@ -14552,9 +14554,7 @@ sempercollector.ch
 semperfi.ch
 semperfides.ch
 semperfisa.ch
-semperflex.ch
 semperfly.ch
-semperform.ch
 semperfortis.ch
 sempergreen.ch
 semperhelvetia.ch
@@ -14581,7 +14581,6 @@ sempersursum.ch
 sempert.ch
 sempertex.ch
 sempertigris.ch
-sempertrans.ch
 sempervivum.ch
 sempex.ch
 sempi-tuk.ch
@@ -15378,7 +15377,6 @@ senior-vaud.ch
 senior-wireless.ch
 senior-world.ch
 senior.ch
-senior.unisys-bern.ch
 senior24.ch
 senior26.ch
 senior2drive.ch
@@ -16969,6 +16967,7 @@ sense5.ch
 sense6.ch
 sense7.ch
 sense8.ch
+sense8on.ch
 sense9.ch
 sensea-studio.ch
 sensea.ch
@@ -17228,6 +17227,7 @@ senshift.ch
 senshikai-vernier.ch
 senshinkan.ch
 senshumain.ch
+sensi-ajoie.ch
 sensi-ayurveda.ch
 sensi-cabaret.ch
 sensi-delemont.ch
@@ -18016,6 +18016,7 @@ sentinal.ch
 sentinators-gym.ch
 sentinators.ch
 sentinel-bot.ch
+sentinel-cti.ch
 sentinel-iks.ch
 sentinel-legal.ch
 sentinel-m.ch
@@ -18031,6 +18032,7 @@ sentinel-training.ch
 sentinel.ch
 sentinelbot.ch
 sentinelcam.ch
+sentinelcti.ch
 sentinelegal.ch
 sentinelguard.ch
 sentinelguardian.ch
@@ -18958,10 +18960,6 @@ sepconcept.ch
 sepcoro.ch
 sepdiaet.ch
 sepdiagnostic.ch
-sepdns01.i-fr.ch
-sepdns02.i-fr.ch
-sepdns03.i-fr.ch
-sepdns04.i-fr.ch
 sepdrinks.ch
 sepe-intranet.ch
 sepe-porrentruy.ch
@@ -18985,7 +18983,6 @@ sephir.ch
 sephir2.ch
 sephiressence.ch
 sephiroth.ch
-sephiroth.multisa.ch
 sephito.ch
 sephoniesflowers.ch
 sephora.ch
@@ -19013,6 +19010,7 @@ sepinvest.ch
 sepiola.ch
 sepiphot.ch
 sepipolierer.ch
+sepir.ch
 sepit.ch
 sepitech.ch
 sepl.ch
@@ -19024,6 +19022,7 @@ seplue.ch
 seplus.ch
 sepm.ch
 sepmail.ch
+sepmua.ch
 sepmueller.ch
 sepn.ch
 sepnet.ch
@@ -20190,7 +20189,6 @@ serfozo.ch
 serfyne.ch
 serg-it.ch
 serg.ch
-serg.eurix.ch
 sergachev.ch
 sergana.ch
 sergatech.ch
@@ -21418,22 +21416,12 @@ server-verkauf.ch
 server-wartung.ch
 server-xxl.ch
 server.ch
-server.hedim.ch
-server.schadeggs.ch
-server.webdesigner-bern.ch
 server0.ch
 server05.ch
 server1.ch
-server1.dr-med.ch
-server1.har.ch
-server1.ino.ch
 server10.ch
 server15.ch
 server2.ch
-server2.dr-med.ch
-server2.har.ch
-server2.hedim.ch
-server2.ino.ch
 server20.ch
 server23.ch
 server24.ch
@@ -21442,7 +21430,6 @@ server24d4.ch
 server25.ch
 server25d1.ch
 server2heat.ch
-server3.thus.ch
 server30.ch
 server35.ch
 server40.ch
@@ -21652,7 +21639,6 @@ serveur-regommex.ch
 serveur-test.ch
 serveur-vps.ch
 serveur.ch
-serveur.mayor.ch
 serveurdta.ch
 serveurs.ch
 servevo.ch
@@ -22212,7 +22198,6 @@ servicedesk-helsana.ch
 servicedesk-ict.ch
 servicedesk-sgvso.ch
 servicedesk.ch
-servicedesk.domig-informatik.ch
 servicedesk1919.ch
 servicedesk247.ch
 servicedesk360.ch
@@ -22683,6 +22668,7 @@ servicestamp.ch
 servicestart.ch
 servicestation.ch
 servicestce.ch
+servicestcefacility.ch
 servicesteam.ch
 servicestechniques.ch
 servicestelle.ch
@@ -24182,6 +24168,7 @@ sevencorals.ch
 sevencrossroads.ch
 sevencs.ch
 sevendata.ch
+sevendatenights.ch
 sevendates.ch
 sevendatesdrink.ch
 sevenday.ch
@@ -24214,7 +24201,6 @@ sevenestates.ch
 seveneurope.ch
 seveneves.ch
 sevenfellsup.ch
-sevenfields.ch
 sevenfiftynine.ch
 sevenfigures.ch
 sevenfiguresw.ch
@@ -24518,6 +24504,7 @@ severin-mark.ch
 severin-miszkiewicz.ch
 severin-mueller.ch
 severin-muenger.ch
+severin-musfeld-gmbh.ch
 severin-online.ch
 severin-peyer.ch
 severin-pflueger.ch

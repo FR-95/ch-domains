@@ -619,7 +619,6 @@ pharmaceutics.ch
 pharmaceuticum.ch
 pharmaceuticus.ch
 pharmachablais.ch
-pharmachain.ch
 pharmachampion.ch
 pharmachannel.ch
 pharmachezvous.ch
@@ -897,6 +896,7 @@ pharmacieduboulevard.ch
 pharmaciedubourg-de-four.ch
 pharmaciedubourg.ch
 pharmaciedubourgdefour.ch
+pharmaciedubourgmorelato.ch
 pharmacieducanal.ch
 pharmacieducasino.ch
 pharmacieducentre.ch
@@ -2082,7 +2082,6 @@ phi-sigma.ch
 phi-soins.ch
 phi-systems.ch
 phi-ton.ch
-phi.0xa.ch
 phi.ch
 phi1618.ch
 phi19.ch
@@ -2130,6 +2129,7 @@ phidax.ch
 phidb.ch
 phidea.ch
 phideau.ch
+phideety.ch
 phidel.ch
 phidesign.ch
 phidippusregius.ch
@@ -2598,6 +2598,7 @@ philipp-huber.ch
 philipp-huerlimann.ch
 philipp-hurlimann.ch
 philipp-hurst.ch
+philipp-jaeger.ch
 philipp-jenni.ch
 philipp-kessler.ch
 philipp-koeppel.ch
@@ -2924,7 +2925,6 @@ philippeichenberger.ch
 philippejaccard.ch
 philippejacob.ch
 philippejeanrichard.ch
-philippejemelin.ch
 philippejenny.ch
 philippejobin.ch
 philippejoner.ch
@@ -4164,8 +4164,6 @@ phoenix-yacht-club.ch
 phoenix-zentrum.ch
 phoenix-zug.ch
 phoenix.ch
-phoenix.tmr.ch
-phoenix.vennard.ch
 phoenix1.ch
 phoenix133.ch
 phoenix1820.ch
@@ -4628,7 +4626,6 @@ phonograph.ch
 phonohit.ch
 phonolac.ch
 phononet.ch
-phononetmedia.ch
 phonophorese.ch
 phonoplay.ch
 phonopolar.ch
@@ -4979,7 +4976,6 @@ photo-video.ch
 photo-vision.ch
 photo-volta-suisse.ch
 photo-voltaik-schweiz.ch
-photo-voltaik.ch
 photo-voltaique.ch
 photo-walk.ch
 photo-wallpaper.ch
@@ -6672,6 +6668,7 @@ phyro.ch
 phyron.ch
 phys-io.ch
 phys-math.ch
+phys.ch
 phys137.ch
 phys21.ch
 physalice.ch
@@ -8278,6 +8275,7 @@ physio-wikon.ch
 physio-wil-sg.ch
 physio-wil.ch
 physio-wildegg.ch
+physio-wilderswil.ch
 physio-wilen.ch
 physio-wilsg.ch
 physio-wimmis.ch
@@ -11092,6 +11090,7 @@ physiowiedikon.ch
 physiowiese.ch
 physiowil.ch
 physiowildegg.ch
+physiowilderswil.ch
 physiowillisau.ch
 physiowindisch.ch
 physiowinter-eiken.ch

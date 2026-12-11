@@ -223,7 +223,6 @@ al-una.ch
 al-valor.ch
 al-vigneto.ch
 al-vino-lounge.ch
-al-vino.ch
 al-vista.ch
 al-volo-pizzeria.ch
 al-volo.ch
@@ -444,6 +443,7 @@ alagrappedor.ch
 alaguigui.ch
 alagym.ch
 alagzh.ch
+alahauserswiss-experience.ch
 alahia.ch
 alahlysocceracademy.ch
 alahmary.ch
@@ -2519,6 +2519,7 @@ albin.ch
 albina-ferien.ch
 albina.ch
 albinaalpenblick.ch
+albinaasani.ch
 albinacereghetti.ch
 albinapast.ch
 albinaploskova.ch
@@ -3624,7 +3625,6 @@ aldeba.ch
 aldebahran.ch
 aldebaran-fg.ch
 aldebaran.ch
-aldebaran.unine.ch
 aldec.ch
 aldeco.ch
 aldecoration.ch
@@ -4526,7 +4526,6 @@ alentour.ch
 alentours-films.ch
 alentours.ch
 alents-druckt.ch
-alents.ch
 alenvi.ch
 aleo-consulting.ch
 aleo-solar.ch
@@ -4786,6 +4785,7 @@ alessandradebernardi.ch
 alessandraderaemy.ch
 alessandradorazio.ch
 alessandrafioravanti.ch
+alessandrafusi.ch
 alessandragianella.ch
 alessandraimperia.ch
 alessandrajeanneret.ch
@@ -5040,6 +5040,7 @@ alessiomock.ch
 alessiomorandini.ch
 alessionocera.ch
 alessionovaria.ch
+alessionutrition.ch
 alessiopaoletti.ch
 alessiopetralli.ch
 alessioporriciello.ch
@@ -6154,6 +6155,7 @@ alexandregay.ch
 alexandregomes.ch
 alexandregonzalez.ch
 alexandregraf.ch
+alexandregrafmanagement.ch
 alexandregrange.ch
 alexandregrin.ch
 alexandreguhl.ch
@@ -6382,12 +6384,14 @@ alexfaeh.ch
 alexfahrer.ch
 alexfarinelli.ch
 alexfelix.ch
+alexfile.ch
 alexfinger.ch
 alexfiore.ch
 alexfischer.ch
 alexfit.ch
 alexfiva.ch
 alexflach.ch
+alexflow.ch
 alexfmedm.ch
 alexfontana.ch
 alexfragtalles.ch
@@ -6680,7 +6684,6 @@ alexpohl.ch
 alexporter.ch
 alexprime-multilaser-method.ch
 alexprod.ch
-alexprodukte.ch
 alexprofiler.ch
 alexprojects.ch
 alexqua.ch
@@ -6690,6 +6693,8 @@ alexrc.ch
 alexrechsteiner.ch
 alexreinigung.ch
 alexremymusic.ch
+alexrent.ch
+alexreport.ch
 alexrestaurant.ch
 alexreust.ch
 alexri.ch
@@ -7028,6 +7033,7 @@ alfagolftours.ch
 alfagomma.ch
 alfagroup.ch
 alfagta.ch
+alfagtv.ch
 alfaguard.ch
 alfah.ch
 alfaholics.ch
@@ -7208,6 +7214,7 @@ alfauna.ch
 alfauni.ch
 alfauniversitaet.ch
 alfauniversity.ch
+alfavera.ch
 alfaverlag.ch
 alfaview-cafe.ch
 alfaview.ch
@@ -9496,6 +9503,7 @@ alivecor.ch
 alivedigital.ch
 alivefitness.ch
 alivefoto.ch
+alivegeneva.ch
 alivelight.ch
 alivemedia.ch
 aliveministries.ch
@@ -9997,6 +10005,7 @@ all-auto.ch
 all-avatar.ch
 all-batteries.ch
 all-bau.ch
+all-bauservices.ch
 all-beauty.ch
 all-beratung.ch
 all-bexi.ch
@@ -13483,6 +13492,7 @@ alllevel.ch
 allliance-gemuese.ch
 alllingua.ch
 alllithium.ch
+alllive.ch
 allm.ch
 allma.ch
 allmacher.ch
@@ -13580,6 +13590,7 @@ allmendpizzakebab.ch
 allmendplus.ch
 allmendpraxis.ch
 allmendquartier.ch
+allmendswiss.ch
 allmendtex.ch
 allmendviktoria.ch
 allmengluehn.ch
@@ -15088,6 +15099,7 @@ allwr.ch
 allwrite-app.ch
 allwrite.ch
 allwyn.ch
+allxess.ch
 allxpert.ch
 ally-ce.ch
 ally-display.ch
@@ -15877,6 +15889,7 @@ almw.ch
 almwasser.ch
 almwellness.ch
 almy.ch
+almyga-sensibilisation.ch
 almyga.ch
 almyra.ch
 almzettel.ch
@@ -16456,6 +16469,7 @@ alonso-lopez.ch
 alonso.ch
 alonsodesign.ch
 alonsomaus.ch
+alonsosanzcl.ch
 alonsostudio.ch
 alonsounica.ch
 alonte.ch
@@ -16818,6 +16832,7 @@ alp2100.ch
 alp24.ch
 alp26.ch
 alp28.ch
+alp3d.ch
 alp47.ch
 alp7.ch
 alpa-academy.ch
@@ -17425,6 +17440,7 @@ alpe-sira.ch
 alpe-suisse.ch
 alpe.ch
 alpe2000.ch
+alpe3d.ch
 alpea-collection.ch
 alpea.ch
 alpeac.ch
@@ -17892,7 +17908,6 @@ alpenbuch.ch
 alpenbulli.ch
 alpenbunker.ch
 alpenbustaxi.ch
-alpenbyte.ch
 alpencafe.ch
 alpencafes.ch
 alpencaffe.ch
@@ -17970,6 +17985,7 @@ alpendepotrechner.ch
 alpendesaster.ch
 alpendesk.ch
 alpendiamant.ch
+alpendicht.ch
 alpendigital.ch
 alpendisco.ch
 alpendiscos.ch
@@ -18708,7 +18724,6 @@ alpenspitz.ch
 alpensport.ch
 alpensportresort.ch
 alpenspuren.ch
-alpenstaat.ch
 alpenstadel.ch
 alpenstadt-2008.ch
 alpenstadt.ch
@@ -19129,6 +19144,7 @@ alpesone.ch
 alpesonline.ch
 alpespaysage.ch
 alpespellets.ch
+alpesphones.ch
 alpespluga.ch
 alpespourtous.ch
 alpesquare.ch
@@ -19685,21 +19701,16 @@ alpha-youth.ch
 alpha-zentaur.ch
 alpha-zeta.ch
 alpha.ch
-alpha.edv-schweiz.ch
-alpha.hosteasy.ch
-alpha.sbid.ch
 alpha01.ch
 alpha1.ch
 alpha10.ch
 alpha137.ch
 alpha17.ch
-alpha2.officeco.ch
 alpha24.ch
 alpha26.ch
 alpha270.ch
 alpha2lead.ch
 alpha2omega.ch
-alpha3.officeco.ch
 alpha360.ch
 alpha3d.ch
 alpha42.ch
@@ -20438,6 +20449,7 @@ alphaverre.ch
 alphaversicherung.ch
 alphaversion.ch
 alphaverso.ch
+alphavie.ch
 alphaview.ch
 alphavin.ch
 alphavins.ch
@@ -20628,6 +20640,7 @@ alphornfreunde-saas-fee.ch
 alphornfreunde-vitznau.ch
 alphornfreunde-zermatt.ch
 alphornfruende.ch
+alphorngruppe-albisblick.ch
 alphorngruppe-bodensee.ch
 alphorngruppe-dagmersellen.ch
 alphorngruppe-echovomstockhorn.ch
@@ -22292,7 +22305,6 @@ alpinepropertiesdevelopment.ch
 alpineproperty.ch
 alpinepropertyinvestments.ch
 alpinepropertysales.ch
-alpinepulse.ch
 alpinepunk.ch
 alpinepure.ch
 alpinepurity.ch
@@ -22339,7 +22351,6 @@ alpinerevision.ch
 alpinerglanz.ch
 alpineride.ch
 alpinerider.ch
-alpineridge.ch
 alpinerisk.ch
 alpineriskconsulting.ch
 alpinerisksecurity.ch
@@ -22714,7 +22725,6 @@ alpinnautik.ch
 alpinno-solutions.ch
 alpinno.ch
 alpinnoir.ch
-alpinnova.ch
 alpino-amici.ch
 alpino-institut-gesundheit-zentrum-seminare.ch
 alpino-mezzovico.ch
@@ -23598,7 +23608,6 @@ alpshield.ch
 alpshift.ch
 alpshinetrade.ch
 alpshobby.ch
-alpshome.ch
 alpsicht.ch
 alpside.ch
 alpsiez.ch
@@ -25422,7 +25431,6 @@ alter-vision.ch
 alter-wein.ch
 alter-zoll.ch
 alter.ch
-alter.qvq.ch
 altera-advisory.ch
 altera-bauimmo.ch
 altera-capital-partners.ch
@@ -26453,7 +26461,6 @@ alteszeug.ch
 alteszeughaus.ch
 alteszollhaus.ch
 altetante.ch
-altete.ch
 altetrotte.ch
 altetude.ch
 alteturnhalle.ch
@@ -27358,7 +27365,6 @@ altracasa.ch
 altracon.ch
 altracultura.ch
 altrad-baumann.ch
-altrad.ch
 altrada.ch
 altradbaumann.ch
 altrade.ch
@@ -28910,6 +28916,7 @@ alvesprestige.ch
 alvesrenovation.ch
 alvesrodrigues.ch
 alvestad.ch
+alvesterra.ch
 alvesto.ch
 alvestra.ch
 alvestuttofare.ch
@@ -29041,6 +29048,7 @@ alvona.ch
 alvonas.ch
 alvoni.ch
 alvono.ch
+alvoo.ch
 alvora.ch
 alvoraag.ch
 alvorada.ch
@@ -29056,6 +29064,7 @@ alvorsuisse.ch
 alvortechnik.ch
 alvory.ch
 alvorys.ch
+alvoso-forum.ch
 alvoso-pensionskasse.ch
 alvoso-pk.ch
 alvoso.ch
@@ -29084,7 +29093,6 @@ alvynncasino.ch
 alvyra.ch
 alw-shopkonzept.ch
 alw.ch
-alw1.ahalog.ch
 alw2.ch
 alwa-grunder.ch
 alwa-hediger.ch

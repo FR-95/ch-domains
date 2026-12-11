@@ -2075,7 +2075,6 @@ my3a.ch
 my3b.ch
 my3cx.ch
 my3d-printer.ch
-my3dbusiness.ch
 my3dconfigurator.ch
 my3ddruck.ch
 my3dfarm.ch
@@ -2292,7 +2291,6 @@ myallora.ch
 myallotherm.ch
 myalma.ch
 myaloe.ch
-myaloe24.ch
 myaloesecrets.ch
 myaloevera.ch
 myalp.ch
@@ -3486,7 +3484,6 @@ mycasa.ch
 mycasavi.ch
 mycasaweb.ch
 mycase.ch
-mycase24.ch
 mycaseapp.ch
 mycaseboard.ch
 mycasebuilder.ch
@@ -5226,6 +5223,7 @@ myfc.ch
 myfcsion.ch
 myfcw.ch
 myfe.ch
+myfedele.ch
 myfeedback.ch
 myfeelgood.ch
 myfeeling.ch
@@ -6180,6 +6178,7 @@ myhelios.ch
 myheliotis.ch
 myhelix.ch
 myhellocash.ch
+myhellotea.ch
 myhelmet.ch
 myhelp.ch
 myhelp24.ch
@@ -6290,7 +6289,6 @@ myhome-mobiliere.ch
 myhome-office.ch
 myhome-physio.ch
 myhome-protect.ch
-myhome-renovation.ch
 myhome-thomas.ch
 myhome-wohlen.ch
 myhome.ch
@@ -7649,6 +7647,7 @@ mylunch.ch
 mylunchbox.ch
 mylunchcard.ch
 mylunchcheck.ch
+mylunelle.ch
 mylunette.ch
 mylungs.ch
 mylup.ch
@@ -9187,6 +9186,7 @@ mypinsa.ch
 mypint.ch
 mypipo.ch
 mypircher.ch
+mypironaciauto.ch
 mypistor.ch
 mypita.ch
 mypitch.ch
@@ -9359,6 +9359,7 @@ mypowers.ch
 mypowertools.ch
 mypowervault.ch
 mypoxy.ch
+mypoya.ch
 mypp.ch
 myppa.ch
 myppcmetrics.ch
@@ -10289,7 +10290,6 @@ myschrank.ch
 myschreiner.ch
 myschubiger.ch
 myschulhaus.ch
-myschwarzsee.ch
 myschweiz.ch
 myschweizerhof.ch
 myschwyz.ch
@@ -12103,6 +12103,7 @@ mythril.ch
 mythsyndicate.ch
 mythumb.ch
 mythurgau.ch
+mythwander.ch
 mythware.ch
 mythyon.ch
 mythyon2000.ch
@@ -13136,6 +13137,7 @@ myzettel.ch
 myzeug.ch
 myzev.ch
 myzfu.ch
+myzh.ch
 myzhdk.ch
 myzhnet.ch
 myzic.ch

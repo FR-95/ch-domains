@@ -108,6 +108,7 @@ dkb-gestion.ch
 dkb-montagen.ch
 dkb-projekte.ch
 dkb-service.ch
+dkb-zh.ch
 dkb.ch
 dkbag.ch
 dkbatiment.ch
@@ -310,7 +311,6 @@ dkrs.ch
 dks-performance.ch
 dks-vermessung.ch
 dks.ch
-dks5.darksite.ch
 dksarl.ch
 dkscansolutions.ch
 dkschulfotografie.ch

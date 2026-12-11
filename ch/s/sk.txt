@@ -335,6 +335,7 @@ skalpell-blog.ch
 skalpell-verlag.ch
 skalpell.ch
 skalpellverlag.ch
+skalpellwerk.ch
 skalpnach.ch
 skalpuro.ch
 skals.ch
@@ -423,6 +424,7 @@ skanska.ch
 skantherm.ch
 skanto.ch
 skantze.ch
+skanuj.ch
 skanvi.ch
 skanvo.ch
 skanwall.ch
@@ -1781,6 +1783,7 @@ skiclubzermatt.ch
 skiclubzinal.ch
 skiclubzuchwil.ch
 skiclubzuerich.ch
+skicm-cransmontana.ch
 skicoach.ch
 skicoaching.ch
 skicom.ch
@@ -5000,7 +5003,6 @@ skumwelt.ch
 skundenmaurer.ch
 skuniz.ch
 skunk-shop.ch
-skunk.0x1b.ch
 skunk.ch
 skunklab.ch
 skunkracing.ch
@@ -5037,7 +5039,6 @@ skv-acs.ch
 skv-asc.ch
 skv-clan.ch
 skv-immobilien.ch
-skv-media.ch
 skv-net.ch
 skv-schweizerischenkrankenkassenvergleich.ch
 skv-skiteam.ch
@@ -5243,7 +5244,6 @@ sky-we64.ch
 sky-web.ch
 sky-windows.ch
 sky-work.ch
-sky.0x1b.ch
 sky.ch
 sky1.ch
 sky11.ch
@@ -6022,7 +6022,6 @@ skyops.ch
 skyorbiter.ch
 skyorganics.ch
 skyoriginaldrama.ch
-skypack.ch
 skypacker.ch
 skypad.ch
 skypanel.ch

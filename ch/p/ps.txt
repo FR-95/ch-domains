@@ -421,7 +421,6 @@ ps25.ch
 ps2world.ch
 ps3-spiele.ch
 ps3.ch
-ps3.proswiss.ch
 ps32.ch
 ps3blog.ch
 ps3community.ch
@@ -429,7 +428,6 @@ ps3d.ch
 ps3spiele.ch
 ps3world.ch
 ps4.ch
-ps4.proswiss.ch
 ps48.ch
 ps4sap.ch
 ps4u.ch
@@ -1707,8 +1705,6 @@ psvilleneuve.ch
 psvitagames.ch
 psvj.ch
 psvk.ch
-psvl211.imad-ge.ch
-psvl212.imad-ge.ch
 psvlindau.ch
 psvm.ch
 psvmettmenstetten.ch
@@ -1890,7 +1886,6 @@ psy-scan.ch
 psy-schmid.ch
 psy-science.ch
 psy-sicherheit.ch
-psy-sion.ch
 psy-skype.ch
 psy-soz-beratung.ch
 psy-spitex.ch
@@ -2085,7 +2080,6 @@ psychenyon.ch
 psycheonline.ch
 psychestermann.ch
 psycheundarbeit.ch
-psycheundschlaf.ch
 psycheventures.ch
 psychex.ch
 psychexodus.ch
@@ -2719,6 +2713,7 @@ psychologie-krytzner.ch
 psychologie-kuessnacht.ch
 psychologie-lacker.ch
 psychologie-lardieri.ch
+psychologie-lausanne.ch
 psychologie-lavaux.ch
 psychologie-laxdal.ch
 psychologie-luzern.ch
@@ -3006,7 +3001,6 @@ psychologue-golay.ch
 psychologue-independant.ch
 psychologue-lausanne.ch
 psychologue-martigny.ch
-psychologue-mediateur.ch
 psychologue-mont-sur-lausanne.ch
 psychologue-montreux.ch
 psychologue-moutier.ch
@@ -3334,6 +3328,7 @@ psychotherapie-alicetroxler.ch
 psychotherapie-allenspach.ch
 psychotherapie-allgaeuer.ch
 psychotherapie-allschwil.ch
+psychotherapie-altstetten.ch
 psychotherapie-am-bach.ch
 psychotherapie-am-boulevard.ch
 psychotherapie-am-markt-basel.ch
@@ -3666,6 +3661,7 @@ psychotherapie-hunziker.ch
 psychotherapie-hupfer.ch
 psychotherapie-hurt.ch
 psychotherapie-huter.ch
+psychotherapie-hypnose-zuerich.ch
 psychotherapie-hypnose.ch
 psychotherapie-ihde.ch
 psychotherapie-ikp.ch
@@ -4018,7 +4014,6 @@ psychotherapie-sidler.ch
 psychotherapie-siegrist.ch
 psychotherapie-simon.ch
 psychotherapie-singhartinger.ch
-psychotherapie-sion.ch
 psychotherapie-sissach.ch
 psychotherapie-soguel.ch
 psychotherapie-soom.ch
@@ -4653,6 +4648,7 @@ psyscolaire.ch
 psyscreen.ch
 psysdusport.ch
 psysearch.ch
+psyseeland.ch
 psysense.ch
 psysf.ch
 psysg.ch

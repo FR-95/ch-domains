@@ -195,6 +195,7 @@ gs1trustedsource.ch
 gs1trustedsourcedata.ch
 gs2.ch
 gs22.ch
+gs23.ch
 gs27.ch
 gs3.ch
 gs3dworks.ch
@@ -663,6 +664,7 @@ gse-chavornay.ch
 gse-check.ch
 gse-consulting.ch
 gse-elektronik-ag.ch
+gse-fol-po-web.ch
 gse-formation.ch
 gse-helfen.ch
 gse-org-2020.ch
@@ -681,6 +683,7 @@ gsed.ch
 gsee.ch
 gseekirchner.ch
 gseewer.ch
+gsefolpo.ch
 gsegroup.ch
 gseh.ch
 gseha.ch
@@ -788,7 +791,6 @@ gsgag.ch
 gsgb.ch
 gsgestaltung.ch
 gsgi.ch
-gsgipser.ch
 gsgitterrost.ch
 gsgl.ch
 gsgmbh.ch
@@ -907,7 +909,6 @@ gsk-v.ch
 gsk-videokonf.ch
 gsk.ch
 gskae.ch
-gskaelte.ch
 gskarting.ch
 gskennedy.ch
 gskf.ch

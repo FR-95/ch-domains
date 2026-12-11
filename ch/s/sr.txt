@@ -243,6 +243,7 @@ srcag.ch
 srcapital.ch
 srcarsolution.ch
 srcatering.ch
+srcaward.ch
 srcb.ch
 srcc.ch
 srcca.ch
@@ -805,6 +806,7 @@ srlab.ch
 srlabs.ch
 srlarchives.ch
 srlaw.ch
+srlc.ch
 srle.ch
 srlegal.ch
 srlift.ch
@@ -1105,21 +1107,13 @@ srv-kunstlauf.ch
 srv-mnt.ch
 srv-myls.ch
 srv.ch
-srv.sttz.ch
 srv01.ch
-srv03.wwcom.ch
-srv04.wwcom.ch
 srv08-hostpoint.ch
-srv1.audifire.ch
 srv1.ch
-srv1.htm1.ch
 srv2.ch
-srv2.htm1.ch
 srv3-myls.ch
 srv3.ch
 srv3762.ch
-srv7.it-infra.ch
-srv8.it-infra.ch
 srva.ch
 srvaf.ch
 srvag.ch

@@ -411,6 +411,7 @@ boardsite.ch
 boardsoft.ch
 boardsport.ch
 boardspots.ch
+boardsrecycle.ch
 boardstock.ch
 boardstories.ch
 boardstory.ch
@@ -1876,7 +1877,6 @@ bodenleger-nidwalden.ch
 bodenleger-offerte.ch
 bodenleger-offerten.ch
 bodenleger-parkett.ch
-bodenleger-preise.ch
 bodenleger-reinach-bl.ch
 bodenleger-rheintal.ch
 bodenleger-schweiz.ch
@@ -3815,6 +3815,7 @@ boegertherapiebasel.ch
 boegg-gewinnspiel.ch
 boeggengarde.ch
 boeggsli.ch
+boegli-automobiles.ch
 boegli-bestattungen.ch
 boegli-ecr.ch
 boegli-faescht.ch
@@ -4789,6 +4790,7 @@ bogentrakt.ch
 bogentreppe.ch
 bogenweber.ch
 bogenwerk.ch
+bogenzeit.ch
 bogenzelt.ch
 boger-larsen.ch
 boger-swiss.ch
@@ -5422,7 +5424,6 @@ boisboutique.ch
 boisbrule.ch
 boiscarre.ch
 boiscerf.ch
-boiscolle.ch
 boiscom.ch
 boisconcept.ch
 boiscouture.ch
@@ -5591,6 +5592,7 @@ boite-de-reception.ch
 boite-de-sol.ch
 boite-gay.ch
 boite-images.ch
+boite-noure-pause-flow.ch
 boite-o-services.ch
 boite-postale.ch
 boite-tresors.ch
@@ -7571,6 +7573,7 @@ bondli.ch
 bondlink.ch
 bondloc.ch
 bondlocal.ch
+bondmap.ch
 bondmarket.ch
 bondme.ch
 bondo-bergell.ch
@@ -8062,7 +8065,6 @@ bonjourbeaute.ch
 bonjourcarol.ch
 bonjourcransmontana.ch
 bonjourcredit.ch
-bonjourdrink.ch
 bonjourelegance.ch
 bonjouressenzia.ch
 bonjourgeneve.ch
@@ -8797,6 +8799,7 @@ bonuskong1.ch
 bonuskong79.ch
 bonuskongcasino.ch
 bonusland.ch
+bonusli.ch
 bonuslibroautorita.ch
 bonuslibrofunnel.ch
 bonuslibroreferral.ch
@@ -9490,6 +9493,7 @@ bookingcorner.ch
 bookingdata.ch
 bookingdate.ch
 bookingdating.ch
+bookingdesk.ch
 bookingescorts.ch
 bookingevent.ch
 bookingevents.ch
@@ -9923,7 +9927,6 @@ boombabamboo.ch
 boombastic-bikini.ch
 boombastic-swimwear.ch
 boombastic.ch
-boombata-music.ch
 boombay.ch
 boombeach.ch
 boombeat.ch
@@ -11030,6 +11033,7 @@ bootsversicherung-swiss.ch
 bootsversicherung-vergleich.ch
 bootsversicherung.ch
 bootsversicherungen.ch
+bootsvolts.ch
 bootswelt.ch
 bootswerft-berger.ch
 bootswerft-cheyres.ch
@@ -11241,6 +11245,7 @@ boqametr.ch
 boqon.ch
 boqonbakery.ch
 boqpod.ch
+boqr.ch
 boqua.ch
 boquetconsulting.ch
 boquoi.ch
@@ -11260,6 +11265,7 @@ bora-oezsahin.ch
 bora-reinigung.ch
 bora-schriften.ch
 bora.ch
+boraan.ch
 borabekri.ch
 borabella.ch
 borabora.ch
@@ -11591,7 +11597,6 @@ borealimmo.ch
 borealis-snowboards.ch
 borealis-soft.ch
 borealis.ch
-borealis.netsec.ch
 borealmanagement.ch
 borealys.ch
 boream.ch
@@ -11988,6 +11993,7 @@ borleau.ch
 borlido.ch
 borlind.ch
 borlines.ch
+borlinghaus.ch
 borlini-zanini.ch
 borlini.ch
 borlo.ch
@@ -12135,6 +12141,7 @@ bornearas.ch
 bornebus.ch
 bornebusch.ch
 bornecimetiere.ch
+bornecremesolaire.ch
 bornedecharge.ch
 bornedechargement.ch
 bornedecommande.ch
@@ -12976,6 +12983,7 @@ boskalis.ch
 boskanails.ch
 boskerphysio.ch
 boskitchen.ch
+bosko.ch
 boskoag.ch
 boskom.ch
 boskoo.ch
@@ -13258,6 +13266,7 @@ bossert-immo.ch
 bossert-immobilien.ch
 bossert-it.ch
 bossert-leiser.ch
+bossert-living.ch
 bossert-luthier.ch
 bossert-markus.ch
 bossert-metallbau.ch
@@ -13369,6 +13378,7 @@ bosshart-clan.ch
 bosshart-consulting.ch
 bosshart-emballagen.ch
 bosshart-geigenbau.ch
+bosshart-invest.ch
 bosshart-neupack.ch
 bosshart-paysagiste.ch
 bosshart.ch
@@ -13754,6 +13764,7 @@ botany.ch
 botarchitekt.ch
 botarenax.ch
 botaria.ch
+botas-connect.ch
 botas-sicherheitsdienst.ch
 botas.ch
 botasot.ch
@@ -14366,7 +14377,6 @@ bottoliere.ch
 bottom-up-democracy.ch
 bottom-up.ch
 bottom.ch
-bottom.z12.ch
 bottom3.ch
 bottombit.ch
 bottomlessbrun.ch
@@ -15126,7 +15136,6 @@ boulangers-du-jorat.ch
 boulangers.ch
 boulangersdujorat.ch
 boulangerworks.ch
-boular.ch
 boulard.ch
 boulaz.ch
 bouldelias.ch
@@ -16299,7 +16308,6 @@ boutiquerooms.ch
 boutiquerts.ch
 boutiquery.ch
 boutiques-certifiees.ch
-boutiques-en-ligne.ch
 boutiques-gruyeres.ch
 boutiques-pompier.ch
 boutiques-pompiers.ch

@@ -567,7 +567,6 @@ plaisirdelire.ch
 plaisirdessaveurs.ch
 plaisirdesyeux.ch
 plaisirdetre.ch
-plaisirdhistoire.ch
 plaisirdietetique.ch
 plaisirjeroboam.ch
 plaisirpourelle.ch
@@ -1104,6 +1103,7 @@ planb-lueftung.ch
 planb-luzern.ch
 planb-meteo.ch
 planb-ratung.ch
+planb-renovation.ch
 planb-shop.ch
 planb-simpledifferent.ch
 planb-suisse.ch
@@ -3869,6 +3869,7 @@ plateforme-terra.ch
 plateforme-traite.ch
 plateforme-vd.ch
 plateforme10.ch
+plateforme13.ch
 plateformeagenda2030.ch
 plateformeaideassistance.ch
 plateformeaines.ch
@@ -4295,6 +4296,7 @@ platten-thomann-ag.ch
 platten-verlegen.ch
 platten-vielfalt.ch
 platten-wagner.ch
+platten-welt.ch
 platten.ch
 platten24.ch
 plattenachmass.ch
@@ -4379,7 +4381,6 @@ plattenleger-bubendorf.ch
 plattenleger-buchs.ch
 plattenleger-burch-emmenegger.ch
 plattenleger-burger.ch
-plattenleger-chur.ch
 plattenleger-emmen.ch
 plattenleger-ferizi.ch
 plattenleger-flawil.ch
@@ -4846,6 +4847,7 @@ plauderline.ch
 plaudern.ch
 plauderraum.ch
 plauderstube.ch
+plauderstunde.ch
 plaudertasche.ch
 plaudertaschen.ch
 plauderzauber.ch
@@ -6406,6 +6408,7 @@ plexipoint.ch
 plexipops.ch
 plexiprofi.ch
 plexiprofis.ch
+plexiqmind.ch
 plexirahmen.ch
 plexiride.ch
 plexis.ch
@@ -6579,7 +6582,6 @@ plinkocasino1.ch
 plinkocasinos.ch
 plinkogame.ch
 plinkoofficial.ch
-plinkorealmoney.ch
 plinkoschweiz.ch
 plinkpile.ch
 plintea.ch
@@ -8510,6 +8512,7 @@ plussize.ch
 plussizeevents.ch
 plussizemesse.ch
 plussizemode.ch
+plussmoke.ch
 plussoccer.ch
 plusspitex.ch
 plussport-uri.ch
@@ -8588,13 +8591,10 @@ pluteos.ch
 plutix.ch
 pluto-bern.ch
 pluto.ch
-pluto.ekoch.ch
-pluto.reno.ch
 plutoapp.ch
 plutoinvestment.ch
 plutologic.ch
 pluton.ch
-pluton.planet.ch
 plutonet.ch
 plutonium.ch
 plutoo.ch

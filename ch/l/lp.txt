@@ -129,7 +129,6 @@ lpbois.ch
 lpbp.ch
 lpc-admin.ch
 lpc-ag.ch
-lpc-bs.ch
 lpc-incendie.ch
 lpc-management.ch
 lpc-sprachberatung.ch
@@ -184,7 +183,6 @@ lpdln.ch
 lpdm.ch
 lpdmeeting.ch
 lpdnow.ch
-lpdns.locarno.ch
 lpdprime.ch
 lpdr.ch
 lpdshield.ch
@@ -212,6 +210,7 @@ lpfoto.ch
 lpfp.ch
 lpfswiss.ch
 lpg-andmore.ch
+lpg-endermologie.ch
 lpg-fiduciaire-de-suisse.ch
 lpg-fiduciairedesuisse.ch
 lpg-geneve.ch

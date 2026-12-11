@@ -122,7 +122,6 @@ we-engage.ch
 we-engineering.ch
 we-er.ch
 we-escape.ch
-we-essentiel.ch
 we-eve.ch
 we-event-you.ch
 we-exist.ch
@@ -482,6 +481,7 @@ wealthintelligence.ch
 wealthinvest.ch
 wealthior-group.ch
 wealthior.ch
+wealthiorlabs.ch
 wealthiortravel.ch
 wealthit.ch
 wealthium.ch
@@ -1758,6 +1758,7 @@ web-turbo.ch
 web-tv.ch
 web-tvag.ch
 web-umfrage.ch
+web-und-bildung.ch
 web-und-design.ch
 web-und-du.ch
 web-und-wandel.ch
@@ -1814,11 +1815,9 @@ web-zimmer.ch
 web-zone.ch
 web-zutritt.ch
 web.ch
-web.duck-e.ch
 web0-group.ch
 web0.ch
 web01.ch
-web01.opentag.ch
 web02.ch
 web03.ch
 web04.ch
@@ -2473,6 +2472,7 @@ webcake.ch
 webcalc.ch
 webcall.ch
 webcallback.ch
+webcallcenter.ch
 webcam-4insiders.ch
 webcam-basel.ch
 webcam-belmont.ch
@@ -2669,7 +2669,6 @@ webcoast.ch
 webcobra.ch
 webcockpit.ch
 webcode.ch
-webcoder.ch
 webcoders.ch
 webcodeur.ch
 webcoding.ch
@@ -3035,6 +3034,7 @@ webdesign-werkstatt.ch
 webdesign-wetzikon.ch
 webdesign-wil.ch
 webdesign-winterthur.ch
+webdesign-wiss.ch
 webdesign-wittwer-winterthur.ch
 webdesign-wordpress.ch
 webdesign-work.ch
@@ -4097,7 +4097,6 @@ webfleet.ch
 webfleetsolutions.ch
 webfleettelematics.ch
 webflex.ch
-webflipbook.ch
 webflirt.ch
 webflirts.ch
 webflix.ch
@@ -4724,7 +4723,6 @@ webland.ch
 weblanda.ch
 weblandag.ch
 weblandcloud.ch
-weblandhelp.ch
 weblandolt.ch
 weblandschaft.ch
 weblandservice.ch
@@ -5023,6 +5021,7 @@ webmen.ch
 webmentor.ch
 webmeridian.ch
 webmestre.ch
+webmesure.ch
 webmeta.ch
 webmetrics.ch
 webmex.ch
@@ -5673,6 +5672,7 @@ webseite-gestalten.ch
 webseite-guenstig.ch
 webseite-helfer.ch
 webseite-hilfe.ch
+webseite-in-48h.ch
 webseite-kmu.ch
 webseite-kosmetik.ch
 webseite-kreieren.ch
@@ -5864,7 +5864,6 @@ webservces.ch
 webserve.ch
 webserver-schweiz.ch
 webserver.ch
-webserver.hswzfh.ch
 webservers.ch
 webservice-fuer-agenturen.ch
 webservice-luzern.ch
@@ -7032,6 +7031,7 @@ webwerkerei.ch
 webwerkhaus.ch
 webwerkstatt-stocker.ch
 webwerkstatt.ch
+webwerkzeug.ch
 webwg.ch
 webwhale.ch
 webwidder.ch
@@ -10355,6 +10355,7 @@ weihnachtsfreude.ch
 weihnachtsgans.ch
 weihnachtsgarten.ch
 weihnachtsgebaeck.ch
+weihnachtsgeheimdienst.ch
 weihnachtsgeld.ch
 weihnachtsgeschenk-idee.ch
 weihnachtsgeschenk-kaufen.ch
@@ -13522,7 +13523,6 @@ weitsicht-planungen.ch
 weitsicht-seminar.ch
 weitsicht-seminare.ch
 weitsicht-stiftung.ch
-weitsicht-swiss.ch
 weitsicht-widen.ch
 weitsicht-winterthur.ch
 weitsicht.ch
@@ -13543,7 +13543,6 @@ weitsichtschweiz.ch
 weitsichtseminar.ch
 weitsichtseminare.ch
 weitsichtserver.ch
-weitsichtswiss.ch
 weitsinn.ch
 weitundbreit.ch
 weitundbreitsicht.ch
@@ -13564,6 +13563,7 @@ weitzer-parkett-partner.ch
 weitzer-parkett.ch
 weitzerparkett-partner.ch
 weitzerparkettpartner.ch
+weiwa.ch
 weiwaskis.ch
 weiwo.ch
 weixelbaumer-kuerner.ch
@@ -14358,6 +14358,7 @@ welle-7.ch
 welle-casino.ch
 welle-net.ch
 welle.ch
+welle369.ch
 welle7.ch
 welle8.ch
 wellea.ch
@@ -14410,7 +14411,6 @@ wellenglaetter.ch
 wellenherz.ch
 wellenhofer.ch
 wellenklang.ch
-wellenkraft.ch
 wellenkupplungen.ch
 wellenlaenge.ch
 wellenlehre.ch
@@ -15902,7 +15902,6 @@ weltderzeit.ch
 weltdesbades.ch
 weltdesevents.ch
 weltdeslernens.ch
-weltdesschreibens.ch
 weltdiabetestag.ch
 weltdorf.ch
 welte-fam.ch
@@ -15972,6 +15971,7 @@ weltenvermittler.ch
 weltenversum.ch
 weltenwahrheit.ch
 weltenwanderer.ch
+weltenwandern.ch
 weltenwandler.ch
 weltenweben.ch
 weltenweberinnen.ch
@@ -18562,7 +18562,6 @@ werden-wachsen-sein.ch
 werden.ch
 werdenberg-aktuell.ch
 werdenberg-finanz.ch
-werdenberg-medien.ch
 werdenberg-musikanten.ch
 werdenberg-news.ch
 werdenberg-rheintal.ch
@@ -18586,9 +18585,7 @@ werdenbergerobst.ch
 werdenbergertarot.ch
 werdenberghilft.ch
 werdenberginstitut.ch
-werdenbergmedien.ch
 werdenbergnews.ch
-werdenbergonline.ch
 werdendes-leben.ch
 werdendesleben.ch
 werdenfelserei.ch
@@ -18617,7 +18614,6 @@ werder-stiftung.ch
 werder-stutz.ch
 werder-werk.ch
 werder.ch
-werder.jjhome.ch
 werderag.ch
 werderbremen.ch
 werderdc.ch
@@ -19486,7 +19482,6 @@ werkstatt-technik.ch
 werkstatt-termin.ch
 werkstatt-theater-bern.ch
 werkstatt-theater.ch
-werkstatt-tonton.ch
 werkstatt-universum.ch
 werkstatt-unterholz.ch
 werkstatt-waedi.ch
@@ -19798,7 +19793,6 @@ werkzeugbauer.ch
 werkzeugbaumollis.ch
 werkzeugbaumueller.ch
 werkzeugbedarf.ch
-werkzeuge-handwerker.ch
 werkzeuge-maschinen.ch
 werkzeuge-schweiz.ch
 werkzeuge-shop.ch
@@ -20671,6 +20665,7 @@ wertmetall-investment.ch
 wertmetall-plus.ch
 wertmetall.ch
 wertmetallberater.ch
+wertmetallpartner.ch
 wertnetz.ch
 wertnik.ch
 werto.ch

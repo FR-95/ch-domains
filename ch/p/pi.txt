@@ -84,7 +84,6 @@ pi-xl.ch
 pi-yoga.ch
 pi-zone.ch
 pi-zug.ch
-pi.kmann.ch
 pi0.ch
 pi1.ch
 pi2-immobilien.ch
@@ -626,7 +625,6 @@ pianoplan.ch
 pianoplausch.ch
 pianoplayer.ch
 pianoplus.ch
-pianopodcast.ch
 pianopoint.ch
 pianopolyfolie.ch
 pianoprince.ch
@@ -2955,6 +2953,7 @@ pierre-leuba.ch
 pierre-liechti.ch
 pierre-lippuner.ch
 pierre-luisier-ingenieur-civil.ch
+pierre-maillard.ch
 pierre-marchand.ch
 pierre-martin.ch
 pierre-matthey.ch
@@ -3480,6 +3479,7 @@ pif.ch
 pifactory.ch
 pifag.ch
 pifax.ch
+pifbistro.ch
 pifeltro.ch
 pifetpaf.ch
 piff.ch
@@ -4614,8 +4614,6 @@ pilatus-vw.ch
 pilatus-wohnbau.ch
 pilatus-zentrum.ch
 pilatus.ch
-pilatus.elby.ch
-pilatus2.perspectives.ch
 pilatus24.ch
 pilatusabdichtungen.ch
 pilatusag.ch
@@ -5923,6 +5921,7 @@ pinaki.ch
 pinakothek-bad-ragaz.ch
 pinakothek.ch
 pinalina.ch
+pinalpa.ch
 pinalpin.ch
 pinalvoice.ch
 pinana.ch
@@ -7466,6 +7465,7 @@ pionniersduclimat.ch
 pionniersdusolaire.ch
 pionova.ch
 pionryser.ch
+piontec.ch
 piontek-brandschutz.ch
 piontek.ch
 piopex.ch
@@ -9692,7 +9692,9 @@ pixaro.ch
 pixarodemo.ch
 pixaron.ch
 pixaronward.ch
+pixarotest.ch
 pixarotesting.ch
+pixaroweb.ch
 pixart.ch
 pixartfoto.ch
 pixartprinting.ch
@@ -10064,6 +10066,7 @@ pixelinc.ch
 pixelinch.ch
 pixeling.ch
 pixelings.ch
+pixelino.ch
 pixelinside.ch
 pixelintelligence.ch
 pixelinthecity.ch
@@ -10125,6 +10128,7 @@ pixelmanufaktur.ch
 pixelmap.ch
 pixelmarketing.ch
 pixelmaster.ch
+pixelmasters.ch
 pixelmats.ch
 pixelmed.ch
 pixelmedic.ch
@@ -10701,6 +10705,7 @@ pixxpower.ch
 pixxproject.ch
 pixxudio.ch
 pixxx.ch
+pixy-studio.ch
 pixy.ch
 pixycustom.ch
 pixyform.ch
@@ -11878,7 +11883,6 @@ pizzakurierrothrist.ch
 pizzakurierstgallen.ch
 pizzakuriertornadokreuzlingen.ch
 pizzakurierulissedaellikon.ch
-pizzakurierwalensee.ch
 pizzakurierwetzikon-wetzikon.ch
 pizzakurierzioandrea.ch
 pizzakurs.ch

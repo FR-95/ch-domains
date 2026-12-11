@@ -257,6 +257,7 @@ sia2021.ch
 sia2023.ch
 sia2024.ch
 sia2025.ch
+sia2027.ch
 sia2028.ch
 sia2031.ch
 sia2032.ch
@@ -473,6 +474,8 @@ siamolibri.ch
 siamolocarno.ch
 siamolugano.ch
 siamomanor.ch
+siamond.ch
+siamondprivate.ch
 siamopari.ch
 siamoquelligiusti.ch
 siamoragionevoli.ch
@@ -548,6 +551,11 @@ sianorm.ch
 sianorm181.ch
 sianosagl.ch
 sianoswiss.ch
+sianova-residence.ch
+sianova-residences.ch
+sianova-residenz.ch
+sianova-residenzen.ch
+sianova.ch
 siant-immo.ch
 siant.ch
 siap.ch
@@ -858,6 +866,7 @@ sibold-it.ch
 sibold.ch
 siboldag.ch
 siboldmichel.ch
+sibonet.ch
 siboni.ch
 sibonpro.ch
 siboom.ch
@@ -1796,6 +1805,7 @@ sicherheitspapier.ch
 sicherheitsparcours.ch
 sicherheitspark.ch
 sicherheitspartner.ch
+sicherheitspat.ch
 sicherheitspatrouille.ch
 sicherheitspatrouillen.ch
 sicherheitspersonal.ch
@@ -2669,7 +2679,6 @@ sidejob.ch
 sidekernel.ch
 sidekick-app.ch
 sidekick.ch
-sidekick.stray.ch
 sidekicks.ch
 sidekickstudios.ch
 sidel.ch
@@ -2819,6 +2828,7 @@ sidie.ch
 sidien.ch
 sidifix.ch
 sidigitalsystems.ch
+sidijassklub.ch
 sidikaouki.ch
 sidiki.ch
 sidiko.ch
@@ -4755,6 +4765,7 @@ sigmaag.ch
 sigmaaldrich.ch
 sigmabank.ch
 sigmabau.ch
+sigmabench.ch
 sigmacapital.ch
 sigmacare.ch
 sigmacircle.ch
@@ -4803,6 +4814,7 @@ sigmalis-ts.ch
 sigmalis.ch
 sigmalmail.ch
 sigmalon.ch
+sigmaloop.ch
 sigmalottotrends.ch
 sigmalotus.ch
 sigmaluxury08.ch
@@ -4811,6 +4823,7 @@ sigmamontagen.ch
 sigmamovil.ch
 sigmane.ch
 sigmanetsante.ch
+sigmaone.ch
 sigmaonlineperformance.ch
 sigmapharm.ch
 sigmaphoto.ch
@@ -4981,6 +4994,7 @@ signalbi.ch
 signalbip.ch
 signalbuyandwin.ch
 signalcare.ch
+signalclock.ch
 signalcoaching.ch
 signalcontrol.ch
 signaldebougy.ch
@@ -5524,6 +5538,7 @@ signon.ch
 signonline.ch
 signons-ensemble.ch
 signoo.ch
+signor-imposte.ch
 signor-rossi.ch
 signor.ch
 signorafrankie.ch
@@ -7895,7 +7910,6 @@ sillyum.ch
 sillywalkday.ch
 sillyy.ch
 sillzp.ch
-silm-autoankauf.ch
 silm.ch
 silma.ch
 silmachtmusik.ch
@@ -8200,6 +8214,7 @@ silvakeramik.ch
 silvakramer.ch
 silvalienz.ch
 silvalti.ch
+silvaluna-immobilien.ch
 silvaluna.ch
 silvamaier.ch
 silvamail.ch
@@ -9079,7 +9094,6 @@ silvia-eyer.ch
 silvia-federer.ch
 silvia-fischer.ch
 silvia-florian.ch
-silvia-freivogel.ch
 silvia-frischknecht.ch
 silvia-froehlicher.ch
 silvia-glanzmann-walther.ch
@@ -9532,6 +9546,7 @@ silvrettatech.ch
 silvtour.ch
 silvuence.ch
 silvuple.ch
+silvusquintett.ch
 silvy.ch
 silvystyle.ch
 silwaka.ch
@@ -11809,7 +11824,6 @@ simonschwab.ch
 simonschwarz.ch
 simonschwarzenbach.ch
 simonschwarzmann.ch
-simonschwedes.ch
 simonschwere.ch
 simonschwyzer.ch
 simonscott.ch
@@ -12654,7 +12668,6 @@ simplexia.ch
 simplexifier.ch
 simplexikon.ch
 simplexit.ch
-simplexitaet.ch
 simplexites.ch
 simplexity-healthcare.ch
 simplexity.ch
@@ -13791,7 +13804,6 @@ sinafathollahi.ch
 sinafausch.ch
 sinafit.ch
 sinafrei.ch
-sinafrey.ch
 sinaftin.ch
 sinagautschi.ch
 sinago.ch
@@ -15023,6 +15035,7 @@ singulart.ch
 singulartstudio.ch
 singulartsystem.ch
 singularu.ch
+singularys.ch
 singulasociety.ch
 singuletto.ch
 singulia.ch
@@ -15030,6 +15043,7 @@ singulier-pluriel.ch
 singulier-pluriels.ch
 singulier.ch
 singuliercollectif.ch
+singulieres.ch
 singulierpluriel.ch
 singulierplurielrecords.ch
 singuliers-pluriels.ch
@@ -15226,7 +15240,6 @@ sinn01.ch
 sinna-aurora.ch
 sinnair.ch
 sinnarbeit.ch
-sinnasnails.ch
 sinnatelier.ch
 sinnathurai.ch
 sinnbar.ch
@@ -15823,6 +15836,7 @@ sinupret-extrakt.ch
 sinupret.ch
 sinupretextract.ch
 sinupretextrakt.ch
+sinura.ch
 sinus-building.ch
 sinus-control.ch
 sinus-geo-milieu.ch
@@ -16038,6 +16052,7 @@ sionreflexologie.ch
 sionregion.ch
 sionsalles.ch
 sionsamaritains.ch
+sionserrurier.ch
 sionskitransfer.ch
 sionsolidaire.ch
 sionsouslesetoiles.ch
@@ -18602,8 +18617,6 @@ siu365.ch
 siu88.ch
 siuag.ch
 siub.ch
-siuftesun11.unifr.ch
-siuftesun12.unifr.ch
 siug.ch
 siuho.ch
 siuling.ch
@@ -18693,7 +18706,6 @@ sivc.ch
 sivcon-group.ch
 sivcon.ch
 sivcs.ch
-sivd.ch
 sive.ch
 sivec.ch
 sivecag.ch
@@ -19245,6 +19257,7 @@ sizeless.ch
 sizematters.ch
 sizen.ch
 sizeofficial.ch
+sizes-n-lengths.ch
 sizes.ch
 sizesuisse.ch
 sizh.ch

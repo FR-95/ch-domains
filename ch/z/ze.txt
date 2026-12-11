@@ -440,6 +440,7 @@ zee.ch
 zeeb.ch
 zeeberg-automotive.ch
 zeebra.ch
+zeeby.ch
 zeecity.ch
 zeecla.ch
 zeeclaverse.ch
@@ -824,7 +825,6 @@ zehndis-metzg.ch
 zehneck.ch
 zehnegg.ch
 zehneinhalb.ch
-zehnelf.ch
 zehner.ch
 zehners-wurzelsepp.ch
 zehnfa.ch
@@ -1236,6 +1236,7 @@ zeit-und-raum.ch
 zeit-wanderungen.ch
 zeit-wende.ch
 zeit-werke.ch
+zeit-werkstatt.ch
 zeit-wert-geben.ch
 zeit-wert.ch
 zeit-zentrum.ch
@@ -1462,7 +1463,6 @@ zeitgeiss.ch
 zeitgeist-aarau.ch
 zeitgeist-ag.ch
 zeitgeist-agentur.ch
-zeitgeist-analytics.ch
 zeitgeist-beratung.ch
 zeitgeist-cocktails.ch
 zeitgeist-district.ch
@@ -3107,6 +3107,7 @@ zen-trum.ch
 zen-ts.ch
 zen-uster.ch
 zen-verena.ch
+zen-web.ch
 zen-werkstatt.ch
 zen-winterthur.ch
 zen-yoga.ch
@@ -3117,7 +3118,6 @@ zen-zone.ch
 zen-zuerich.ch
 zen-zurich.ch
 zen.ch
-zen.wsl.ch
 zen0nutrition.ch
 zen24plus.ch
 zen360.ch
@@ -3418,6 +3418,7 @@ zenger-beratungen.ch
 zenger-bringts.ch
 zenger-montagen.ch
 zenger-page.ch
+zenger-wines.ch
 zenger.ch
 zengerberatungen.ch
 zengerboot.ch
@@ -5434,6 +5435,7 @@ zermatt-fondue.ch
 zermatt-for2.ch
 zermatt-fotograf.ch
 zermatt-fun.ch
+zermatt-helvetia.ch
 zermatt-hiking.ch
 zermatt-holidays.ch
 zermatt-homes.ch
@@ -5630,7 +5632,6 @@ zermattpayments.ch
 zermattphoto.ch
 zermattphotocompany.ch
 zermattpolice.ch
-zermattportal.ch
 zermattpremium.ch
 zermattprimefoods.ch
 zermattproperties.ch
@@ -6638,7 +6639,6 @@ zeugnis-tool.ch
 zeugnis-zh.ch
 zeugnis.ch
 zeugnis2-0.ch
-zeugnis2.ch
 zeugnis20.ch
 zeugnis2go.ch
 zeugnisai.ch
@@ -6686,7 +6686,6 @@ zeus-photography.ch
 zeus-reinigung.ch
 zeus-umzug.ch
 zeus.ch
-zeus.rheinhalde-86.ch
 zeus1000.ch
 zeus2.ch
 zeusai.ch

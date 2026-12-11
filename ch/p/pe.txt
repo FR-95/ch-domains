@@ -6,7 +6,6 @@ pe-briner.ch
 pe-c.ch
 pe-clavadetscher.ch
 pe-computer.ch
-pe-conseil.ch
 pe-day.ch
 pe-di.ch
 pe-digital.ch
@@ -440,7 +439,6 @@ peakbook.ch
 peakbreath.ch
 peakbudget.ch
 peakbusiness.ch
-peakbyte.ch
 peakbytes.ch
 peakcanadian.ch
 peakcard.ch
@@ -654,6 +652,7 @@ peakpromote.ch
 peakpropertiesag.ch
 peakproperty.ch
 peakprotect.ch
+peakprotocol.ch
 peakps.ch
 peakpt.ch
 peakpuls.ch
@@ -1106,7 +1105,6 @@ pebbles.ch
 pebblesdaycare.ch
 pebbletec.ch
 pebbletech.ch
-pebbycutters.ch
 pebcak.ch
 pebcon.ch
 pebe-live.ch
@@ -2447,7 +2445,6 @@ pegasus-villen-huenenberg.ch
 pegasus-villen.ch
 pegasus-zuerich.ch
 pegasus.ch
-pegasus.idiosyn.ch
 pegasusag.ch
 pegasusairlines.ch
 pegasusauto.ch
@@ -2744,6 +2741,7 @@ peinture-valais.ch
 peinture.ch
 peinture2000.ch
 peinture21.ch
+peinture24.ch
 peinture360.ch
 peintureanzenberger.ch
 peinturebateau.ch
@@ -3917,7 +3915,6 @@ penday.ch
 pende.ch
 pendefoundation.ch
 pendejo.ch
-pendel-hexe.ch
 pendel-kurse.ch
 pendel-rute.ch
 pendel-schule.ch
@@ -3925,7 +3922,6 @@ pendel-shop.ch
 pendel.ch
 pendelbasel.ch
 pendelgetriebe.ch
-pendelhexe.ch
 pendelkurs.ch
 pendelkurse.ch
 pendellampe.ch
@@ -5989,7 +5985,6 @@ peptidekaufen.ch
 peptidelab.ch
 peptidelabs.ch
 peptidepro.ch
-peptidepush.ch
 peptides.ch
 peptides4you.ch
 peptideschweiz.ch
@@ -6140,6 +6135,7 @@ perastra.ch
 perathoner.ch
 perative.ch
 peratuso.ch
+peraulaz.ch
 peraves.ch
 peraviatik.ch
 perax.ch
@@ -8859,7 +8855,6 @@ permanentmakeupbeauty.ch
 permanentmakeupinstitut.ch
 permanentmakeupinternational.ch
 permanentmakeupkorrektur.ch
-permanentmakeupluzern.ch
 permanentmakeups.ch
 permanentmakeupschweiz.ch
 permanentmakeupstudio.ch
@@ -9754,7 +9749,6 @@ perry-rhodan.ch
 perry.ch
 perryant.ch
 perrycenter.ch
-perryjackson.ch
 perrymagic.ch
 perrymason.ch
 perryrhodan.ch
@@ -11842,6 +11836,7 @@ pestalozzi-gesellschaft.ch
 pestalozzi-gruppe.ch
 pestalozzi-haustechnik.ch
 pestalozzi-immobilien.ch
+pestalozzi-international.ch
 pestalozzi-krippe.ch
 pestalozzi-law.ch
 pestalozzi-lugano.ch
@@ -12085,6 +12080,7 @@ pet-stomper.ch
 pet-store.ch
 pet-stuff.ch
 pet-supply.ch
+pet-swiss.ch
 pet-talk.ch
 pet-team.ch
 pet-the-pet.ch
@@ -13988,7 +13984,6 @@ petit-fruit.ch
 petit-globe.ch
 petit-grand.ch
 petit-hamam.ch
-petit-hammam.ch
 petit-hugo.ch
 petit-japonais.ch
 petit-jardin.ch
@@ -14020,6 +14015,7 @@ petit-prix.ch
 petit-reste.ch
 petit-rochet.ch
 petit-saconnex.ch
+petit-saigon-restaurant.ch
 petit-sejour.ch
 petit-sionnet.ch
 petit-soleil.ch
@@ -14620,6 +14616,7 @@ petmx.ch
 petmyo.ch
 petmypet.ch
 petnailpro.ch
+petnanny.ch
 petnat.ch
 petnavi.ch
 petnest.ch
@@ -15615,6 +15612,7 @@ pettrup.ch
 petty-pussy.ch
 petty.ch
 pettybit.ch
+pettyfondue.ch
 pettylove.ch
 pettyystore.ch
 petuche.ch
@@ -16045,7 +16043,6 @@ pezag.ch
 pezag24.ch
 pezardavocat.ch
 pezault.ch
-pezconsulting.ch
 peze.ch
 pezeogukwu.ch
 pezer-plattenbelaege.ch

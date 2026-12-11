@@ -170,6 +170,7 @@ dmanisi.ch
 dmannose.ch
 dmanta.ch
 dmap.ch
+dmarc-compass.ch
 dmarc-geeks.ch
 dmarc-report.ch
 dmarc.ch
@@ -792,9 +793,6 @@ dmytruk.ch
 dmz-eventtechnik.ch
 dmz-treuhand.ch
 dmz.ch
-dmz010.imad-ge.ch
-dmz011.imad-ge.ch
-dmz012.imad-ge.ch
 dmzbaeren.ch
 dmzksw.ch
 dmzmail.ch

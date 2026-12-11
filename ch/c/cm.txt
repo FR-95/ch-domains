@@ -1073,11 +1073,6 @@ cms-werbetechnik.ch
 cms-wheels.ch
 cms-zuerich.ch
 cms.ch
-cms.www-dev.nic.ch
-cms.www-test.cloud.nic.ch
-cms.www-test.nic.ch
-cms.www.cloud.nic.ch
-cms.www.nic.ch
 cms1.ch
 cms3.ch
 cms4all.ch
@@ -1306,7 +1301,6 @@ cmxdsti.ch
 cmxkonzepte.ch
 cmxproduction.ch
 cmxs.ch
-cmy.ch
 cmyerly.ch
 cmyeu.ch
 cmyk-consulting.ch

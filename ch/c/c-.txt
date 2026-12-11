@@ -449,7 +449,6 @@ c-music.ch
 c-myster.ch
 c-n-c.ch
 c-n-d-m.ch
-c-n-h.ch
 c-n-m.ch
 c-n-s.ch
 c-n-w.ch
@@ -523,6 +522,7 @@ c-power.ch
 c-pr.ch
 c-pro.ch
 c-progress.ch
+c-propre.ch
 c-prot.ch
 c-provo.ch
 c-prozesse.ch

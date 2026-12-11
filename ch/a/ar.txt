@@ -123,7 +123,6 @@ ar-online.ch
 ar-onlineshop.ch
 ar-outdoor.ch
 ar-photo.ch
-ar-photography.ch
 ar-pl.ch
 ar-planer.ch
 ar-planungen.ch
@@ -366,6 +365,7 @@ arabesque-academy-zurich.ch
 arabesque-basel.ch
 arabesque-lausanne.ch
 arabesque-makeup.ch
+arabesque-montreux.ch
 arabesque.ch
 arabesques.ch
 arabesquesconsulting.ch
@@ -1866,7 +1866,6 @@ arbeitszeugnis-recht.ch
 arbeitszeugnis-verstehen.ch
 arbeitszeugnis-zh.ch
 arbeitszeugnis.ch
-arbeitszeugnis2.ch
 arbeitszeugnis20.ch
 arbeitszeugnis24.ch
 arbeitszeugnis2go.ch
@@ -3812,8 +3811,6 @@ archidruck.ch
 archidt.ch
 archiductus.ch
 archie.ch
-archie1.azurgo.ch
-archie2.azurgo.ch
 archie7.ch
 archieandmimmy.ch
 archiecrown.ch
@@ -4309,6 +4306,7 @@ architecture-nyon.ch
 architecture-of-encounters.ch
 architecture-paysagere.ch
 architecture-phi.ch
+architecture-plus-energie.ch
 architecture-preview.ch
 architecture-radical.ch
 architecture-rais.ch
@@ -4426,7 +4424,6 @@ architekt-schmerikon.ch
 architekt-solar.ch
 architekt-solothurn.ch
 architekt-stettler.ch
-architekt-stgallen.ch
 architekt-suter.ch
 architekt-thomas-frei.ch
 architekt-thun.ch
@@ -4492,7 +4489,6 @@ architekten-tool.ch
 architekten-treffen.ch
 architekten-vergleich.ch
 architekten-vermittlung.ch
-architekten-winterthur.ch
 architekten-zuerich.ch
 architekten-zug.ch
 architekten.ch
@@ -5083,11 +5079,6 @@ architektzurich.ch
 architel.ch
 architella.ch
 architeq.ch
-architeqtur.ch
-architeqtura.ch
-architeqturbuero.ch
-architeqturburo.ch
-architeqture.ch
 architerra.ch
 architet-tino.ch
 architetes.ch
@@ -6743,6 +6734,7 @@ areal-entwickler.ch
 areal-entwicklung.ch
 areal-feldhof.ch
 areal-goebli.ch
+areal-guard.ch
 areal-himmelrich.ch
 areal-huenigenstrasse.ch
 areal-im-tobel.ch
@@ -7874,6 +7866,7 @@ argo1.ch
 argo4.ch
 argoa.ch
 argobit.ch
+argocel.ch
 argoclima.ch
 argocommodities.ch
 argoconsilium.ch
@@ -9216,7 +9209,6 @@ arje.ch
 arjen-vansummeren.ch
 arjen.ch
 arjenjakelj.ch
-arjeplog.scnr.ch
 arjetaberisha.ch
 arjo.ch
 arjohuntleigh-express.ch
@@ -9365,7 +9357,6 @@ arkarix.ch
 arkart.ch
 arkas-international.ch
 arkas.ch
-arkas.ns.servfail.ch
 arkasana.ch
 arkasia.ch
 arkasicily.ch
@@ -9839,6 +9830,7 @@ arm-oldtimerelektrik.ch
 arm-solution.ch
 arm-tec.ch
 arm.ch
+arma-dossier.ch
 arma-drive.ch
 arma-eng.ch
 arma-fex.ch
@@ -9891,6 +9883,7 @@ armadiomania.ch
 armadiosegreto.ch
 armadisumisura.ch
 armadongkalisg.ch
+armadossier.ch
 armae.ch
 armaf.ch
 armafex.ch
@@ -9914,6 +9907,7 @@ armaimmobilien.ch
 armaiolo.ch
 armaka.ch
 armakod.ch
+armalat.ch
 armalex.ch
 armalist.ch
 armamat.ch
@@ -11195,6 +11189,7 @@ arnold-rahmen.ch
 arnold-rail.ch
 arnold-reklamen.ch
 arnold-renggli.ch
+arnold-retail.ch
 arnold-riser.ch
 arnold-robot.ch
 arnold-rose.ch
@@ -11860,6 +11855,7 @@ aromatherapien.ch
 aromatherapieschule.ch
 aromatherapy.ch
 aromathome.ch
+aromatic.ch
 aromatic89.ch
 aromatica.ch
 aromatico.ch
@@ -12511,6 +12507,7 @@ arpeje.ch
 arpel.ch
 arpem.ch
 arpen.ch
+arpenta.ch
 arpentage.ch
 arpente.ch
 arpenter.ch
@@ -12651,6 +12648,7 @@ arquebuse-geneve.ch
 arquebuse.ch
 arquebusiers-ne.ch
 arquen.ch
+arqueonautas.ch
 arqueros.ch
 arquest.ch
 arquestra.ch
@@ -14747,6 +14745,7 @@ artakoka.ch
 artal.ch
 artalacarte.ch
 artalago.ch
+artalbert.ch
 artaleder.ch
 artalent.ch
 artalgo.ch
@@ -15788,6 +15787,7 @@ artedit.ch
 artedition.ch
 arteditionen.ch
 artedivivere.ch
+artedna.ch
 artedona.ch
 artedonna.ch
 artedu.ch
@@ -16080,9 +16080,9 @@ artemis-stmoritz.ch
 artemis-tattoo.ch
 artemis-urnen.ch
 artemis-verein.ch
+artemis-webdesign.ch
 artemis-world.ch
 artemis.ch
-artemis.tmr.ch
 artemis3.ch
 artemisa.ch
 artemisam.ch
@@ -17122,6 +17122,7 @@ arthurherbette.ch
 arthurhonegger.ch
 arthurino.ch
 arthurjacobs.ch
+arthurjunior.ch
 arthurkaelin.ch
 arthurkirs.ch
 arthurkuhn.ch
@@ -17982,7 +17983,6 @@ artisansnomades.ch
 artisansofbrand.ch
 artisansofdna.ch
 artisansofluxury.ch
-artisanspaclimchauffagegeneve.ch
 artisansparnature.ch
 artisanspices.ch
 artisansreglo.ch
@@ -18398,7 +18398,6 @@ artjul.ch
 artjura.ch
 artjus.ch
 artka.ch
-artkab.ch
 artkaegi.ch
 artkaeppeli.ch
 artkalbeads.ch
@@ -19011,6 +19010,7 @@ artoi.ch
 artoia.ch
 artoinet.ch
 artoiture.ch
+artoken.ch
 artol-photo.ch
 artol.ch
 artol4.ch
@@ -19464,7 +19464,6 @@ artsandfunds.ch
 artsandgraphics.ch
 artsandhealth.ch
 artsandlaw.ch
-artsandluxury.ch
 artsandmore.ch
 artsandparts.ch
 artsanit.ch
@@ -20342,6 +20341,7 @@ arvd.ch
 arvdta.ch
 arve-chur.ch
 arve-cite.ch
+arve-collective.ch
 arve-concept.ch
 arve-et-lac.ch
 arve-ge.ch
@@ -20362,6 +20362,7 @@ arveam.ch
 arveart.ch
 arvecc.ch
 arveco.ch
+arvecollective.ch
 arveconcept.ch
 arveda.ch
 arvedeco.ch
@@ -20986,6 +20987,7 @@ arzt-bauma.ch
 arzt-bern-doktor-keller.ch
 arzt-bern.ch
 arzt-biberist.ch
+arzt-brief.ch
 arzt-brigels.ch
 arzt-buempliz.ch
 arzt-burgdorf.ch
@@ -21120,6 +21122,7 @@ arztboll.ch
 arztbook.ch
 arztbox.ch
 arztbrief-verstehen.ch
+arztbrief.ch
 arztbuch.ch
 arztbuero.ch
 arztcheck.ch
@@ -21607,6 +21610,7 @@ arztzeugnisonline.ch
 arztzeugnisschweiz.ch
 arztzeugnissuisse.ch
 arztzollikofen.ch
+arztzuarzt.ch
 arztzuerich.ch
 arztzurzach.ch
 arzuffiserramenti.ch

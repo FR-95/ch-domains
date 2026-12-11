@@ -1186,7 +1186,6 @@ flash-u.ch
 flash-web.ch
 flash.ch
 flash2000.ch
-flash3d.ch
 flash4style.ch
 flash9.ch
 flashaar.ch
@@ -1572,7 +1571,6 @@ flatsharp.ch
 flatsix.ch
 flatsixheritage.ch
 flatsnet.ch
-flatsontherocks.ch
 flatstickstudio.ch
 flatstone.ch
 flatstuff.ch
@@ -1712,7 +1710,6 @@ flavia-leuenberger.ch
 flavia-marcel.ch
 flavia-matthias.ch
 flavia-mueller.ch
-flavia-prioni.ch
 flavia-rauber.ch
 flavia-salvisberg.ch
 flavia-weber.ch
@@ -2715,6 +2712,7 @@ flessati.ch
 flessora.ch
 flet.ch
 fletch.ch
+fletcher-consulting.ch
 fletcher.ch
 fletcherassociates.ch
 fletcherconsulting.ch
@@ -2847,7 +2845,6 @@ fleurdepomme.ch
 fleurdeprovence.ch
 fleurdesalpes.ch
 fleurdesante.ch
-fleurdesel-pro.ch
 fleurdeselina.ch
 fleurdeserenite.ch
 fleurdesoie.ch
@@ -3160,7 +3157,6 @@ flex-advisors.ch
 flex-advisory.ch
 flex-air.ch
 flex-audit.ch
-flex-bac.ch
 flex-baden.ch
 flex-base.ch
 flex-bau.ch
@@ -6859,6 +6855,7 @@ florentinsa.ch
 florentis.ch
 florentliardet.ch
 florentmeylan.ch
+florentpatisson.ch
 florentpeinture.ch
 florentplomb.ch
 florentryser.ch
@@ -7037,7 +7034,6 @@ florian-weber-walchwil.ch
 florian-weber-zug.ch
 florian-weber.ch
 florian-werle.ch
-florian-winkler.ch
 florian-wuertenberger.ch
 florian-wyss.ch
 florian-wyssen.ch
@@ -8009,7 +8005,6 @@ flow-kultur.ch
 flow-lab.ch
 flow-lebenstraining.ch
 flow-life.ch
-flow-light.ch
 flow-line.ch
 flow-lines.ch
 flow-living.ch
@@ -9465,6 +9460,7 @@ fluentlca.ch
 fluently.ch
 fluentresear.ch
 fluentsa.ch
+fluentwalk.ch
 fluentwp.ch
 fluenz-tetra.ch
 fluenz.ch
@@ -10661,6 +10657,7 @@ flurwege.ch
 flurwegebau.ch
 flurweglyss.ch
 flurweid.ch
+flurwerk.ch
 flurwork.ch
 flury-ag.ch
 flury-bau.ch
@@ -11263,11 +11260,9 @@ fly-yellow.ch
 fly-yoga-geneva.ch
 fly-yoga.ch
 fly.ch
-fly.purchase.ch
 fly12.ch
 fly16.ch
 fly2.ch
-fly2.purchase.ch
 fly206.ch
 fly2change.ch
 fly2gether.ch

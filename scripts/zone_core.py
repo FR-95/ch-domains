@@ -10,10 +10,12 @@ def shard(domain): return hashlib.sha256(domain.encode()).hexdigest()[:2]
 def read_json(path):
     opener=gzip.open if str(path).endswith('.gz') else open
     with opener(path,'rt',encoding='utf-8') as f:return json.load(f)
+def json_bytes(data,*,compressed=False):
+    raw=json.dumps(data,ensure_ascii=True,separators=(',',':'),sort_keys=True).encode()
+    return gzip.compress(raw,mtime=0) if compressed else raw
 def write_json(path,data):
     path.parent.mkdir(parents=True,exist_ok=True)
-    raw=json.dumps(data,ensure_ascii=True,separators=(',',':'),sort_keys=True).encode()
-    if str(path).endswith('.gz'):raw=gzip.compress(raw,mtime=0)
+    raw=json_bytes(data,compressed=str(path).endswith('.gz'))
     if not path.exists() or path.read_bytes()!=raw:path.write_bytes(raw)
 
 def parse_zone(lines):

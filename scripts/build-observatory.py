@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Reconstruct observation history from canonical snapshots, then publish compact indexes."""
 import argparse,bisect,datetime,gzip,hashlib,io,json,pathlib,statistics,subprocess,tarfile,time,collections
+from event_parts import iter_events,write_events
 from zone_core import domain_name,read_json,write_json,shard,ns_compare
 from quality import assess,timestamp
 ROOT=pathlib.Path(__file__).resolve().parents[1]
@@ -106,7 +107,7 @@ def build():
     ns_last_absent={};ns_changes=[];ns_by_day={};return_lookup={(ep['domain'],ep['returnDate']):ep for ep in closed}
     for p in sorted((ROOT/'ns/events').glob('*.json.gz')):
         batch=read_json(p)
-        for event in batch['changes']:
+        for event in iter_events(p,batch):
             event={**event,'serial':batch['serial']};d=event['domain'];day=event['at'][:10]
             if event['kind']=='removed':ns_last_absent[d]=event['before']
             if event['kind']=='added':
@@ -115,7 +116,7 @@ def build():
                     ep['nsBefore']=ns_last_absent.get(d);ep['nsAfter']=event['after'];comparison=ns_compare(ep['nsBefore'],ep['nsAfter']);ep['nsStatus']=comparison['status'];ep['nsAdded']=comparison['added'];ep['nsRemoved']=comparison['removed']
             ns_changes.append(event);ns_by_day.setdefault(day,[]).append(event)
     for day,data in daydata.items():write_json(out/'days'/(day+'.json'),data)
-    for day,events in ns_by_day.items():write_json(out/'ns-days'/(day+'.json.gz'),events)
+    for day,events in ns_by_day.items():write_events(out/'ns-days'/(day+'.json.gz'),events)
     baseline_shards={f'{i:02x}':[] for i in range(256)}
     for d in baseline:baseline_shards[shard(d)].append(d)
     for key,names in baseline_shards.items():write_json(out/'lifecycle/baseline'/(key+'.json.gz'),sorted(names))
@@ -158,6 +159,6 @@ def build():
         month_index.append({'month':month,'count':len(events),'files':files})
     write_json(out/'lifecycle/return-months.json',sorted(month_index,key=lambda m:m['month']))
     summary['sources']=[{'source':src,'from':min(r['date'] for r in rows if r.get('source')==src),'to':max(r['date'] for r in rows if r.get('source')==src),'snapshots':sum(r.get('source')==src for r in rows)} for src in sorted(set(r.get('source','FR-95/ch-domains') for r in rows))]
-    write_json(out/'summary.json',rows);write_json(out/'lifecycle/summary.json',summary);write_json(out/'lifecycle/returns.json.gz',[{k:v for k,v in ep.items() if k not in ('startIndex','endIndex')} for ep in closed]);write_json(out/'lifecycle/ns-changes.json.gz',ns_changes);write_json(out/'composition.json',composition(active,rows[-1]['date']))
+    write_json(out/'summary.json',rows);write_json(out/'lifecycle/summary.json',summary);write_json(out/'lifecycle/returns.json.gz',[{k:v for k,v in ep.items() if k not in ('startIndex','endIndex')} for ep in closed]);write_events(out/'lifecycle/ns-changes.json.gz',ns_changes);write_json(out/'composition.json',composition(active,rows[-1]['date']))
     print(json.dumps({'snapshots':len(rows),'returns':len(closed),'reliable':len(clean),'flagged':[(r['date'],r['quality']['reasons']) for r in rows if not r['quality']['intervalValid'] or r['quality']['suspect']],'seconds':round(time.time()-started,1)}),flush=True)
 if __name__=='__main__':build()

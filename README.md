@@ -57,6 +57,8 @@ Return-duration summaries include only comparable closed episodes. 7/30/90-day r
 
 `query.sh` now validates a complete AXFR via `capture-zone.py` and stores normalized NS sets in `ns/current/<sha256-prefix>.json.gz`, metadata/SOA serial in `ns/latest.json`, and immutable before/after deltas in `ns/events/`. The first capture is a baseline; historical NS values are unknown, never inferred from today's nameservers. Reordering NS entries does not produce a change. Transfers without an SOA, under 2 million delegations, or with a drop over 5% abort before replacing the snapshot. Daily capture runs at 01:35 UTC; it builds and pushes derived data in the same workflow because token-authored pushes do not trigger other workflows.
 
+Small NS event files keep their original layout. Captures contain a `changes` array, and the derived `site/data/lifecycle/ns-changes.json.gz` and `site/data/ns-days/*.json.gz` contain arrays directly. A larger file is an index with `count` and an ordered `parts` list. The index retains any capture metadata. Read each part as a gzip-compressed JSON array from the sibling directory with the same basename and the `.parts` suffix. Concatenate the arrays in index order to recover all `count` events.
+
 Python tests: `python3 -m unittest discover -s scripts/tests -v`. The analyzer requires full history (`fetch-depth: 0`). No credentials or personal registrant data are stored.
 
 ## Open-data aggregation and older observations (v3)

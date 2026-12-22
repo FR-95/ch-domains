@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Validate an AXFR before replacing any snapshot; retain NS deltas and provenance."""
 import argparse,datetime,hashlib,json,pathlib,shutil,tempfile
+from event_parts import write_events
 from zone_core import parse_zone_details,read_json,write_json,shard
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 def capture(zone,root=ROOT,minimum=2000000):
@@ -26,7 +27,10 @@ def capture(zone,root=ROOT,minimum=2000000):
         ds_path=root/'zone/ds'/(key+'.json.gz');old_ds=read_json(ds_path) if ds_path.exists() else {};new_ds=technical[key]
         if old and tech_old:
             for d in old_ds.keys()|new_ds.keys():
-                if old_ds.get(d)!=new_ds.get(d):changes.append({'domain':d,'before':previous.get(d),'after':bucket.get(d),'dsBefore':old_ds.get(d),'dsAfter':new_ds.get(d),'kind':'dnssec','at':at})
+                before_ds,after_ds=old_ds.get(d),new_ds.get(d)
+                # JSON turns the parsed DS tuples into lists on disk.
+                if (None if before_ds is None else [tuple(record) for record in before_ds]) != after_ds:
+                    changes.append({'domain':d,'before':previous.get(d),'after':bucket.get(d),'dsBefore':before_ds,'dsAfter':after_ds,'kind':'dnssec','at':at})
         write_json(ds_path,new_ds)
         glue_path=root/'zone/glue'/(key+'.json.gz');previous_glue=read_json(glue_path) if glue_path.exists() else {}
         if tech_old:
@@ -36,8 +40,9 @@ def capture(zone,root=ROOT,minimum=2000000):
     write_json(root/'zone/events'/(at.replace(':','')+'-'+serial+'.json.gz'),{'capturedAt':at,'serial':serial,'baseline':not tech_old,'changes':glue_changes})
     raw_bytes=pathlib.Path(zone).read_bytes()
     write_json(root/'zone/latest.json',{'schema':1,'capturedAt':at,'serial':serial,'soa':soa,'domains':len(current),'dnssecDomains':len(ds),'glueNames':len(glue),'rawSha256':hashlib.sha256(raw_bytes).hexdigest(),'rawBytes':len(raw_bytes),'retainedTypes':['NS','DS','A','AAAA','SOA'],'omittedTypes':['RRSIG','NSEC3']})
-    event={'schema':1,'capturedAt':at,'serial':serial,'baseline':old is None,'previousAt':old['capturedAt'] if old else None,'changes':sorted(changes,key=lambda x:x['domain'])}
-    write_json(root/'ns/events'/(at.replace(':','')+'-'+serial+'.json.gz'),event)
+    metadata={'schema':1,'capturedAt':at,'serial':serial,'baseline':old is None,'previousAt':old['capturedAt'] if old else None}
+    changes.sort(key=lambda x:x['domain'])
+    write_events(root/'ns/events'/(at.replace(':','')+'-'+serial+'.json.gz'),changes,metadata=metadata)
     write_json(meta,{'schema':1,'capturedAt':at,'serial':serial,'count':len(current),'baselineAt':old.get('baselineAt',old['capturedAt']) if old else at})
     # Build a complete staged name list, including removal of now-empty prefix files.
     stage=pathlib.Path(tempfile.mkdtemp(prefix='ch-snapshot-',dir=root))

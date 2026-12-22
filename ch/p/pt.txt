@@ -274,11 +274,9 @@ ptitdelices.ch
 ptitdodu.ch
 ptite-soif.ch
 ptitechipie.ch
-ptitefaim.ch
 ptitemaison.ch
 ptitepomme.ch
 ptitesdouceurs.ch
-ptitesfaims.ch
 ptitfour.ch
 ptitfrais.ch
 ptitgolf.ch
@@ -301,7 +299,6 @@ ptits-lutins.ch
 ptits-z.ch
 ptitsa.ch
 ptitsaigon.ch
-ptitsartistes.ch
 ptitsbilingues.ch
 ptitsbouchons.ch
 ptitschalamont.ch
@@ -382,6 +379,7 @@ pto-konsortium.ch
 pto.ch
 ptoj.ch
 ptokax.ch
+ptolab.ch
 ptolemaios.ch
 ptolemar.ch
 ptoleme.ch
@@ -507,7 +505,6 @@ ptz-operator.ch
 ptz.ch
 ptzb.ch
 ptzentrum.ch
-ptzh-psychotherapie-zuerich.ch
 ptzone.ch
 ptzoo.ch
 ptzshop.ch

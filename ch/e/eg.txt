@@ -55,6 +55,7 @@ eg-retail.ch
 eg-rorschach.ch
 eg-sanitaire.ch
 eg-schangnau.ch
+eg-sgl.ch
 eg-slg.ch
 eg-studio.ch
 eg-treuhand.ch
@@ -76,6 +77,7 @@ eg8g.ch
 ega-allenwinden.ch
 ega-architecture.ch
 ega-art.ch
+ega-bau.ch
 ega-consulting.ch
 ega-egg.ch
 ega-energy.ch
@@ -170,6 +172,7 @@ egartner-transport.ch
 egartner.ch
 egarwi.ch
 egas.ch
+egasari.ch
 egasma.ch
 egastones.ch
 egastrading.ch
@@ -416,6 +419,7 @@ egfeucarpia2019.ch
 egfr-exon20ins.ch
 egfr-tki.ch
 egfr.ch
+egframe.ch
 egfuel.ch
 egfuels.ch
 egg-8132.ch
@@ -809,7 +813,6 @@ egghome.ch
 egghubel.ch
 egghuebel.ch
 egghuebeli.ch
-egghuesli.ch
 egghuus.ch
 eggi-consulting.ch
 eggi-design.ch
@@ -1024,7 +1027,6 @@ egid-ewid.ch
 egid-vaud.ch
 egid.ch
 egidas.ch
-egidays.ch
 egide.ch
 egideadvisory.ch
 egideo.ch
@@ -1033,9 +1035,9 @@ egidex.ch
 egidia.ch
 egidius-aebli.ch
 egidiusstreiff.ch
+egidor.ch
 egidx.ch
 egiem.ch
-egift.ch
 egiftcard.ch
 egigipser.ch
 egiglobal.ch
@@ -1293,6 +1295,8 @@ eglifilets.ch
 eglifilm.ch
 eglifis.ch
 eglifischen.ch
+eglifischer.ch
+egliflix.ch
 eglifloral.ch
 eglifutter.ch
 egligaerten.ch
@@ -2028,6 +2032,7 @@ egservice.ch
 egservices.ch
 egsf.ch
 egsgroup.ch
+egsibtool.ch
 egsk.ch
 egsl.ch
 egsm.ch
@@ -2106,6 +2111,7 @@ egv-plus.ch
 egv.ch
 egva.ch
 egvengadinvertretungen.ch
+egvisuals.ch
 egvplus.ch
 egvplusbedag.ch
 egvs.ch
@@ -2173,6 +2179,7 @@ egypt.ch
 egyptair.ch
 egyptcancernetwork.ch
 egypte-initiatique.ch
+egypte.ch
 egypten.ch
 egyptevoyages.ch
 egyptian-cotton.ch
@@ -2183,6 +2190,7 @@ egyptwonder.ch
 egyud.ch
 egz.ch
 egzaro.ch
+egzeko.ch
 egzgb.ch
 egzon-gjinaj.ch
 egzon-maliqaj.ch

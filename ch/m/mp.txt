@@ -34,6 +34,7 @@ mp-dentaltechnik.ch
 mp-design.ch
 mp-designn.ch
 mp-e.ch
+mp-echafaudages.ch
 mp-edu.ch
 mp-education.ch
 mp-egerkingen.ch
@@ -212,9 +213,11 @@ mpaacademy.ch
 mpaai.ch
 mpaberatung.ch
 mpac-fr.ch
+mpac.ch
 mpacademy.ch
 mpacareq.ch
 mpacarizi.ch
+mpacplus.ch
 mpacts.ch
 mpad.ch
 mpadminsolutions.ch
@@ -352,7 +355,6 @@ mpcindustries.ch
 mpckg.ch
 mpcleaning.ch
 mpcloud.ch
-mpclozana.ch
 mpcmargueron.ch
 mpcmusic.ch
 mpco.ch
@@ -431,7 +433,6 @@ mpension.ch
 mpepo.ch
 mper.ch
 mperf.ch
-mperformance.ch
 mperi.ch
 mperilmeglio.ch
 mpersonalconsulting.ch
@@ -463,7 +464,6 @@ mpferramenta.ch
 mpfilms.ch
 mpfiltri.ch
 mpfisterer.ch
-mpfitness.ch
 mpfloge.ch
 mpfo-ag.ch
 mpframe.ch
@@ -529,6 +529,7 @@ mphsai.ch
 mpht.ch
 mphtrade.ch
 mphysio.ch
+mphysiosport.ch
 mphz.ch
 mpi-advisory.ch
 mpi-ag.ch
@@ -590,6 +591,7 @@ mpk.ch
 mpka.ch
 mpkarchitekten.ch
 mpkberatung.ch
+mpkids.ch
 mpkre.ch
 mpkripo.ch
 mpkswiss.ch

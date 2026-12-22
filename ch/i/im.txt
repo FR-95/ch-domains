@@ -156,6 +156,7 @@ im-haustechnik.ch
 im-he.ch
 im-heilimpuls.ch
 im-heimatland.ch
+im-herzen-der-trauer.ch
 im-herzen-sein.ch
 im-herzen.ch
 im-heumoos.ch
@@ -253,6 +254,7 @@ im-obstgarten-5425.ch
 im-obstgarten-buch.ch
 im-obstgarten.ch
 im-oristal.ch
+im-pact.ch
 im-pantli.ch
 im-paradies.ch
 im-park.ch
@@ -307,7 +309,6 @@ im-seetalpark.ch
 im-seewadel.ch
 im-seidenhof.ch
 im-server.ch
-im-service.ch
 im-sibold.ch
 im-sinda.ch
 im-solidaritaet.ch
@@ -353,7 +354,6 @@ im-wald.ch
 im-waldbaden.ch
 im-walder.ch
 im-waldpark.ch
-im-wandel-mit-dir.ch
 im-wandel.ch
 im-wealth.ch
 im-wealthselect.ch
@@ -514,7 +514,6 @@ image-fashion-shop.ch
 image-film.ch
 image-gastro.ch
 image-group.ch
-image-hub.ch
 image-id.ch
 image-in-concepts.ch
 image-in-web.ch
@@ -797,6 +796,7 @@ imaginaryroots.ch
 imaginascope.ch
 imaginastudio.ch
 imaginasuiza.ch
+imaginatif.ch
 imaginatifdebordant.ch
 imaginatio-musiktheater.ch
 imagination-life.ch
@@ -955,12 +955,9 @@ imago-immobilien.ch
 imago-learning.ch
 imago-renatus.ch
 imago-schule.ch
-imago-schweiz.ch
 imago-studio-test.ch
 imago-studio.ch
 imago-suisse.ch
-imago-svizzera.ch
-imago-switzerland.ch
 imago-treuhand.ch
 imago-werbeagentur.ch
 imago-werbung.ch
@@ -1094,6 +1091,8 @@ imaniak.ch
 imanidianna.ch
 imanifood.ch
 imanii.ch
+imaniicare.ch
+imaniinails.ch
 imanire.ch
 imanitu.ch
 imannagarten.ch
@@ -1328,7 +1327,6 @@ imbconseils.ch
 imbebbisyweb.ch
 imbeck-automobile.ch
 imbeck.ch
-imbeds.ch
 imbee.ch
 imbek.ch
 imbeli.ch
@@ -1772,6 +1770,7 @@ imendoza.ch
 imenergiefluss.ch
 imengineering.ch
 imenik.ch
+imenketata.ch
 imens.ch
 imension.ch
 imentum.ch
@@ -1920,6 +1919,7 @@ imfeld-hua-hin.ch
 imfeld-immo.ch
 imfeld-immobilien.ch
 imfeld-landmaschinen.ch
+imfeld-partner-bau.ch
 imfeld-partner-schreinerei.ch
 imfeld-partner.ch
 imfeld-photography.ch
@@ -1986,6 +1986,7 @@ imflussbleiben.ch
 imflussdeslebens.ch
 imflussjh.ch
 imflussleben.ch
+imflussmitrahel.ch
 imflusss.ch
 imflusssein.ch
 imflusswandel.ch
@@ -2024,7 +2025,6 @@ imga.ch
 imgaertli.ch
 imgaessli.ch
 imgajeed.ch
-imgame.ch
 imgar.ch
 imgarten-imfeld.ch
 imgarten.ch
@@ -2361,6 +2361,7 @@ imint.ch
 iminternet.ch
 iminvest-holding.ch
 iminvest.ch
+imio.ch
 imion.ch
 imios.ch
 imiplus.ch
@@ -2597,6 +2598,7 @@ imkereignaedinger.ch
 imkereihauswirth.ch
 imkereiheller.ch
 imkereihoegger.ch
+imkereihorber.ch
 imkereijenni.ch
 imkereikehl.ch
 imkereikipfer.ch
@@ -2948,6 +2950,7 @@ immenhof.ch
 immenliebe.ch
 immens.ch
 immense-ag.ch
+immensee-spielgruppe.ch
 immensee.ch
 immenseecity.ch
 immensio-med.ch
@@ -3442,8 +3445,6 @@ immo-boutique.ch
 immo-bove.ch
 immo-box.ch
 immo-braendle.ch
-immo-brain.ch
-immo-brains.ch
 immo-brand.ch
 immo-branding.ch
 immo-bridge.ch
@@ -3458,7 +3459,6 @@ immo-bs.ch
 immo-bucher.ch
 immo-buehler.ch
 immo-buehlmann.ch
-immo-bueler.ch
 immo-buerge.ch
 immo-buha.ch
 immo-building-gmbh.ch
@@ -3679,11 +3679,11 @@ immo-fribourg.ch
 immo-frick.ch
 immo-fricktal.ch
 immo-fuchs.ch
+immo-fuerst.ch
 immo-funding.ch
 immo-fundus.ch
 immo-furrer.ch
 immo-g.ch
-immo-galerie.ch
 immo-gantrisch.ch
 immo-gap.ch
 immo-garantie.ch
@@ -3825,6 +3825,7 @@ immo-job.ch
 immo-jobs-basel.ch
 immo-jobs.ch
 immo-juillerat.ch
+immo-jungfrau.ch
 immo-jura-suisse.ch
 immo-jura.ch
 immo-juristen.ch
@@ -4074,6 +4075,7 @@ immo-peggy.ch
 immo-pep.ch
 immo-perla.ch
 immo-pet.ch
+immo-pfister.ch
 immo-phoenix.ch
 immo-phone.ch
 immo-photos.ch
@@ -4092,7 +4094,6 @@ immo-plattformen.ch
 immo-plus-s.ch
 immo-plus.ch
 immo-point.ch
-immo-pollinger.ch
 immo-poly-servicesag.ch
 immo-pool-ag.ch
 immo-pool.ch
@@ -4133,6 +4134,7 @@ immo-quality.ch
 immo-quest.ch
 immo-quick.ch
 immo-r.ch
+immo-radar.ch
 immo-radius.ch
 immo-rado.ch
 immo-rail.ch
@@ -4565,6 +4567,7 @@ immo1a.ch
 immo1prozent.ch
 immo2.ch
 immo2000.ch
+immo2026.ch
 immo21.ch
 immo21ag.ch
 immo23-6.ch
@@ -4723,6 +4726,7 @@ immoallianz.ch
 immoallroundcare.ch
 immoallrounding.ch
 immoalp.ch
+immoalpen.ch
 immoalpes.ch
 immoalpha.ch
 immoalpha24.ch
@@ -4852,6 +4856,7 @@ immobau.ch
 immobau4u.ch
 immobau4you.ch
 immobauag.ch
+immobauberatung.ch
 immobauegerkingen.ch
 immobaufach.ch
 immobaugeneral.ch
@@ -4863,6 +4868,7 @@ immobaumann.ch
 immobaumberger.ch
 immobaume.ch
 immobaupartner-ag.ch
+immobaupartner.ch
 immobauplus.ch
 immobaur.ch
 immobauservice.ch
@@ -4940,6 +4946,7 @@ immobhend.ch
 immobi-concept.ch
 immobi.ch
 immobi24.ch
+immobible.ch
 immobickel.ch
 immobiclean.ch
 immobid.ch
@@ -4972,6 +4979,7 @@ immobilder.ch
 immobildung.ch
 immobile.ch
 immobilecek.ch
+immobilen-bau.ch
 immobilen.ch
 immobilenberatung.ch
 immobiler.ch
@@ -5071,6 +5079,7 @@ immobilie-luzern.ch
 immobilie-mieten.ch
 immobilie-mittelland.ch
 immobilie-olten.ch
+immobilie-online-bewerten.ch
 immobilie-online.ch
 immobilie-polen.ch
 immobilie-privat-verkaufen.ch
@@ -5492,7 +5501,6 @@ immobilien-miteigentumer.ch
 immobilien-mittelland.ch
 immobilien-montenegro.ch
 immobilien-moor.ch
-immobilien-moser.ch
 immobilien-mueller.ch
 immobilien-muoshof.ch
 immobilien-muri.ch
@@ -5579,7 +5587,6 @@ immobilien-report.ch
 immobilien-reporter.ch
 immobilien-richtig-verkaufen.ch
 immobilien-ring.ch
-immobilien-roemer.ch
 immobilien-rotkorn.ch
 immobilien-rufer.ch
 immobilien-ruh.ch
@@ -5837,7 +5844,6 @@ immobilienambord.ch
 immobilienamsee.ch
 immobilienamzuerichsee.ch
 immobilienamzuerisee.ch
-immobilienanalyse-zuerich.ch
 immobilienanalyse.ch
 immobilienanalysen.ch
 immobilienanbieter.ch
@@ -5908,6 +5914,7 @@ immobilienbewertung-basel-malivo.ch
 immobilienbewertung-basel.ch
 immobilienbewertung-bern-solothurn.ch
 immobilienbewertung-bern.ch
+immobilienbewertung-direkt.ch
 immobilienbewertung-graubuenden.ch
 immobilienbewertung-herter.ch
 immobilienbewertung-immolution.ch
@@ -5926,6 +5933,7 @@ immobilienbewertung.ch
 immobilienbewertung24.ch
 immobilienbewertungbasel.ch
 immobilienbewertungbern.ch
+immobilienbewertungen-bern.ch
 immobilienbewertungen-online.ch
 immobilienbewertungen-ostschweiz.ch
 immobilienbewertungen-sanktgallen.ch
@@ -6004,6 +6012,7 @@ immobiliendirekt.ch
 immobiliendiscover.ch
 immobiliendisplay.ch
 immobiliendoc.ch
+immobiliendock.ch
 immobiliendoktor.ch
 immobiliendoku.ch
 immobiliendokumentation.ch
@@ -6058,6 +6067,7 @@ immobilienfonds.ch
 immobilienforum-zuerich.ch
 immobilienfoto-schweiz.ch
 immobilienfoto.ch
+immobilienfotogarf.ch
 immobilienfotograf-basel.ch
 immobilienfotograf-schweiz.ch
 immobilienfotograf-zuerich.ch
@@ -6086,7 +6096,6 @@ immobiliengate.ch
 immobiliengateway.ch
 immobiliengeisser.ch
 immobiliengeist.ch
-immobiliengenf.ch
 immobiliengerber.ch
 immobiliengeschichten.ch
 immobiliengesellschaft-schweiz.ch
@@ -6095,6 +6104,7 @@ immobiliengesellschaften.ch
 immobiliengespraech.ch
 immobiliengespraeche-sg.ch
 immobiliengespraeche.ch
+immobiliengewinnsteuer.ch
 immobiliengipfel.ch
 immobilienglarnerland.ch
 immobilienglueck.ch
@@ -6374,6 +6384,7 @@ immobilienmarktplatz.ch
 immobilienmarktschweiz.ch
 immobilienmarktwallis.ch
 immobilienmarktwert-schweiz.ch
+immobilienmarktwert.ch
 immobilienmarktwertschweiz.ch
 immobilienmarktzug.ch
 immobilienmedia.ch
@@ -6506,7 +6517,6 @@ immobiliensafari.ch
 immobiliensanierung.ch
 immobiliensargans.ch
 immobilienscan.ch
-immobilienschadenservice.ch
 immobilienschaetzen.ch
 immobilienschaetzer.ch
 immobilienschaetzeraargau.ch
@@ -6720,6 +6730,8 @@ immobilienwelti.ch
 immobilienwerbung.ch
 immobilienwerkstatt.ch
 immobilienwert-basel.ch
+immobilienwert-berechnen.ch
+immobilienwert-rechner.ch
 immobilienwert-saeuliamt.ch
 immobilienwert-schweiz.ch
 immobilienwert-tessin.ch
@@ -6730,6 +6742,7 @@ immobilienwerte.ch
 immobilienwertermittlung.ch
 immobilienwertgutachten.ch
 immobilienwertonline.ch
+immobilienwertrechner.ch
 immobilienwertschaetzung.ch
 immobilienwirtschaft.ch
 immobilienwissen-schweiz.ch
@@ -6880,6 +6893,7 @@ immobilier-passion.ch
 immobilier-payerne.ch
 immobilier-petit-saconnex.ch
 immobilier-plan-les-ouates.ch
+immobilier-plus.ch
 immobilier-ponzo.ch
 immobilier-ppe.ch
 immobilier-pregny-chambesy.ch
@@ -6924,7 +6938,6 @@ immobilier-veyrier.ch
 immobilier-vieille-ville.ch
 immobilier-vs.ch
 immobilier-weidner.ch
-immobilier-zimmermann.ch
 immobilier.ch
 immobilier24.ch
 immobilier360.ch
@@ -7146,8 +7159,6 @@ immobox.ch
 immobox24.ch
 immoboyscout.ch
 immobplus.ch
-immobrain.ch
-immobrains.ch
 immobrand.ch
 immobrandi.ch
 immobrechbuehl.ch
@@ -7381,7 +7392,6 @@ immocoop.ch
 immocop.ch
 immocor.ch
 immocord.ch
-immocore-suisse.ch
 immocore.ch
 immocorner-handel.ch
 immocorner.ch
@@ -7652,6 +7662,7 @@ immofacilityplus.ch
 immofactor.ch
 immofactory.ch
 immofacts.ch
+immofaden.ch
 immofain.ch
 immofair.ch
 immofairmittler.ch
@@ -7820,6 +7831,7 @@ immofuhrer.ch
 immoful.ch
 immofun.ch
 immofundus.ch
+immofurkan.ch
 immofurter.ch
 immofusion.ch
 immofute.ch
@@ -7837,6 +7849,7 @@ immogalaxy.ch
 immogalerie.ch
 immogallery.ch
 immogambarogno.ch
+immogant.ch
 immogantrisch.ch
 immogap.ch
 immogarage.ch
@@ -8920,6 +8933,7 @@ immoproservice.ch
 immoprospectimmo.ch
 immoprotokoll.ch
 immoprovider.ch
+immoprozent.ch
 immoprozessor.ch
 immoprs.ch
 immops.ch
@@ -8951,6 +8965,7 @@ immor3.ch
 immora-ag.ch
 immora.ch
 immoracare360.ch
+immoradar.ch
 immoradar24.ch
 immoradius.ch
 immorais.ch
@@ -8961,6 +8976,7 @@ immorand.ch
 immorane.ch
 immorango.ch
 immorank.ch
+immoranking.ch
 immorapido.ch
 immorare.ch
 immorat.ch
@@ -9079,6 +9095,7 @@ immortalsphere.ch
 immortels-film.ch
 immorudimentis.ch
 immorufer.ch
+immorun.ch
 immorundgang.ch
 immoruralfrance.ch
 immorusca.ch
@@ -9294,6 +9311,7 @@ immosoleco.ch
 immosoleil.ch
 immosolid.ch
 immosolis.ch
+immosolist.ch
 immosoll.ch
 immosolo.ch
 immosolothurn.ch
@@ -9452,6 +9470,7 @@ immosystems.ch
 immot.ch
 immot9.ch
 immota.ch
+immotab.ch
 immotable.ch
 immotaf.ch
 immotag.ch
@@ -9649,6 +9668,7 @@ immotwins.ch
 immotwister.ch
 immouna.ch
 immoundbau.ch
+immoundpartner.ch
 immounic-sa.ch
 immounic.ch
 immounion.ch
@@ -9711,7 +9731,6 @@ immoventis.ch
 immoventix.ch
 immoventum.ch
 immoventura.ch
-immoveo.ch
 immoveointernational.ch
 immover.ch
 immovera.ch
@@ -9750,6 +9769,7 @@ immovermittlung24.ch
 immovero.ch
 immovers.ch
 immoversa.ch
+immoverse.ch
 immoversicherung.ch
 immoversteigerung.ch
 immoversum.ch
@@ -10075,6 +10095,7 @@ immozurfluh.ch
 immozuri.ch
 immozurich.ch
 immozwahlen.ch
+immozyklus.ch
 immozzly.ch
 immp.ch
 immpact.ch
@@ -10094,7 +10115,6 @@ immso.ch
 immspazio.ch
 immswiss.ch
 immu-boost.ch
-immu.ch
 immubook.ch
 immuboost.ch
 immucura.ch
@@ -10141,6 +10161,7 @@ immunemove.ch
 immuneprotect.ch
 immuneshop.ch
 immunete.ch
+immunexa.ch
 immunglobulin.ch
 immuni.ch
 immunida.ch
@@ -10235,6 +10256,7 @@ immuntherapie-dr-spengler.ch
 immuntherapie-info.ch
 immuntherapie-krebs.ch
 immuntherapie-spengler.ch
+immuntherapie.ch
 immunvia.ch
 immunwerkstatt.ch
 immur.ch
@@ -10387,6 +10409,7 @@ imoha-ag.ch
 imoha.ch
 imohemberg.ch
 imohub.ch
+imoi.ch
 imoke.ch
 imola-cars.ch
 imola.ch
@@ -10572,6 +10595,10 @@ impa.ch
 impaa.ch
 impac-software.ch
 impac.ch
+impacct-consulting.ch
+impacct-esg.ch
+impacct-services-management.ch
+impacct-services.ch
 impacct.ch
 impace.ch
 impack.ch
@@ -10655,8 +10682,6 @@ impact-initiatives.ch
 impact-interim.ch
 impact-invest.ch
 impact-investing.ch
-impact-investment.ch
-impact-investments.ch
 impact-investor-day.ch
 impact-investors-day.ch
 impact-jeunes.ch
@@ -10970,6 +10995,7 @@ impactspace.ch
 impactspeaking.ch
 impactsport.ch
 impactsports.ch
+impactsportsbasel.ch
 impactstation.ch
 impactstudio.ch
 impactsuisse.ch
@@ -11661,7 +11687,6 @@ implante.ch
 implanteer.ch
 implantesdentariosportugal.ch
 implantexpert.ch
-implantflow.ch
 implantfoundation.ch
 implantgeneve.ch
 implantica.ch
@@ -12016,6 +12041,7 @@ impot.ch
 impotaforfait.ch
 impotai.ch
 impotax.ch
+impotclic.ch
 impotdapresladepense.ch
 impotent.ch
 impotenz-behandeln.ch
@@ -12261,6 +12287,7 @@ impressnails.ch
 impresso-project.ch
 impressolabs.ch
 impressr.ch
+impressum-adresse.ch
 impressum-be.ch
 impressum-bern.ch
 impressum-erstellen.ch
@@ -12270,6 +12297,8 @@ impressum-ost.ch
 impressum-service.ch
 impressum-vaud.ch
 impressum.ch
+impressumadresse.ch
+impressumsadresse.ch
 impressumservice.ch
 impressumsgenerator.ch
 impressumvaud.ch
@@ -12361,6 +12390,7 @@ imprimerie-schmid.ch
 imprimerie-sekar.ch
 imprimerie-suisse.ch
 imprimerie-typo.ch
+imprimerie-valais.ch
 imprimerie-vaud.ch
 imprimerie-vb.ch
 imprimerie-villiere.ch
@@ -12481,6 +12511,7 @@ impro-spieler.ch
 impro-stein.ch
 impro-studio.ch
 impro-suisse.ch
+impro-teambuilding.ch
 impro-theater.ch
 impro-theatre.ch
 impro-trainer.ch
@@ -12675,6 +12706,8 @@ improvisation-am-piano.ch
 improvisation.ch
 improvisations-theater.ch
 improvisationstheater-miteinander.ch
+improvisationstheater.ch
+improvisationstraining.ch
 improvisatrice.ch
 improvisatrices.ch
 improvise.ch
@@ -13173,6 +13206,7 @@ imrgsaintcity.ch
 imrgsurental.ch
 imrgvs.ch
 imrgzurich.ch
+imrh.ch
 imrhythmusdernatur.ch
 imri.ch
 imrichbit.ch
@@ -13443,6 +13477,7 @@ imtesys.ch
 imtext.ch
 imtf-devops.ch
 imtf.ch
+imthal.ch
 imthelis.ch
 imthomasgarten19.ch
 imthuner.ch
@@ -13598,6 +13633,7 @@ imwaldrausch.ch
 imwaldsein.ch
 imwall.ch
 imwandel.ch
+imwandelbegleitet.ch
 imwandelsein.ch
 imwasenboden.ch
 imwasser.ch

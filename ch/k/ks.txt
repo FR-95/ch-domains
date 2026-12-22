@@ -173,6 +173,7 @@ ksab.ch
 ksacloud.ch
 ksadigital.ch
 ksadvisory.ch
+ksaesthetics.ch
 ksafe.ch
 ksag-ict.ch
 ksag-insurance.ch
@@ -252,6 +253,7 @@ ksboden.ch
 ksbodenbelaege.ch
 ksbox.ch
 ksbphysik.ch
+ksbr.ch
 ksbsicherheit.ch
 ksbsj.ch
 ksbtest.ch
@@ -330,6 +332,7 @@ ksdataexperten.ch
 ksdataprint.ch
 ksdatawerk.ch
 ksdc.ch
+ksdconsulting.ch
 ksdesign.ch
 ksdirect.ch
 ksdirekt.ch
@@ -512,6 +515,7 @@ kskholding.ch
 kskin.ch
 kskincare.ch
 kskk.ch
+ksklimatech.ch
 kskmedicalpersonal.ch
 ksknowhow.ch
 kskosmetik.ch
@@ -598,6 +602,7 @@ ksmversicherung.ch
 ksmversicherungen.ch
 ksmz.ch
 ksn-ag.ch
+ksn-group.ch
 ksn.ch
 ksn8.ch
 ksnadvisory.ch
@@ -671,6 +676,7 @@ kspwinti.ch
 kspz-ai.ch
 ksq.ch
 ksquared.ch
+ksquitieri.ch
 ksr-ar.ch
 ksr-avocats.ch
 ksr-cpr.ch
@@ -835,7 +841,6 @@ ksuite-test13.ch
 ksuite-test14.ch
 ksuite-test15.ch
 ksuite.ch
-ksuitetestseb.ch
 ksumi.ch
 ksuntergaeu.ch
 ksuo.ch

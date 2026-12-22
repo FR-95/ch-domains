@@ -29,6 +29,7 @@ sf-drs.ch
 sf-elektroplanung.ch
 sf-energie.ch
 sf-energieberatung.ch
+sf-engineering.ch
 sf-event-rent.ch
 sf-events.ch
 sf-facilityservices.ch
@@ -105,6 +106,7 @@ sf-software.ch
 sf-steuerung.ch
 sf-swiss.ch
 sf-t.ch
+sf-tech-engineering.ch
 sf-tech.ch
 sf-test.ch
 sf-tg.ch
@@ -391,6 +393,7 @@ sfelix.ch
 sfengineering.ch
 sfep.ch
 sfer.ch
+sfera-automobile.ch
 sfera-contract.ch
 sfera-luna.ch
 sfera.ch
@@ -409,8 +412,10 @@ sferamar.ch
 sferanera.ch
 sferarossa.ch
 sferashop.ch
+sferaverso.ch
 sferavino.ch
 sferax.ch
+sfere.ch
 sfergo.ch
 sferic.ch
 sferis-rail.ch
@@ -480,7 +485,6 @@ sfgaargau.ch
 sfgairolo.ch
 sfgam.ch
 sfgame.ch
-sfgarage.ch
 sfgarbedocastione.ch
 sfgass.ch
 sfgb-b.ch
@@ -575,7 +579,6 @@ sfidafracomunicoop.ch
 sfidami.ch
 sfide.ch
 sfidp.ch
-sfig.ch
 sfigroup.ch
 sfihealth.ch
 sfil.ch
@@ -587,6 +590,7 @@ sfilter.ch
 sfim.ch
 sfimmo.ch
 sfin.ch
+sfinance.ch
 sfinances.ch
 sfinanz.ch
 sfinc.ch
@@ -606,7 +610,6 @@ sfit.ch
 sfithonex.ch
 sfits.ch
 sfix.ch
-sfizi-delizie.ch
 sfizio.ch
 sfizipartenopeilugano.ch
 sfj-ajs.ch
@@ -830,6 +833,7 @@ sfriedli.ch
 sfriedri.ch
 sfrj.ch
 sfrl.ch
+sfrpro.ch
 sfrs.ch
 sfrt.ch
 sfrugu.ch
@@ -848,6 +852,7 @@ sfs-eshop.ch
 sfs-financialservices.ch
 sfs-fischer.ch
 sfs-group.ch
+sfs-haustechnik.ch
 sfs-innerschweiz.ch
 sfs-law.ch
 sfs-lehre.ch
@@ -1002,6 +1007,7 @@ sfvg.ch
 sfvhz.ch
 sfvi.ch
 sfvideos.ch
+sfvion.ch
 sfvision.ch
 sfvk.ch
 sfvmarch.ch

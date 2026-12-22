@@ -1,7 +1,9 @@
 ax-aerogroup.ch
+ax-agency.ch
 ax-alp.ch
 ax-arch.ch
 ax-clean.ch
+ax-community.ch
 ax-dashboard.ch
 ax-elektro.ch
 ax-energy.ch
@@ -15,11 +17,14 @@ ax-industries.ch
 ax-legal.ch
 ax-line.ch
 ax-logistik.ch
+ax-media.ch
 ax-ox.ch
 ax-ph.ch
 ax-private.ch
 ax-q.ch
+ax-report.ch
 ax-road.ch
+ax-schweiz.ch
 ax-server.ch
 ax-sites.ch
 ax-track.ch
@@ -229,6 +234,7 @@ axadrivingexperience.ch
 axafit.ch
 axaflex.ch
 axag.ch
+axagency.ch
 axahealth.ch
 axahorizon.ch
 axai.ch
@@ -425,6 +431,7 @@ axciel.ch
 axcion.ch
 axcode.ch
 axcom.ch
+axcommunity.ch
 axcon.ch
 axcor.ch
 axcord.ch
@@ -474,6 +481,7 @@ axeandcompany.ch
 axeaneapi.ch
 axeasante.ch
 axeba.ch
+axebafms.ch
 axebrand.ch
 axecapital.ch
 axecasino-ch.ch
@@ -535,7 +543,6 @@ axelbrog.ch
 axelbrumm.ch
 axelbus.ch
 axelbutikofer.ch
-axelcaper.ch
 axelcare-consultation-dietetique.ch
 axelcare-nutrition-a-domicile.ch
 axelcare-partenaire.ch
@@ -638,6 +645,7 @@ axenfels.ch
 axenfelsia.ch
 axenia.ch
 axenightlife.ch
+axenio-digital.ch
 axenio.ch
 axenion.ch
 axenita.ch
@@ -725,7 +733,6 @@ axero.ch
 axeroo.ch
 axerp.ch
 axers.ch
-axers2.ch
 axers3.ch
 axerta.ch
 axerto.ch
@@ -950,6 +957,7 @@ axiobank.ch
 axiocom.ch
 axioconseils.ch
 axioconsulting.ch
+axiocy.ch
 axiodigital-sa.ch
 axiodigital.ch
 axiohm.ch
@@ -973,6 +981,7 @@ axiom-rfm.ch
 axiom-signature.ch
 axiom-sport.ch
 axiom-tech.ch
+axiom-thinktank.ch
 axiom.ch
 axioma.ch
 axiomag.ch
@@ -1015,6 +1024,7 @@ axiomtec-dev.ch
 axiomtec-software.ch
 axiomtechnologies.ch
 axiomtek.ch
+axiomthinktank.ch
 axiomtrading.ch
 axiomventures.ch
 axiomwebstudio.ch
@@ -1075,6 +1085,7 @@ axipath.ch
 axipedia.ch
 axiphias.ch
 axiphonic.ch
+axipilote.ch
 axipro.ch
 axiq.ch
 axira.ch
@@ -1084,6 +1095,7 @@ axirion.ch
 axirionfashion.ch
 axirisk.ch
 axiro.ch
+axirorobotics.ch
 axiros.ch
 axirotech.ch
 axis-aesch.ch
@@ -1222,6 +1234,7 @@ axlr-transmissions.ch
 axlr.ch
 axlroa.ch
 axm-aesthetic.ch
+axm-workhsop.ch
 axm.ch
 axmac.ch
 axmail.ch
@@ -1231,6 +1244,7 @@ axmann.ch
 axmanngartenbach.ch
 axmass.ch
 axmax-holding.ch
+axmedia.ch
 axmen.ch
 axmof.ch
 axmrent.ch
@@ -1254,7 +1268,6 @@ axodevlabs.ch
 axodo.ch
 axoft.ch
 axoim.ch
-axoit.ch
 axol.ch
 axola.ch
 axolia.ch
@@ -1273,6 +1286,7 @@ axolotlag.ch
 axolotlfutter.ch
 axolotls.ch
 axolotlshop.ch
+axolserver.ch
 axolute.ch
 axom.ch
 axoma.ch
@@ -1457,7 +1471,9 @@ axr.ch
 axrace-kinderfahrzeuge.ch
 axrace-spielwaren.ch
 axrato.ch
+axready.ch
 axreinigungen.ch
+axreport.ch
 axres.ch
 axro.ch
 axryp.ch

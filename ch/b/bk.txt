@@ -1,5 +1,6 @@
 bk-1901.ch
 bk-2026.ch
+bk-acme.ch
 bk-ag.ch
 bk-anwaelte.ch
 bk-app.ch
@@ -76,7 +77,6 @@ bk-laluna.ch
 bk-landtechnik.ch
 bk-law.ch
 bk-licht.ch
-bk-line.ch
 bk-lumineteco.ch
 bk-madetswil.ch
 bk-maler.ch
@@ -248,6 +248,7 @@ bkd-kompetenzraster-ktbern.ch
 bkd.ch
 bkdata.ch
 bkdaten.ch
+bkdb-kbch.ch
 bkdesk.ch
 bkdirekt.ch
 bkdr.ch
@@ -340,6 +341,7 @@ bkipfer.ch
 bkit.ch
 bkitchen.ch
 bkitsolutions.ch
+bkj-beromuenster.ch
 bkj.ch
 bkjardinage.ch
 bkjm.ch
@@ -499,6 +501,7 @@ bkpwr.ch
 bkpzd.ch
 bkpzh.ch
 bkq.ch
+bkr-engineering.ch
 bkr-schweiz.ch
 bkr.ch
 bkra.ch
@@ -534,6 +537,7 @@ bksanitaire.ch
 bksautomobile.ch
 bksbauelemente.ch
 bksbg.ch
+bksc.ch
 bkschweiz.ch
 bkseniorenberatung.ch
 bkservice.ch

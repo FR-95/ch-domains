@@ -95,6 +95,7 @@ vr-public.ch
 vr-punkt.ch
 vr-race.ch
 vr-racing.ch
+vr-ralffeisen.ch
 vr-re-bank.ch
 vr-re.ch
 vr-real-estate.ch
@@ -222,6 +223,7 @@ vrap-agency.ch
 vrap.ch
 vrapca.ch
 vrapciste-verein.ch
+vrapcistekulturzentrum.ch
 vrart.ch
 vrasiah.ch
 vraspir.ch
@@ -243,6 +245,7 @@ vrbe.ch
 vrberatungen.ch
 vrbike.ch
 vrbikes.ch
+vrbimmo.ch
 vrbk.ch
 vrbm.ch
 vrbo.ch
@@ -467,7 +470,6 @@ vrguide.ch
 vrgverlag.ch
 vrgworld.ch
 vrgz.ch
-vrha.ch
 vrhandbuch.ch
 vrhandling.ch
 vrhaushalt.ch
@@ -622,7 +624,6 @@ vroomwerk.ch
 vrooomy.ch
 vroot.ch
 vropen.ch
-vroql.ch
 vrossier.ch
 vrotown.ch
 vroum-rent-a-car.ch
@@ -711,6 +712,7 @@ vrsy.ch
 vrt-cours.ch
 vrt-fahrschule.ch
 vrt-fs.ch
+vrt-rallye.ch
 vrt.ch
 vrtacic.ch
 vrtag.ch

@@ -263,6 +263,7 @@ urban-axe.ch
 urban-axes.ch
 urban-baba.ch
 urban-bassics.ch
+urban-bazaar.ch
 urban-beat.ch
 urban-beauty.ch
 urban-bike.ch
@@ -549,7 +550,6 @@ urbanboxes.ch
 urbanbraun.ch
 urbanbreeze.ch
 urbanbricolage.ch
-urbanbrightstore.ch
 urbanbroger.ch
 urbancamp.ch
 urbancapital.ch
@@ -871,6 +871,7 @@ urbanistik.ch
 urbanistin.ch
 urbanit.ch
 urbanita-projects.ch
+urbanita.ch
 urbanitartufi.ch
 urbanitas.ch
 urbanite.ch
@@ -1003,7 +1004,6 @@ urbanpet.ch
 urbanpharm.ch
 urbanphotalking.ch
 urbanphoto.ch
-urbanphotographies.ch
 urbanpicnic.ch
 urbanpigeons.ch
 urbanpixel.ch
@@ -1367,6 +1367,7 @@ urchigerbergkaese-wittwer.ch
 urchigerbergkaese.ch
 urchigerbergspitzenkaese.ch
 urchigs-terbil.ch
+urchigundecht.ch
 urchlaus.ch
 urchraft.ch
 urchrueter.ch
@@ -1474,6 +1475,7 @@ urechtreuhand.ch
 urechvonbrunegg.ch
 ureco.ch
 urei.ch
+ureigenerweg-mit-pferden.ch
 ureigenwerden.ch
 ureiki.ch
 urekar-innenausbau.ch
@@ -1572,6 +1574,7 @@ urgence-dentiste.ch
 urgence-dents.ch
 urgence-dermatologie-geneve.ch
 urgence-dos.ch
+urgence-garage.ch
 urgence-guepes.ch
 urgence-habitat.ch
 urgence-herisson.ch
@@ -1739,7 +1742,11 @@ urglas.ch
 urglass.ch
 urgluet.ch
 urgmues.ch
+urgo-participation.ch
+urgo-participations.ch
 urgo.ch
+urgoparticipation.ch
+urgoparticipations.ch
 urgr8.ch
 urgrevision.ch
 urgrid.ch
@@ -1769,6 +1776,7 @@ urheberrecht.ch
 urheberrechte.ch
 urheberrechtsgesetz.ch
 urheberrechtsrevision.ch
+urheberrechtsschutz-schweiz.ch
 urheberrechtsverletzung.ch
 urheberrechtsverordnung.ch
 urheberunrecht.ch
@@ -1830,7 +1838,6 @@ uri-ticker.ch
 uri-tier.ch
 uri-total.ch
 uri-tourismus.ch
-uri-triathlon.ch
 uri-wahlen.ch
 uri-werbung.ch
 uri-west.ch
@@ -1914,14 +1921,12 @@ urig-leibstadt.ch
 urig-leutwil.ch
 urig-marchhoefe.ch
 urig-maschwanden.ch
-urig-morschach.ch
 urig-naturprojekt-phoenix.ch
 urig-nuerensdorf.ch
 urig-nueri.ch
 urig-obers-langetetal.ch
 urig-region-frienisberg.ch
 urig-ruswil.ch
-urig-saanen.ch
 urig-sachseln.ch
 urig-schafisheim.ch
 urig-schwyz.ch
@@ -1951,7 +1956,6 @@ uriginal.ch
 uriginell.ch
 uriglanz.ch
 urigs.ch
-urigsaanen.ch
 urigsteffisburg.ch
 urigthun.ch
 urigumuri.ch
@@ -2074,6 +2078,7 @@ uriwohnungen.ch
 urizar.ch
 uriziegele.ch
 urj.ch
+urja.ch
 urjobs.ch
 urjoyce.ch
 urjuuz.ch
@@ -2096,6 +2101,7 @@ urknall-kisam.ch
 urknall.ch
 urkorn.ch
 urkornstueberl.ch
+urkraft-9.ch
 urkraft-brehm.ch
 urkraft-coaching.ch
 urkraft-gaps.ch
@@ -2112,6 +2118,7 @@ urkraftdernatur.ch
 urkraftleben.ch
 urkraftmentorin.ch
 urkraftmindset.ch
+urkraftpfad.ch
 urkraftpur.ch
 urkraftquelle.ch
 urkrafttrommeln.ch
@@ -2712,6 +2719,7 @@ urobotique.ch
 urobox.ch
 urobuddies.ch
 urobuelach.ch
+urocampus.ch
 urocare.ch
 urocell.ch
 urocenter-lausanne.ch
@@ -3171,7 +3179,6 @@ urozo.ch
 urozug.ch
 urozyt.ch
 urp-group.ch
-urp-location.ch
 urp.ch
 urparty.ch
 urpatschifig.ch
@@ -3390,6 +3397,7 @@ urs-wyder.ch
 urs-wyler.ch
 urs.ch
 urs2023.ch
+ursa-for-kids.ch
 ursa-major.ch
 ursa-swiss.ch
 ursa.ch
@@ -3410,6 +3418,7 @@ ursae.ch
 ursaebersold.ch
 ursaeschbach.ch
 ursaffolter.ch
+ursaforkids.ch
 ursagner.ch
 ursalbisser.ch
 ursalies.ch
@@ -4615,6 +4624,7 @@ urus.ch
 uruschi.ch
 urushi-lack.ch
 urushi.ch
+urushishop.ch
 urusmieten.ch
 urut.ch
 uruz.ch

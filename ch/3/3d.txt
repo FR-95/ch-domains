@@ -128,6 +128,7 @@
 3d-druck.ch
 3d-druckag.ch
 3d-druckauftrag.ch
+3d-druckdesign.ch
 3d-druckdienstleister.ch
 3d-drucken.ch
 3d-drucker-haendler.ch
@@ -322,7 +323,6 @@
 3d-musik.ch
 3d-net.ch
 3d-news.ch
-3d-niels.ch
 3d-now.ch
 3d-objekt.ch
 3d-one.ch
@@ -505,6 +505,7 @@
 3d-workshop.ch
 3d-workshops.ch
 3d-world.ch
+3d-wunder.ch
 3d-zahn.ch
 3d-zaugg.ch
 3d-zeichnen.ch
@@ -569,6 +570,7 @@
 3db.ch
 3dbaby.ch
 3dbabybauch.ch
+3dbaits.ch
 3dbaptistaprinting.ch
 3dbaron.ch
 3dbase.ch
@@ -627,6 +629,7 @@
 3dchecks.ch
 3dchocolat.ch
 3dchocolate.ch
+3dchprint.ch
 3dcities.ch
 3dcity.ch
 3dclean.ch
@@ -842,6 +845,7 @@
 3dgr.ch
 3dgrafik.ch
 3dgraphic.ch
+3dgraphics.ch
 3dgravur.ch
 3dgrende.ch
 3dgroup.ch
@@ -856,6 +860,7 @@
 3dhausdesign.ch
 3dheritage.ch
 3dhomelab.ch
+3dhomeprint.ch
 3dhotel.ch
 3dhousedesign.ch
 3dhouseofdreams.ch
@@ -969,6 +974,7 @@
 3dmaster.ch
 3dmatmag.ch
 3dmatrix.ch
+3dmatteo.ch
 3dmaus.ch
 3dmconcept.ch
 3dmd.ch
@@ -1017,6 +1023,7 @@
 3dnova.ch
 3dnow.ch
 3dntech.ch
+3dnutzen.ch
 3dobj.ch
 3dobjekt.ch
 3docean.ch
@@ -1066,6 +1073,7 @@
 3dplanet.ch
 3dplanovi.ch
 3dplanung.ch
+3dplayground.ch
 3dplotfactory.ch
 3dplus.ch
 3dpnet.ch
@@ -1092,7 +1100,6 @@
 3dprint4u.ch
 3dprintall.ch
 3dprintbros.ch
-3dprinted.ch
 3dprinted4you.ch
 3dprintedshoes.ch
 3dprinter-discountstore.ch
@@ -1211,6 +1218,7 @@
 3dservice.ch
 3dservices.ch
 3dsessions.ch
+3dshape.ch
 3dshark.ch
 3dshop.ch
 3dshow.ch
@@ -1238,6 +1246,7 @@
 3dspecialist.ch
 3dspektrum.ch
 3dspezialist.ch
+3dspielplatz.ch
 3dsplus.ch
 3dspro.ch
 3dsquare.ch
@@ -1259,7 +1268,6 @@
 3dsv.ch
 3dswiss-dental.ch
 3dswissam.ch
-3dswissdesign.ch
 3dswissdruck.ch
 3dswissmed.ch
 3dswissschoggi.ch
@@ -1268,7 +1276,6 @@
 3dswitzerland.ch
 3dsystem.ch
 3dsystemconfiguration.ch
-3dsystems.ch
 3dt.ch
 3dtanner.ch
 3dtaster.ch
@@ -1350,6 +1357,7 @@
 3dworks.ch
 3dworld.ch
 3dws.ch
+3dwunder.ch
 3dxpert.ch
 3dxprt.ch
 3dxs.ch

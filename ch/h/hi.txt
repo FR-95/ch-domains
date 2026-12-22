@@ -27,6 +27,7 @@ hi-dent.ch
 hi-dental.ch
 hi-design.ch
 hi-dev.ch
+hi-doctor.ch
 hi-dog.ch
 hi-domotique.ch
 hi-eg.ch
@@ -37,6 +38,7 @@ hi-energy.ch
 hi-etudes-pv.ch
 hi-expert.ch
 hi-fa.ch
+hi-fi-records.ch
 hi-fi.ch
 hi-finity.ch
 hi-fish.ch
@@ -175,7 +177,6 @@ hiag-balkone.ch
 hiag-geneve.ch
 hiag-handel.ch
 hiag-immobilien.ch
-hiag-leman.ch
 hiag-negoce.ch
 hiag-test.ch
 hiag-zurich.ch
@@ -190,6 +191,7 @@ hian-baumaterial.ch
 hianime.ch
 hianimes.ch
 hianimetv.ch
+hiaplace.ch
 hiapply.ch
 hiarchitecturedetail.ch
 hias.ch
@@ -309,6 +311,7 @@ hibu.ch
 hibuch.ch
 hibuddy.ch
 hibuybye.ch
+hibyside.ch
 hic-basel.ch
 hic-consulting.ch
 hic-et-nunc.ch
@@ -320,7 +323,6 @@ hicab.ch
 hicad-userclub.ch
 hicafehiflow.ch
 hical.ch
-hicardi.ch
 hicarli.ch
 hicaro.ch
 hicass.ch
@@ -335,6 +337,7 @@ hicham-farah.ch
 hichem.ch
 hichert.ch
 hichri.ch
+hichur.ch
 hici-process.ch
 hiciprocess.ch
 hick.ch
@@ -399,7 +402,6 @@ hidamaridesign.ch
 hidan-group.ch
 hidangroup.ch
 hidanovic.ch
-hidarts.ch
 hidaya.ch
 hidayet-arslan.ch
 hidb.ch
@@ -474,6 +476,7 @@ hiddenlayer.ch
 hiddenline.ch
 hiddenluxury.ch
 hiddenmail.ch
+hiddenmoney.ch
 hiddenone.ch
 hiddenpath.ch
 hiddenpeak.ch
@@ -653,7 +656,6 @@ hier-kriegst-du-dein-fett-weg.ch
 hier-mieten.ch
 hier-sein.ch
 hier-spielt-die-schweiz.ch
-hier-talents.ch
 hier-tauschen-wir.ch
 hier-und-da.ch
 hier-und-dort.ch
@@ -673,7 +675,6 @@ hierarques.ch
 hieraujourdhui.ch
 hieraujourdhuidemain.ch
 hieravo.ch
-hierax.ch
 hierba.ch
 hierbas-de-ibiza.ch
 hierbas-ibicencas.ch
@@ -763,7 +764,6 @@ hiestand-bau.ch
 hiestand-bewirtschaftung.ch
 hiestand-elektro.ch
 hiestand-email.ch
-hiestand-forum.ch
 hiestand-frischdienst.ch
 hiestand-hauswartung.ch
 hiestand-parkett.ch
@@ -858,6 +858,7 @@ hifi-studio.ch
 hifi-technik.ch
 hifi-tiger.ch
 hifi-tv-moebel.ch
+hifi-tv.ch
 hifi-verkauf.ch
 hifi-werkstatt.ch
 hifi-world.ch
@@ -918,6 +919,7 @@ hifisulzer.ch
 hifiteaser.ch
 hifitest.ch
 hifituning.ch
+hifitv.ch
 hifive.ch
 hifiversand.ch
 hifivintage.ch
@@ -1054,6 +1056,7 @@ high-step.ch
 high-store.ch
 high-street.ch
 high-t.ch
+high-te.ch
 high-tea.ch
 high-tech-alm.ch
 high-tech-campus-buchs.ch
@@ -1166,7 +1169,6 @@ highend-audiopc.ch
 highend-basel.ch
 highend-brands.ch
 highend-caraudio.ch
-highend-computer.ch
 highend-galerie.ch
 highend-logistik.ch
 highend-notebook.ch
@@ -1182,7 +1184,6 @@ highendbasel.ch
 highendbrands.ch
 highendcinema.ch
 highendcompany.ch
-highendcomputer.ch
 highendcreations.ch
 highendgalerie.ch
 highendgames.ch
@@ -1265,7 +1266,6 @@ highfly-capital.ch
 highfly.ch
 highflybet-casino.ch
 highflybet.ch
-highflybet1.ch
 highflybetcasino.ch
 highflybetch.ch
 highflybetch1.ch
@@ -1590,6 +1590,7 @@ hightechcampusbuchs.ch
 hightechchirurgie.ch
 hightechcom.ch
 hightechcommunicationssagl.ch
+hightechcompany.ch
 hightechcouture.ch
 hightechhaus.ch
 hightechhub.ch
@@ -1786,6 +1787,7 @@ hika.ch
 hikaad.ch
 hikaliba.ch
 hikane.ch
+hikao.ch
 hikari-ramen.ch
 hikari-ritual.ch
 hikari-shiatsu.ch
@@ -2084,7 +2086,6 @@ hilbrink.ch
 hilburgerrealestate.ch
 hilcema.ch
 hilchenba.ch
-hilco-chemie.ch
 hilco.ch
 hilcon.ch
 hilcona-foodservice.ch
@@ -2652,7 +2653,6 @@ hillmann.ch
 hillmont.ch
 hillnet.ch
 hillnumismatics.ch
-hillo.ch
 hillproductions.ch
 hillride.ch
 hillriders.ch
@@ -2784,6 +2784,7 @@ hilsea.ch
 hilsenbeck.ch
 hilser.ch
 hilt-art.ch
+hilt-gmbh.ch
 hilt.ch
 hiltag.ch
 hiltbrand-gh.ch
@@ -2908,7 +2909,6 @@ himaj-reinigung.ch
 himaj.ch
 himajcoiffure.ch
 himajfacility.ch
-himal-yoga.ch
 himalahia.ch
 himalaja-bilder.ch
 himalaja-reisen.ch
@@ -3112,7 +3112,6 @@ himmelerdemensch.ch
 himmelerdeyoga.ch
 himmelerdig.ch
 himmelfahrt.ch
-himmelfahrtskommando.ch
 himmelfarb.ch
 himmelfenster.ch
 himmelfid.ch
@@ -3340,6 +3339,7 @@ hinden.ch
 hindenburg.ch
 hindenburgresear.ch
 hindenlang.ch
+hindenvoice.ch
 hinder-ag.ch
 hinder-asset.ch
 hinder-gmbh.ch
@@ -3377,7 +3377,6 @@ hinderling.ch
 hindermann.ch
 hindermarti.ch
 hindermhuis.ch
-hinderminder.ch
 hindermoos.ch
 hindernisbefeuerung.ch
 hindernisbeleuchtung.ch
@@ -3391,7 +3390,6 @@ hindernisfreibauen.ch
 hindernisfreie-architektur.ch
 hindernisfreie-bauten.ch
 hindernisfreie-signaletik.ch
-hindernisfreie-wohnungen.ch
 hindernisfreiearchitektur.ch
 hindernisfreiebauten.ch
 hindernisfreies-bauen.ch
@@ -3433,6 +3431,7 @@ hindu-zentrum.ch
 hindu.ch
 hindubeauty.ch
 hinduchrislam.ch
+hinducouncil.ch
 hindugemeinde.ch
 hinduism.ch
 hinduismus.ch
@@ -3548,6 +3547,7 @@ hinotori-dojo.ch
 hinotori.ch
 hinowa-arbeitsbuehnen.ch
 hinowa.ch
+hinowaparts.ch
 hinowaspareparts.ch
 hinpoc.ch
 hinreissend.ch
@@ -3637,6 +3637,7 @@ hinterengeli.ch
 hinterer-rohrberg.ch
 hinterer-rorhberg.ch
 hinterer-schweikhof.ch
+hintererkirchweg7.ch
 hintererli.ch
 hinteresgaertli.ch
 hinterewasserfallen.ch
@@ -3783,6 +3784,7 @@ hinundveg.ch
 hinundweb.ch
 hinundweg-delikatessen.ch
 hinundweg.ch
+hinundwieder.ch
 hinundzurueck.ch
 hinvayl.ch
 hinvesta.ch
@@ -3956,7 +3958,6 @@ hiphophairstyling.ch
 hiphophaus.ch
 hiphopkaese.ch
 hiphoplives.ch
-hiphopmaker.ch
 hiphopmuseumschweiz.ch
 hiphopmusic.ch
 hiphopnet.ch
@@ -3973,7 +3974,6 @@ hiphysio.ch
 hipife.ch
 hipimalter.ch
 hipix.ch
-hipizza.ch
 hipking.ch
 hipklinik.ch
 hipleh.ch
@@ -4171,6 +4171,7 @@ hipsafety.ch
 hipsagh-consulting.ch
 hipseed.ch
 hipshares.ch
+hipsim.ch
 hipsit.ch
 hipster24.ch
 hipsterbedarf.ch
@@ -4301,6 +4302,7 @@ hirespace.ch
 hireswiss.ch
 hiretheron.ch
 hireup.ch
+hireupjobs.ch
 hirevery.ch
 hirevision.ch
 hirevue.ch
@@ -4362,6 +4364,7 @@ hirnchirurgie.ch
 hirncoach.ch
 hirncoaching.ch
 hirndiagnostik.ch
+hirndruck.ch
 hirnen.ch
 hirnerei.ch
 hirnerschuetterung.ch
@@ -4453,6 +4456,7 @@ hirobau.ch
 hiroki.ch
 hiroko-sakagami.ch
 hiroland.ch
+hiroma.ch
 hiromax.ch
 hiromi-werner.ch
 hiromi.ch
@@ -4481,6 +4485,7 @@ hirsacker.ch
 hirsackerpark.ch
 hirsana.ch
 hirsbrunner-ag.ch
+hirsbrunner-boll.ch
 hirsbrunner-car-cleaning.ch
 hirsbrunner-cedric.ch
 hirsbrunner-family.ch
@@ -4543,7 +4548,6 @@ hirschbuehl-personal.ch
 hirschbuehl.ch
 hirschburger.ch
 hirschchaefer.ch
-hirschdynamicsmedical.ch
 hirsche-hohetanne.ch
 hirsche.ch
 hirschel.ch
@@ -4616,6 +4620,7 @@ hirschen-schwellbrunn.ch
 hirschen-schwyz.ch
 hirschen-stein.ch
 hirschen-steinerberg.ch
+hirschen-stfiden.ch
 hirschen-sursee.ch
 hirschen-teufen.ch
 hirschen-trogen.ch
@@ -4675,6 +4680,7 @@ hirschenlenzburg.ch
 hirschenlieli.ch
 hirschenlufingen.ch
 hirschenmandach.ch
+hirschenmatt.ch
 hirschenmetzg-schmid.ch
 hirschenmetzgerei-schmid.ch
 hirschenoey.ch
@@ -4777,6 +4783,7 @@ hirschimietpark.ch
 hirschimmo.ch
 hirschimpuls.ch
 hirschingen.ch
+hirschis-sammeln-rares.ch
 hirschis.ch
 hirschischreinerei.ch
 hirschitech.ch
@@ -4810,7 +4817,6 @@ hirschmatt-neustadt.ch
 hirschmatt.ch
 hirschmattenhof.ch
 hirschmealservice.ch
-hirschmedical.ch
 hirschmetzgerei.ch
 hirschmont.ch
 hirschpark-luzern.ch
@@ -5094,7 +5100,6 @@ hirzelmoebel-shop.ch
 hirzelmoebel.ch
 hirzelsan.ch
 hirzeltunnel.ch
-hirzelzueri.ch
 hirzen-automobile.ch
 hirzenautomobile.ch
 hirzenbach.ch
@@ -5406,6 +5411,7 @@ histoires2.ch
 histoiresanschute.ch
 histoiresansfaim-lausanne.ch
 histoiresansfaim.ch
+histoiresdanniviers.ch
 histoiresde.ch
 histoiresdecailloux.ch
 histoiresdechiens.ch
@@ -5466,6 +5472,7 @@ historia-helvetica.ch
 historia-nostra.ch
 historia-tujetsch.ch
 historia.ch
+historia2027.ch
 historiademaria.ch
 historiahelvetica.ch
 historial.ch
@@ -5635,6 +5642,7 @@ history-channel.ch
 history-comix.ch
 history-communication.ch
 history-delosea.ch
+history-maker.ch
 history-makers.ch
 history-map.ch
 history-marketing.ch
@@ -5927,6 +5935,7 @@ hito.ch
 hitobito.ch
 hitoco.ch
 hitoff.ch
+hitomorrow.ch
 hitonokoto.ch
 hitop-gbo.ch
 hitop-med.ch
@@ -6036,6 +6045,7 @@ hitverwaltung.ch
 hitwatch.ch
 hitway.ch
 hitwork.ch
+hitx.ch
 hitxhit.ch
 hitz-arbeitsschutz.ch
 hitz-boehler.ch
@@ -6309,7 +6319,6 @@ hiwobodenleger.ch
 hiwogmbh.ch
 hiwogroup.ch
 hiwoz.ch
-hiwpppp.ch
 hiws.ch
 hiwypi.ch
 hix.ch

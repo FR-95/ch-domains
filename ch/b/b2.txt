@@ -58,7 +58,6 @@ b2b-auktionen.ch
 b2b-autopilot.ch
 b2b-autos.ch
 b2b-beurre-cacao.ch
-b2b-bizcovery.ch
 b2b-bot.ch
 b2b-bots.ch
 b2b-bvk.ch
@@ -111,6 +110,7 @@ b2b-kunden.ch
 b2b-kundenportal.ch
 b2b-leadgenerierung.ch
 b2b-leads.ch
+b2b-leadsagentur.ch
 b2b-led.ch
 b2b-loewenkind.ch
 b2b-login.ch
@@ -230,7 +230,6 @@ b2binfo.ch
 b2binz.ch
 b2bioworld.ch
 b2bischof.ch
-b2bitcoin.ch
 b2bjobs.ch
 b2bjobs24.ch
 b2bkombi.ch
@@ -270,6 +269,7 @@ b2bsale.ch
 b2bsales.ch
 b2bsalessupport.ch
 b2bschweiz.ch
+b2bsear.ch
 b2bsearch.ch
 b2bservices.ch
 b2bsharing.ch
@@ -293,6 +293,7 @@ b2bt.ch
 b2btactical.ch
 b2bte.ch
 b2btel.ch
+b2btelemarketing.ch
 b2btest.ch
 b2btop.ch
 b2btrading.ch
@@ -307,7 +308,6 @@ b2bw.ch
 b2bwaffen.ch
 b2bwallet.ch
 b2bware.ch
-b2bwatchmarket.ch
 b2bweapons.ch
 b2bwebscoring.ch
 b2bwerbeagenturzuerich.ch
@@ -419,7 +419,6 @@ b2validator.ch
 b2venture.ch
 b2w-binder-ag.ch
 b2w-holding-ag.ch
-b2w-photography.ch
 b2w.ch
 b2wbinderag.ch
 b2win.ch

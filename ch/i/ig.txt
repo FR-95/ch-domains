@@ -112,7 +112,6 @@ ig-dreispitz.ch
 ig-druff.ch
 ig-e.ch
 ig-ebs.ch
-ig-ecocapsule.ch
 ig-ed.ch
 ig-ehealth.ch
 ig-eigenstaendig.ch
@@ -402,7 +401,6 @@ ig-sanitaetsdienst.ch
 ig-saubere-umwelt.ch
 ig-saurer.ch
 ig-sbsn.ch
-ig-sbtg.ch
 ig-schachen.ch
 ig-schiffsfuehrer.ch
 ig-schiffsmodelle.ch
@@ -619,6 +617,7 @@ igaminglens.ch
 igamingswiss.ch
 igamis.ch
 igamt.ch
+iganails.ch
 igang3.ch
 igantriebe.ch
 igap.ch
@@ -686,7 +685,6 @@ igbinoba.ch
 igbio.ch
 igbioei.ch
 igbioweidebeef.ch
-igbis.ch
 igbiwak.ch
 igbl.ch
 igblaskapellen.ch
@@ -815,7 +813,6 @@ igelb.ch
 igelbau.ch
 igelbrau.ch
 igelchorb.ch
-igelektro.ch
 igelfamilie.ch
 igelfisch.ch
 igelframework.ch
@@ -1218,7 +1215,6 @@ iglesia-berna.ch
 iglesia-cristiana-evangelica.ch
 iglesia-renacer.ch
 iglesia.ch
-iglesiaevangelicahijosdelreino.ch
 iglesiaevangelicahispana.ch
 iglesias-coaching.ch
 iglesias-lab.ch
@@ -1384,7 +1380,6 @@ ignazwalker.ch
 ignecremari.ch
 igneit.ch
 ignemo.ch
-igneo.ch
 igneos-films.ch
 igneos.ch
 igneosfilms.ch
@@ -1400,7 +1395,6 @@ ignh.ch
 igni-bet.ch
 igni.ch
 ignia.ch
-ignibet.ch
 ignibets.ch
 ignic.ch
 ignicare.ch
@@ -1414,11 +1408,11 @@ ignis-brandschutz.ch
 ignis-dynasty.ch
 ignis-emotions.ch
 ignis-media.ch
+ignis-one.ch
 ignis-protec.ch
 ignis-protect.ch
 ignis-salutem.ch
 ignis-sport.ch
-ignis-swiss.ch
 ignis.ch
 ignisaeternum.ch
 ignisafe.ch
@@ -1658,7 +1652,6 @@ igpunkt.ch
 igpvb.ch
 igpzmeienberg.ch
 igq-status.ch
-igq.ch
 igqk-cique.ch
 igqost.ch
 igqostschweiz.ch
@@ -1887,6 +1880,7 @@ iguanita.ch
 iguara.ch
 iguard.ch
 igub.ch
+igubeck.ch
 igubier.ch
 igud.ch
 igudar.ch
@@ -1954,6 +1948,7 @@ igwankdorf.ch
 igwarbird.ch
 igwassersport.ch
 igwbs.ch
+igwe.ch
 igweb.ch
 igwechsel.ch
 igweidmatt.ch

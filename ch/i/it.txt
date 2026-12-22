@@ -429,6 +429,7 @@ it-helden.ch
 it-helfer-business.ch
 it-helfer.ch
 it-help4u.ch
+it-helpcenter.ch
 it-helpdesk.ch
 it-helper.ch
 it-helpnow.ch
@@ -482,6 +483,7 @@ it-is-chocolate.ch
 it-is-spiess.ch
 it-is.ch
 it-italien.ch
+it-itbs.ch
 it-iten.ch
 it-jaeggi.ch
 it-jaros.ch
@@ -509,6 +511,7 @@ it-kanzlei.ch
 it-kaplan.ch
 it-keller.ch
 it-king.ch
+it-klar.ch
 it-kmu.ch
 it-kmudialog.ch
 it-know-how.ch
@@ -635,6 +638,7 @@ it-mueller.ch
 it-muen.ch
 it-multimedia-installation.ch
 it-nachfolge.ch
+it-nachlass.ch
 it-nachwuchs.ch
 it-nautic.ch
 it-navigator.ch
@@ -893,6 +897,7 @@ it-service-abo.ch
 it-service-basel.ch
 it-service-desk.ch
 it-service-flatrate.ch
+it-service-gisch.ch
 it-service-keller.ch
 it-service-management.ch
 it-service-plan.ch
@@ -1016,6 +1021,7 @@ it-support-basel.ch
 it-support-buelach.ch
 it-support-business.ch
 it-support-center.ch
+it-support-desk.ch
 it-support-diessenhofen.ch
 it-support-duebendorf.ch
 it-support-eu.ch
@@ -1107,7 +1113,6 @@ it-trainer.ch
 it-training-alliance.ch
 it-training-consultation.ch
 it-training4u.ch
-it-transgourmet.ch
 it-transspedi.ch
 it-trebisacce.ch
 it-treuhand-tax.ch
@@ -1224,6 +1229,7 @@ it14.ch
 it1585.ch
 it1a.ch
 it2-solutions.ch
+it2.ch
 it23.ch
 it24.ch
 it2bsecurity.ch
@@ -1435,6 +1441,7 @@ ital-fulgor.ch
 ital-gastro.ch
 ital-sa.ch
 ital-uil.ch
+ital.ch
 italando.ch
 italauto.ch
 italaw.ch
@@ -1747,6 +1754,7 @@ itallrounder.ch
 itallstartswiththeeveryday.ch
 itally.ch
 italma.ch
+italmart.ch
 italmeccatronica.ch
 italmobili.ch
 italmondo-lifestyle-club.ch
@@ -1815,6 +1823,7 @@ italwork.ch
 italy-a-emporter.ch
 italy-aemporter.ch
 italy-boats.ch
+italy-caffe.ch
 italy-design-store.ch
 italy-designstore.ch
 italy-swiss.ch
@@ -2009,7 +2018,6 @@ itblotti.ch
 itblue.ch
 itbo-impact.ch
 itbo-summit.ch
-itbo.ch
 itboard.ch
 itboat.ch
 itboimpact.ch
@@ -2202,7 +2210,9 @@ itcw.ch
 itcwerkzeuge.ch
 itcwiedemann.ch
 itcwise.ch
+itcybercheck.ch
 itcybersecurity.ch
+itcybersecuritycheck.ch
 itcz.ch
 itd-ag.ch
 itd-cart.ch
@@ -2228,6 +2238,7 @@ itdi-visions.ch
 itdiebegeistert.ch
 itdienste.ch
 itdienstleister.ch
+itdienstleistercheck.ch
 itdienstleistungen.ch
 itdigital.ch
 itdigitalsupport.ch
@@ -2378,7 +2389,6 @@ iteingegneria.ch
 itek-winti.ch
 itek.ch
 itekako.ch
-itekelectronics.ch
 itekk.ch
 itekmail.ch
 iteko.ch
@@ -2690,6 +2700,7 @@ itfirst.ch
 itfischer.ch
 itfit.ch
 itfitness.ch
+itfitnesscheck.ch
 itfix.ch
 itfixeandgo.ch
 itflab.ch
@@ -2843,7 +2854,6 @@ ithildin.ch
 ithilfe-limmattal.ch
 ithilfe-zuerich.ch
 ithilfe.ch
-ithilfe24.ch
 ithilfe365.ch
 ithilien.ch
 ithin.ch
@@ -2894,7 +2904,6 @@ itiag.ch
 itic.ch
 iticenter.ch
 iticinesdaminus.ch
-iticket.ch
 iticketing.ch
 iticswiss.ch
 iticus.ch
@@ -3077,6 +3086,7 @@ itkfactory.ch
 itkids.ch
 itkidsacademy.ch
 itking.ch
+itklar.ch
 itklinik.ch
 itknowledgebase.ch
 itko.ch
@@ -3141,6 +3151,7 @@ itlritz.ch
 itls.ch
 itlsw.ch
 itluke.ch
+itlux.ch
 itly.ch
 itm-bolligerreisen.ch
 itm-development.ch
@@ -3408,7 +3419,6 @@ itpersonal.ch
 itperti.ch
 itpf-isolations.ch
 itpg.ch
-itpilot.ch
 itpinfo.ch
 itpintegration.ch
 itpit.ch
@@ -3457,6 +3467,7 @@ itprojects.ch
 itprojekt.ch
 itprojekte.ch
 itprojektmanager.ch
+itpromedia.ch
 itpronto.ch
 itpros.ch
 itproserv.ch
@@ -3604,7 +3615,6 @@ itroy.ch
 itrtconsulting.ch
 itruesch.ch
 itruex.ch
-itrules.ch
 itrulli-pizza-kurier.ch
 itrulli.ch
 itrullipizzakurier.ch
@@ -3710,7 +3720,6 @@ its1world.ch
 its2015.ch
 its360.ch
 its365.ch
-its3c.ch
 its4.ch
 its42.ch
 its4all.ch
@@ -3765,6 +3774,7 @@ itsbox.ch
 itsbritneefbit.ch
 itsbusiness.ch
 itsc.ch
+itscale.ch
 itscanalisations.ch
 itscanalizzazioni.ch
 itscanalizzazioniticino.ch
@@ -3856,6 +3866,7 @@ itservice-zo.ch
 itservice.ch
 itservice24.ch
 itservice4you.ch
+itservicebasel.ch
 itservicedesk.ch
 itservicegubler.ch
 itservicehabluetzel.ch
@@ -4453,7 +4464,6 @@ itynamics.ch
 itynet.ch
 ityoutlet.ch
 itype.ch
-ityre.ch
 ityx.ch
 itz-ar.ch
 itz-institut.ch

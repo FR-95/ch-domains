@@ -63,7 +63,6 @@ fg-i.ch
 fg-immobilien-ast.ch
 fg-immobilien.ch
 fg-informatik.ch
-fg-informatique.ch
 fg-ing.ch
 fg-innenbeschattung.ch
 fg-insektenschutz.ch
@@ -77,6 +76,7 @@ fg-kobelwald.ch
 fg-kriessern.ch
 fg-leman.ch
 fg-lenggenwil.ch
+fg-lichtensteig.ch
 fg-lifeinnovation.ch
 fg-luetisburg.ch
 fg-lungern.ch
@@ -364,6 +364,7 @@ fgoe.ch
 fgoetsch.ch
 fgoldschmidt.ch
 fgonin.ch
+fgood.ch
 fgopump.ch
 fgorlzh.ch
 fgos.ch
@@ -413,6 +414,7 @@ fgrenovation.ch
 fgril.ch
 fgriwi.ch
 fgrl.ch
+fgrob.ch
 fgroemerswil.ch
 fgromanshorn.ch
 fgrossotherapie.ch
@@ -490,6 +492,7 @@ fgtransport.ch
 fgtrasporti.ch
 fgtreuhand.ch
 fgtrockenbau.ch
+fgts.ch
 fgu.ch
 fgub.ch
 fguex.ch

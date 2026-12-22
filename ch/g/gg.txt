@@ -40,6 +40,7 @@ gg-health.ch
 gg-hoffmann.ch
 gg-hotel-apartments.ch
 gg-immo.ch
+gg-immoag.ch
 gg-immobilien.ch
 gg-kalkulation.ch
 gg-krankenkasse.ch
@@ -106,7 +107,6 @@ ggalli.ch
 ggam.ch
 ggamaur-direct.ch
 ggamaur.ch
-gganderson.ch
 ggaphone.ch
 ggapreview.ch
 ggarch.ch
@@ -138,7 +138,6 @@ ggbags.ch
 ggbailey.ch
 ggbau.ch
 ggbauag.ch
-ggbautomobile.ch
 ggbd.ch
 ggbearings.ch
 ggbeauty.ch
@@ -181,7 +180,6 @@ ggcthun.ch
 ggd.ch
 ggda.ch
 ggdb.ch
-ggdeb.ch
 ggdesign.ch
 ggdesignerschmuck.ch
 ggdistribuzione.ch
@@ -287,7 +285,6 @@ ggj.ch
 ggk-arch.ch
 ggk-sh.ch
 ggk.ch
-ggkb.ch
 ggkeeper.ch
 ggkk.ch
 ggklub.ch
@@ -472,7 +469,6 @@ ggtz.ch
 ggu.ch
 ggugg.ch
 ggurijnar-hermi.ch
-ggusv.ch
 ggv-lu.ch
 ggv.ch
 ggva.ch
@@ -487,6 +483,7 @@ ggvogt.ch
 ggvsa.ch
 ggvvm.ch
 ggw-swiss.ch
+ggw-switzerland.ch
 ggw.ch
 ggw1805.ch
 ggwagen.ch

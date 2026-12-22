@@ -275,6 +275,7 @@ sg-plasselb.ch
 sg-pm.ch
 sg-podologie.ch
 sg-polizei.ch
+sg-pontchalais.ch
 sg-popescu.ch
 sg-praemienverbilligung.ch
 sg-praxis.ch
@@ -416,6 +417,7 @@ sga-automation.ch
 sga-brugg.ch
 sga-easy.ch
 sga-gmbh.ch
+sga-immobilien.ch
 sga-montagne.ch
 sga-poster-award.ch
 sga-ssa.ch
@@ -453,6 +455,7 @@ sgah.ch
 sgahe.ch
 sgaile.ch
 sgaim.ch
+sgaimmobilien.ch
 sgainvest.ch
 sgaiser.ch
 sgajic.ch
@@ -581,6 +584,7 @@ sgbichwil.ch
 sgbiel.ch
 sgbirmenstorf.ch
 sgbirrfeld.ch
+sgbirsfelden.ch
 sgbissegg.ch
 sgbk-bern.ch
 sgbk-kunst-im-bundeshaus.ch
@@ -664,6 +668,7 @@ sgcsmanagement.ch
 sgcumulus.ch
 sgd-architectes.ch
 sgd-digital.ch
+sgd-helfer.ch
 sgd-immobilier.ch
 sgd-sgv.ch
 sgd-ssp.ch
@@ -974,6 +979,7 @@ sgitcapital.ch
 sgitingen.ch
 sgivs.ch
 sgj.ch
+sgjia.ch
 sgjob.ch
 sgjonen.ch
 sgk-funds.ch
@@ -1152,7 +1158,9 @@ sgmo-oncosummit.ch
 sgmo.ch
 sgmocurriculum.ch
 sgmols.ch
+sgmontlingen.ch
 sgmorschach.ch
+sgmotion.ch
 sgms.ch
 sgmsaippdeen.ch
 sgmsck.ch
@@ -1232,6 +1240,7 @@ sgoetschis.ch
 sgoexpertises.ch
 sgoffcourse.ch
 sgog.ch
+sgohtwider.ch
 sgoifo-import.ch
 sgol.ch
 sgola.ch
@@ -1512,8 +1521,6 @@ sgt-play.ch
 sgt-services.ch
 sgt.ch
 sgta-asat-kongress-congres.ch
-sgta-asat.ch
-sgta.ch
 sgtablat.ch
 sgtaegerig.ch
 sgtag.ch
@@ -1666,7 +1673,6 @@ sgy3d.ch
 sgyc.ch
 sgygs.ch
 sgyimmobilien.ch
-sgz-20.ch
 sgz-ag.ch
 sgz-campus.ch
 sgz.ch

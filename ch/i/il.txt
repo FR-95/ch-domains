@@ -58,6 +58,7 @@ il-etait-une-fois.ch
 il-etait.ch
 il-faut-qu-on-parle.ch
 il-feli.ch
+il-filo.ch
 il-fiore.ch
 il-forno.ch
 il-futuro-appartiene-a-tutti.ch
@@ -109,7 +110,6 @@ il-momento.ch
 il-monte.ch
 il-mulino.ch
 il-napoletano.ch
-il-nobile.ch
 il-nostro-paese-i-nostri-valori.ch
 il-palco.ch
 il-paliet.ch
@@ -326,7 +326,6 @@ ilb-swisstec.ch
 ilb-swisstrade.ch
 ilb.ch
 ilbacaro.ch
-ilbacretebio.ch
 ilbaffo.ch
 ilbag.ch
 ilbaitone.ch
@@ -359,6 +358,7 @@ ilbirraiolo.ch
 ilbiscione.ch
 ilbisonte.ch
 ilboccalino.ch
+ilbocco.ch
 ilbooth.ch
 ilborgo-pizzerianapoletana.ch
 ilborgo.ch
@@ -387,6 +387,7 @@ ilcafe.ch
 ilcaffe.ch
 ilcaffedelborgo.ch
 ilcaffedellaposta.ch
+ilcaffeeuropaallee.ch
 ilcaffelangnau.ch
 ilcaffematto.ch
 ilcalamaiodiuriel.ch
@@ -407,6 +408,7 @@ ilcapo.ch
 ilcappuccino.ch
 ilcapriccio.ch
 ilcapricciomoutier.ch
+ilcaraccio.ch
 ilcardellino.ch
 ilcarillon.ch
 ilcarosello.ch
@@ -553,6 +555,7 @@ ile-du-petit-bale.ch
 ile-gastro.ch
 ile-interieure.ch
 ile-maurice.ch
+ile-ni-no-way-back.ch
 ile-rouge.ch
 ile-saint-pierre.ch
 ile-schweiz.ch
@@ -626,11 +629,13 @@ ilenium-cartrading.ch
 ilenseer.ch
 ileo.ch
 ileon.ch
+ileona.ch
 ileone.ch
 ileoni.ch
 ileostoma.ch
 ileostomie.ch
 ileou.ch
+ileoverre.ch
 ileparfumee.ch
 ileprincipe.ch
 ileq.ch
@@ -754,6 +759,7 @@ ilftconsultancy.ch
 ilftrust.ch
 ilfunambolo.ch
 ilfund.ch
+ilfuocoeterno.ch
 ilfuocosciamanico.ch
 ilfuorn.ch
 ilfutorocominciaqui.ch
@@ -793,6 +799,7 @@ ilgatto.ch
 ilgattobagheera.ch
 ilgattoelavolpe.ch
 ilgattofelice.ch
+ilgattopardo.ch
 ilgattoverde.ch
 ilgauto.ch
 ilgbau.ch
@@ -982,7 +989,6 @@ ilicogusto.ch
 iliconsulting.ch
 ilicop.ch
 ilicpeinture.ch
-ilicsupervision.ch
 ilicut.ch
 ilida.ch
 ilidio.ch
@@ -1055,7 +1061,6 @@ ilima.ch
 ilimholding.ch
 ilimita.ch
 ilimitada.ch
-ilimitadashop.ch
 ilimix.ch
 ilimo.ch
 ilimodels.ch
@@ -1092,6 +1097,7 @@ ilir-fitness.ch
 ilir.ch
 ilira.ch
 iliraga.ch
+ilire.ch
 iliret.ch
 iliria-ch.ch
 iliria-finance.ch
@@ -1146,6 +1152,7 @@ ilka-chemie.ch
 ilka-s.ch
 ilka.ch
 ilkamaleonte.ch
+ilkantik.ch
 ilkari.ch
 ilkawork.ch
 ilkay-yanar.ch
@@ -1265,6 +1272,7 @@ illico.ch
 illico1.ch
 illicobus.ch
 illicogusto.ch
+illiconsulting.ch
 illicotravaux.ch
 illicow.ch
 illicoweb.ch
@@ -1331,6 +1339,7 @@ illu-service.ch
 illu.ch
 illuart.ch
 illuartico.ch
+illubase.ch
 illubuz.ch
 illucat.ch
 illucens.ch
@@ -1569,6 +1578,7 @@ illyamontagen.ch
 illycafe.ch
 illycaffe.ch
 illyco.ch
+illycoffee.ch
 illyra.ch
 illyria-concept.ch
 illyria-dns.ch
@@ -1838,7 +1848,6 @@ ilonakocsis.ch
 ilonakumar.ch
 ilonaraad.ch
 ilonarothfuchs.ch
-ilonart.ch
 ilonarts.ch
 ilonaschmid.ch
 ilonaschulthess.ch
@@ -1939,7 +1948,6 @@ ilovedogs.ch
 ilovedrinks.ch
 iloveduft.ch
 iloveemma.ch
-ilovefaketattoos.ch
 ilovefamily.ch
 ilovefashion.ch
 ilovefladen.ch
@@ -2009,6 +2017,7 @@ ilovenyc.ch
 iloveoktoberfest.ch
 iloveolio.ch
 iloveostrica.ch
+iloveow.ch
 ilovepandoro.ch
 ilovepanettone.ch
 ilovepaprika.ch
@@ -2062,6 +2071,7 @@ ilovetcm.ch
 ilovete.ch
 ilovetechno.ch
 ilovethearts.ch
+ilovethefuture.ch
 ilovethun.ch
 iloveticino.ch
 ilovetodo.ch
@@ -2451,6 +2461,7 @@ iltuoritratto.ch
 iltuosito.ch
 iltuositoonline.ch
 iltuospazio.ch
+iltuoviaggiopersonale.ch
 iltuttofare.ch
 ilu-move.ch
 ilu.ch
@@ -2533,6 +2544,7 @@ ilvaporetto.ch
 ilvayavoirdusport.ch
 ilve.ch
 ilvecchiomulino.ch
+ilvecchiopaiolo.ch
 ilvecchiopostiglione.ch
 ilvenora.ch
 ilventiventidue.ch
@@ -2604,6 +2616,7 @@ ilyrawbobby.ch
 ilyrians.ch
 ilysion.ch
 ilysiumspace.ch
+ilyso.ch
 ilyspizza.ch
 ilythestudio.ch
 ilyvro.ch

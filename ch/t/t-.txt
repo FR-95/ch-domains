@@ -42,7 +42,6 @@ t-agencement.ch
 t-agency.ch
 t-alpha.ch
 t-alpine.ch
-t-amara.ch
 t-and-a.ch
 t-and-cars.ch
 t-and-t.ch
@@ -156,7 +155,6 @@ t-development.ch
 t-digital.ch
 t-dns.ch
 t-doc.ch
-t-drive.ch
 t-drivers.ch
 t-dsa.ch
 t-dsign.ch

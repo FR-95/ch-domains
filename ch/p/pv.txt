@@ -43,6 +43,7 @@ pv-contract.ch
 pv-contracting.ch
 pv-control.ch
 pv-dach.ch
+pv-dachanlage.ch
 pv-dacheignung.ch
 pv-dachterrasse.ch
 pv-daten-anzeigen.ch
@@ -50,6 +51,7 @@ pv-daten.ch
 pv-diagnostic.ch
 pv-diagnostik.ch
 pv-diebstahl.ch
+pv-dienstleistungen.ch
 pv-direkt.ch
 pv-display.ch
 pv-doku.ch
@@ -68,6 +70,7 @@ pv-experten.ch
 pv-expertisen.ch
 pv-experts.ch
 pv-fassade.ch
+pv-flachdach.ch
 pv-gmbh.ch
 pv-grenchen.ch
 pv-groner.ch
@@ -279,6 +282,7 @@ pvbasic.ch
 pvbatterie.ch
 pvbb-apbb.ch
 pvbench.ch
+pvbenchmark.ch
 pvberatung.ch
 pvbern.ch
 pvbest.ch
@@ -326,6 +330,7 @@ pvcfenster.ch
 pvcfittings.ch
 pvch.ch
 pvchalais.ch
+pvcheck.ch
 pvcheck24.ch
 pvchost.ch
 pvcircle.ch
@@ -345,7 +350,6 @@ pvconsulting.ch
 pvcontracting.ch
 pvcontrol.ch
 pvcoss.ch
-pvcpaneele.ch
 pvcpiscine.ch
 pvcpiscines.ch
 pvcplachen.ch
@@ -541,6 +545,7 @@ pvpruefung.ch
 pvpsi.ch
 pvpware.ch
 pvq.ch
+pvr-schweiz.ch
 pvr.ch
 pvran.ch
 pvrecycling.ch

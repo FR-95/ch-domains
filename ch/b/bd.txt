@@ -57,6 +57,7 @@ bd-suisse.ch
 bd-system.ch
 bd-texte.ch
 bd-trafo.ch
+bd-traha.ch
 bd-trauerzeit.ch
 bd-treuhand.ch
 bd-tuning.ch
@@ -66,7 +67,6 @@ bd-versicherungen.ch
 bd-volailles.ch
 bd-vore.ch
 bd-vz.ch
-bd-zh.ch
 bd1.ch
 bd24.ch
 bd3c.ch
@@ -220,6 +220,9 @@ bdgsassocies.ch
 bdgsb.ch
 bdgstudio.ch
 bdguard.ch
+bdgw-acme.ch
+bdgw-alerts.ch
+bdgw.ch
 bdh-consulting.ch
 bdh-energie.ch
 bdh-ge.ch
@@ -339,20 +342,24 @@ bdmania.ch
 bdmarketing.ch
 bdmavocat.ch
 bdmb.ch
+bdmbet-app.ch
 bdmbet-bet.ch
 bdmbet-casino-bet.ch
 bdmbet-casino.ch
+bdmbet-ch.ch
 bdmbet-official.ch
 bdmbet-play.ch
+bdmbet-sui.ch
+bdmbet-win.ch
 bdmbet.ch
 bdmbet1.ch
 bdmbet2.ch
-bdmbetbet.ch
 bdmbetcasino-casino.ch
 bdmbetcasino.ch
 bdmbetch.ch
 bdmbete.ch
 bdmbetspielen.ch
+bdmbetvip.ch
 bdmbetwetten.ch
 bdmcleaning.ch
 bdme.ch
@@ -383,6 +390,7 @@ bdo.ch
 bdoag.ch
 bdoanalytics.ch
 bdoc.ch
+bdocertifaied.ch
 bdocloud.ch
 bdodigital.ch
 bdoen.ch
@@ -547,6 +555,7 @@ bdsmdating.ch
 bdsmfindr.ch
 bdsmfreundin.ch
 bdsmgeneve.ch
+bdsmgenevois.ch
 bdsmkontakt.ch
 bdsmkontakte.ch
 bdsmkunstwerkstatt.ch
@@ -557,6 +566,7 @@ bdsmportal.ch
 bdsmpride.ch
 bdsmprivat.ch
 bdsmromandie.ch
+bdsmschweiz.ch
 bdsmstudio.ch
 bdsmsutra.ch
 bdsmtreff.ch
@@ -615,7 +625,6 @@ bdverse.ch
 bdvextra.ch
 bdvo.ch
 bdvolaille.ch
-bdvore.ch
 bdvr.ch
 bdvt.ch
 bdvz.ch

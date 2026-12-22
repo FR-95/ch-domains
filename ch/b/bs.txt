@@ -292,6 +292,7 @@ bsa-ag.ch
 bsa-akademie.ch
 bsa-architecture.ch
 bsa-basel.ch
+bsa-bau.ch
 bsa-bern.ch
 bsa-ch.ch
 bsa-classic.ch
@@ -376,7 +377,6 @@ bsb-gmbh.ch
 bsb-info-partner.ch
 bsb-infopartner.ch
 bsb-informatik.ch
-bsb-metallhandel.ch
 bsb-motors.ch
 bsb-parkett.ch
 bsb-partner.ch
@@ -984,7 +984,6 @@ bsnl.ch
 bsnmedical.ch
 bsnrd.ch
 bsns.ch
-bsnse.ch
 bso-ag.ch
 bso-kodierungen.ch
 bso-pumptrack.ch
@@ -1106,7 +1105,6 @@ bsr-automation.ch
 bsr-bau.ch
 bsr-cleaning.ch
 bsr-eltec.ch
-bsr-group.ch
 bsr-haustechnik.ch
 bsr-imprimeurs.ch
 bsr-ing.ch
@@ -1118,6 +1116,7 @@ bsr-online.ch
 bsr-rpi.ch
 bsr-tuning.ch
 bsr.ch
+bsr360.ch
 bsraudio.ch
 bsravocats.ch
 bsrc.ch
@@ -1157,7 +1156,6 @@ bss-rothen.ch
 bss-sdw.ch
 bss-security.ch
 bss-service.ch
-bss-sicherheitsdienst.ch
 bss-steiner.ch
 bss-stiftung.ch
 bss-trans.ch
@@ -1186,6 +1184,7 @@ bssinformatik.ch
 bssk.ch
 bsski.ch
 bssm-alumni.ch
+bssm.ch
 bssn-software.ch
 bsso.ch
 bssoss.ch
@@ -1231,6 +1230,7 @@ bsta-immobilien.ch
 bstaff.ch
 bstage.ch
 bstanderegg.ch
+bstata.ch
 bstauffer.ch
 bstax.ch
 bstaxi.ch
@@ -1286,6 +1286,7 @@ bstoll.ch
 bstools.ch
 bstr-hydration.ch
 bstr.ch
+bstra.ch
 bstrade.ch
 bstrading.ch
 bstrahm.ch
@@ -1380,6 +1381,7 @@ bsv-zofingen.ch
 bsv-zur-achtsamkeit.ch
 bsv.ch
 bsv26.ch
+bsv360.ch
 bsva.ch
 bsvaarberg.ch
 bsvag.ch

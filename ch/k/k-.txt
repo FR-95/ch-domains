@@ -77,6 +77,7 @@ k-baertschi.ch
 k-balance.ch
 k-base.ch
 k-basement.ch
+k-bau.ch
 k-bauhandwerk.ch
 k-bbau.ch
 k-be.ch
@@ -190,6 +191,7 @@ k-enterprises.ch
 k-entry.ch
 k-ep.ch
 k-essence.ch
+k-estrella.ch
 k-event.ch
 k-events.ch
 k-eventsagency.ch
@@ -388,6 +390,7 @@ k-motion.ch
 k-motorsport.ch
 k-motos.ch
 k-mountain.ch
+k-move.ch
 k-mueller.ch
 k-muscle-nutrition.ch
 k-muscle.ch
@@ -469,6 +472,7 @@ k-productions.ch
 k-produkte.ch
 k-profile.ch
 k-projects.ch
+k-projekt.ch
 k-properties.ch
 k-property.ch
 k-protech.ch
@@ -485,6 +489,7 @@ k-r.ch
 k-raum.ch
 k-realestate.ch
 k-reativ.ch
+k-recht.ch
 k-recruiting-health.ch
 k-recruiting-lifesciences.ch
 k-recruiting.ch
@@ -596,6 +601,7 @@ k-tech.ch
 k-techhandel.ch
 k-technik.ch
 k-technology.ch
+k-techpower.ch
 k-tecs.ch
 k-tek-bau.ch
 k-tek.ch
@@ -619,6 +625,7 @@ k-trap-club.ch
 k-trap.ch
 k-travel.ch
 k-treuhand.ch
+k-trip.ch
 k-trois.ch
 k-tronic.ch
 k-tronik.ch
@@ -631,7 +638,6 @@ k-ube.ch
 k-und-a.ch
 k-und-d.ch
 k-und-l.ch
-k-und-p.ch
 k-und-s.ch
 k-unit.ch
 k-universe.ch

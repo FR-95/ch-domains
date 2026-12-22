@@ -4,6 +4,7 @@ rl-archiv.ch
 rl-auto.ch
 rl-automobile.ch
 rl-bauplanung.ch
+rl-betschart.ch
 rl-classic.ch
 rl-classiccars.ch
 rl-cockpit.ch
@@ -77,6 +78,7 @@ rlc-sante-securite.ch
 rlc.ch
 rlc4pms.ch
 rlcapital.ch
+rlcapitalag.ch
 rlcardo.ch
 rlchardag.ch
 rlcmanager.ch
@@ -166,6 +168,7 @@ rloesungen.ch
 rlolliger.ch
 rlon.ch
 rlon66.ch
+rlops.ch
 rlos.ch
 rlp-hfw.ch
 rlp.ch

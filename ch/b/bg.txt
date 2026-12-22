@@ -87,6 +87,7 @@ bg-herlisberg.ch
 bg-heubach.ch
 bg-hochuli-hilfiker.ch
 bg-hofstetten.ch
+bg-holding.ch
 bg-holzbau.ch
 bg-hr.ch
 bg-immobilien.ch
@@ -128,6 +129,7 @@ bg-oberrieden.ch
 bg-oberwil.ch
 bg-oensingen.ch
 bg-olten.ch
+bg-orpund.ch
 bg-paspels.ch
 bg-personal-cham.ch
 bg-personal.ch
@@ -319,6 +321,7 @@ bgcoaching.ch
 bgcollections.ch
 bgcolor.ch
 bgcom.ch
+bgcommerce.ch
 bgcon.ch
 bgconcept.ch
 bgconseil.ch
@@ -515,10 +518,12 @@ bgm-group-ag.ch
 bgm-jsa-kmu.ch
 bgm-jsa.ch
 bgm-kmu.ch
+bgm-kompass.ch
 bgm-konzept.ch
 bgm-liegenschaften.ch
 bgm-marti.ch
 bgm-massage.ch
+bgm-navigator.ch
 bgm-nordwestschweiz.ch
 bgm-ostschweiz.ch
 bgm-partners.ch
@@ -587,7 +592,6 @@ bgolay.ch
 bgold.ch
 bgolf.ch
 bgood.ch
-bgoodrestaurants.ch
 bgorthodoxe-ge.ch
 bgosa.ch
 bgosh.ch
@@ -610,6 +614,7 @@ bgphr.ch
 bgphysio.ch
 bgpilatushorw.ch
 bgplc.ch
+bgpm.ch
 bgpp.ch
 bgprintstudio.ch
 bgprivatesuisse.ch
@@ -655,6 +660,7 @@ bgs-holding.ch
 bgs-management.ch
 bgs-nettoyage.ch
 bgs-service.ch
+bgs-siti.ch
 bgs-so.ch
 bgs-stat.ch
 bgs-swissdemenagement.ch
@@ -769,6 +775,7 @@ bgv-unterengstringen.ch
 bgv.ch
 bgvaleur.ch
 bgvb.ch
+bgverlag.ch
 bgvhtl-sg.ch
 bgvi.ch
 bgvigroup.ch
@@ -790,7 +797,6 @@ bgwiedikon.ch
 bgwiedlisbach.ch
 bgwiese.ch
 bgwitterswil.ch
-bgwkv.ch
 bgwo.ch
 bgwohnen.ch
 bgwolhusen.ch
@@ -805,7 +811,6 @@ bgyte.ch
 bgyuj.ch
 bgz-buchwiesen.ch
 bgz-glasi.ch
-bgz-loewen.ch
 bgz-riedacker.ch
 bgz-ticket.ch
 bgz.ch

@@ -278,8 +278,6 @@ wichtelchallenge.ch
 wichtelei.ch
 wichtelfabrik.ch
 wichtelgarten.ch
-wichtelgeschenk.ch
-wichtelgeschenke.ch
 wichtelhuus.ch
 wichtelhuusboniswil.ch
 wichteli.ch
@@ -295,6 +293,7 @@ wichteln.ch
 wichteloberrieden.ch
 wichtelplaner.ch
 wichtelpost.ch
+wichtelrunde.ch
 wichtelset.ch
 wichtelshop.ch
 wichtelstube.ch
@@ -319,8 +318,6 @@ wichti.ch
 wichtig-richtig.ch
 wichtig.ch
 wichtige-energie.ch
-wichtigedaten.ch
-wichtigefakten.ch
 wichtigefragenschweiz.ch
 wichtigegring.ch
 wichtiger-strom.ch
@@ -369,6 +366,7 @@ wickart-bruno.ch
 wickart.ch
 wickaudio.ch
 wickaudioag.ch
+wickautomotive.ch
 wickbaumpflege.ch
 wickbestattung.ch
 wickdev.ch
@@ -403,6 +401,7 @@ wickelauflage.ch
 wickelbody-bambus.ch
 wickelbody.ch
 wickelbox.ch
+wickelektro.ch
 wickelfisch.ch
 wickelflow.ch
 wickelfolie.ch
@@ -557,6 +556,8 @@ wickshoes.ch
 wicktec.ch
 wicktech.ch
 wicktransporte.ch
+wickvant.ch
+wickvantgroup.ch
 wickweb.ch
 wickwehrliag.ch
 wickwerbung.ch
@@ -771,7 +772,6 @@ widespace.ch
 widespacelounge.ch
 widet.ch
 widetoes.ch
-widev.ch
 wideview.ch
 wideviewart.ch
 wideviews.ch
@@ -915,6 +915,7 @@ widmer-elevator.ch
 widmer-empowerment.ch
 widmer-energie.ch
 widmer-fabio.ch
+widmer-facility.ch
 widmer-fensterreinigung.ch
 widmer-finanzberatung.ch
 widmer-fluri.ch
@@ -1133,7 +1134,6 @@ widmerumzuege-crm.ch
 widmerumzuege.ch
 widmerurs.ch
 widmerversand.ch
-widmerwassertechnik.ch
 widmerwebseiten.ch
 widmerwebsites.ch
 widmerwerbung.ch
@@ -1222,7 +1222,6 @@ wie-huber.ch
 wie-ich.ch
 wie-im-himmel.ch
 wie-immer.ch
-wie-informieren.ch
 wie-ist-meine-ip.ch
 wie-kann-ich-abnehmen.ch
 wie-laden.ch
@@ -1242,7 +1241,6 @@ wie-oft-lasern-bis-haarfrei-diodenlaser.ch
 wie-se.ch
 wie-so.ch
 wie-verkaufe-ich-meine-immobilie.ch
-wie-vermitteln.ch
 wie-versichert-sich-die-schweiz.ch
 wie-viel-abstand-zwischen-diodenlaser.ch
 wie-viel-kosten-veneers-bern.ch
@@ -1336,6 +1334,7 @@ wieder-rund.ch
 wieder-schlank.ch
 wieder-sehen.ch
 wieder-verwendbar.ch
+wieder-wert.ch
 wieder-wertig.ch
 wieder.ch
 wiederarbeiten.ch
@@ -1469,6 +1468,7 @@ wiederverwertung.ch
 wiederwald.ch
 wiederwasgelernt.ch
 wiederwerk.ch
+wiederwert.ch
 wiederwertig.ch
 wiederwieneu.ch
 wiederwilderwerden.ch
@@ -1616,7 +1616,7 @@ wiehnachtszauber.ch
 wiehuber.ch
 wieichbin.ch
 wieimhimmel.ch
-wieinformieren.ch
+wieimmer.ch
 wieinnen-soaussen.ch
 wieinnensoaussen.ch
 wieinvest.ch
@@ -1693,6 +1693,7 @@ wielesch.ch
 wielgoss.ch
 wieling.ch
 wielo.ch
+wielon.ch
 wiels.ch
 wielton-agro.ch
 wielton.ch
@@ -1807,7 +1808,6 @@ wiese-grenchen.ch
 wiese.ch
 wieseblueme.ch
 wiesebueb.ch
-wiesecoach.ch
 wiesegg-wigoltingen.ch
 wiesegold.ch
 wiesei.ch
@@ -2047,6 +2047,7 @@ wieso.ch
 wieso2.ch
 wiesoai.ch
 wiesonicht.ch
+wiesonid.ch
 wiesowarum.ch
 wiesoweshalbwarum.ch
 wiespaetistzuspaet.ch
@@ -2076,7 +2077,6 @@ wietrauern.ch
 wietri.ch
 wietschorke.ch
 wieverkaufeichmeinhaus.ch
-wievermitteln.ch
 wieviel-kostet-ein-umzug.ch
 wieviel.ch
 wieviele.ch
@@ -2431,6 +2431,7 @@ wiicare.ch
 wiichaeller.ch
 wiichaeuer.ch
 wiid.ch
+wiidersuuber.ch
 wiidihei.ch
 wiidli.ch
 wiidontcare.ch
@@ -2446,6 +2447,7 @@ wiiguetzli.ch
 wiihaa.ch
 wiiid.ch
 wiiik.ch
+wiiildchild.ch
 wiiilen.ch
 wiiischgeil.ch
 wiik.ch
@@ -2454,12 +2456,14 @@ wiikly.ch
 wiil.ch
 wiilade.ch
 wiilaedeli.ch
+wiile.ch
 wiili.ch
 wiim-audio.ch
 wiimaess.ch
 wiimap.ch
 wiimeet.ch
 wiimhome.ch
+wiimmer.ch
 wiimo.ch
 wiin.ch
 wiind.ch
@@ -2498,7 +2502,6 @@ wiitergohts.ch
 wiiterverzelle.ch
 wiitsecht-quatro.ch
 wiitsicht-bettwil.ch
-wiitsicht-rickenbach.ch
 wiitsicht.ch
 wiitsichtmedia.ch
 wiitweg.ch
@@ -3049,6 +3052,7 @@ wild-thing.ch
 wild-things.ch
 wild-touch.ch
 wild-trail.ch
+wild-trance.ch
 wild-transporte-dietikon.ch
 wild-transporte.ch
 wild-treichler.ch
@@ -3121,6 +3125,7 @@ wildalps.ch
 wildamberclub.ch
 wildamerika.ch
 wildandaesthetic.ch
+wildandbloom.ch
 wildandbrie.ch
 wildandco.ch
 wildandcoco.ch
@@ -3128,6 +3133,7 @@ wildandfree-fitness.ch
 wildandfree.ch
 wildandfresh.ch
 wildandhomemade.ch
+wildandlife.ch
 wildandpet.ch
 wildandsexy.ch
 wildandwell.ch
@@ -3376,7 +3382,6 @@ wilde-karde.ch
 wilde-kueche.ch
 wilde-ma.ch
 wilde-maa.ch
-wilde-maedchen.ch
 wilde-natur-im-siedlungsraum.ch
 wilde-rabauken.ch
 wilde-rheingans.ch
@@ -3391,7 +3396,6 @@ wilde-zone.ch
 wilde.ch
 wilde13.ch
 wildearth.ch
-wildeast.ch
 wildeasterduel.ch
 wildebande.ch
 wildeblattern.ch
@@ -3491,11 +3495,13 @@ wilder.ch
 wilder6.ch
 wildera.ch
 wilderabauken.ch
+wilderapps.ch
 wilderbet.ch
 wilderbluescht.ch
 wilderbock.ch
 wilderbutzen.ch
 wilderer.ch
+wilderfall.ch
 wilderflirt.ch
 wildergaertner.ch
 wildergarten.ch
@@ -3604,6 +3610,7 @@ wildfamilyadventures.ch
 wildfang-schweiz.ch
 wildfang-teufen.ch
 wildfang.ch
+wildfangalpine.ch
 wildfangdesign.ch
 wildfare.ch
 wildfashion.ch
@@ -3652,6 +3659,7 @@ wildflowery.ch
 wildflowerystore.ch
 wildflug.ch
 wildfluss.ch
+wildfocus.ch
 wildfocussafari.ch
 wildfokus.ch
 wildfood-lausanne.ch
@@ -3813,6 +3821,7 @@ wildi.ch
 wildi4fengshui.ch
 wildiblaatere.ch
 wildiblueme.ch
+wildiescasino-online.ch
 wildigaerten.ch
 wildigarten.ch
 wildigartenbau.ch
@@ -3946,7 +3955,6 @@ wildlifefokus.ch
 wildlifefoto.ch
 wildlifegallery.ch
 wildlifemanagement.ch
-wildlifemoments.ch
 wildlifemonitor.ch
 wildlifephotography-nicolas.ch
 wildlifephotography.ch
@@ -4024,6 +4032,7 @@ wildmetzg-wartenberg.ch
 wildmetzg.ch
 wildmetzgerei.ch
 wildmexicanfood.ch
+wildmild.ch
 wildmind.ch
 wildminds.ch
 wildmint.ch
@@ -4211,6 +4220,7 @@ wildrobin1.ch
 wildrobincas.ch
 wildrobincasino.ch
 wildrobinch.ch
+wildrobinch1.ch
 wildrobins.ch
 wildrobot-film.ch
 wildroland.ch
@@ -4317,7 +4327,6 @@ wildsprout.ch
 wildspur.ch
 wildstar.ch
 wildstark.ch
-wildstarkmizuno.ch
 wildstars.ch
 wildstart.ch
 wildstation.ch
@@ -4339,6 +4348,7 @@ wildstone.ch
 wildstonecapital.ch
 wildstore.ch
 wildstreetfashion.ch
+wildstring.ch
 wildstrubel.ch
 wildstrubelbahn.ch
 wildstrubelhuette.ch
@@ -4383,6 +4393,7 @@ wildtier-touren.ch
 wildtier.ch
 wildtierarchitektur.ch
 wildtieraufnahmen.ch
+wildtierberatung.ch
 wildtierdruck.ch
 wildtiere.ch
 wildtierforschung.ch
@@ -4413,9 +4424,9 @@ wildtokyoonlinecasino.ch
 wildtomato.ch
 wildtouch.ch
 wildtracht.ch
-wildtracks.ch
 wildtrailscompany.ch
 wildtramp.ch
+wildtrance.ch
 wildtransporte.ch
 wildtransportedietikon.ch
 wildtrees.ch
@@ -4485,6 +4496,7 @@ wildvomjaeger.ch
 wildvomjud.ch
 wildvomwald.ch
 wildvomwild.ch
+wildwaerch.ch
 wildwaerts.ch
 wildwaesche.ch
 wildwaescherei.ch
@@ -4538,6 +4550,7 @@ wildwinefestival.ch
 wildwines.ch
 wildwinesfestival.ch
 wildwings.ch
+wildwinz.ch
 wildwinzcasino.ch
 wildwisewomen.ch
 wildwithmarco.ch
@@ -4551,8 +4564,10 @@ wildwoods.ch
 wildwork.ch
 wildworkout.ch
 wildworld.ch
+wildwuch3.ch
 wildwuchs-natur.ch
 wildwuchs.ch
+wildwuchs3.ch
 wildwuchsdorf.ch
 wildwuchsnatur.ch
 wildwuexig.ch
@@ -4834,6 +4849,7 @@ will-connect.ch
 will-den-job.ch
 will-ereichen-desidera-raggiungere.ch
 will-feyer.ch
+will-firma.ch
 will-fressen.ch
 will-gipser.ch
 will-glasfaser.ch
@@ -4941,6 +4957,7 @@ willener-gartenbau.ch
 willener-it.ch
 willener-landmaschinen.ch
 willener.ch
+willenerholzbau.ch
 willenet.ch
 willenfuchs.ch
 willenmetalltechnik.ch
@@ -4975,6 +4992,7 @@ willett.ch
 willeundwohl.ch
 willex.ch
 willfeelgreat.ch
+willfirma.ch
 willfix.ch
 willflet.ch
 willfratt.ch
@@ -5057,6 +5075,7 @@ william-holding.ch
 william-morris.ch
 william-schindler.ch
 william-tell-chapter.ch
+william-umzugsreinigung.ch
 william-verastegui.ch
 william.ch
 williamalabastair.ch
@@ -5098,7 +5117,6 @@ williampayen.ch
 williamperetti.ch
 williamrast.ch
 williamroth.ch
-williams-consulting.ch
 williams-partner.ch
 williams-services.ch
 williams-sonoma.ch
@@ -5218,6 +5236,7 @@ willinova.ch
 willinsight.ch
 willioberhaensli.ch
 willionline.ch
+williontour.ch
 williot.ch
 willip.ch
 willipartner.ch
@@ -5319,6 +5338,7 @@ willkommen-daheim.ch
 willkommen-deutschland.ch
 willkommen-heissen.ch
 willkommen-im-bus.ch
+willkommen-im-leben.ch
 willkommen-im-schlager-xircus.ch
 willkommen-im-schlagercircus.ch
 willkommen-im-schlagerxirkus.ch
@@ -5418,6 +5438,7 @@ wills-grad-so-schoen-isch.ch
 wills-passt.ch
 wills-reisen.ch
 wills-vegan-shoes.ch
+wills.ch
 willsam.ch
 willsandjack.ch
 willsax.ch
@@ -5559,7 +5580,6 @@ willys-jeep.ch
 willys.ch
 willyschnyder.ch
 willyschranz.ch
-willyservices.ch
 willysfood.ch
 willyshakers.ch
 willysjeep-world.ch
@@ -5721,6 +5741,7 @@ wiltena.ch
 wiltex.ch
 wilteyre-heritage.ch
 wilting.ch
+wiltisgasse16.ch
 wilton.ch
 wiltonbright.ch
 wiltonshop.ch
@@ -5874,6 +5895,7 @@ wimonsarathai.ch
 wimoo.ch
 wimos.ch
 wimov.ch
+wimova.ch
 wimovigdirect.ch
 wimpact.ch
 wimpel.ch
@@ -6201,7 +6223,6 @@ winaro.ch
 winarokonzept.ch
 winart.ch
 winarte.ch
-winartsuisse.ch
 winaskin.ch
 winasolar-basel.ch
 winasolar-shop.ch
@@ -6214,7 +6235,6 @@ winatpos.ch
 winaura-casino-ch.ch
 winaura-casino.ch
 winaura.ch
-winaura1.ch
 winaura31.ch
 winaurabet.ch
 winauracasino-ch.ch
@@ -6354,6 +6374,7 @@ wincosteuern.ch
 wincotreuhand.ch
 wincpc.ch
 wincredit.ch
+wincrown-casino.ch
 wind-art.ch
 wind-band.ch
 wind-bestattung.ch
@@ -6629,12 +6650,10 @@ windfreak.ch
 windfree.ch
 windgaellenhuette.ch
 windgan.ch
-windgardwall.ch
 windgarten.ch
 windgas.ch
 windgate.ch
 windgenerator.ch
-windguardwall.ch
 windguide.ch
 windguru.ch
 windhager-ti.ch
@@ -6793,7 +6812,6 @@ windonline.ch
 windoo.ch
 windoor-solution.ch
 windoor.ch
-windoorail.ch
 windoorbar.ch
 windoorserramenti.ch
 windoorsolution.ch
@@ -6843,8 +6861,6 @@ windowontheworld.ch
 windowplanner.ch
 windowplus-swiss.ch
 windowracing.ch
-windowrail.ch
-windowrailing.ch
 windows-center.ch
 windows-datacenter.ch
 windows-discount.ch
@@ -7139,6 +7155,7 @@ windturns.ch
 windu.ch
 winduction.ch
 winduebersee.ch
+windumfrage-schwarzenberg.ch
 windunderyourwings.ch
 windundfels.ch
 windundsichtschutz.ch
@@ -7273,6 +7290,7 @@ wine-philosophy.ch
 wine-pony.ch
 wine-portal.ch
 wine-proof.ch
+wine-quiz.ch
 wine-rarities.ch
 wine-republic.ch
 wine-resort.ch
@@ -7344,7 +7362,6 @@ wineanddesign.ch
 wineanddine.ch
 wineandfine.ch
 wineandfire.ch
-wineandfriends.ch
 wineandhike.ch
 wineandlight.ch
 wineandmap.ch
@@ -7578,7 +7595,6 @@ winematch.ch
 winemax.ch
 winemd.ch
 wineme.ch
-winemeetsart.ch
 winemenu.ch
 winemeup.ch
 winemirel.ch
@@ -7895,6 +7911,7 @@ wingaga1.ch
 wingagaa.ch
 wingagacasino.ch
 wingagach.ch
+wingagach1.ch
 wingagas.ch
 wingagascasino.ch
 wingammswiss.ch
@@ -8078,7 +8095,6 @@ wingscat.ch
 wingschule.ch
 wingsconnect.ch
 wingscout.ch
-wingscout24.ch
 wingsdesign.ch
 wingsecurity.ch
 wingsforlife-schaffhausen.ch
@@ -8104,8 +8120,10 @@ wingsofspeed.ch
 wingsofswitzerland.ch
 wingsoftaste.ch
 wingsofthesoul.ch
+wingsoftware.ch
 wingsofweb.ch
 wingsol.ch
+wingsolutions.ch
 wingsor.ch
 wingsover.ch
 wingspan.ch
@@ -8736,6 +8754,7 @@ winoloto.ch
 winoly.ch
 winolycasino.ch
 winomeal.ch
+winomedia.ch
 winon.ch
 winon365.ch
 winona.ch
@@ -8785,10 +8804,14 @@ winpic.ch
 winpin.ch
 winpix.ch
 winpks.ch
+winplace-app.ch
+winplace-online.ch
 winplace.ch
 winplace1.ch
+winplaceapp.ch
 winplacecasino.ch
 winplacecasinos.ch
+winplaceonline.ch
 winpoker.ch
 winpool-swiss.ch
 winpool.ch
@@ -8863,7 +8886,6 @@ winshark-casino1.ch
 winshark-casinoo.ch
 winshark-casinos.ch
 winshark-casinoss.ch
-winshark-ch.ch
 winshark-online-casino.ch
 winshark-schweiz.ch
 winshark.ch
@@ -8887,7 +8909,6 @@ winsharkofficial.ch
 winsharkplay.ch
 winsharks.ch
 winsharkscasino.ch
-winsharkschweiz.ch
 winsharkslots.ch
 winsharkswitzerland.ch
 winshift.ch
@@ -8897,6 +8918,7 @@ winsider.ch
 winsight.ch
 winsip.ch
 winskib.ch
+winsl0w.ch
 winslex.ch
 winslow.ch
 winsly.ch
@@ -8974,12 +8996,12 @@ wintalc.ch
 wintan.ch
 wintap.ch
 wintari.ch
-wintaricasino.ch
 wintas.ch
 wintaste.ch
 wintastic.ch
 wintax-next.ch
 wintax.ch
+wintaxi-rollstuhl.ch
 wintaxi.ch
 wintaxnext.ch
 winteam-immobilier.ch
@@ -9333,6 +9355,7 @@ winterguide.ch
 winterhalde.ch
 winterhalden.ch
 winterhalder.ch
+winterhalderaesthetics.ch
 winterhale.ch
 winterhalter-fenner.ch
 winterhalter-swiss.ch
@@ -9519,7 +9542,6 @@ wintersehn.ch
 winterseminar.ch
 wintersensations.ch
 winterseries.ch
-winterservice.ch
 wintershome.ch
 wintershop.ch
 wintershoppingdays.ch
@@ -9779,7 +9801,6 @@ winterthurer-weihnacht.ch
 winterthurer-weihnachtsmarkt.ch
 winterthurer-weihnachtszauber.ch
 winterthurer-weinland.ch
-winterthurer-winterzauber.ch
 winterthurer-woche.ch
 winterthurer-wochenmarkt.ch
 winterthurer-zeitung.ch
@@ -9902,6 +9923,7 @@ winterwonderlandschweiz.ch
 winterwonderwedding.ch
 winterwonderworks.ch
 winterwood.ch
+winterworks.ch
 winterworld.ch
 winterworldjewellery.ch
 winterwunder.ch
@@ -9988,6 +10010,7 @@ winti-handball-kids.ch
 winti-haustechnik.ch
 winti-hauswart.ch
 winti-hauswartung.ch
+winti-hoch-drei.ch
 winti-hochzeitsfotograf.ch
 winti-hofladen.ch
 winti-homemade.ch
@@ -10068,7 +10091,6 @@ winti-weihnacht.ch
 winti-wein.ch
 winti-west.ch
 winti-wetter.ch
-winti-wiehnacht.ch
 winti-wiesel.ch
 winti-winner.ch
 winti-wohnt.ch
@@ -10565,7 +10587,6 @@ winzis.ch
 winznau.ch
 winznau24.ch
 winzoria.ch
-winzoriacasino.ch
 winzreinigungen.ch
 wio-catering.ch
 wio-farm.ch
@@ -10610,6 +10631,7 @@ wip.ch
 wipa-parkhaus.ch
 wipa-parking.ch
 wipa.ch
+wipac-solutions.ch
 wipac.ch
 wipaco-consulting.ch
 wipag.ch
@@ -10817,6 +10839,7 @@ wir-bewegen.ch
 wir-bier.ch
 wir-bieten-mehrwert.ch
 wir-bilden-die-zukunft.ch
+wir-bk.ch
 wir-bleiben-alle.ch
 wir-bleiben-erfolgreich.ch
 wir-bleiben-katholisch.ch
@@ -11027,6 +11050,7 @@ wir-koennen-alles.ch
 wir-kommen-immer.ch
 wir-komplizen.ch
 wir-konto.ch
+wir-kreativ-helden.ch
 wir-kredit.ch
 wir-kredite.ch
 wir-kt.ch
@@ -11082,7 +11106,6 @@ wir-machen-stadt.ch
 wir-machen-web.ch
 wir-machen-website.ch
 wir-machen-weihnachten.ch
-wir-machen-zukunft.ch
 wir-machens-moeglich.ch
 wir-magazin.ch
 wir-makler.ch
@@ -11583,6 +11606,7 @@ wirecloud.ch
 wireconsulting.ch
 wired-life.ch
 wired.ch
+wiredlinked.ch
 wiredminds.ch
 wirednation.ch
 wiredrive.ch
@@ -11820,7 +11844,6 @@ wiriehorngarage.ch
 wirimmo.ch
 wirimmobilien.ch
 wirimmoboerse.ch
-wirimpfen.ch
 wirimraum360.ch
 wirinaustralien.ch
 wirinbern.ch
@@ -11964,10 +11987,12 @@ wirkfeld.ch
 wirkfeld631.ch
 wirkform.ch
 wirkgrad.ch
+wirkgut.ch
 wirkhaus.ch
 wirkhebel.ch
 wirkhoch3.ch
 wirkhochdrei.ch
+wirkimpuls-lernwelt.ch
 wirkinder.ch
 wirkkern.ch
 wirkkraft-energetik.ch
@@ -12105,6 +12130,7 @@ wirkungs-raum.ch
 wirkungs-voll.ch
 wirkungsanalysen.ch
 wirkungsarchitekt.ch
+wirkungsbild.ch
 wirkungscluster.ch
 wirkungsexperte.ch
 wirkungsfaktor.ch
@@ -12114,6 +12140,8 @@ wirkungsgestalter.ch
 wirkungsgrad-media.ch
 wirkungsgrad.ch
 wirkungsjournal.ch
+wirkungskompass.ch
+wirkungskompass360.ch
 wirkungskompetenz.ch
 wirkungskraft.ch
 wirkungsmanagement.ch
@@ -12131,6 +12159,7 @@ wirkungsweg.ch
 wirkungswerk-beratung.ch
 wirkungswerk-consulting.ch
 wirkungswerk.ch
+wirkvoll.ch
 wirkweise.ch
 wirkwerk-perspektiven.ch
 wirkwerk.ch
@@ -12232,7 +12261,6 @@ wirmachenvideo.ch
 wirmachenvorwaerts.ch
 wirmachenweb.ch
 wirmachenzuerich.ch
-wirmachenzukunft.ch
 wirmaehen.ch
 wirmagazin.ch
 wirmail.ch
@@ -12297,6 +12325,7 @@ wirobit-it.ch
 wirobit.ch
 wiroccasionen.ch
 wirocom.ch
+wirodata.ch
 wiroeffnentueren.ch
 wirohs.ch
 wiroma.ch
@@ -12723,6 +12752,7 @@ wirtschaft-mit-zukunft.ch
 wirtschaft-muttenz.ch
 wirtschaft-neumarkt.ch
 wirtschaft-obere-muehle.ch
+wirtschaft-ostschweiz.ch
 wirtschaft-pro-bilaterale.ch
 wirtschaft-regionolten.ch
 wirtschaft-schiess.ch
@@ -13140,6 +13170,7 @@ wirtshauszurtraube.ch
 wirtshauszurtrostburg.ch
 wirtshuesli-oftringen.ch
 wirtshuesli.ch
+wirtshus-trolerhof.ch
 wirtun.ch
 wirtundgast.ch
 wirtunes.ch
@@ -13300,6 +13331,7 @@ wirz3d.ch
 wirz4u.ch
 wirzag-schadstoffe.ch
 wirzag.ch
+wirzahlenbar.ch
 wirzannoncen.ch
 wirzapartments.ch
 wirzapp.ch
@@ -13476,6 +13508,7 @@ wiscona.ch
 wisdev.ch
 wisdom-academics.ch
 wisdom-and-care.ch
+wisdom-and-trust.ch
 wisdom-ashram.ch
 wisdom-bridge.ch
 wisdom-circle.ch
@@ -13566,6 +13599,7 @@ wiseco.ch
 wisecom.ch
 wiseconsult.ch
 wiseconsultants.ch
+wiseconsulting.ch
 wisecrowd.ch
 wisedata.ch
 wisedesign.ch
@@ -14025,7 +14059,6 @@ wissenschaffen.ch
 wissenschaffer.ch
 wissenschafftwerte.ch
 wissenschafftwirkung.ch
-wissenschaft-gesunheit.ch
 wissenschaft-online.ch
 wissenschaft-persoenlich.ch
 wissenschaft-wallis.ch
@@ -14074,6 +14107,7 @@ wissenschaftwallis.ch
 wissenschaftwerte.ch
 wissenschuetzt.ch
 wissenscockpit.ch
+wissensdatenbank.ch
 wissensdesign.ch
 wissensdurst.ch
 wissensentertainment.ch
@@ -14183,6 +14217,7 @@ wissing.ch
 wissinger.ch
 wissionair.ch
 wissionen.ch
+wisskirchen.ch
 wisskit.ch
 wisskomm.ch
 wissler-consulting.ch
@@ -14620,6 +14655,7 @@ wittekind-moebel.ch
 wittekind.ch
 wittekop.ch
 wittemariaweber.ch
+witten.ch
 wittenbach-ig.ch
 wittenbach-zahnarzt.ch
 wittenbach.ch
@@ -14946,6 +14982,7 @@ wiwiwe.ch
 wiwiwin.ch
 wiwo-wickel.ch
 wiwo.ch
+wiwoag.ch
 wiwoco.ch
 wiwoshop.ch
 wiwowa.ch

@@ -71,6 +71,7 @@ af-realty.ch
 af-riding.ch
 af-s.ch
 af-sagl.ch
+af-sanitaire.ch
 af-serrurerie.ch
 af-solartechnik.ch
 af-solutions.ch
@@ -164,6 +165,7 @@ afar.ch
 afarch.ch
 afareisen.ch
 afari.ch
+afaritram.ch
 afarma.ch
 afarro.ch
 afas.ch
@@ -264,7 +266,6 @@ afcbern.ch
 afcbro.ch
 afcc.ch
 afccardinals.ch
-afcdragons.ch
 afcentergmbh.ch
 afcf.ch
 afcfood.ch
@@ -319,7 +320,6 @@ afdn.ch
 afdproservices.ch
 afds.ch
 afdsinvest.ch
-afdss.ch
 afdt.ch
 afdubuis.ch
 afdwat.ch
@@ -480,6 +480,7 @@ affenland.ch
 affenpinscher.ch
 affenpocken-test.ch
 affenrefugium.ch
+affenschlau.ch
 affenstark.ch
 affentanz.ch
 affentheater.ch
@@ -667,7 +668,6 @@ affinityconcept.ch
 affinitygroups.ch
 affinitylaw.ch
 affinitymarketing.ch
-affinitymeets.ch
 affinitynovare.ch
 affinityprestige.ch
 affinitypw.ch
@@ -685,11 +685,14 @@ affiroule.ch
 affis.ch
 affiscionado.ch
 affissioni.ch
+affissionimobili.ch
+affitolocarnese.ch
 affitta-casa.ch
 affittacasa.ch
 affittare.ch
 affittasi.ch
 affittasiappartamento.ch
+affittastudio.ch
 affitti-ticino.ch
 affitti.ch
 affittiamo.ch
@@ -701,6 +704,7 @@ affittiticino.ch
 affitto-appartamenti-lugano.ch
 affitto-con-riscatto.ch
 affitto-conriscatto.ch
+affitto-locarnese.ch
 affitto-ticino.ch
 affitto.ch
 affittoacquisito.ch
@@ -710,6 +714,7 @@ affittoconriscatto.ch
 affittocontainer.ch
 affittoevendo.ch
 affittofacile.ch
+affittolocarnese.ch
 affittolugano.ch
 affittotemporaneoticino.ch
 affittoticino.ch
@@ -986,8 +991,6 @@ afib.ch
 afiba.ch
 afibel.ch
 afic.ch
-aficionada.ch
-aficionadacigar.ch
 aficionado.ch
 aficionados-au-fournil.ch
 aficionados-de-patisserie.ch
@@ -998,8 +1001,6 @@ aficionadosdepatisserie.ch
 aficionadoz.ch
 afico.ch
 aficom.ch
-aficonada.ch
-aficonadacigar.ch
 aficor.ch
 afid-akademie.ch
 afid.ch
@@ -1126,6 +1127,7 @@ afk-magazin.ch
 afk-magazine.ch
 afk-spin.ch
 afk-spincasino.ch
+afk-spinn.ch
 afk-spins.ch
 afk-tcg.ch
 afk-technik.ch
@@ -1285,6 +1287,7 @@ afondlagomme.ch
 afondo-treuhand.ch
 afondo.ch
 afondpourlerugby.ch
+afonds.ch
 afondsperdu.ch
 afoni.ch
 afonin-bariton.ch
@@ -1580,6 +1583,7 @@ africansshop.ch
 africanstar.ch
 africanstore.ch
 africanstudents.ch
+africanstudies.ch
 africanstyle.ch
 africansun.ch
 africantradition.ch
@@ -1810,6 +1814,7 @@ afromarkets.ch
 afromemo.ch
 afrominerals.ch
 afromusiques.ch
+afron-a.ch
 afron.ch
 afronaturalbeauty.ch
 afronaut.ch
@@ -2097,12 +2102,14 @@ afteruse.ch
 aftervote.ch
 aftervotes.ch
 afterwards.ch
+afterwef.ch
 afterwerk.ch
 afterword.ch
 afterwork-baden.ch
 afterwork-live-music.ch
 afterwork-live-musik.ch
 afterwork-music.ch
+afterwork-production.ch
 afterwork.ch
 afterworkbasel.ch
 afterworkclub.ch

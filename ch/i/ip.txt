@@ -18,7 +18,6 @@ ip-bauern.ch
 ip-beratung.ch
 ip-bern.ch
 ip-box.ch
-ip-brandschutz.ch
 ip-business.ch
 ip-calculator.ch
 ip-call.ch
@@ -254,6 +253,7 @@ ipac-design.ch
 ipac-network.ch
 ipac.ch
 ipacdesign.ch
+ipace.ch
 ipaceassociation.ch
 ipachan.ch
 ipacimmo.ch
@@ -624,6 +624,7 @@ ipforschung.ch
 ipforward.ch
 ipfoto.ch
 ipfpc.ch
+ipfprotection.ch
 ipfr.ch
 ipfs.ch
 ipfsindex.ch
@@ -904,7 +905,6 @@ iplacement.ch
 iplaces.ch
 iplait.ch
 iplan-care.ch
-iplan-health.ch
 iplan.ch
 iplane.ch
 iplaner.ch
@@ -1108,7 +1108,6 @@ iportfolio.ch
 iportshop.ch
 ipos.ch
 iposchte.ch
-iposenail.ch
 iposharks.ch
 iposia.ch
 iposition.ch
@@ -1534,6 +1533,7 @@ iptvplayout.ch
 iptvplayoutcenter.ch
 iptvpremium.ch
 iptvproviders.ch
+iptvromandie.ch
 iptvschweiz-tv.ch
 iptvschweiz.ch
 iptvschweiz24.ch
@@ -1549,10 +1549,12 @@ iptvschweiztv.ch
 iptvschweizuhd.ch
 iptvserver.ch
 iptvsmarterspro.ch
+iptvsmartersproapp.ch
 iptvsmartersproch.ch
 iptvsuisse-24.ch
 iptvsuisse-4k.ch
 iptvsuisse-8k.ch
+iptvsuisse-tv.ch
 iptvsuisse.ch
 iptvsuisse4k.ch
 iptvsuisse8k.ch
@@ -1576,6 +1578,7 @@ iptvtvschweiz.ch
 iptvtvsuisse.ch
 iptvv.ch
 iptwins.ch
+ipu-gmbh.ch
 ipu-plus.ch
 ipu.ch
 ipua.ch

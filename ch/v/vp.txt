@@ -240,6 +240,7 @@ vpn-portal.ch
 vpn-publica.ch
 vpn-router.ch
 vpn-schweiz.ch
+vpn-service.ch
 vpn-sicher.ch
 vpn-tunnel.ch
 vpn.ch
@@ -250,6 +251,7 @@ vpnauto.ch
 vpncam.ch
 vpncasino.ch
 vpncasinos.ch
+vpncheck.ch
 vpnclient.ch
 vpnet.ch
 vpneu.ch
@@ -267,7 +269,6 @@ vpnmail.ch
 vpnnet.ch
 vpnportal.ch
 vpnpreisigag.ch
-vpns.ch
 vpnschweiz.ch
 vpnsecure.ch
 vpnserver.ch
@@ -277,7 +278,6 @@ vpnsolution.ch
 vpnspeed.ch
 vpnsuisse.ch
 vpnswiss.ch
-vpntest.ch
 vpntester.ch
 vpntunnel.ch
 vpnvault.ch
@@ -320,7 +320,6 @@ vpov.ch
 vpower.ch
 vpp-lienhardt.ch
 vpp.ch
-vpp24.ch
 vppa.ch
 vppropertyservices.ch
 vpps.ch
@@ -399,6 +398,7 @@ vpte-zh.ch
 vpte.ch
 vptg.ch
 vptmob.ch
+vptransporte.ch
 vptravel.ch
 vpts.ch
 vptt.ch

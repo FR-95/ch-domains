@@ -223,6 +223,7 @@ cmacademy.ch
 cmadelivery.ch
 cmader.ch
 cmadmin.ch
+cmadoerin.ch
 cmadvisory.ch
 cmaeder.ch
 cmafete.ch
@@ -399,6 +400,7 @@ cmcd.ch
 cmcdf.ch
 cmceditions.ch
 cmcf.ch
+cmcgeneve.ch
 cmch.ch
 cmchampel.ch
 cmchampery.ch
@@ -413,6 +415,7 @@ cmcl-gmbh.ch
 cmcl.ch
 cmclassics.ch
 cmcloud.ch
+cmcmarkets.ch
 cmcmoleson.ch
 cmcmusic.ch
 cmcnotredame.ch
@@ -506,7 +509,6 @@ cmdetang.ch
 cmdev.ch
 cmdflash.ch
 cmdg.ch
-cmdht.ch
 cmdi.ch
 cmdl.ch
 cmdlabroyeestavayer.ch
@@ -607,7 +609,6 @@ cmey.ch
 cmeyer.ch
 cmeyerconsult.ch
 cmeyrat.ch
-cmf-ch.ch
 cmf-group.ch
 cmf-immobilien.ch
 cmf-orl.ch
@@ -617,7 +618,6 @@ cmf.ch
 cmfa.ch
 cmfarvagny.ch
 cmfashion.ch
-cmfbd.ch
 cmfconstruction.ch
 cmfconsulting.ch
 cmfd.ch
@@ -681,7 +681,6 @@ cmhar.ch
 cmharnisch.ch
 cmheinzer.ch
 cmhimmo.ch
-cmhjt.ch
 cmhk.ch
 cmholding.ch
 cmholdingsa.ch
@@ -854,7 +853,6 @@ cmn.ch
 cmnc.ch
 cmnca.ch
 cmnd.ch
-cmndj.ch
 cmne.ch
 cmnendaz.ch
 cmnet.ch
@@ -865,12 +863,10 @@ cmng.ch
 cmnh.ch
 cmnova.ch
 cmnp.ch
-cmnpd.ch
 cmnspace.ch
 cmnty.ch
 cmnv.ch
 cmnv2.ch
-cmnzz.ch
 cmo-advisory.ch
 cmo-circle.ch
 cmo-concept.ch
@@ -1011,6 +1007,7 @@ cmrmanagement.ch
 cmrmanagements.ch
 cmrp.ch
 cms-ag.ch
+cms-armierungen.ch
 cms-balkaris.ch
 cms-bas-valais.ch
 cms-basel.ch
@@ -1029,7 +1026,6 @@ cms-homepage.ch
 cms-hosting.ch
 cms-ia.ch
 cms-invest.ch
-cms-investportal.ch
 cms-joomla.ch
 cms-kb.ch
 cms-kurs.ch
@@ -1191,7 +1187,6 @@ cmtalent.ch
 cmtax.ch
 cmtaxi.ch
 cmtb.ch
-cmtdp.ch
 cmte.ch
 cmtec.ch
 cmtech.ch
@@ -1320,6 +1315,4 @@ cmz-bauplus.ch
 cmz.ch
 cmzblu.ch
 cmzh.ch
-cmzpn.ch
-cmzrt.ch
 cmzwei.ch

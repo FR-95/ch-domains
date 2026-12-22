@@ -93,6 +93,7 @@ kfdata.ch
 kfdm.ch
 kfe-architektur.ch
 kfe.ch
+kfem.ch
 kfenergies.ch
 kfer.ch
 kferblanterie.ch
@@ -295,7 +296,6 @@ kfp-shop.ch
 kfp.ch
 kfpe.ch
 kfpeinture.ch
-kfperformance.ch
 kfpersonaltraining.ch
 kfphotography.ch
 kfpost.ch
@@ -398,6 +398,7 @@ kfzersatzteile.ch
 kfzersatzteilehandel.ch
 kfzgutachten.ch
 kfzgutachter.ch
+kfzh.ch
 kfzhaftpflicht.ch
 kfzhaftpflichtversicherung.ch
 kfzhandel.ch

@@ -3,6 +3,7 @@ ci-ag.ch
 ci-architecture.ch
 ci-architektur.ch
 ci-artaffairs.ch
+ci-ba.ch
 ci-basel.ch
 ci-bedag.ch
 ci-ca.ch
@@ -93,6 +94,7 @@ cia-aigle.ch
 cia-chatel.ch
 cia.ch
 ciaap.ch
+ciaas.ch
 ciab.ch
 ciabatta-racing.ch
 ciabatta.ch
@@ -227,12 +229,10 @@ ciaobella-restaurant.ch
 ciaobellaboutique.ch
 ciaobellacafe.ch
 ciaobellaciao.ch
-ciaobellarestaurant.ch
 ciaobellezza.ch
 ciaobellomio.ch
 ciaobici.ch
 ciaobox.ch
-ciaoboy.ch
 ciaocacao.ch
 ciaocantone.ch
 ciaocarbo.ch
@@ -290,6 +290,7 @@ ciaosandra.ch
 ciaosepp.ch
 ciaostau.ch
 ciaostudio.ch
+ciaosvizzera.ch
 ciaotaxi-service.ch
 ciaotaxi.ch
 ciaoticino.ch
@@ -350,7 +351,9 @@ cibemail.ch
 ciber.ch
 cibera.ch
 cibersuite.ch
+cibes-a5000.ch
 cibes.ch
+cibesa5000.ch
 cibeslift.ch
 cibesmed-biomedicalpackaging.ch
 cibesmed.ch
@@ -939,7 +942,7 @@ cielotec.ch
 cielotech.ch
 cieloverde.ch
 cielovistaservices.ch
-cielpaisible.ch
+cielpoggio.ch
 cielpure.ch
 cielrouge.ch
 cielsolar.ch
@@ -1057,6 +1060,7 @@ ciffco.ch
 cifi.ch
 cifl.ch
 cifm.ch
+cifo.ch
 cifom.ch
 cifpaco.ch
 cifpol.ch
@@ -1065,6 +1069,7 @@ cifra-consulting.ch
 cifra-international.ch
 cifra.ch
 cifraconsulting.ch
+cifrastudio.ch
 cifrechiare.ch
 cifreli.ch
 cifs.ch
@@ -1097,10 +1102,8 @@ cigaproject.ch
 cigar-advisor.ch
 cigar-and-shine.ch
 cigar-art.ch
-cigar-bar.ch
 cigar-catering.ch
 cigar-discount.ch
-cigar-exclusive.ch
 cigar-express.ch
 cigar-finder.ch
 cigar-lacouronne.ch
@@ -1125,9 +1128,6 @@ cigaradvisor.ch
 cigaraficionada.ch
 cigarage.ch
 cigarambassador.ch
-cigarbar-exlusive.ch
-cigarbar.ch
-cigarbarexlusive.ch
 cigarblog.ch
 cigarbox-guitars.ch
 cigarboxcafe.ch
@@ -1177,7 +1177,6 @@ cigaretten.ch
 cigarettenautomaten.ch
 cigarettenfabrik.ch
 cigarettes.ch
-cigarexclusive.ch
 cigarexpress.ch
 cigarfactory.ch
 cigarfinder.ch
@@ -1193,11 +1192,9 @@ cigarlady.ch
 cigarland.ch
 cigarlands.ch
 cigarlaunch.ch
-cigarlounge-exlusive.ch
 cigarlounge-finder.ch
 cigarlounge-interlaken.ch
 cigarlounge.ch
-cigarloungeexlusive.ch
 cigarlovers.ch
 cigarmail.ch
 cigarman.ch
@@ -1220,7 +1217,6 @@ cigarre.ch
 cigarre24.ch
 cigarren-bilz.ch
 cigarren-duerr.ch
-cigarren-lounge.ch
 cigarren-online.ch
 cigarren.ch
 cigarrenclub-sonne-sissach.ch
@@ -1439,7 +1435,6 @@ ciliar.ch
 ciliaris.ch
 ciliaweddings.ch
 cilibertoweine.ch
-cilibychris.ch
 cilibydesign-hund.ch
 cilibydesign-tiere.ch
 cilibydesign.ch
@@ -1484,13 +1479,11 @@ cilmi.ch
 cilo-bikes.ch
 cilo-classic.ch
 cilo-classics.ch
-cilo-ebike.ch
 cilo-ebikes.ch
 cilo.ch
 cilobike.ch
 ciloclassic.ch
 ciloclassics.ch
-ciloebike.ch
 cilology.ch
 cilor.ch
 ciloumed.ch
@@ -1530,6 +1523,7 @@ cima-bern.ch
 cima-martigny.ch
 cima-renovation.ch
 cima-service.ch
+cima-zuerich.ch
 cima.ch
 cimaasiatakeaway.ch
 cimabeton.ch
@@ -1538,7 +1532,6 @@ cimacitta.ch
 cimaclubsuiza.ch
 cimacoa.ch
 cimacora.ch
-cimacurry-zurich.ch
 cimacurry.ch
 cimadirapa.ch
 cimadmin.ch
@@ -1654,6 +1647,7 @@ cimer.ch
 cimeria.ch
 cimeris.ch
 cimes-sentes.ch
+cimes-services.ch
 cimes.ch
 cimesa.ch
 cimescope.ch
@@ -1743,6 +1737,7 @@ cimtronix.ch
 cimusique.ch
 cimv.ch
 cimvalais.ch
+cimvest.ch
 cimzia.ch
 cin-cin.ch
 cin-ne.ch
@@ -1963,7 +1958,6 @@ cine-worx.ch
 cine.ch
 cine12.ch
 cine17.ch
-cine20.ch
 cine2000.ch
 cine2520.ch
 cine2go.ch
@@ -2020,6 +2014,7 @@ cinecal.ch
 cinecam.ch
 cinecar.ch
 cinecaravane.ch
+cinecasa.ch
 cinecasino.ch
 cinecasting.ch
 cinecatalyst.ch
@@ -2148,7 +2143,6 @@ cinelvetia.ch
 cinema-4d.ch
 cinema-a-la-carte.ch
 cinema-ambulante.ch
-cinema-arte.ch
 cinema-audiencer.ch
 cinema-bio.ch
 cinema-capitol.ch
@@ -2355,6 +2349,7 @@ cinemasuisse.ch
 cinemasupperclub.ch
 cinemasvizzera.ch
 cinemat.ch
+cinemate.ch
 cinemateatro.ch
 cinematelier.ch
 cinemateq.ch
@@ -2446,6 +2441,7 @@ cinepool.ch
 cineportail.ch
 cineportal.ch
 cineportrait.ch
+cinepremiere.ch
 cinepress.ch
 cineprime.ch
 cineprint.ch
@@ -2615,6 +2611,7 @@ cinify.ch
 ciniii.ch
 cininfo.ch
 cinisbestattungslogistik.ch
+cinismo.ch
 cinitalia.ch
 cinity.ch
 cink.ch
@@ -2710,6 +2707,7 @@ cinqdunes.ch
 cinqetdemi.ch
 cinqetoiles.ch
 cinqhuiles.ch
+cinqminutes.ch
 cinqmouton.ch
 cinqmoutons.ch
 cinqneuf.ch
@@ -2802,6 +2800,7 @@ cinven.ch
 cinvignee.ch
 cinvoro.ch
 ciny.ch
+cinyon.ch
 cinzano.ch
 cinzere.ch
 cinzia-aeberhard.ch
@@ -3220,6 +3219,7 @@ circlek.ch
 circlelab.ch
 circlelove.ch
 circlelugano.ch
+circlemanager.ch
 circlemed.ch
 circleo.ch
 circleofangels.ch
@@ -3236,7 +3236,6 @@ circleofschools.ch
 circleofsongs.ch
 circleofsound.ch
 circleofspirit.ch
-circleofspirits.ch
 circleofstyle.ch
 circleofthebold.ch
 circleoftime.ch
@@ -3666,6 +3665,7 @@ cirerlebanc.ch
 cires.ch
 ciresa-ewigewerte.ch
 ciresa.ch
+ciresear.ch
 ciresin-art.ch
 ciresin.ch
 ciresmedical.ch
@@ -3732,7 +3732,6 @@ cirmena.ch
 cirmolo.ch
 cirmusc.ch
 cirneco-dell-etna.ch
-cirnn.ch
 ciro-apartments.ch
 ciro.ch
 ciroabeauty.ch
@@ -3786,7 +3785,6 @@ cirquedenoeldemoudon.ch
 cirquedepic.ch
 cirquedutechnic.ch
 cirqueenciel.ch
-cirqueenprez.ch
 cirquefantastique.ch
 cirquehelvetia.ch
 cirquenbulle.ch
@@ -3946,6 +3944,7 @@ cisel.ch
 cisel4you.ch
 ciselcloud.ch
 cisellum.ch
+ciselo.ch
 ciselsecurity.ch
 cisely.ch
 cisema.ch
@@ -4006,6 +4005,7 @@ cisolutions.ch
 cisomasterclass.ch
 cisono.ch
 cisonomodimiglioriper.ch
+cisonx.ch
 cisopath.ch
 cisor.ch
 cisora.ch
@@ -4199,6 +4199,7 @@ cites-stuetze.ch
 cites.ch
 citest.ch
 citestaish77777777aaa.ch
+citestudio.ch
 citeu.ch
 citex.ch
 citexivir.ch
@@ -4287,6 +4288,7 @@ citizendev.ch
 citizendrucker.ch
 citizenexperience.ch
 citizenform.ch
+citizenjay.ch
 citizenkid.ch
 citizenkids.ch
 citizenlab.ch
@@ -4989,7 +4991,7 @@ city-trip.ch
 city-trips.ch
 city-tv.ch
 city-umzuege.ch
-city-vans.ch
+city-umzug.ch
 city-vape.ch
 city-vereinigung-luzern.ch
 city-vereinigung.ch
@@ -4998,13 +5000,13 @@ city-visp.ch
 city-volley.ch
 city-watch.ch
 city-way.ch
+city-weihnachtsmarkt.ch
 city-west.ch
 city-whisky.ch
 city-wifi.ch
 city-wineries.ch
 city-wlan.ch
 city-work.ch
-city-yoga-bern.ch
 city-zoo.ch
 city.ch
 city17.ch
@@ -5357,7 +5359,6 @@ citygolf.ch
 citygolfshop.ch
 citygopro.ch
 citygors.ch
-citygoschweiz.ch
 citygourmet.ch
 citygov.ch
 citygox.ch
@@ -5406,11 +5407,9 @@ cityhair.ch
 cityhairmarta.ch
 cityhairstyling.ch
 cityhall.ch
-cityhandi.ch
 cityharvest.ch
 cityhaus-weinfelden.ch
 cityhaus.ch
-cityheart.ch
 cityhelp.ch
 cityhero.ch
 cityhirsch.ch
@@ -5450,7 +5449,6 @@ cityhubzuerich.ch
 cityhunt.ch
 cityhunter.ch
 cityhunters.ch
-cityid.ch
 cityilike.ch
 cityillusion.ch
 cityimmo.ch
@@ -5500,7 +5498,6 @@ citylane.ch
 citylangenthal.ch
 citylaq.ch
 citylaser.ch
-citylaundry.ch
 citylaw.ch
 citylawyer.ch
 cityled.ch
@@ -5833,7 +5830,6 @@ cityspace.ch
 cityspaceseebach.ch
 cityspion.ch
 cityspionzug.ch
-citysports.ch
 cityspy.ch
 citysquares.ch
 citystatistics.ch
@@ -5930,7 +5926,6 @@ cityumzug-transport.ch
 cityumzug.ch
 cityumzugundreinigung.ch
 cityvan.ch
-cityvans.ch
 cityvape.ch
 cityventures.ch
 cityvereinigung.ch
@@ -5969,6 +5964,7 @@ citywg.ch
 citywheels.ch
 citywide.ch
 citywifi.ch
+citywiki.ch
 citywillisau.ch
 citywin.ch
 citywine.ch
@@ -5982,10 +5978,9 @@ citywohnung.ch
 citywork.ch
 cityxcharge.ch
 cityxcharger.ch
-cityyoga-bern.ch
-cityyogabern.ch
 cityzahnarzt.ch
 cityzapper.ch
+cityzen-services.ch
 cityzen-smartcity.ch
 cityzen.ch
 cityzenservices.ch
@@ -6100,6 +6095,7 @@ civicsolution.ch
 civicte.ch
 civictech.ch
 civicti.ch
+civicwat.ch
 cividi.ch
 cividigitalis.ch
 civido.ch
@@ -6121,7 +6117,6 @@ civilagent.ch
 civilcore.ch
 civilengineer.ch
 civiletto.ch
-civilian.ch
 civilib.ch
 civilisation3.ch
 civilisten.ch
@@ -6155,6 +6150,7 @@ civis-finanz.ch
 civis-ge.ch
 civis-node.ch
 civis-system.ch
+civis.ch
 civisalteridem.ch
 civisapp.ch
 civisdigitalis.ch
@@ -6167,6 +6163,7 @@ civisnode.ch
 civit.ch
 civitan.ch
 civitas-dental.ch
+civitas-freiburghaus.ch
 civitas-home.ch
 civitas-immo.ch
 civitas-public.ch

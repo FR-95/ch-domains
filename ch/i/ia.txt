@@ -28,6 +28,7 @@ ia-compta.ch
 ia-comptabilite.ch
 ia-comptasuisse.ch
 ia-comunale.ch
+ia-confidentielle.ch
 ia-conseil.ch
 ia-conseils.ch
 ia-consult.ch
@@ -45,6 +46,7 @@ ia-expert.ch
 ia-experts.ch
 ia-fachanlass.ch
 ia-factory.ch
+ia-fiduciaire.ch
 ia-fit.ch
 ia-formation.ch
 ia-fribourg.ch
@@ -165,6 +167,7 @@ iaasci.ch
 iaasf.ch
 iaatlas.ch
 iaautonomy.ch
+iaavecmika.ch
 iaavocat.ch
 iaavocats.ch
 iab-academy.ch
@@ -186,6 +189,7 @@ iabo.ch
 iabomgd.ch
 iabooster.ch
 iabordable.ch
+iabots.ch
 iabp.ch
 iabs.ch
 iabschweiz.ch
@@ -210,6 +214,7 @@ iacademie.ch
 iacademy.ch
 iacangelo.ch
 iacapital.ch
+iacar.ch
 iacazzi.ch
 iacbox.ch
 iacc.ch
@@ -283,6 +288,7 @@ iadanger.ch
 iadarola.ch
 iadb.ch
 iadc.ch
+iadc2.ch
 iadctherapy.ch
 iadd.ch
 iaddict.ch
@@ -298,7 +304,6 @@ iadoc.ch
 iadocteur.ch
 iadomus.ch
 iadonisi.ch
-iadproperties.ch
 iadress.ch
 iadschweiz.ch
 iadsf.ch
@@ -442,6 +447,7 @@ iakhi.ch
 iakiddie.ch
 iakir.ch
 iako.ch
+iakoi.ch
 iakom.ch
 iaks.ch
 iakte.ch
@@ -540,6 +546,7 @@ iamazigh.ch
 iambacchus.ch
 iambanking.ch
 iambeer.ch
+iamben.ch
 iambenchmark.ch
 iambier.ch
 iambit.ch
@@ -786,6 +793,7 @@ ianmills.ch
 iann-mattia.ch
 iannaccone-maler.ch
 iannaccone.ch
+iannacone.ch
 iannalfo-sgariglia.ch
 iannalfo.ch
 iannalfoesgariglia.ch
@@ -865,7 +873,6 @@ iapetos.ch
 iapetus.ch
 iapex.ch
 iapfel.ch
-iapheresis.ch
 iaphysique.ch
 iapiaget.ch
 iapichino.ch
@@ -873,7 +880,6 @@ iaplus-automotive.ch
 iapme.ch
 iapmesuisse.ch
 iapoc.ch
-iapoly.ch
 iapotheke.ch
 iapourpme.ch
 iappa.ch
@@ -1005,6 +1011,7 @@ iasticino.ch
 iastudio.ch
 iasuisse.ch
 iasuisseromande.ch
+iasupport.ch
 iaswiss.ch
 iaswisstek.ch
 iasz.ch
@@ -1054,7 +1061,6 @@ iautonomy.ch
 iav-verein.ch
 iav.ch
 iava-consulting.ch
-iava.ch
 iavaconsulting.ch
 iavalais.ch
 iavance.ch
@@ -1087,6 +1093,7 @@ iawoqu.ch
 iaws.ch
 iawt.ch
 iax.ch
+iaxai.ch
 iay.ch
 iaya.ch
 iayurveda.ch

@@ -5,7 +5,6 @@ ml-art.ch
 ml-atemtherapie.ch
 ml-avocats.ch
 ml-baggervermietung.ch
-ml-baugroup.ch
 ml-bauleitungen.ch
 ml-beaute-spa.ch
 ml-beauty.ch
@@ -26,6 +25,7 @@ ml-elektro.ch
 ml-energy.ch
 ml-experitsen-test.ch
 ml-expertisen.ch
+ml-folientechnik.ch
 ml-fotografie.ch
 ml-freiburg.ch
 ml-group.ch
@@ -36,6 +36,7 @@ ml-immobilien.ch
 ml-immobilier.ch
 ml-immocoaching.ch
 ml-isolierungen.ch
+ml-key.ch
 ml-kinesiologie.ch
 ml-kosmetik.ch
 ml-law.ch
@@ -205,7 +206,6 @@ mlcpartners.ch
 mlcplatform.ch
 mlcreation.ch
 mlcreations.ch
-mlcrosofl.ch
 mlcrosoft-teams-ruag.ch
 mlcrosoft.ch
 mlcsolution.ch
@@ -317,6 +317,7 @@ mlhermann.ch
 mlhgroupe.ch
 mlhpeinture.ch
 mlhr.ch
+mlhs.ch
 mlhservices.ch
 mlhw.ch
 mli-soft.ch
@@ -460,7 +461,9 @@ mlops.ch
 mlorenzi.ch
 mlosada.ch
 mlotz.ch
+mlounge.ch
 mlovesm.ch
+mlovric.ch
 mlowiner.ch
 mlp-ag.ch
 mlp-art.ch

@@ -187,6 +187,7 @@ pc-king.ch
 pc-klinik.ch
 pc-kompakt-lehrgang.ch
 pc-komplettsysteme.ch
+pc-konfigurator.ch
 pc-konfigurieren.ch
 pc-kontakt.ch
 pc-kreuzlingen.ch
@@ -214,6 +215,7 @@ pc-manufaktur.ch
 pc-mario.ch
 pc-markt.ch
 pc-marthalen.ch
+pc-master-oberland.ch
 pc-master.ch
 pc-masterrace.ch
 pc-maus.ch
@@ -401,6 +403,7 @@ pc-support24.ch
 pc-supporter.ch
 pc-supporterin.ch
 pc-supporthotline.ch
+pc-sur-mesure.ch
 pc-swiss.ch
 pc-systeme.ch
 pc-systems.ch
@@ -535,6 +538,7 @@ pcard.ch
 pcards.ch
 pcardsolution.ch
 pcare.ch
+pcarluy.ch
 pcarron.ch
 pcars.ch
 pcarzt.ch
@@ -878,6 +882,7 @@ pcinetwork.ch
 pcinfo.ch
 pcinside.ch
 pcinvest.ch
+pciprian.ch
 pcir.ch
 pcirculation.ch
 pcirol.ch
@@ -1124,7 +1129,6 @@ pcproweb.ch
 pcptherapy.ch
 pcq.ch
 pcr-club.ch
-pcr-factoryswiss.ch
 pcr-realtime.ch
 pcr-testing.ch
 pcr-winterthur.ch
@@ -1132,6 +1136,7 @@ pcr-zimmerli.ch
 pcr.ch
 pcratgeber.ch
 pcrbio.ch
+pcrcars.ch
 pcrdriveby.ch
 pcrefresh.ch
 pcrefurbisher.ch
@@ -1172,12 +1177,10 @@ pcs-camino.ch
 pcs-consult.ch
 pcs-csp.ch
 pcs-gmbh.ch
-pcs-go.ch
 pcs-hobby.ch
 pcs-holding.ch
 pcs-kps.ch
 pcs-kunden.ch
-pcs-office.ch
 pcs-online.ch
 pcs-pfeifen-club-schweiz.ch
 pcs-sarl.ch
@@ -1227,7 +1230,6 @@ pcservicezentrum.ch
 pcseswiss.ch
 pcsetup.ch
 pcsg.ch
-pcsgo.ch
 pcsh.ch
 pcsheriff.ch
 pcshop.ch

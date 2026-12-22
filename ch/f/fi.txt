@@ -210,7 +210,6 @@ fiat-exit.ch
 fiat-fahrzeugeinrichtungen.ch
 fiat-lux.ch
 fiat-moretti.ch
-fiat-newsletter.ch
 fiat-nfz.ch
 fiat-nutzfahrzeug-center.ch
 fiat-nutzfahrzeuge.ch
@@ -281,7 +280,6 @@ fiatpanda.ch
 fiatpandaclubsuisse.ch
 fiatpress.ch
 fiatprofessional-e-range.ch
-fiatprofessional-newsletter.ch
 fiatprofessional.ch
 fiatprofessionalservice.ch
 fiatservice.ch
@@ -297,7 +295,6 @@ fib-ag.ch
 fib-bank.ch
 fib-be.ch
 fib-bern.ch
-fib-ch.ch
 fib-conseil.ch
 fib-fpl.ch
 fib-holding.ch
@@ -377,7 +374,6 @@ fiber-power.ch
 fiber-punk.ch
 fiber-service.ch
 fiber-socket.ch
-fiber-solution.ch
 fiber-speed.ch
 fiber-swiss.ch
 fiber-team.ch
@@ -1028,7 +1024,6 @@ fid-as.ch
 fid-ber.ch
 fid-carte.ch
 fid-conseil.ch
-fid-corp.ch
 fid-dessimoz.ch
 fid-deuber.ch
 fid-elite.ch
@@ -1137,7 +1132,6 @@ fidancor-crm.ch
 fidancor-rea-crm.ch
 fidancor-rea.ch
 fidancor-value.ch
-fidancor.ch
 fidandco.ch
 fidanes.ch
 fidania.ch
@@ -1154,6 +1148,7 @@ fidanzaarchitecte.ch
 fidanzam.ch
 fidanzia.ch
 fidap.ch
+fidapex.ch
 fidapp.ch
 fidar.ch
 fidara.ch
@@ -1248,7 +1243,6 @@ fiddlingmillers.ch
 fiddoo.ch
 fiddy.ch
 fide-admin.ch
-fide-atelier.ch
 fide-chablais.ch
 fide-exam-prep.ch
 fide-examen.ch
@@ -1274,6 +1268,7 @@ fide-tests.ch
 fide-vorbereitung.ch
 fide-zertifikat.ch
 fide.ch
+fide7is.ch
 fidea-immobilien.ch
 fidea-treuhand.ch
 fidea.ch
@@ -1293,6 +1288,7 @@ fidecam.ch
 fidecard.ch
 fidecentro.ch
 fidecheck.ch
+fideclar.ch
 fideco-news.ch
 fideco-shop.ch
 fideco.ch
@@ -1340,6 +1336,7 @@ fideliawirbelwind.ch
 fidelicard.ch
 fideliclub.ch
 fidelimmo.ch
+fidelino.ch
 fidelio-kleider.ch
 fidelio.ch
 fideliokleider.ch
@@ -1403,6 +1400,7 @@ fidelius8.ch
 fideliusimmo.ch
 fideliusimmobilier.ch
 fideliusmedical.ch
+fidelix.ch
 fideliz.ch
 fidelja.ch
 fidell.ch
@@ -1413,6 +1411,7 @@ fidelo.ch
 fidelp.ch
 fidelpass.ch
 fidelph.ch
+fidelplus.ch
 fidels.ch
 fidelschnecken.ch
 fidelstrub.ch
@@ -1434,6 +1433,7 @@ fidemery.ch
 fidemini.ch
 fidemlab.ch
 fidemsrl.ch
+fiden.ch
 fidena.ch
 fidence.ch
 fidencia.ch
@@ -1477,6 +1477,7 @@ fideqon.ch
 fidequa.ch
 fidequiz.ch
 fidera.ch
+fiderafiduciaire.ch
 fideras.ch
 fiderath.ch
 fidere.ch
@@ -1492,6 +1493,8 @@ fideron.ch
 fides-assistenzhunde.ch
 fides-consulting.ch
 fides-ge.ch
+fides-geneva.ch
+fides-geneve.ch
 fides-gmbh.ch
 fides-immo.ch
 fides-immobilien.ch
@@ -1515,6 +1518,8 @@ fidesda.ch
 fidesequity.ch
 fidesexperta.ch
 fidesfiduciaire.ch
+fidesgeneva.ch
+fidesgeneve.ch
 fidesign.ch
 fidesintermedia.ch
 fidesk.ch
@@ -1621,6 +1626,7 @@ fidiana.ch
 fidiapharma-shop.ch
 fidiapharma.ch
 fidibar.ch
+fidibee.ch
 fidibus-koffertheater.ch
 fidibus-maerchentheater.ch
 fidibus.ch
@@ -1724,7 +1730,6 @@ fidoc.ch
 fidocare.ch
 fidoclick.ch
 fidoconsult.ch
-fidoefede.ch
 fidoffice.ch
 fidofit.ch
 fidogest.ch
@@ -1863,6 +1868,7 @@ fidubam.ch
 fidube.ch
 fidubernex.ch
 fidubettex.ch
+fidubexio.ch
 fidublaser.ch
 fidubook.ch
 fiduboost.ch
@@ -1945,6 +1951,7 @@ fiduciaire-amanda.ch
 fiduciaire-amar.ch
 fiduciaire-amorim.ch
 fiduciaire-andrey.ch
+fiduciaire-aniba.ch
 fiduciaire-antoniadis.ch
 fiduciaire-ar.ch
 fiduciaire-assurance.ch
@@ -1959,6 +1966,7 @@ fiduciaire-balmat.ch
 fiduciaire-baloise.ch
 fiduciaire-bapst.ch
 fiduciaire-belmont.ch
+fiduciaire-bexio.ch
 fiduciaire-bienne.ch
 fiduciaire-bleich.ch
 fiduciaire-blonay.ch
@@ -2173,9 +2181,11 @@ fiduciaireange.ch
 fiduciaireattitud.ch
 fiduciaireaubonne.ch
 fiduciaireavenches.ch
+fiduciaireaxelfavre.ch
 fiduciairebally.ch
 fiduciairebaloise.ch
 fiduciairebeauregard.ch
+fiduciairebexio.ch
 fiduciairebfc.ch
 fiduciairebm.ch
 fiduciaireboschetti.ch
@@ -2333,6 +2343,7 @@ fiduciairesdurables.ch
 fiduciaireservices.ch
 fiduciairesgenevoises.ch
 fiduciairesidler.ch
+fiduciairesion.ch
 fiduciaireslausanne.ch
 fiduciairesuisse-bejune.ch
 fiduciairesuisse-fr.ch
@@ -2463,6 +2474,7 @@ fiducius.ch
 fiduclair.ch
 fiduclaire.ch
 fiduco.ch
+fiducollect.ch
 fiducom.ch
 fiducompar.ch
 fiducompliance.ch
@@ -2492,6 +2504,7 @@ fidued.ch
 fiduex.ch
 fiduexpert.ch
 fidufacile.ch
+fidufamily.ch
 fidufc.ch
 fidufinances.ch
 fidufix.ch
@@ -2549,6 +2562,7 @@ fidule.ch
 fidulead.ch
 fidulem.ch
 fiduleman.ch
+fiduleo.ch
 fidulex.ch
 fidulexx.ch
 fiduline.ch
@@ -2582,6 +2596,7 @@ fidunio.ch
 fiduniz.ch
 fiduno.ch
 fidunomade.ch
+fidunova.ch
 fiduo.ch
 fiduone.ch
 fiduopen.ch
@@ -2590,6 +2605,7 @@ fidup.ch
 fidupartner.ch
 fidupcl.ch
 fidupen.ch
+fidupilot.ch
 fiduplex.ch
 fiduplix.ch
 fiduplus.ch
@@ -2602,7 +2618,6 @@ fidupulse.ch
 fiduqua.ch
 fidura-ag.ch
 fidura-immobilien.ch
-fidura-medical.ch
 fidura.ch
 fiduradar.ch
 fiduram.ch
@@ -2697,6 +2712,7 @@ fidutech.ch
 fidutek.ch
 fiduterra.ch
 fiduterre.ch
+fidutrans.ch
 fidutrust-revision.ch
 fidutrust.ch
 fiduu.ch
@@ -2709,6 +2725,7 @@ fiduvd.ch
 fiduvdp.ch
 fiduverbier.ch
 fiduvia.ch
+fiduvion.ch
 fiduvision.ch
 fiduvoland.ch
 fiduvs.ch
@@ -2733,6 +2750,7 @@ fiduziaria.ch
 fiduziarissuisse.ch
 fiduziawinterthur.ch
 fidverlag.ch
+fidvo.ch
 fidway-conseil.ch
 fidway.ch
 fidweb.ch
@@ -2938,6 +2956,7 @@ fieldsofyarn.ch
 fieldsolutions.ch
 fieldspaniel.ch
 fieldspanielzucht.ch
+fieldstart.ch
 fieldsweep.ch
 fieldswitzerlandinnovation.ch
 fieldtarget.ch
@@ -3461,7 +3480,9 @@ fighters.ch
 fightersacademy.ch
 fightersclub.ch
 fightershop.ch
+fightersqn1.ch
 fightersqn35.ch
+fightersquadron1.ch
 fightersquadron17.ch
 fightersquadron18.ch
 fightersquadron35.ch
@@ -3520,6 +3541,7 @@ fightpsoriasis.ch
 fightright.ch
 fights.ch
 fightsaber.ch
+fightseats.ch
 fightshop.ch
 fightshop777.ch
 fightsoul.ch
@@ -3540,7 +3562,6 @@ figi-dach.ch
 figi.ch
 figibag.ch
 figiel.ch
-figilex.ch
 figilister.ch
 figillofilms.ch
 figimedia.ch
@@ -3557,7 +3578,7 @@ figlesias.ch
 figli-genitori-con-dipendenze.ch
 figli-genitori-dipendenza.ch
 figlidelsilenzio.ch
-figlidinapoli.ch
+figlina.ch
 figlioli.ch
 figliuzzi.ch
 figma.ch
@@ -3734,7 +3755,6 @@ figurentheater-maya-silverberg.ch
 figurentheater-mondsuppe.ch
 figurentheater-rutishauser.ch
 figurentheater-sg.ch
-figurentheater-sternenkind.ch
 figurentheater-sunnestrahl.ch
 figurentheater-tock.ch
 figurentheater-weiller.ch
@@ -4040,6 +4060,7 @@ filarmonicasonvico.ch
 filarmonicastabio.ch
 filarmonicaverzaschese.ch
 filart.ch
+filartmonie.ch
 filarts.ch
 filaschweiz.ch
 filasez.ch
@@ -4062,7 +4083,9 @@ filatistore.ch
 filatkin.ch
 filatov.ch
 filaturelocale.ch
+filauria.ch
 filavenir.ch
+filaverso.ch
 filavexo.ch
 filavie.ch
 filaw.ch
@@ -4126,6 +4149,7 @@ filearchive.ch
 fileassigned.ch
 filebase.ch
 filebet.ch
+filebison.ch
 filebit.ch
 filebooster-germany.ch
 filebooster.ch
@@ -4190,7 +4214,6 @@ filemaker-entwicklung.ch
 filemaker-erp.ch
 filemaker-hilfe.ch
 filemaker-hosting.ch
-filemaker-kompetenz.ch
 filemaker-kurse.ch
 filemaker-programmierer.ch
 filemaker-programmierung.ch
@@ -4302,6 +4325,7 @@ filetsuisse.ch
 filette.ch
 filetti.ch
 fileup.ch
+filev.ch
 filevault.ch
 filewatcher.ch
 filewave.ch
@@ -4489,6 +4513,7 @@ filippoforhair.ch
 filippofranzoni.ch
 filippogems.ch
 filippolarizza.ch
+filippolavanga.ch
 filippoleonardi.ch
 filippolombardi.ch
 filippone-entwicklungsimpuls.ch
@@ -4537,7 +4562,6 @@ fill-up.ch
 fill.ch
 filla.ch
 fillable.ch
-fillacherwegsoop.ch
 fillafer.ch
 fillander.ch
 fillasept.ch
@@ -4637,6 +4661,7 @@ film-crew.ch
 film-de-mariage.ch
 film-demnachst.ch
 film-demnaechst.ch
+film-depoli.ch
 film-des-monats.ch
 film-dienst.ch
 film-downloads.ch
@@ -4663,6 +4688,7 @@ film-helden.ch
 film-in-concert.ch
 film-ingo.ch
 film-jeunehomme.ch
+film-kit.ch
 film-lodge.ch
 film-look.ch
 film-maker.ch
@@ -4678,6 +4704,7 @@ film-nachruf.ch
 film-nekrolog.ch
 film-netz.ch
 film-on-demand.ch
+film-personnalise.ch
 film-polizeirevier5.ch
 film-portrait.ch
 film-preisvergleich.ch
@@ -4821,6 +4848,7 @@ filmcity.ch
 filmclub-bremgarten.ch
 filmclub-manegg.ch
 filmclub.ch
+filmclubverbier.ch
 filmcoach.ch
 filmcoaching.ch
 filmcommission-centralswitzerland.ch
@@ -4950,6 +4978,7 @@ filmfotofranco.ch
 filmfotostar.ch
 filmfoyer.ch
 filmfrass.ch
+filmfredi.ch
 filmfreund.ch
 filmfreunde.ch
 filmfriend.ch
@@ -5014,6 +5043,7 @@ filmkimedia.ch
 filmkino.ch
 filmkiosk.ch
 filmkiste-cinema.ch
+filmkit.ch
 filmkiwi.ch
 filmklang.ch
 filmklangbit.ch
@@ -5286,9 +5316,11 @@ filmstmoritz.ch
 filmstoff.ch
 filmstop.ch
 filmstore.ch
+filmstory.ch
 filmstrategie.ch
 filmstream.ch
 filmstreaming.ch
+filmstube.ch
 filmstudieren.ch
 filmstudio-switzerland.ch
 filmstudio.ch
@@ -5420,7 +5452,6 @@ filofs.ch
 filog.ch
 filogie.ch
 filogo.ch
-filoim-ag.ch
 filolo-abroad.ch
 filolo-sprachferien.ch
 filolo.ch
@@ -5885,6 +5916,7 @@ fimax.ch
 fimba.ch
 fimbasel.ch
 fimbern.ch
+fimc.ch
 fimca-gmbh.ch
 fimcar.ch
 fimcatreuhand.ch
@@ -6049,14 +6081,12 @@ fin4.ch
 fin4all.ch
 fin4cast.ch
 fin4log.ch
-fin4u.ch
 fin5.ch
 fin7.ch
 fina-con.ch
 fina-finanzplanung.ch
 fina-findus.ch
 fina-fit.ch
-fina-key.ch
 fina-lehranstalt.ch
 fina-reha.ch
 fina-saker.ch
@@ -6168,6 +6198,7 @@ finaldog.ch
 finale-cantonale.ch
 finale-nationale.ch
 finale-sa.ch
+finale-sfg.ch
 finale.ch
 finale20.ch
 finale21.ch
@@ -6218,6 +6249,7 @@ finalrentals.ch
 finalrest.ch
 finals.ch
 finalsan.ch
+finalscan.ch
 finalscore.ch
 finalscribe.ch
 finalset.ch
@@ -6263,7 +6295,6 @@ finance-4-you.ch
 finance-a-bike.ch
 finance-active.ch
 finance-admin.ch
-finance-advice.ch
 finance-advisor.ch
 finance-advisory-group.ch
 finance-agency-bmf.ch
@@ -6424,6 +6455,7 @@ financecareers.ch
 financecenter.ch
 financecheck.ch
 financecheck24.ch
+financechfr.ch
 financecloud.ch
 financeclub.ch
 financeco.ch
@@ -6581,7 +6613,6 @@ financeplus.ch
 financepoint.ch
 financepourtous.ch
 financeprevoyance.ch
-financepro.ch
 financeprofessionals.ch
 financeproperty.ch
 financer-immobilier.ch
@@ -6625,6 +6656,7 @@ financespubliques.ch
 financestack.ch
 financestars.ch
 financestellen.ch
+financestone.ch
 financestrat.ch
 financestrategie.ch
 financestudio.ch
@@ -6876,7 +6908,6 @@ finanz-anfrage.ch
 finanz-anlagezentrum.ch
 finanz-apotheke.ch
 finanz-architekt.ch
-finanz-architekten.ch
 finanz-argovia.ch
 finanz-art.ch
 finanz-aspekt.ch
@@ -7059,7 +7090,6 @@ finanzapersonale.ch
 finanzapotheke.ch
 finanzapp.ch
 finanzarchitekt.ch
-finanzarchitekten.ch
 finanzarchitektur.ch
 finanzargovia.ch
 finanzart.ch
@@ -7078,6 +7108,7 @@ finanzaufsicht-ag.ch
 finanzaufstieg.ch
 finanzausbildung.ch
 finanzausgleich-privat.ch
+finanzausgleich-skuba.ch
 finanzbaese.ch
 finanzbalance.ch
 finanzbar.ch
@@ -7141,6 +7172,7 @@ finanzberichterstattung.ch
 finanzbetreuung.ch
 finanzbiber.ch
 finanzbilanz.ch
+finanzbild.ch
 finanzbildung.ch
 finanzblick.ch
 finanzblick24.ch
@@ -7561,9 +7593,12 @@ finanzmentoring.ch
 finanzmesse.ch
 finanzmessen.ch
 finanzmi.ch
+finanzmichi.ch
+finanzmission.ch
 finanzmodell.ch
 finanzmodul.ch
 finanzmonitor.ch
+finanzmurmeli.ch
 finanzmuseum.ch
 finanzmysterium.ch
 finanznachrichten.ch
@@ -7703,7 +7738,6 @@ finanzseite.ch
 finanzsektor.ch
 finanzselly.ch
 finanzseminar.ch
-finanzservice-basel.ch
 finanzservice.ch
 finanzshop.ch
 finanzsicher.ch
@@ -7965,6 +7999,7 @@ finazzifinance.ch
 finazziserramenti.ch
 finba.ch
 finbag.ch
+finbail.ch
 finbalance.ch
 finbancapitalsa.ch
 finbancapitalzug.ch
@@ -8196,6 +8231,7 @@ find-it.ch
 find-jobs.ch
 find-journey.ch
 find-me.ch
+find-mediation.ch
 find-mental-health.ch
 find-mi.ch
 find-my-architect.ch
@@ -8220,6 +8256,7 @@ find-your-car.ch
 find-your-flow.ch
 find-your-focus.ch
 find-your-future.ch
+find-your-motivation.ch
 find-your-own-way.ch
 find-your-style.ch
 find-your-way.ch
@@ -8256,6 +8293,7 @@ findall-kristalle.ch
 findall.ch
 findalo.ch
 findanddine.ch
+findandmake.ch
 findaproperty.ch
 findar.ch
 findaria.ch
@@ -8268,6 +8306,7 @@ findashboard.ch
 findastartup.ch
 findata.ch
 findatutor.ch
+findauto.ch
 findawealthmanager.ch
 findb.ch
 findbalance.ch
@@ -8312,6 +8351,7 @@ finde-immo.ch
 finde-immobilien.ch
 finde-job.ch
 finde-me.ch
+finde-mediator.ch
 finde-mich.ch
 finde-offen.ch
 finde-zurueck.ch
@@ -8329,6 +8369,7 @@ findebail.ch
 findebail24.ch
 findebaillausanne.ch
 findec.ch
+findechantier.ch
 findedein-licht.ch
 findedeinauto.ch
 findedeinberater.ch
@@ -8382,6 +8423,8 @@ findeln.ch
 findelsandboo.ch
 findeltierpark.ch
 findemaler.ch
+findemediation.ch
+findemediator.ch
 findemi.ch
 findemich.ch
 findemichonline.ch
@@ -8627,6 +8670,7 @@ findmytutor.ch
 findmyvenue.ch
 findmywinter.ch
 findmyworker.ch
+findnearme.ch
 findneralp.ch
 findnet.ch
 findni.ch
@@ -8702,6 +8746,7 @@ findu.ch
 finducation.ch
 finducia.ch
 finductive.ch
+finduli.ch
 findulo.ch
 findumonde.ch
 findungskommission-stein-ar.ch
@@ -8927,7 +8972,6 @@ fineartcosmetic.ch
 fineartculture.ch
 fineartdigital.ch
 fineartdiscovery.ch
-fineartdistrict.ch
 fineartdruck.ch
 fineartfoto.ch
 fineartfotoprinting.ch
@@ -9053,6 +9097,7 @@ finefibers.ch
 finefinance.ch
 finefinancial.ch
 finefinds.ch
+finefleur.ch
 fineflight.ch
 fineflow.ch
 finefolk.ch
@@ -9349,6 +9394,7 @@ finestreserramenti.ch
 finestsafaris.ch
 finestsake.ch
 finestshape.ch
+finestshochu.ch
 finestsmile.ch
 finestsolutions.ch
 finestswiss.ch
@@ -9446,7 +9492,6 @@ fineworks.ch
 fineworld.ch
 fineworx.ch
 finews.ch
-finewsticino.ch
 finex-group.ch
 finex-haushaltgeraete.ch
 finex.ch
@@ -9485,6 +9530,7 @@ finfix.ch
 finflex.ch
 finflo.ch
 finflowapp.ch
+finflower.ch
 finfluence.ch
 finfluencer.ch
 finflux.ch
@@ -9525,6 +9571,7 @@ fingen.ch
 fingeneer.ch
 finger-ag.ch
 finger-architekten.ch
+finger-books.ch
 finger-druck.ch
 finger-fashion.ch
 finger-flag.ch
@@ -9693,10 +9740,10 @@ fini-resort-badenweiler.ch
 fini.ch
 fini5506.ch
 finia.ch
+finiadellavalle.ch
 finialcap.ch
 finialcapital.ch
 finic.ch
-finicap.ch
 finicc.ch
 finice.ch
 finico-consulting.ch
@@ -9930,6 +9977,7 @@ finkimmobilien.ch
 finkinformatik.ch
 finkis.ch
 finkiss.ch
+finkiwi.ch
 finkl-schweiz.ch
 finklabs.ch
 finklang.ch
@@ -9947,6 +9995,7 @@ finknet.ch
 finkon.ch
 finkoor.ch
 finkosystems.ch
+finkpunkt.ch
 finks-kaffeeshop.ch
 finks.ch
 finksa.ch
@@ -10307,6 +10356,7 @@ finoba.ch
 finobis.ch
 finobisgroup.ch
 finobisimmobilien.ch
+finobix.ch
 finocchi.ch
 finocchiaro.ch
 finocigarro.ch
@@ -10468,7 +10518,6 @@ finregroup.ch
 finregsolutions.ch
 finregswiss.ch
 finreon.ch
-finres.ch
 finresear.ch
 finreve.ch
 finrevo.ch
@@ -10576,6 +10625,7 @@ finsti45.ch
 finstitut.ch
 finstory.ch
 finstoy.ch
+finstra-immo.ch
 finstra.ch
 finstral-fenster.ch
 finstral-wintergarten.ch
@@ -10687,7 +10737,6 @@ fintechweek.ch
 fintechwerkstatt.ch
 fintechwerx.ch
 fintechy.ch
-fintechzug.ch
 finteco.ch
 fintecpartners.ch
 fintegra.ch
@@ -11130,7 +11179,6 @@ fiores.ch
 fiorese.ch
 fioresepro.ch
 fiorestgallen.ch
-fiorestrauss.ch
 fiorestudio.ch
 fioresussurro.ch
 fioretechnologies.ch
@@ -11346,7 +11394,6 @@ fire-and-flames.ch
 fire-and-flow.ch
 fire-and-ice.ch
 fire-and-smoke.ch
-fire-as-a-service.ch
 fire-b2b.ch
 fire-bar.ch
 fire-bau.ch
@@ -11365,6 +11412,7 @@ fire-cube.ch
 fire-custom.ch
 fire-dashboard.ch
 fire-deck.ch
+fire-defense-suisse.ch
 fire-digital.ch
 fire-distribution.ch
 fire-event.ch
@@ -11427,6 +11475,7 @@ fire-watch.ch
 fire-wave.ch
 fire-wood.ch
 fire.ch
+fire118.ch
 fire8.ch
 firea.ch
 fireabc.ch
@@ -11487,6 +11536,7 @@ firebreather.ch
 firebrigade-exhibition.ch
 firebrigade.ch
 firebuddies.ch
+firebudget.ch
 firebug.ch
 firebull.ch
 firebuster.ch
@@ -11529,6 +11579,7 @@ fireday.ch
 firedearth.ch
 firedeck.ch
 firedesign.ch
+firedesk.ch
 firedestroyer.ch
 firedigital.ch
 firedocs.ch
@@ -11668,6 +11719,7 @@ firekraft.ch
 firelab.ch
 firelabel.ch
 firelaun.ch
+firelearn.ch
 fireleash.ch
 fireless.ch
 firelife.ch
@@ -11838,6 +11890,7 @@ firesword.ch
 firesystem.ch
 firetab.ch
 firetable.ch
+firetables.ch
 firete.ch
 firetec.ch
 firetech.ch
@@ -11988,12 +12041,12 @@ firma.ch
 firma123.ch
 firma24.ch
 firma360.ch
-firma4sale.ch
 firmaberchtold.ch
 firmabewerten.ch
 firmabewertung.ch
 firmaboerse.ch
 firmacensus.ch
+firmadata.ch
 firmadeals.ch
 firmadirekt.ch
 firmado.ch
@@ -12032,7 +12085,6 @@ firmakaufen-zuerich.ch
 firmakaufen.ch
 firmakaufen365.ch
 firmakids.ch
-firmaleasing.ch
 firmalpes.ch
 firmamend.ch
 firmament.ch
@@ -12042,6 +12094,7 @@ firmamitherz.ch
 firman.ch
 firmana.ch
 firmanachfolge.ch
+firmanent.ch
 firmania.ch
 firmann.ch
 firmano.ch
@@ -12060,6 +12113,7 @@ firmasuchmaschine.ch
 firmaswiss.ch
 firmatica.ch
 firmatiksuisse.ch
+firmatlas.ch
 firmato.ch
 firmausvajcarskoj.ch
 firmausvicarskoj.ch
@@ -12152,6 +12206,7 @@ firmen-index.ch
 firmen-info.ch
 firmen-information.ch
 firmen-infos.ch
+firmen-intranet.ch
 firmen-jubilaeum.ch
 firmen-kauf.ch
 firmen-kaufen.ch
@@ -12374,6 +12429,7 @@ firmenevents-schweiz.ch
 firmenevents-teamevents.ch
 firmenevents-zuerich.ch
 firmenevents.ch
+firmenexit.ch
 firmenfahne.ch
 firmenfahnen-hersteller.ch
 firmenfahnen.ch
@@ -12838,6 +12894,7 @@ firnek.ch
 firnelle.ch
 firnexis.ch
 firnfeld.ch
+firnfiles.ch
 firngoods.ch
 firnhold.ch
 firnholz.ch
@@ -12862,7 +12919,6 @@ firnstudio.ch
 firnswitzerland.ch
 firntec.ch
 firntech.ch
-firnu.ch
 firnvault.ch
 firnwerk.ch
 firnwind-naturbestattungen.ch
@@ -12883,7 +12939,6 @@ firotec.ch
 firoth.ch
 firou.ch
 firpeace.ch
-firpluza.ch
 firs.ch
 firsching.ch
 firschluft.ch
@@ -12983,7 +13038,6 @@ first-health.ch
 first-holzbau.ch
 first-home.ch
 first-hotel.ch
-first-hypotheque.ch
 first-immo.ch
 first-immobilien-management.ch
 first-immobilien.ch
@@ -13202,6 +13256,7 @@ firstbet.ch
 firstbid.ch
 firstbike.ch
 firstbite.ch
+firstblick.ch
 firstblog.ch
 firstbloom.ch
 firstbloombeauty.ch
@@ -13218,6 +13273,7 @@ firstbuy.ch
 firstcafe.ch
 firstcall.ch
 firstcamellia.ch
+firstcamp.ch
 firstcapital.ch
 firstcar.ch
 firstcare.ch
@@ -13421,7 +13477,6 @@ firsthomesear.ch
 firsthost.ch
 firsthotel.ch
 firsthypo.ch
-firsthypotheque.ch
 firstic.ch
 firstier.ch
 firstification.ch
@@ -13784,6 +13839,7 @@ fisca-weiterbildung-steuerpraxis.ch
 fisca-weiterbildung.ch
 fisca.ch
 fiscabservices.ch
+fiscaclic.ch
 fiscademy.ch
 fiscafin-conseil-services.ch
 fiscai.ch
@@ -13835,6 +13891,7 @@ fiscalitevaud.ch
 fiscalix.ch
 fiscally.ch
 fiscalnote.ch
+fiscalo.ch
 fiscaloo.ch
 fiscalp-conseils.ch
 fiscalp.ch
@@ -13994,7 +14051,6 @@ fischenzenreussegg.ch
 fischeparadies.ch
 fischer-accounting-solutions.ch
 fischer-accounting.ch
-fischer-acquisitions.ch
 fischer-acrylglastechnik.ch
 fischer-advisory.ch
 fischer-advokatur.ch
@@ -14221,6 +14277,7 @@ fischer-swiss.ch
 fischer-systemtechnik.ch
 fischer-taeschler.ch
 fischer-taf.ch
+fischer-tech.ch
 fischer-technology.ch
 fischer-text.ch
 fischer-textilreinigung.ch
@@ -14333,6 +14390,7 @@ fischerconnectors.ch
 fischerconsult.ch
 fischerconsulting.ch
 fischercuisine.ch
+fischerda.ch
 fischerdaspasst.ch
 fischerdesign-admin.ch
 fischerdesign.ch
@@ -14771,6 +14829,7 @@ fischfutter-shop.ch
 fischfutter.ch
 fischfuttershop.ch
 fischgarten.ch
+fischgeiger.ch
 fischgericht.ch
 fischgerichte.ch
 fischgeschaeft.ch
@@ -14838,6 +14897,7 @@ fischli-family.ch
 fischli-fotografie.ch
 fischli-leadership.ch
 fischli-metzg.ch
+fischli-raumentwicklung.ch
 fischli-spenglerei.ch
 fischli-vins.ch
 fischli.ch
@@ -14915,7 +14975,6 @@ fischtei.ch
 fischteich.ch
 fischtextiles.ch
 fischtheke.ch
-fischthekealfonso.ch
 fischtis.ch
 fischueberalles.ch
 fischundart.ch
@@ -14927,7 +14986,6 @@ fischundpartner.ch
 fischundvogel.ch
 fischverein-kandersteg.ch
 fischverkauf.ch
-fischversand.ch
 fischvirus.ch
 fischvogu.ch
 fischvomhof.ch
@@ -15264,6 +15322,7 @@ fishtoescape.ch
 fishtogo.ch
 fishtoshark.ch
 fishtrail.ch
+fishtutor.ch
 fishvector.ch
 fishven.ch
 fishvet.ch
@@ -15285,6 +15344,7 @@ fisiart.ch
 fisibach-dorfmaert.ch
 fisibach.ch
 fisibach24.ch
+fisibo.ch
 fisic.ch
 fisicadelleparticelle.ch
 fisicaro.ch
@@ -15669,10 +15729,8 @@ fistclubpoppers.ch
 fistel.ch
 fister.ch
 fistik.ch
-fisting.ch
 fistingthealps.ch
 fistingthetrack.ch
-fistiniere.ch
 fisto.ch
 fistofdestruction.ch
 fistoffate.ch
@@ -15989,6 +16047,7 @@ fit4age.ch
 fit4aldi.ch
 fit4all-fitness.ch
 fit4aufsichtsrat.ch
+fit4bill.ch
 fit4bitcoin.ch
 fit4biz.ch
 fit4boards.ch
@@ -16005,6 +16064,7 @@ fit4digitalmarketing.ch
 fit4drive.ch
 fit4dt1.ch
 fit4ever.ch
+fit4exam.ch
 fit4fight.ch
 fit4fire.ch
 fit4food.ch
@@ -16061,6 +16121,7 @@ fit4school.ch
 fit4schoolpro.ch
 fit4seasons.ch
 fit4security.ch
+fit4shop.ch
 fit4sport.ch
 fit4street.ch
 fit4summer.ch
@@ -16300,6 +16361,7 @@ fitconsult.ch
 fitconsulting.ch
 fitcontrol.ch
 fitcore.ch
+fitcote.ch
 fitcrisp.ch
 fitcrock.ch
 fitcube.ch
@@ -16386,7 +16448,6 @@ fitfoodapp.ch
 fitfoodie.ch
 fitfoodies.ch
 fitfoodlife-balance.ch
-fitfoot.ch
 fitfor-future.ch
 fitfor.ch
 fitfor2.ch
@@ -16418,6 +16479,7 @@ fitforgrowth.ch
 fitforguests.ch
 fitforhair.ch
 fitforhealth.ch
+fitforhf.ch
 fitforjob.ch
 fitforkids.ch
 fitforleadership.ch
@@ -16521,6 +16583,7 @@ fiti.ch
 fitiaina.ch
 fitiap.ch
 fitifcoaching.ch
+fitify.ch
 fitimalter.ch
 fitimbetrieb.ch
 fitimeinklang.ch
@@ -16528,6 +16591,7 @@ fitimjob-online.ch
 fitimjob.ch
 fitimjobonline.ch
 fitimkopf.ch
+fitimlekiqiarchitecte.ch
 fitimmo.ch
 fitimnetz.ch
 fitimpuls.ch
@@ -16554,7 +16618,6 @@ fitinbalance.ch
 fitinbusiness.ch
 fitindentag.ch
 fitindex.ch
-fitindiezukunft.ch
 fitindustry.ch
 fitinfoline.ch
 fitinform.ch
@@ -16881,6 +16944,8 @@ fitness-lounge.ch
 fitness-luzern.ch
 fitness-magazin.ch
 fitness-malters.ch
+fitness-manager.ch
+fitness-marketing.ch
 fitness-megastore.ch
 fitness-meggen.ch
 fitness-meilen.ch
@@ -17080,6 +17145,7 @@ fitnessbaregg.ch
 fitnessbasel.ch
 fitnessbedarf.ch
 fitnessbekleidung.ch
+fitnessbeleg.ch
 fitnessberater.ch
 fitnessberaterin.ch
 fitnessberatung-deutschland.ch
@@ -17129,7 +17195,6 @@ fitnesscenter-turgi.ch
 fitnesscenter-valley.ch
 fitnesscenter-vergleich.ch
 fitnesscenter-widnau.ch
-fitnesscenter-windisch.ch
 fitnesscenter-zuerich.ch
 fitnesscenter-zug.ch
 fitnesscenter.ch
@@ -17422,6 +17487,7 @@ fitnessreisen.ch
 fitnessrenens.ch
 fitnessrevolution.ch
 fitnessriege.ch
+fitnessrobotics.ch
 fitnessroom.ch
 fitnessschuhe.ch
 fitnessschule.ch
@@ -17446,6 +17512,7 @@ fitnessstudio-guenstiger.ch
 fitnessstudio-kreuzlingen.ch
 fitnessstudio-oberwallis.ch
 fitnessstudio-online.ch
+fitnessstudio-software.ch
 fitnessstudio-vergleich.ch
 fitnessstudio-weinfelden.ch
 fitnessstudio-winterthur.ch
@@ -17654,6 +17721,7 @@ fitpro-v3.ch
 fitpro.ch
 fitprolife.ch
 fitproquo.ch
+fitproviant.ch
 fitpsy.ch
 fitpulse.ch
 fitpunch.ch
@@ -17826,6 +17894,7 @@ fitto.ch
 fittoday.ch
 fittodrive.ch
 fittogo.ch
+fittoprint.ch
 fittosell.ch
 fittrade.ch
 fittrainer.ch
@@ -17876,7 +17945,6 @@ fitundschoen.ch
 fitundsmart.ch
 fitundspasslaenggass.ch
 fitundstark.ch
-fitundvegan.ch
 fitundverdiendamit.ch
 fitundvital.ch
 fitundwarm.ch
@@ -17906,6 +17974,7 @@ fitwell.ch
 fitwellsafety.ch
 fitwellshoes.ch
 fitwellstudio.ch
+fitwerda.ch
 fitwerk-mels.ch
 fitwerk.ch
 fitwieeinturnschuh.ch
@@ -18153,6 +18222,7 @@ fiveforsocial.ch
 fiveforty-group.ch
 fiveg.ch
 fivegallery.ch
+fiveglobal.ch
 fivegone.ch
 fiveguys.ch
 fivehaircare.ch
@@ -18190,6 +18260,7 @@ fiveoaks.ch
 fiveoclock.ch
 fiveoff.ch
 fiveoffices.ch
+fiveone.ch
 fiveonegmbh.ch
 fiveonfire.ch
 fivep.ch
@@ -18342,7 +18413,6 @@ fix-netzbau.ch
 fix-o-max.ch
 fix-offerten.ch
 fix-pad.ch
-fix-parkett.ch
 fix-phone.ch
 fix-pix.ch
 fix-point.ch
@@ -18568,7 +18638,6 @@ fixitgruppe.ch
 fixitholding.ch
 fixitnet.ch
 fixitpro.ch
-fixitproject.ch
 fixitsolution.ch
 fixitsolutions.ch
 fixitswiss.ch
@@ -18693,7 +18762,6 @@ fixrental.ch
 fixrepair.ch
 fixright.ch
 fixrobot.ch
-fixrohr.ch
 fixsearch.ch
 fixshop.ch
 fixsite.ch
@@ -18819,7 +18887,6 @@ fizola.ch
 fizotattoo.ch
 fizwetzikon.ch
 fizz-bar.ch
-fizz-clean.ch
 fizz.ch
 fizza.ch
 fizzbuzz.ch

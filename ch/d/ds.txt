@@ -24,6 +24,7 @@ ds-automobiles.ch
 ds-bachblueten.ch
 ds-backend.ch
 ds-bau.ch
+ds-bauberatung.ch
 ds-baumanagement.ch
 ds-baupartner.ch
 ds-baureinigung.ch
@@ -66,6 +67,7 @@ ds-drums.ch
 ds-edelmetalle.ch
 ds-edifice.ch
 ds-elec.ch
+ds-electricite.ch
 ds-elektro.ch
 ds-energies.ch
 ds-ersatzteile.ch
@@ -80,6 +82,7 @@ ds-films.ch
 ds-finance.ch
 ds-garage.ch
 ds-garten.ch
+ds-gebaeudetechnik.ch
 ds-generalbau.ch
 ds-geruestbau.ch
 ds-gesellschaft.ch
@@ -162,6 +165,7 @@ ds-photo.ch
 ds-photographie.ch
 ds-physio.ch
 ds-physiotherapie.ch
+ds-platrerie-peinture.ch
 ds-plattenleger.ch
 ds-powerservice.ch
 ds-praxis.ch
@@ -175,6 +179,7 @@ ds-projekte.ch
 ds-promo.ch
 ds-psychosynthese.ch
 ds-reinigung.ch
+ds-reinigungsservice.ch
 ds-renovation.ch
 ds-retail.ch
 ds-rieben.ch
@@ -270,7 +275,6 @@ dsacademy.ch
 dsadasdasd.ch
 dsadvisory.ch
 dsaek.ch
-dsaf.ch
 dsafe.ch
 dsag-ev.ch
 dsag.ch
@@ -296,7 +300,6 @@ dsar.ch
 dsarch.ch
 dsarchitekten.ch
 dsarchitektur.ch
-dsarenovation.ch
 dsart-collection.ch
 dsart-collections.ch
 dsart-oeuvre.ch
@@ -307,7 +310,6 @@ dsas.ch
 dsasolu.ch
 dsassemblage.ch
 dsat.ch
-dsatech.ch
 dsatelier.ch
 dsatest.ch
 dsaucy.ch
@@ -412,6 +414,7 @@ dschaller.ch
 dschane.ch
 dschangens.ch
 dschatzinsle.ch
+dschauffage.ch
 dschemberundco.ch
 dschenk.ch
 dschenker.ch
@@ -473,6 +476,7 @@ dscintl.ch
 dscliniccars.ch
 dsclubprivilege.ch
 dsco.ch
+dscoach.ch
 dscoaching.ch
 dscollection.ch
 dscom.ch
@@ -586,7 +590,6 @@ dsfalkenstein.ch
 dsfb.ch
 dsfc.ch
 dsfenster.ch
-dsfhl.ch
 dsfi.ch
 dsfid.ch
 dsfiduciaire.ch
@@ -625,12 +628,12 @@ dsg-revision.ch
 dsg-schweiz.ch
 dsg-service.ch
 dsg-strategen.ch
+dsg-technik.ch
 dsg-theater.ch
 dsg-tuning.ch
 dsg-wartung.ch
 dsg.ch
 dsg24.ch
-dsg8.ch
 dsga.ch
 dsgadget.ch
 dsgallia.ch
@@ -675,7 +678,6 @@ dsgservices.ch
 dsgsoft.ch
 dsgsr.ch
 dsgsuisse.ch
-dsgta.ch
 dsguru.ch
 dsgvo-kmu.ch
 dsgvo-konform.ch
@@ -1004,7 +1006,6 @@ dsproperty.ch
 dsps.ch
 dspsa.ch
 dspservices.ch
-dspsoinsinfirmierspsy.ch
 dspsrv.ch
 dspt.ch
 dsptalumis.ch
@@ -1092,6 +1093,7 @@ dssr.ch
 dssrenovation.ch
 dsss.ch
 dssteinwerk.ch
+dsstm.ch
 dsstore-aarau.ch
 dsstore-aargau.ch
 dsstore-bern.ch
@@ -1205,7 +1207,6 @@ dsvg.ch
 dsvgroup.ch
 dsviertedrittu.ch
 dsvisuel.ch
-dsvline.ch
 dsvnet.ch
 dsvsa.ch
 dsw-ag.ch
@@ -1214,6 +1215,7 @@ dsw-sachwerte.ch
 dsw-sport-travel.ch
 dsw.ch
 dswaldron.ch
+dswallis.ch
 dswarch.ch
 dswdsgkk.ch
 dswebdesigner.ch

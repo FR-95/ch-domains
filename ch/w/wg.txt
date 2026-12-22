@@ -153,6 +153,7 @@ wgbrainstorm.ch
 wgbreite.ch
 wgbrueggli.ch
 wgbs.ch
+wgbudget.ch
 wgbuehl.ch
 wgbuendnerstrasse.ch
 wgbutler.ch
@@ -175,12 +176,10 @@ wgdreilinden.ch
 wgds.ch
 wge-institute.ch
 wge.ch
-wgecw.ch
 wgeglisee.ch
 wgeichhorn.ch
 wgelato.ch
 wgeosoft.ch
-wgestion.ch
 wget.ch
 wgf.ch
 wgfilou.ch
@@ -231,7 +230,6 @@ wgkohlplatz.ch
 wgkps.ch
 wgl-burgdorf.ch
 wgl.ch
-wglan.ch
 wglandhof.ch
 wglaufenstrasse.ch
 wglauser.ch
@@ -240,7 +238,6 @@ wglearn.ch
 wglenzburg.ch
 wglobal.ch
 wgluftmatt.ch
-wgm-activa.ch
 wgm.ch
 wgmanager.ch
 wgmarine.ch
@@ -338,7 +335,6 @@ wgtreuhandag.ch
 wgu.ch
 wgue.ch
 wguhl.ch
-wgus.ch
 wgv.ch
 wgva.ch
 wgvy-antwortformular.ch

@@ -91,7 +91,6 @@ kv-online-beratung.ch
 kv-onlineberatung.ch
 kv-ostschweiz.ch
 kv-personalberater.ch
-kv-platten.ch
 kv-praktika.ch
 kv-premium.ch
 kv-pro.ch
@@ -104,6 +103,7 @@ kv-schulen.ch
 kv-schweiz.ch
 kv-schwyz.ch
 kv-seetal.ch
+kv-seewen.ch
 kv-sensetal.ch
 kv-sh.ch
 kv-sprachschule.ch
@@ -318,6 +318,7 @@ kvinono.ch
 kvint.ch
 kviqj.ch
 kvisp.ch
+kvist.ch
 kvista.ch
 kvisuals.ch
 kvit.ch
@@ -431,6 +432,7 @@ kvschaffhausen.ch
 kvschweiz.ch
 kvseewen.ch
 kvsensetal.ch
+kvsg.ch
 kvsh.ch
 kvsihlpost.ch
 kvsk.ch

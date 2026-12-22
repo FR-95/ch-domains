@@ -207,6 +207,7 @@ hdf.ch
 hdfacilityservices.ch
 hdfc.ch
 hdfernsehen.ch
+hdfilmcehennemi.ch
 hdforum.ch
 hdfoto.ch
 hdfs.ch
@@ -254,6 +255,7 @@ hdic.ch
 hdid.ch
 hdigerling.ch
 hdigit.ch
+hdigital.ch
 hdiglobal.ch
 hdimarly.ch
 hdimmo.ch
@@ -466,7 +468,6 @@ hdz-ch-fl.ch
 hdz.ch
 hdzfidu.ch
 hdzimmermann.ch
-hdzpz.ch
 hdzuerich.ch
 hdzuerichsee.ch
 hdzuerisee.ch

@@ -49,7 +49,6 @@ hp-group.ch
 hp-hauenstein.ch
 hp-headset.ch
 hp-hertach.ch
-hp-hertig.ch
 hp-holding.ch
 hp-huber.ch
 hp-hypnose.ch
@@ -325,6 +324,7 @@ hpeservices.ch
 hpesytem.ch
 hpevent.ch
 hpevents.ch
+hpexperts-cloud.ch
 hpexperts.ch
 hpf-immobilien.ch
 hpf-services.ch
@@ -622,10 +622,12 @@ hpro.ch
 hprobau.ch
 hprod.ch
 hproductions.ch
+hprogmbh.ch
 hprohrer.ch
 hproos.ch
 hproperties.ch
 hprotect.ch
+hproxy.ch
 hprplattner.ch
 hprsimonemueller.ch
 hprswiss.ch

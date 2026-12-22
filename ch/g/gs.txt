@@ -1,6 +1,5 @@
 gs-2.ch
 gs-5plus.ch
-gs-8.ch
 gs-911.ch
 gs-a.ch
 gs-abitar.ch
@@ -165,7 +164,6 @@ gs-trittsicherheit.ch
 gs-tuning.ch
 gs-ueberfuehrungen.ch
 gs-umbauten.ch
-gs-universe.ch
 gs-vals.ch
 gs-web.ch
 gs-website.ch
@@ -377,7 +375,6 @@ gsch.ch
 gschaad.ch
 gschaedigt.ch
 gschaefer.ch
-gschaeftlich.ch
 gschaefts-zmorge.ch
 gschaengg-grotte.ch
 gschaengg-trueggli.ch
@@ -481,6 +478,7 @@ gschichtliwegstadel.ch
 gschichtliwegwangen.ch
 gschichtliwelt.ch
 gschichtlizytverlag.ch
+gschichtwechsel.ch
 gschick.ch
 gschickt.ch
 gschid.ch
@@ -622,7 +620,6 @@ gscr.ch
 gsct-consulting.ch
 gscticino.ch
 gscv.ch
-gscwo.ch
 gsd-academy.ch
 gsd-gayret.ch
 gsd-services.ch
@@ -677,6 +674,7 @@ gsear.ch
 gsec.ch
 gsechavornay.ch
 gsecom.ch
+gsecret.ch
 gsecurity.ch
 gsecurityservices.ch
 gsed.ch
@@ -695,6 +693,7 @@ gsehsch.ch
 gsehschmi.ch
 gsehundgseh.ch
 gseit.ch
+gseitischgseit.ch
 gselectricite.ch
 gselectrique.ch
 gselectronics.ch
@@ -709,6 +708,7 @@ gsell-heizung-sanitaer.ch
 gsell-motorgeraete.ch
 gsell-oelfeuerungen.ch
 gsell-poulet.ch
+gsell-schafft.ch
 gsell-si.ch
 gsell-spezialitaeten.ch
 gsell-tortech.ch
@@ -730,6 +730,7 @@ gsellin.ch
 gsellinformatik.ch
 gsellinne.ch
 gselloelfeuerungen.ch
+gsellschafft.ch
 gsellschaft.ch
 gsellschaftsspiele.ch
 gsellsfaesser.ch
@@ -739,6 +740,7 @@ gsem-exec.ch
 gsem-executive.ch
 gsem-unige.ch
 gsem.ch
+gsemcommittee.ch
 gsemia.ch
 gsense.ch
 gsenterprise.ch
@@ -791,6 +793,7 @@ gsgag.ch
 gsgb.ch
 gsgestaltung.ch
 gsgi.ch
+gsgipser.ch
 gsgitterrost.ch
 gsgl.ch
 gsgmbh.ch
@@ -909,6 +912,7 @@ gsk-v.ch
 gsk-videokonf.ch
 gsk.ch
 gskae.ch
+gskaelte.ch
 gskarting.ch
 gskennedy.ch
 gskf.ch
@@ -1375,7 +1379,9 @@ gstaadicecream.ch
 gstaadimmo.ch
 gstaadimmobilien.ch
 gstaadinstitute.ch
+gstaadinsurance.ch
 gstaadinteriors.ch
+gstaadish.ch
 gstaadjobs.ch
 gstaadkonzerthalle.ch
 gstaadlauenen.ch
@@ -1479,6 +1485,7 @@ gstechnics.ch
 gsteig-baeren.ch
 gsteig-feutersoey.ch
 gsteig-interlaken.ch
+gsteig-portal.ch
 gsteig-riggisberg.ch
 gsteig.ch
 gsteig24.ch
@@ -1697,6 +1704,7 @@ gsundundmunter.ch
 gsundundstark.ch
 gsundundvital.ch
 gsundundwohl.ch
+gsundundwunder.ch
 gsundundzwaeg.ch
 gsunduzfride.ch
 gsunduzwaeg.ch

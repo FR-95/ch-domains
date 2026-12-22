@@ -60,6 +60,8 @@ vd-zug.ch
 vd.ch
 vd1.ch
 vd2027.ch
+vd2031.ch
+vd2032.ch
 vd21.ch
 vd24.ch
 vd3209.ch
@@ -142,6 +144,8 @@ vdemiri.ch
 vdemo.ch
 vden.ch
 vdental.ch
+vdeploi.ch
+vdeploy.ch
 vdesignlab.ch
 vdesk4enterprise.ch
 vdesk4kmu.ch
@@ -361,7 +365,9 @@ vdvsk.ch
 vdw-nw.ch
 vdw-testkauf.ch
 vdw.ch
+vdw700.ch
 vdw800.ch
+vdw850.ch
 vdwbl.ch
 vdwebdesign.ch
 vdweg.ch

@@ -490,7 +490,6 @@ ppnet.ch
 ppneuewege.ch
 ppnl.ch
 ppnm.ch
-ppnms.ch
 ppnonwoven.ch
 ppnp.ch
 ppnvalue.ch
@@ -501,8 +500,10 @@ ppofoundation.ch
 ppoint.ch
 ppointet.ch
 ppolak.ch
+ppolish.ch
 ppool.ch
 pportal.ch
+pposervices.ch
 ppotime.ch
 ppower.ch
 ppp-advisory.ch
@@ -555,6 +556,7 @@ pppu.ch
 pppwc.ch
 pppwm.ch
 ppq.ch
+ppqadvisory.ch
 ppr-immobilien.ch
 ppr-it.ch
 ppr.ch
@@ -633,7 +635,6 @@ ppss-fh.ch
 ppsswitzerland.ch
 ppstudio.ch
 ppsuisse.ch
-ppsupply.ch
 ppsw.ch
 ppswiss.ch
 ppsy.ch

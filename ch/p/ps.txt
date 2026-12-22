@@ -78,6 +78,7 @@ ps-car-rent.ch
 ps-carouge.ch
 ps-cars.ch
 ps-cbo.ch
+ps-chablaisvaud.ch
 ps-chavannes-renens.ch
 ps-chavannes.ch
 ps-choaching.ch
@@ -213,7 +214,6 @@ ps-luzern.ch
 ps-m.ch
 ps-magazin.ch
 ps-mail.ch
-ps-malerei.ch
 ps-management.ch
 ps-marbach.ch
 ps-marketing.ch
@@ -364,6 +364,7 @@ ps-svizzero.ch
 ps-systems.ch
 ps-team.ch
 ps-tec.ch
+ps-thebrain.ch
 ps-therapie.ch
 ps-therapies.ch
 ps-ticino.ch
@@ -675,6 +676,7 @@ pschitt.ch
 pschlaefli.ch
 pschlaepfer.ch
 pschleuniger.ch
+pschmid-transporte.ch
 pschmid.ch
 pschneider.ch
 pschnepf.ch
@@ -992,6 +994,7 @@ psicologa-sanchez.ch
 psicologa.ch
 psicologabanchieri.ch
 psicologadanielaminea.ch
+psicologaensuiza.ch
 psicologalugano.ch
 psicologasignorelli.ch
 psicologaticino.ch
@@ -1008,6 +1011,7 @@ psicologia.ch
 psicologiadellosport.ch
 psicologiadigital.ch
 psicologiaebenessere.ch
+psicologiaensuiza.ch
 psicologialugano.ch
 psicologianalitica.ch
 psicologiaticino.ch
@@ -1168,7 +1172,6 @@ psiweb.ch
 psizentrumbaden.ch
 psizentrumbasel.ch
 psj.ch
-psjb.ch
 psju.ch
 psk-bern.ch
 psk-cpa.ch
@@ -1177,6 +1180,7 @@ psk-rep.ch
 psk-reparatur.ch
 psk-reparaturen.ch
 psk-schutzraumkontrolle.ch
+psk-shop.ch
 psk-tg.ch
 psk-thurgau.ch
 psk.ch
@@ -1714,6 +1718,7 @@ psvolten.ch
 psvr.ch
 psvs.ch
 psvschweiz.ch
+psvseeland.ch
 psvsigg.ch
 psvtaegerwilen.ch
 psvwynau.ch
@@ -2185,7 +2190,6 @@ psychiatrie-grenchen.ch
 psychiatrie-hess.ch
 psychiatrie-horgen-affoltern.ch
 psychiatrie-im-alter.ch
-psychiatrie-integrative.ch
 psychiatrie-interlaken.ch
 psychiatrie-interventionnelle.ch
 psychiatrie-jobs.ch
@@ -2207,7 +2211,6 @@ psychiatrie-museum.ch
 psychiatrie-netzwerk.ch
 psychiatrie-neurologie.ch
 psychiatrie-nordwestschweiz.ch
-psychiatrie-nussbaumer.ch
 psychiatrie-olten.ch
 psychiatrie-ostschweiz.ch
 psychiatrie-palliativ-spitex.ch
@@ -2224,6 +2227,7 @@ psychiatrie-psychotherapie-ivanir-anchy.ch
 psychiatrie-psychotherapie-kloten.ch
 psychiatrie-psychotherapie-uster.ch
 psychiatrie-psychotherapie.ch
+psychiatrie-psychotherapien.ch
 psychiatrie-rapperswil.ch
 psychiatrie-regio-basilensis.ch
 psychiatrie-region-nordwestschweiz.ch
@@ -2760,6 +2764,7 @@ psychologie-to-go.ch
 psychologie-und-reiki.ch
 psychologie-urgence.ch
 psychologie-uster.ch
+psychologie-verlag.ch
 psychologie-vevey.ch
 psychologie-viaud.ch
 psychologie-walser.ch
@@ -2815,12 +2820,14 @@ psychologieschweiz.ch
 psychologieschweizer.ch
 psychologiesolothurn.ch
 psychologiesport.ch
+psychologiestudierende.ch
 psychologiestudium.ch
 psychologiesuisse.ch
 psychologietogo.ch
 psychologieunddenn.ch
 psychologieundglaube.ch
 psychologieundnaturheilkunde.ch
+psychologieverlag.ch
 psychologiewidmer.ch
 psychologiewil.ch
 psychologiewinterthur.ch
@@ -3867,7 +3874,6 @@ psychotherapie-passweg.ch
 psychotherapie-patlaedermann.ch
 psychotherapie-patzen.ch
 psychotherapie-persoenlichkeit.ch
-psychotherapie-persoenlichkeitsentwicklung.ch
 psychotherapie-peter-buehrer.ch
 psychotherapie-peterka.ch
 psychotherapie-petermann.ch
@@ -4461,6 +4467,7 @@ psyfae.ch
 psyfam.ch
 psyfamille.ch
 psyfamily.ch
+psyfaro.ch
 psyfiers.ch
 psyfile.ch
 psyfind.ch
@@ -4476,7 +4483,6 @@ psyfriend.ch
 psyfriends.ch
 psyg.ch
 psygame.ch
-psygames.ch
 psyge.ch
 psygeneve.ch
 psygeneveleman.ch
@@ -4529,7 +4535,9 @@ psylex.ch
 psylife.ch
 psyline.ch
 psylink.ch
+psylinkdialog.ch
 psylinkgmbh.ch
+psylinkprotokoll.ch
 psyllium.ch
 psylo.ch
 psylocarno.ch
@@ -4590,6 +4598,7 @@ psynote.ch
 psynova.ch
 psynow.ch
 psyntera.ch
+psynth.ch
 psynthera.ch
 psynursing.ch
 psynyon.ch
@@ -4606,6 +4615,8 @@ psyp.ch
 psypepinet.ch
 psypetrovdm.ch
 psypfad.ch
+psyphare.ch
+psypharos.ch
 psyphi.ch
 psyphone.ch
 psyphonetix.ch
@@ -4628,6 +4639,7 @@ psyquiz.ch
 psyr.ch
 psyradar.ch
 psyrama.ch
+psyrap.ch
 psyraum-bern.ch
 psyreach.ch
 psyrenens.ch

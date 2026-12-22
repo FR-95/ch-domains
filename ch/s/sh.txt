@@ -21,7 +21,6 @@ sh-c.ch
 sh-capital.ch
 sh-car.ch
 sh-carrelage.ch
-sh-casemanagement.ch
 sh-co.ch
 sh-coaching.ch
 sh-consult.ch
@@ -32,7 +31,6 @@ sh-digital.ch
 sh-e.ch
 sh-elektro.ch
 sh-elektrodraht.ch
-sh-engineersday.ch
 sh-ergo.ch
 sh-fotografie.ch
 sh-fr.ch
@@ -67,6 +65,7 @@ sh-job.ch
 sh-joinville.ch
 sh-k.ch
 sh-kantonalfahne.ch
+sh-keramik.ch
 sh-kom.ch
 sh-kueng.ch
 sh-landzeitung.ch
@@ -95,6 +94,7 @@ sh-online.ch
 sh-orgel.ch
 sh-p.ch
 sh-peinture.ch
+sh-performance.ch
 sh-photography.ch
 sh-polizei.ch
 sh-power.ch
@@ -451,6 +451,7 @@ shadowdrummer.ch
 shadowebike.ch
 shadowfighters.ch
 shadowfinance.ch
+shadowfinder.ch
 shadowforge.ch
 shadowgames.ch
 shadowgaming.ch
@@ -501,6 +502,7 @@ shadowstream.ch
 shadowtactical.ch
 shadowtapping.ch
 shadowtrace.ch
+shadowvisuals.ch
 shadowweb.ch
 shadowwizardmoneygang.ch
 shadowwork.ch
@@ -563,7 +565,6 @@ shagya-araber.ch
 shagya-database.ch
 shagya.ch
 shagyadata.ch
-shah-drinks.ch
 shah.ch
 shaha.ch
 shahab.ch
@@ -878,7 +879,6 @@ shalkovi.ch
 shaller.ch
 shallers.ch
 shallowwaters.ch
-shallwe.ch
 shallwedance.ch
 shally.ch
 shalmei.ch
@@ -946,6 +946,7 @@ shamanika-piercing.ch
 shamanika-tattoo.ch
 shamanika.ch
 shamanima.ch
+shamanism.ch
 shamanita.ch
 shamanka.ch
 shamankacats.ch
@@ -970,11 +971,11 @@ shambhala-leben.ch
 shambhala-pilates.ch
 shambhala.ch
 shambolic.ch
+shamcraftswiss.ch
 shame-on-you.ch
 shame.ch
 shameless.ch
 shamelessrock.ch
-shameltvplaylist.ch
 shameonyou.ch
 shameorfame.ch
 shami-food.ch
@@ -1018,6 +1019,7 @@ shamrock-pub.ch
 shamrock-reisen.ch
 shamrock-sa.ch
 shamrock.ch
+shamrockfczurich.ch
 shamrockfootballclub.ch
 shamrocks.ch
 shamry.ch
@@ -1097,7 +1099,6 @@ shanghai-asia-luzern.ch
 shanghai-asia.ch
 shanghai-china-restaurant.ch
 shanghai-luzern.ch
-shanghai-shunyinuo-machinery-technology.ch
 shanghai.ch
 shanghaiairlines.ch
 shanghaiasia.ch
@@ -1185,7 +1186,6 @@ shantaspace.ch
 shantaya.ch
 shante.ch
 shantec.ch
-shantellaskincare.ch
 shantelle.ch
 shanthan-blachen.ch
 shanthan-bootsdecken.ch
@@ -1197,6 +1197,7 @@ shanti-healandgrow.ch
 shanti-med-nepal.ch
 shanti-mond.ch
 shanti-oase.ch
+shanti-reiki.ch
 shanti-restaurant.ch
 shanti-ruswil.ch
 shanti-schweiz.ch
@@ -1215,7 +1216,6 @@ shanticlub.ch
 shanticoaching.ch
 shantiflowyoga.ch
 shantihome.ch
-shantimotion.ch
 shantireiki.ch
 shantirieder.ch
 shantishanti.ch
@@ -1244,6 +1244,7 @@ shany.ch
 shanya.ch
 shanyadewilde.ch
 shanybeauty.ch
+shanzocom.ch
 shao-lin.ch
 shao.ch
 shaodiese.ch
@@ -1640,6 +1641,7 @@ sharedcampus.ch
 sharedcheck.ch
 sharedcloud.ch
 sharedcloudcivetica.ch
+shareddesk.ch
 sharedeal.ch
 sharedemotions.ch
 sharedencounter.ch
@@ -1760,7 +1762,6 @@ sharency.ch
 sharenet.ch
 sharenfest.ch
 sharenight.ch
-sharenow.ch
 sharenspare.ch
 sharent.ch
 sharenting101.ch
@@ -1777,7 +1778,7 @@ shareout.ch
 shareox.ch
 sharep.ch
 sharepa.ch
-shareparking.ch
+sharepa365.ch
 shareparl.ch
 sharepat.ch
 sharepeace.ch
@@ -1886,6 +1887,7 @@ shari-academy.ch
 shari.ch
 sharia.ch
 shariando.ch
+shariawealth.ch
 sharie.ch
 sharielwermelinger.ch
 sharif.ch
@@ -1995,7 +1997,6 @@ sharkleadership.ch
 sharklet.ch
 sharkletaviation.ch
 sharkmarketing.ch
-sharkmasterclass.ch
 sharknet.ch
 sharkninja.ch
 sharkno.ch
@@ -2026,7 +2027,6 @@ sharktank-swiss.ch
 sharktank.ch
 sharkteam.ch
 sharkteam2000.ch
-sharkweb.ch
 sharkwheel.ch
 sharkwin.ch
 sharky.ch
@@ -2142,6 +2142,7 @@ sharpmindsolutions.ch
 sharpmove.ch
 sharpnecdisplays.ch
 sharpness.ch
+sharpora.ch
 sharpshift.ch
 sharpsoft.ch
 sharpsolutions.ch
@@ -2183,6 +2184,7 @@ shastri.ch
 shastrimarco.ch
 shastry.ch
 shatafa.ch
+shatar.ch
 shatavari.ch
 shatha.ch
 shathuvasa.ch
@@ -2441,6 +2443,7 @@ shdhaustechnik.ch
 shdic.ch
 shdigital.ch
 shdigitaltv.ch
+shdl.ch
 shdm.ch
 shdnx.ch
 shdr.ch
@@ -2919,7 +2922,6 @@ shelvy.ch
 shelyne.ch
 shelzo.ch
 shem.ch
-shema-storen.ch
 shema.ch
 shemakes.ch
 shemale-chats.ch
@@ -2949,8 +2951,10 @@ shemastermind.ch
 shematic.ch
 shemax.ch
 shemoves.ch
+shemovesbern.ch
 shems-magazin.ch
 shemsheiden.ch
+shemshi-sport.ch
 shemshova.ch
 shemsi.ch
 shemsnettoyage.ch
@@ -3125,7 +3129,6 @@ sherlach.ch
 sherline.ch
 sherlock-club.ch
 sherlock-events.ch
-sherlock-girls-massage.ch
 sherlock-girls-massages.ch
 sherlock-holmes.ch
 sherlock-lounge.ch
@@ -3137,6 +3140,7 @@ sherlockhome.ch
 sherlockhomes.ch
 sherlocklounge.ch
 sherlockmuseum.ch
+sherlockpizza.ch
 sherlockroom.ch
 sherlogolms.ch
 sherlox.ch
@@ -3269,6 +3273,7 @@ shetlandwool.ch
 shetra.ch
 shetrades.ch
 shetreuhand.ch
+shetri.ch
 shetty-muehlehof.ch
 shetty.ch
 shettyanvers.ch
@@ -3824,6 +3829,7 @@ shiatsu-zehnder.ch
 shiatsu-zeit-raum.ch
 shiatsu-zeitfuerdich.ch
 shiatsu-zen.ch
+shiatsu-zentralschweiz.ch
 shiatsu-zeugin.ch
 shiatsu-zh.ch
 shiatsu-zimmermann.ch
@@ -3834,7 +3840,6 @@ shiatsu-zollikofen.ch
 shiatsu-zueri.ch
 shiatsu-zuerich.ch
 shiatsu-zug.ch
-shiatsu-zumstein.ch
 shiatsu-zurich.ch
 shiatsu.ch
 shiatsu12.ch
@@ -3905,6 +3910,7 @@ shiatsuinriehen.ch
 shiatsuinterlaken.ch
 shiatsuinwaengi.ch
 shiatsujegenstorf.ch
+shiatsujoel.ch
 shiatsujungo.ch
 shiatsukaiser.ch
 shiatsuki.ch
@@ -4080,6 +4086,7 @@ shield.ch
 shield42.ch
 shield42ai.ch
 shieldai.ch
+shieldandshine.ch
 shieldcarewash.ch
 shieldchecker.ch
 shielddorf.ch
@@ -4199,6 +4206,7 @@ shifting-identities.ch
 shifting-sands.ch
 shifting-tides.ch
 shiftingbodypatterns.ch
+shiftingground.ch
 shiftingsands.ch
 shiftingsociety.ch
 shiftingtides.ch
@@ -4206,6 +4214,7 @@ shiftio.ch
 shiftit.ch
 shiftkit.ch
 shiftlab.ch
+shiftlabel.ch
 shiftlabs.ch
 shiftleft.ch
 shiftly.ch
@@ -4456,6 +4465,7 @@ shine-distri.ch
 shine-fs.ch
 shine-group.ch
 shine-konferenz.ch
+shine-marketing.ch
 shine-master.ch
 shine-motions.ch
 shine-on-me.ch
@@ -4556,6 +4566,7 @@ shinewiththestars.ch
 shinework.ch
 shineworks.ch
 shinex.ch
+shinexcleaning.ch
 shiney.ch
 shineyahoo.ch
 shineyoga.ch
@@ -4606,6 +4617,7 @@ shinitude.ch
 shinji.ch
 shinka-vintage.ch
 shinka.ch
+shinkaizen.ch
 shinkarate.ch
 shinkendo.ch
 shinkevi.ch
@@ -4775,6 +4787,7 @@ ship4you.ch
 shipandmore.ch
 shipandsharp.ch
 shipandtrain.ch
+shipbrokr.ch
 shipcheck.ch
 shipcloud.ch
 shipcruise.ch
@@ -4825,7 +4838,6 @@ shippinova.ch
 shippitivoli.ch
 shippo.ch
 shippr.ch
-shippshack.ch
 shippy.ch
 ships.ch
 shipservice.ch
@@ -5237,6 +5249,7 @@ shittyartist.ch
 shitworld.ch
 shitzu.ch
 shiuma.ch
+shiv-creativity.ch
 shiv.ch
 shiva-institut.ch
 shiva-restaurant-geneve.ch
@@ -5432,6 +5445,7 @@ shmobilitysolution.ch
 shmobup.ch
 shmontage.ch
 shmoo.ch
+shmoodie.ch
 shmotorlhenx.ch
 shmove.ch
 shms-demo.ch
@@ -5451,7 +5465,6 @@ shmyd.ch
 shn-aktuell.ch
 shn-international.ch
 shn-legal.ch
-shn-manufacturing.ch
 shn-ne.ch
 shn-sanitaire.ch
 shn.ch
@@ -5467,7 +5480,6 @@ shni-langner.ch
 shni.ch
 shnit.ch
 shnitt.ch
-shnmanufacturing.ch
 shnolla.ch
 shnosh.ch
 sho-ag.ch
@@ -5559,7 +5571,6 @@ shoeaholics.ch
 shoeandmore.ch
 shoebag.ch
 shoebedoo.ch
-shoebito.ch
 shoebizz.ch
 shoebox.ch
 shoeboxed.ch
@@ -5675,6 +5686,7 @@ shogun-japanese-restaurant-zermatt.ch
 shogun-schweiz.ch
 shogun.ch
 shogunholding.ch
+shogunpeterwehrli.ch
 shogunsports.ch
 shogunteamswiss.ch
 shogunzermatt.ch
@@ -5708,6 +5720,7 @@ sholeh.ch
 sholehdesign.ch
 sholi.ch
 sholm.ch
+sholta.ch
 sholva.ch
 sholves.ch
 sholzbau.ch
@@ -5800,6 +5813,7 @@ shootfilm.ch
 shootfilmnorwi.ch
 shootify-photography.ch
 shootin-point.ch
+shooting-apps.ch
 shooting-area.ch
 shooting-basel.ch
 shooting-club.ch
@@ -5905,7 +5919,6 @@ shop-24-direct.ch
 shop-24.ch
 shop-3-6-5.ch
 shop-3d.ch
-shop-3dprint.ch
 shop-4b.ch
 shop-aargau.ch
 shop-administrator.ch
@@ -6029,7 +6042,6 @@ shop-easy-beauty.ch
 shop-easy.ch
 shop-easypancakes.ch
 shop-ecole-gn1885.ch
-shop-eh-designs.ch
 shop-ehall.ch
 shop-ehrbar.ch
 shop-einigen.ch
@@ -6182,7 +6194,6 @@ shop-medical.ch
 shop-meister.ch
 shop-meisterwerkoptik.ch
 shop-melwood.ch
-shop-menuandmore.ch
 shop-mercato.ch
 shop-metal4you.ch
 shop-metzgereikast.ch
@@ -6312,6 +6323,7 @@ shop-storenmaterial.ch
 shop-stores.ch
 shop-straumann.ch
 shop-suche.ch
+shop-suchen.ch
 shop-sucher.ch
 shop-suisse.ch
 shop-superpatch.ch
@@ -6488,6 +6500,7 @@ shopahoi.ch
 shopaholic.ch
 shopaholicsworld.ch
 shopai.ch
+shopainment.ch
 shopairhealth.ch
 shopaja.ch
 shopalert.ch
@@ -6511,6 +6524,7 @@ shopandship.ch
 shopandshipextra.ch
 shopandshipxtra.ch
 shopandsmile.ch
+shopandspot.ch
 shopandstyle.ch
 shopandwin.ch
 shopangebot.ch
@@ -6602,7 +6616,6 @@ shopchoc.ch
 shopchoice.ch
 shopcider.ch
 shopcity.ch
-shopcleanmycar.ch
 shopclima.ch
 shopclips.ch
 shopclosduchateau.ch
@@ -6668,7 +6681,6 @@ shopdonation.ch
 shopdongiovanni.ch
 shopdoo.ch
 shopdraft.ch
-shopdreams.ch
 shopdreamz.ch
 shopdrgurtner.ch
 shopdro.ch
@@ -6749,7 +6761,6 @@ shopgalaxy.ch
 shopganja.ch
 shopgarantie.ch
 shopgaranty.ch
-shopgarten.ch
 shopgartenfeuer.ch
 shopgate.ch
 shopgeek.ch
@@ -6781,6 +6792,7 @@ shophardt.ch
 shophaus.ch
 shopheute.ch
 shophilfe.ch
+shophilton.ch
 shophirmer.ch
 shophirtag.ch
 shophome.ch
@@ -6925,6 +6937,7 @@ shopline24.ch
 shoplink.ch
 shoplinkpos.ch
 shoplino.ch
+shoplist.ch
 shoplittlemoments.ch
 shoplive.ch
 shopliveo.ch
@@ -7007,6 +7020,7 @@ shopnet.ch
 shopnetti.ch
 shopnetwork.ch
 shopnews.ch
+shopnino.ch
 shopnobs.ch
 shopnostra.ch
 shopnova.ch
@@ -7342,6 +7356,7 @@ shoppingvillage-richti.ch
 shoppingville.ch
 shoppingwalkestrasse.ch
 shoppingwithgeraldinestyle.ch
+shoppingwithkk.ch
 shoppingxl.ch
 shoppingzeit.ch
 shoppingzenter.ch
@@ -7398,7 +7413,6 @@ shoppypet.ch
 shopqueen.ch
 shoprabatt.ch
 shopradar.ch
-shopraider.ch
 shoprain.ch
 shopraum.ch
 shoprealsport.ch
@@ -7469,6 +7483,7 @@ shopsplit.ch
 shopssl.ch
 shopsta.ch
 shopstadium.ch
+shopstart.ch
 shopstartgate.ch
 shopstation.ch
 shopstegplatten.ch
@@ -7483,6 +7498,7 @@ shopstrasse.ch
 shopstream.ch
 shopstyle.ch
 shopsuche.ch
+shopsuchen.ch
 shopsuisse.ch
 shopsuisse1.ch
 shopsunited.ch
@@ -7547,12 +7563,12 @@ shopundwine.ch
 shopunibe.ch
 shopunique.ch
 shopunits.ch
-shopuno.ch
 shopup.ch
 shopus.ch
 shopvelo.ch
 shopversand.ch
 shopveto.ch
+shopvia.ch
 shopvienna.ch
 shopview.ch
 shopville-zuerich-hb.ch
@@ -7603,7 +7619,6 @@ shopweb.ch
 shopweber.ch
 shopweezle.ch
 shopwein.ch
-shopwelcomestranger.ch
 shopwell.ch
 shopwelt.ch
 shopwerk.ch
@@ -7855,6 +7870,7 @@ shotbox.ch
 shotbypascal.ch
 shotbysemih.ch
 shotbyshen.ch
+shotbystigi.ch
 shotcontrol.ch
 shotcounter.ch
 shotcut.ch
@@ -7888,6 +7904,7 @@ shotmeter.ch
 shotmoon.ch
 shoto.ch
 shotofart.ch
+shotofspot.ch
 shotokai.ch
 shotokan-academy.ch
 shotokan-karate-do-interlaken.ch
@@ -7915,6 +7932,7 @@ shotsbylevin.ch
 shotsbynando.ch
 shotsbynik.ch
 shotsbysevi.ch
+shotsbythiago.ch
 shotscope.ch
 shotseurope.ch
 shotshop.ch
@@ -7965,7 +7983,6 @@ shoutbox.ch
 shoutingmat.ch
 shoutout.ch
 shoutr.ch
-shouts.ch
 shouty.ch
 shovel-mountain.ch
 shovel.ch
@@ -8032,7 +8049,6 @@ showacts-schweiz.ch
 showacts.ch
 showagroup.ch
 showald.ch
-showalot.ch
 showandbuy.ch
 showanddine.ch
 showandmusic.ch
@@ -8297,6 +8313,7 @@ showtronic.ch
 showtruck-marketing.ch
 showtruck.ch
 showtwirling.ch
+showtype.ch
 showup.ch
 showupfor.ch
 showups.ch
@@ -8335,6 +8352,7 @@ shp.ch
 shpag.ch
 shpallje.ch
 shpark.ch
+shpartners.ch
 shpatdev.ch
 shpaysagiste.ch
 shpb.ch
@@ -8572,6 +8590,7 @@ shrty.ch
 shrub.ch
 shrug.ch
 shrunk.ch
+shrunkhealth.ch
 shruti.ch
 shrutibanerjee.ch
 shrutibox.ch
@@ -8717,9 +8736,7 @@ shufengjiedu.ch
 shuffel-board.ch
 shuffl.ch
 shuffle-casino-ch.ch
-shuffle-casino.ch
 shuffle-dance.ch
-shuffle-project.ch
 shuffle.ch
 shufflebee.ch
 shuffleboard.ch
@@ -8828,7 +8845,6 @@ shushi.ch
 shushu.ch
 shushus.ch
 shuster-design.ch
-shut-up.ch
 shut-your-eyes.ch
 shut.ch
 shutai.ch
@@ -8867,6 +8883,7 @@ shuttlecock.ch
 shuttlecup.ch
 shuttledirect.ch
 shuttlefahrzeuge.ch
+shuttlefuchs.ch
 shuttlelane.ch
 shuttlemerci.ch
 shuttleparking.ch
@@ -8895,7 +8912,6 @@ shutyoureyes.ch
 shuu.ch
 shuuemura.ch
 shuuemuraartofhair.ch
-shuumi.ch
 shuus.ch
 shuush.ch
 shuvaseeshdas.ch

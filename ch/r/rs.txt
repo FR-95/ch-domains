@@ -13,7 +13,6 @@ rs-architekturbuero.ch
 rs-art.ch
 rs-asbestsanierung.ch
 rs-associates.ch
-rs-audit.ch
 rs-ausbauwerk.ch
 rs-auto-ecole.ch
 rs-automation.ch
@@ -118,7 +117,6 @@ rs-immo-service.ch
 rs-immo.ch
 rs-immobilien.ch
 rs-industriepumpen.ch
-rs-info.ch
 rs-ing.ch
 rs-ingenieurs.ch
 rs-int.ch
@@ -148,6 +146,7 @@ rs-lavage-express.ch
 rs-law.ch
 rs-lederpflege.ch
 rs-legal.ch
+rs-lernhilfe.ch
 rs-lichtnachmass.ch
 rs-life.ch
 rs-lightbox.ch
@@ -276,6 +275,7 @@ rs11.ch
 rs15.ch
 rs18.ch
 rs190.ch
+rs2-plattform.ch
 rs2.ch
 rs200.ch
 rs2000.ch
@@ -690,6 +690,7 @@ rshuber.ch
 rshv.ch
 rshypnose.ch
 rsi-capital.ch
+rsi-game.ch
 rsi-immobilier.ch
 rsi-play-plus.ch
 rsi-playplus.ch
@@ -876,7 +877,6 @@ rsp-hosting.ch
 rsp-invest.ch
 rsp-law.ch
 rsp-radioswisspop.ch
-rsp-records.ch
 rsp-schweiz.ch
 rsp-webservices.ch
 rsp.ch
@@ -915,7 +915,6 @@ rspperformance.ch
 rspph.ch
 rspr.ch
 rspradioswisspop.ch
-rsprecords.ch
 rsprint.ch
 rspro.ch
 rsproduction.ch
@@ -1001,6 +1000,7 @@ rsservices.ch
 rssg.ch
 rsshop.ch
 rssi.ch
+rssignaturecars.ch
 rssindex.ch
 rssk.ch
 rssl.ch

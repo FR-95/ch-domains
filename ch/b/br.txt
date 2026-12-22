@@ -139,7 +139,6 @@ brabant.ch
 brabantia.ch
 brabanzerl.ch
 brabaria.ch
-brabazon.ch
 brabbel.ch
 brabbelbox.ch
 brabbeln.ch
@@ -203,6 +202,7 @@ braceletzurich.ch
 braceli.ch
 bracell.ch
 bracelli.ch
+bracellidigital.ch
 braceria.ch
 braceriaelvetica.ch
 braceriapizzerialponte.ch
@@ -671,9 +671,7 @@ bragg.ch
 braggarts.ch
 braggio-refontana.ch
 braggio.ch
-braggiotourismus.ch
 braghetta.ch
-braghetti-casemanagement.ch
 braghini.ch
 bragi.ch
 braginsky.ch
@@ -895,6 +893,7 @@ brain2cloud.ch
 brain2go.ch
 brain365.ch
 brain4food.ch
+brain4hire.ch
 brain4me.ch
 brain4sales.ch
 brain4sustain.ch
@@ -1221,7 +1220,6 @@ brainmoney.ch
 brainmove.ch
 brainmoves.ch
 brainmoving.ch
-brainn.ch
 brainnest.ch
 brainnetworkers.ch
 brainnight.ch
@@ -1232,6 +1230,7 @@ brainobrain-zug.ch
 brainobrain-zurich.ch
 brainobrain.ch
 brainobrainschool.ch
+brainobrainzurich.ch
 brainocean.ch
 brainofsport.ch
 brainofsports.ch
@@ -1301,6 +1300,7 @@ brains4work.ch
 brainsafe.ch
 brainsalt.ch
 brainsana.ch
+brainsandbananas.ch
 brainsandbodies.ch
 brainsandboots.ch
 brainsandbricks.ch
@@ -1470,7 +1470,6 @@ brainy.ch
 brainy4.ch
 brainybarktactics.ch
 brainybit.ch
-brainybuddy.ch
 brainybun.ch
 brainyfocus.ch
 brainymotion.ch
@@ -1519,6 +1518,7 @@ brakequip.ch
 braker.ch
 brakes-shop.ch
 brakes.ch
+brakestore.ch
 brakke.ch
 brakus.ch
 bral.ch
@@ -1559,7 +1559,6 @@ brambergyoga.ch
 brambert.ch
 brambi.ch
 brambieli.ch
-bramble.ch
 brambleandbell.ch
 bramblebell.ch
 bramblepat.ch
@@ -1570,6 +1569,7 @@ bramboden-beizli.ch
 bramboden.ch
 brambouwens.ch
 brambruesch.ch
+brambs.ch
 brambulation.ch
 brambus-express.ch
 brambus.ch
@@ -1715,6 +1715,7 @@ branchenmarketing.ch
 branchenmonitor.ch
 branchennachweis.ch
 branchennews.ch
+branchenpartner.ch
 branchenplattform.ch
 branchenportal.ch
 branchenportal24.ch
@@ -1983,7 +1984,6 @@ brandalyzer.ch
 brandamazing.ch
 brandan.ch
 brandanalysis.ch
-brandandbeyond.ch
 brandangels.ch
 brandangus.ch
 brandani.ch
@@ -2043,6 +2043,7 @@ brandbrilliance.ch
 brandbuckt.ch
 brandbuilder.ch
 brandbuilding.ch
+brandbunt.ch
 brandbureau.ch
 brandbusinessservices.ch
 brandbutter.ch
@@ -2060,7 +2061,6 @@ brandclaim.ch
 brandclaims.ch
 brandclothes.ch
 brandcloud.ch
-brandclub.ch
 brandcoa.ch
 brandcoach.ch
 brandcoaching.ch
@@ -2321,7 +2321,6 @@ brandimpact.ch
 brandimperial.ch
 brandimport.ch
 brandinc.ch
-brandincubator.ch
 brandindicator.ch
 branding-agency.ch
 branding-agentur-bern.ch
@@ -2405,11 +2404,11 @@ branditos.ch
 branditoz.ch
 brandity.ch
 brandiundbrandi.ch
+brandivaro.ch
 brandivo.ch
 brandiware.ch
 brandix.ch
 brandjournalism.ch
-brandkeel.ch
 brandkenza.ch
 brandkit.ch
 brandklar.ch
@@ -2417,7 +2416,6 @@ brandkore.ch
 brandkorpsgesellschaft.ch
 brandl-michel.ch
 brandl-nutrition.ch
-brandl-solution.ch
 brandl.ch
 brandlab.ch
 brandlabagency.ch
@@ -2491,6 +2489,7 @@ brandmart.ch
 brandmaster.ch
 brandmat.ch
 brandmatch.ch
+brandmatic.ch
 brandmatters.ch
 brandme.ch
 brandmedia.ch
@@ -2630,6 +2629,7 @@ brandpunkt.ch
 brandpurist.ch
 brandpush.ch
 brandquest.ch
+brandrail.ch
 brandran.ch
 brandranking.ch
 brandre.ch
@@ -2696,6 +2696,7 @@ brandsanierung.ch
 brandsberg-film.ch
 brandsberg.ch
 brandsbeyondbeauty.ch
+brandsbyfranca.ch
 brandscale.ch
 brandscape.ch
 brandscapes.ch
@@ -2812,6 +2813,7 @@ brandschutzbeauftragter.ch
 brandschutzbekleidung.ch
 brandschutzberater.ch
 brandschutzberatung-brandschild.ch
+brandschutzberatung.ch
 brandschutzberatungen.ch
 brandschutzbern.ch
 brandschutzbeschichten.ch
@@ -3129,7 +3131,6 @@ brandtek.ch
 brandtelligence.ch
 brandtelling.ch
 brandtester-united.ch
-brandtestingclub.ch
 brandtext.ch
 brandtherapy.ch
 brandthinking.ch
@@ -3206,7 +3207,6 @@ brandworks.ch
 brandworld.ch
 brandworthy.ch
 brandworx.ch
-brandx.ch
 brandxp.ch
 brandxpress.ch
 brandy-sodas.ch
@@ -3457,6 +3457,7 @@ brasiltour.ch
 brasiltours.ch
 brasiltreff.ch
 brasilwaxing.ch
+brasilwaxstudio.ch
 brasinfo.ch
 brasir.ch
 brask-thomsen.ch
@@ -3683,6 +3684,7 @@ brasserie17.ch
 brasserie1809.ch
 brasserie2020.ch
 brasserie28-geneve.ch
+brasserie28geneve.ch
 brasserie3dames.ch
 brasserie66.ch
 brasserie98.ch
@@ -3736,7 +3738,6 @@ brasseriedeshallesdelile.ch
 brasseriedesmines.ch
 brasseriedesondines.ch
 brasseriediablerets.ch
-brasserieduborgne.ch
 brasseriedubresil.ch
 brasserieducercle.ch
 brasserieduchable.ch
@@ -3790,9 +3791,7 @@ brasserielagrenade.ch
 brasserielamine.ch
 brasserielamule.ch
 brasserielandolt.ch
-brasserielaplanta.ch
 brasserielasource.ch
-brasserielataniere.ch
 brasserielatribornes.ch
 brasserielavouivre.ch
 brasserielecirque.ch
@@ -4089,6 +4088,7 @@ brauen.ch
 brauenbar.ch
 brauenboutique.ch
 brauenfeld.ch
+brauenform.ch
 brauengmbh.ch
 brauenkult.ch
 brauenmetalsysteme.ch
@@ -4753,6 +4753,7 @@ braveart.ch
 bravebeautypeople.ch
 bravebeautyproduction.ch
 bravebox.ch
+braveboxone.ch
 bravecare.ch
 bravecto.ch
 bravedecisions.ch
@@ -4858,11 +4859,11 @@ bravobitcoin.ch
 bravobos.ch
 bravobravo.ch
 bravocapital.ch
-bravocommunications.ch
 bravoconsult.ch
 bravoconsulting.ch
 bravocreations.ch
 bravoechomarine.ch
+bravofenetres.ch
 bravofenetressarl.ch
 bravoferry.ch
 bravofly.ch
@@ -5013,7 +5014,6 @@ brazilian-slip.ch
 brazilian-station.ch
 brazilian-waxing.ch
 brazilian-zouk.ch
-brazilian.ch
 brazilianbeauty.ch
 brazilianbikini.ch
 brazilianbikinishop.ch
@@ -5095,6 +5095,7 @@ brchlr.ch
 brcho.ch
 brcic.ch
 brck.ch
+brclub.ch
 brcly.ch
 brclz.ch
 brcmgt.ch
@@ -5141,6 +5142,7 @@ breachforums.ch
 breachsear.ch
 breachwat.ch
 breack.ch
+breaco.ch
 breacommerce.ch
 bread-a-porter.ch
 bread-and-butter.ch
@@ -5445,7 +5447,6 @@ breathe-medical.ch
 breathe-move-eat.ch
 breathe-move-smile.ch
 breathe-swiss-air.ch
-breathe-up.ch
 breathe-ventilator.ch
 breathe-with-me.ch
 breathe.ch
@@ -5466,7 +5467,6 @@ breatheout.ch
 breatheright.ch
 breathers.ch
 breathette.ch
-breatheup.ch
 breathewithmarsch.ch
 breathewithme.ch
 breathflow.ch
@@ -5733,6 +5733,7 @@ breeze-technologies.ch
 breeze-uv.ch
 breeze.ch
 breeze24.ch
+breezealp.ch
 breezebind.ch
 breezebuddy.ch
 breezefit.ch
@@ -5757,6 +5758,7 @@ breezies.ch
 breezify.ch
 breezily.ch
 breezio.ch
+breezli.ch
 breezly.ch
 breezo.ch
 breezofbeauty.ch
@@ -5809,6 +5811,7 @@ bregar.ch
 bregas-hr.ch
 bregas.ch
 bregenz.ch
+bregenz1.ch
 bregenzer.ch
 bregenzerag.ch
 bregenzerfestspiele.ch
@@ -5826,7 +5829,6 @@ bregner.ch
 brego-gmbh.ch
 brego.ch
 bregonzio.ch
-bregos-gu.ch
 bregots.ch
 bregs.ch
 bregtec.ch
@@ -5880,6 +5882,7 @@ breidenbach.ch
 breidenstein.ch
 breider.ch
 breierdental.ch
+breifrei.ch
 breifrey.ch
 breig.ch
 breihan.ch
@@ -6188,6 +6191,7 @@ brembi.ch
 bremblens.ch
 bremblens24.ch
 brembo.ch
+brembridge.ch
 bremen-expeditionskreuzfahrten.ch
 bremen.ch
 bremer-sa.ch
@@ -6306,6 +6310,7 @@ brenda-shop.ch
 brenda-tuosto.ch
 brenda.ch
 brendaandco.ch
+brendacreativespace.ch
 brendadellanna.ch
 brendaholzer.ch
 brendakrom.ch
@@ -6601,6 +6606,7 @@ brennpunkt-uri.ch
 brennpunkt-urologie.ch
 brennpunkt-viszeral.ch
 brennpunkt-vivakirche-uri.ch
+brennpunkt-welt.ch
 brennpunkt-wiederkaeuer.ch
 brennpunkt-wug.ch
 brennpunkt.ch
@@ -6624,7 +6630,6 @@ brennpunktviszeral.ch
 brennschneiden4you.ch
 brennschneider.ch
 brennservice-ton.ch
-brennservice.ch
 brennstein.ch
 brennstempel.ch
 brennstoff.ch
@@ -6719,6 +6724,7 @@ brenzikofer.ch
 brenzinger.ch
 brenziphoto.ch
 brenzis.ch
+brenzitreff.ch
 breo.ch
 breogan.ch
 breon.ch
@@ -6867,7 +6873,6 @@ brettschichtholz.ch
 brettschneider.ch
 brettsperrholz.ch
 brettsperrholzplatte.ch
-brettspiel-bemalservice.ch
 brettspiel-club.ch
 brettspiel-familie.ch
 brettspiel-forum.ch
@@ -7135,7 +7140,6 @@ brew28.ch
 brew4ride.ch
 brewa.ch
 brewal.ch
-brewalot.ch
 brewandbite.ch
 brewapp.ch
 brewart.ch
@@ -7213,6 +7217,7 @@ brewsly.ch
 brewspark.ch
 brewster.ch
 brewstore.ch
+brewtab.ch
 brewte.ch
 brewtech.ch
 brewtools.ch
@@ -7474,6 +7479,7 @@ briccola.ch
 briccos-ag.ch
 briccos.ch
 briccosag.ch
+briccus.ch
 brice-pellets.ch
 brice.ch
 bricebally.ch
@@ -7502,6 +7508,7 @@ brick-atelier.ch
 brick-basar.ch
 brick-bau.ch
 brick-brocki.ch
+brick-collector.ch
 brick-e-mart.ch
 brick-gmbh.ch
 brick-helden.ch
@@ -7618,6 +7625,7 @@ brickmuseum.ch
 bricknbrick.ch
 bricknbricks.ch
 bricknet.ch
+brickntoast.ch
 brickoccasion.ch
 brickomania.ch
 brickorama.ch
@@ -7783,6 +7791,7 @@ bricoleur.ch
 bricolexpert.ch
 bricolib.ch
 bricolivre.ch
+bricolo.ch
 bricologies.ch
 bricololotte.ch
 bricolons.ch
@@ -8730,7 +8739,9 @@ brightframe.ch
 brightfuture.ch
 brighthaus.ch
 brighthour.ch
+brighthouse-boutique.ch
 brighthouse.ch
+brighthouseboutique.ch
 brightideas.ch
 brightideaworks.ch
 brightime.ch
@@ -8888,6 +8899,7 @@ brigittalussi.ch
 brigittameier.ch
 brigittandermatt.ch
 brigittapauli.ch
+brigittapelzen.ch
 brigittapfister.ch
 brigittaraimann.ch
 brigittarieser.ch
@@ -9367,7 +9379,6 @@ brillaintnetwork.ch
 brillakunterbunt.ch
 brillamenti-licht.ch
 brillance-selective.ch
-brillance.ch
 brillanceauto.ch
 brillancemagique.ch
 brillancemottet.ch
@@ -9422,6 +9433,7 @@ brille-net.ch
 brille-online.ch
 brille-schweiz.ch
 brille-shop.ch
+brille-totelec-debrito.ch
 brille-weg.ch
 brille.ch
 brille24.ch
@@ -9580,6 +9592,7 @@ brillenmann.ch
 brillenmanufaktur.ch
 brillenmeister.ch
 brillenmesse.ch
+brillenmobil.ch
 brillenmode.ch
 brillenmoden-schweiz.ch
 brillenmoden.ch
@@ -9633,6 +9646,7 @@ brillerei.ch
 brilleschweiz.ch
 brillethun.ch
 brilleundbohne.ch
+brilleweg.ch
 brillex.ch
 brillhair.ch
 brillhygiene.ch
@@ -9687,6 +9701,7 @@ brillianza.ch
 brilliger.ch
 brillinet.ch
 brillinta.ch
+brillisnews.ch
 brillix.ch
 brillo.ch
 brilloo.ch
@@ -9771,7 +9786,6 @@ brin-de-soi.ch
 brin-de-vie.ch
 brin.ch
 brina-afro-food.ch
-brina-and-james.ch
 brina.ch
 brinair.ch
 brinakaufmann.ch
@@ -9835,6 +9849,7 @@ brinermeister.ch
 brinertax.ch
 brinertreuhand.ch
 brineshop.ch
+brinevo.ch
 brinfo.ch
 bring-a-friend.ch
 bring-back-to-life.ch
@@ -10115,6 +10130,7 @@ brioshop.ch
 briosystems.ch
 briotech.ch
 briottet.ch
+briotti-lab.ch
 briotti.ch
 briowater.ch
 brioworld.ch
@@ -10166,6 +10182,7 @@ brisadelmar.ch
 brisadomar.ch
 brisae.ch
 brisaga.ch
+brisago.ch
 brisair.ch
 brisaknives.ch
 brisalugano.ch
@@ -10495,13 +10512,13 @@ brittnau-wetter.ch
 brittnau.ch
 brittnau24.ch
 brittnouer-blaettli.ch
+britto.ch
 britton.ch
 britttrans.ch
 brittyfiftysbutik.ch
 britz.ch
 britzel.ch
 britzi.ch
-briula.ch
 briumvi.ch
 briut.ch
 briv0nsg4l3ct.ch
@@ -10683,7 +10700,6 @@ brn-streetwear.ch
 brn.ch
 brn3000.ch
 brna.ch
-brnai.ch
 brnarchitektur.ch
 brnb.ch
 brnc.ch
@@ -10847,6 +10863,7 @@ broca.ch
 brocabrac.ch
 brocade.ch
 brocadepaper.ch
+brocami.ch
 brocandrea.ch
 brocantarium.ch
 brocante-antiquites.ch
@@ -11037,6 +11054,7 @@ brockenhaus.ch
 brockenhaus24.ch
 brockenhaus6.ch
 brockenhausbiel.ch
+brockenhausbruenig.ch
 brockenhausebnat.ch
 brockenhausgruenspan.ch
 brockenhausislikon.ch
@@ -11411,6 +11429,7 @@ brodard-solution.ch
 brodard-solutions.ch
 brodard.ch
 brodardchauffage.ch
+brodardcollection.ch
 brodardimmobilier.ch
 brodardproperty.ch
 brodards.ch
@@ -11842,11 +11861,11 @@ brokeradmin.ch
 brokerage.ch
 brokerage24.ch
 brokerai.ch
+brokeranalyse.ch
 brokerapp.ch
 brokerapps.ch
 brokerarena.ch
 brokerassistant.ch
-brokeraudit.ch
 brokerbase.ch
 brokerbrother.ch
 brokerbub.ch
@@ -11895,6 +11914,7 @@ brokerjet.ch
 brokerkaiser.ch
 brokerkarriere.ch
 brokerkonvent.ch
+brokerkritik.ch
 brokerlab.ch
 brokerleads.ch
 brokerli.ch
@@ -11907,6 +11927,7 @@ brokermarketingsolutions.ch
 brokermarketnavigator.ch
 brokermarkt.ch
 brokermart.ch
+brokermatch.ch
 brokernachfolge.ch
 brokernest.ch
 brokernet.ch
@@ -11928,6 +11949,7 @@ brokerpoint.ch
 brokerpool.ch
 brokerpooler.ch
 brokerpooling.ch
+brokerportal.ch
 brokerpro.ch
 brokerprofi.ch
 brokerrente.ch
@@ -11975,10 +11997,8 @@ brokerunion.ch
 brokervalor.ch
 brokerverbund.ch
 brokerverglei.ch
-brokervergleich-schweiz.ch
 brokervergleichen.ch
 brokervergleichschweiz.ch
-brokerverzeichnis.ch
 brokervision.ch
 brokerwahl.ch
 brokerware.ch
@@ -12137,7 +12157,6 @@ bronchitis.ch
 broncho-vaxom.ch
 bronchocure.ch
 bronchologie.ch
-bronchologiezentrum.ch
 bronchophyt.ch
 bronchoscopy-atlas.ch
 bronchoscopy.ch
@@ -12255,6 +12274,7 @@ bronzini-ghioni-safe.ch
 bronzini-ghioni.ch
 bronzino-architecte.ch
 bronzinocosta.ch
+broo.ch
 brood.ch
 broodi.ch
 broof.ch
@@ -12505,7 +12525,6 @@ brotbackmischungen.ch
 brotbackoefen.ch
 brotbackofen.ch
 brotbacktherapie.ch
-brotbaecker.ch
 brotbeck.ch
 brotbeckenzunft.ch
 brotbek.ch
@@ -12576,6 +12595,7 @@ brotherfrank.ch
 brotherhood.ch
 brotherhoodinc.ch
 brotherhoodofsteel.ch
+brotherinc.ch
 brotherkaelin.ch
 brotherlabs.ch
 brotherli.ch
@@ -12643,6 +12663,7 @@ brotlaedeli.ch
 brotlager.ch
 brotlaib.ch
 brotland.ch
+brotli.ch
 brotliebe.ch
 brotliebi.ch
 brotliebling.ch
@@ -12893,6 +12914,7 @@ browser7.ch
 browserben.ch
 browserchoice.ch
 browserei.ch
+browserfm.ch
 browsergame.ch
 browsergames-kostenlos.ch
 browserphone.ch
@@ -12935,6 +12957,8 @@ broyebasket.ch
 broyebus.ch
 broyebusmoudon.ch
 broyecarrelage.ch
+broyeclimat-gestion.ch
+broyeclimat.ch
 broyeelec.ch
 broyeenergie.ch
 broyeenjeux.ch
@@ -12959,6 +12983,7 @@ brp-european.ch
 brp-ne.ch
 brp-quad.ch
 brp-te.ch
+brp-voeux.ch
 brp.ch
 brpa-ag.ch
 brpaul.ch
@@ -13050,6 +13075,7 @@ brstkt.ch
 brstudio.ch
 brsuninger.ch
 brsv.ch
+brsw.ch
 brswl.ch
 brsz.ch
 brt-ag.ch
@@ -13248,6 +13274,7 @@ bruderbar.ch
 bruderbernhard.ch
 bruderbier.ch
 bruderboot.ch
+bruderburek.ch
 bruderconsulting.ch
 bruderer-bau.ch
 bruderer-consulting.ch
@@ -13348,6 +13375,9 @@ bruebach8.ch
 bruebagg.ch
 bruechle.ch
 bruechsel.ch
+bruechwerch-digital.ch
+bruechwerch-verwaltung.ch
+bruechwerch.ch
 brueck-kg.ch
 bruecke-der-erfahrungen.ch
 bruecke-lepont.ch
@@ -13362,6 +13392,7 @@ brueckelepont.ch
 bruecken-bauer.ch
 bruecken-bauerin.ch
 bruecken-luzern.ch
+bruecken-tage.ch
 bruecken.ch
 brueckenangebot-sbw.ch
 brueckenangebot-tg.ch
@@ -13841,6 +13872,7 @@ bruettisellen.ch
 bruettiseller-tor.ch
 bruettisellertor.ch
 bruetwerk.ch
+brueventures.ch
 bruew.ch
 bruewe.ch
 brufa.ch
@@ -14005,7 +14037,6 @@ bruggweg-arlesheim.ch
 bruggweg.ch
 bruggwellnessstelle.ch
 bruggwiesen.ch
-bruggwisen.ch
 bruggy.ch
 brugh.ch
 brughera.ch
@@ -15049,7 +15080,6 @@ brunni-engelberg.ch
 brunni-fasnacht.ch
 brunni-freunde.ch
 brunni-intschi.ch
-brunni-paragliding.ch
 brunni-sanitaer.ch
 brunni-schlitten.ch
 brunni-tourismus.ch
@@ -15397,6 +15427,7 @@ brunojakob.ch
 brunojenny.ch
 brunojolliet.ch
 brunojordiag.ch
+brunojost.ch
 brunojufer.ch
 brunojutz.ch
 brunokaegi.ch
@@ -15453,7 +15484,6 @@ brunomaggi.ch
 brunomagli.ch
 brunomaillard.ch
 brunomalt.ch
-brunomanighetti.ch
 brunomanser-derfilm.ch
 brunomanser-film.ch
 brunomanser.ch
@@ -15557,10 +15587,13 @@ brunos-talent-truppe.ch
 brunos-welt.ch
 brunos-zurich.ch
 brunos.ch
+brunosamaretti.ch
 brunosantschi.ch
 brunosauter.ch
 brunosbest.ch
+brunosbiscotti.ch
 brunosborsalino.ch
+brunoscantucci.ch
 brunoschaerer.ch
 brunoschenk.ch
 brunoschleiss.ch
@@ -15629,6 +15662,7 @@ brunowalder-architekt.ch
 brunowaldvogel.ch
 brunowalliser.ch
 brunowang.ch
+brunowangproductions.ch
 brunowaser.ch
 brunowasser.ch
 brunoweb.ch
@@ -15639,7 +15673,6 @@ brunoweder.ch
 brunowegmatt.ch
 brunoweibel.ch
 brunoweidmann.ch
-brunowenk.ch
 brunowermuth.ch
 brunowetter.ch
 brunowickart.ch
@@ -15687,6 +15720,7 @@ brunslee.ch
 brunsli.ch
 brunson.ch
 brunspezialtiefbau.ch
+brunsrenovation.ch
 brunstein-coaching.ch
 brunster.ch
 brunstock.ch
@@ -15703,7 +15737,6 @@ brunweber.ch
 brunwerk.ch
 brunyisland.ch
 brunz.ch
-brunzi.ch
 brunzli.ch
 brunzlis.ch
 bruo.ch
@@ -15974,7 +16007,6 @@ brustverkleinerung-luzern.ch
 brustverkleinerung-schweiz.ch
 brustverkleinerung.ch
 brustverkleinerungbern.ch
-brustwarze.ch
 brustwarzen-piercing.ch
 brustwarzen-tattoo.ch
 brustwarzen-tattoos.ch
@@ -16049,7 +16081,6 @@ brut.ch
 bruta.ch
 brutal-gueet.ch
 brutal.ch
-brutale.ch
 brutaledigitale.ch
 brutalfamily.ch
 brutalfamilyracingteam.ch
@@ -16090,6 +16121,7 @@ brutech.ch
 brutedefuts.ch
 bruteforce.ch
 bruteforceone.ch
+brutegallery.ch
 brutegolfschweiz.ch
 bruteier.ch
 brutejeep.ch
@@ -16129,6 +16161,7 @@ brutschuer.ch
 brutschy.ch
 brutsports.ch
 brutstaette.ch
+brutstudio.ch
 bruttel.ch
 bruttibratti.ch
 bruttin-confection-dev.ch
@@ -16304,6 +16337,7 @@ brycatech.ch
 bryce.ch
 brycegoesglobal.ch
 brycelloyd.ch
+brychta-family.ch
 brychta.ch
 bryck.ch
 bryder.ch
@@ -16389,8 +16423,5 @@ brzovic.ch
 brzoza.ch
 brzozowski.ch
 brzrubigen.ch
-brzschweiz.ch
-brzsuisse.ch
-brzsvizzera.ch
 brzte.ch
 brzu.ch

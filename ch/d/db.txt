@@ -86,7 +86,6 @@ db-insurance.ch
 db-intermodal.ch
 db-it.ch
 db-klassenfahrten.ch
-db-kommunikation.ch
 db-korrektorat.ch
 db-lab.ch
 db-lady-makepeace.ch
@@ -140,7 +139,6 @@ db-schenker.ch
 db-schreinermontagen.ch
 db-schweiz.ch
 db-services.ch
-db-si.ch
 db-solar.ch
 db-solution.ch
 db-solutions.ch
@@ -324,7 +322,6 @@ dbdomo.ch
 dbdonna.ch
 dbdruck.ch
 dbds.ch
-dbdvt.ch
 dbdwater.ch
 dbdynamica.ch
 dbe-blechtechnik.ch
@@ -438,6 +435,7 @@ dbinfo.ch
 dbingenieure.ch
 dbintermodal.ch
 dbinvest.ch
+dbiplastics.ch
 dbird.ch
 dbirec.ch
 dbischof.ch

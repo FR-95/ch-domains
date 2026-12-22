@@ -5,7 +5,6 @@ hs-alabaku.ch
 hs-antriebssysteme.ch
 hs-aqua.ch
 hs-arch.ch
-hs-architekt.ch
 hs-architekten.ch
 hs-architektur.ch
 hs-art-research.ch
@@ -30,6 +29,7 @@ hs-composite.ch
 hs-construction.ch
 hs-consult.ch
 hs-consulting.ch
+hs-customs.ch
 hs-designs.ch
 hs-dev.ch
 hs-dienstleistungen.ch
@@ -66,6 +66,7 @@ hs-heizpatronen.ch
 hs-helene.ch
 hs-help.ch
 hs-hochdorf.ch
+hs-home.ch
 hs-hospitality.ch
 hs-immo.ch
 hs-immobilier.ch
@@ -441,8 +442,8 @@ hsgaargauost.ch
 hsgag.ch
 hsgailab.ch
 hsgalumni.ch
-hsgalumnirealestateclub.ch
 hsgamification.ch
+hsgasiaweekend.ch
 hsgb.ch
 hsgball.ch
 hsgbankingdays.ch
@@ -572,7 +573,6 @@ hsk-kantonbern.ch
 hsk-kantonzuerich.ch
 hsk-lehrpersonen.ch
 hsk-lucerne-english-school.ch
-hsk-lvzh.ch
 hsk-portal.ch
 hsk-reers.ch
 hsk-reinigungen.ch
@@ -782,6 +782,7 @@ hsports.ch
 hspot.ch
 hspp.ch
 hspreng.ch
+hsprenge.ch
 hsprenger.ch
 hsprerelease.ch
 hspromoting.ch
@@ -791,7 +792,6 @@ hsq-exportsltd.ch
 hsq.ch
 hsr-academy.ch
 hsr-arena.ch
-hsr-enhanced.ch
 hsr-gmbh.ch
 hsr-group.ch
 hsr-hydraulics.ch

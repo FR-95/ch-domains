@@ -209,7 +209,6 @@ dcc.ch
 dccag.ch
 dccaisseenregistreuse.ch
 dccaissesenregistreuses.ch
-dccapital.ch
 dccapitalstrategy.ch
 dccare.ch
 dccenergy.ch
@@ -278,6 +277,7 @@ dcfgb.ch
 dcfibre.ch
 dcfiduciaire.ch
 dcfilterconsulting.ch
+dcfinishing.ch
 dcfix.ch
 dcflooring.ch
 dcfotografie.ch
@@ -433,6 +433,7 @@ dcmhive.ch
 dcmi-les-esserts.ch
 dcmi-les-vaux.ch
 dcmn.ch
+dcmnet.ch
 dcmorges.ch
 dcmotion.ch
 dcmregistrations.ch

@@ -95,6 +95,7 @@ bc-immobilier.ch
 bc-informatik.ch
 bc-innotrade.ch
 bc-it.ch
+bc-jolimont.ch
 bc-kaiseraugst.ch
 bc-kaisten.ch
 bc-kerzers.ch
@@ -287,7 +288,6 @@ bcbad.ch
 bcbaden.ch
 bcbaeren.ch
 bcbank.ch
-bcbarracudas.ch
 bcbasel.ch
 bcbasper.ch
 bcbassets.ch
@@ -503,7 +503,6 @@ bcgag.ch
 bcgallery.ch
 bcgame.ch
 bcgamecasino.ch
-bcgameofficial.ch
 bcgams.ch
 bcgarage.ch
 bcgbank.ch
@@ -683,6 +682,7 @@ bclh.ch
 bcliestal.ch
 bclink.ch
 bclinth.ch
+bclinthgebiet.ch
 bclittau.ch
 bcliving.ch
 bcll.ch
@@ -775,6 +775,7 @@ bcnboost.ch
 bcnboostchallenge.ch
 bcne.ch
 bcnet.ch
+bcnettoyage.ch
 bcneuchatel.ch
 bcneuheim.ch
 bcniederglatt.ch
@@ -847,6 +848,7 @@ bconnex.ch
 bcons.ch
 bconseils.ch
 bconsult-group.ch
+bconsult-next.ch
 bconsult.ch
 bconsultancysa.ch
 bconsulted.ch
@@ -936,7 +938,6 @@ bcrohrdorf.ch
 bcrousseau.ch
 bcrr.ch
 bcrueti.ch
-bcrullo.ch
 bcrypto.ch
 bcrz.ch
 bcs-ag.ch

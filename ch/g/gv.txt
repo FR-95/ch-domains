@@ -146,7 +146,6 @@ gva-store.ch
 gva-support.ch
 gva-tax.ch
 gva-taxi.ch
-gva-tech.ch
 gva-transport.ch
 gva-travel.ch
 gva-vip.ch
@@ -357,7 +356,6 @@ gvbassurances.ch
 gvbassurancesprivees.ch
 gvbau.ch
 gvbcasco.ch
-gvbcoaching.ch
 gvbe.ch
 gvbeasy.ch
 gvbern.ch
@@ -406,7 +404,6 @@ gvc-winti.ch
 gvc-zo.ch
 gvc.ch
 gvc10.ch
-gvcarrelagesarl.ch
 gvccc.ch
 gvccr.ch
 gvcerreleage.ch
@@ -487,7 +484,6 @@ gvision-movie.ch
 gvision.ch
 gvisuel.ch
 gvitiming.ch
-gvj.ch
 gvjm.ch
 gvjs.ch
 gvjsp.ch
@@ -663,6 +659,7 @@ gvsumiswase.ch
 gvsweine.ch
 gvt.ch
 gvtb.ch
+gvtechnology.ch
 gvtg.ch
 gvthierstein.ch
 gvtransfer.ch

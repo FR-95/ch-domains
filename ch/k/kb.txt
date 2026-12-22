@@ -39,7 +39,6 @@ kb-informatik.ch
 kb-jeannet.ch
 kb-justbeauty.ch
 kb-kreativ-studio.ch
-kb-kunstdesbegegnens.ch
 kb-kv.ch
 kb-l.ch
 kb-lachen.ch
@@ -67,6 +66,7 @@ kb-rw.ch
 kb-services.ch
 kb-sicherheitsdienst.ch
 kb-solar.ch
+kb-solutions.ch
 kb-sz.ch
 kb-tech.ch
 kb-technologies.ch
@@ -197,8 +197,11 @@ kbede.ch
 kbeer.ch
 kbees.ch
 kbehv.ch
+kbekbekbe.ch
 kbel-bern.ch
 kbelektro.ch
+kbelivetest.ch
+kbeonline.ch
 kberg.ch
 kbergamin.ch
 kberger.ch

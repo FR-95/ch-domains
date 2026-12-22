@@ -7,6 +7,7 @@ ap-ag.ch
 ap-ahead.ch
 ap-air.ch
 ap-alles-pferd.ch
+ap-app.ch
 ap-ar.ch
 ap-architecte.ch
 ap-architectes.ch
@@ -67,8 +68,8 @@ ap-haustechnik.ch
 ap-hh.ch
 ap-hub.ch
 ap-immo.ch
-ap-immobilien.ch
 ap-informatik.ch
+ap-ing.ch
 ap-intec.ch
 ap-invest.ch
 ap-investigation.ch
@@ -107,6 +108,7 @@ ap-physio.ch
 ap-platform.ch
 ap-plus.ch
 ap-prod.ch
+ap-productions.ch
 ap-proved.ch
 ap-psychologie.ch
 ap-r.ch
@@ -120,6 +122,7 @@ ap-renovation.ch
 ap-review.ch
 ap-rf.ch
 ap-rheinfall.ch
+ap-rock.ch
 ap-rolle.ch
 ap-sanitherm.ch
 ap-sauber.ch
@@ -300,6 +303,7 @@ apamed.ch
 apanache.ch
 apanachis.ch
 apanaju.ch
+apanciapiena.ch
 apandax.ch
 apanel.ch
 apaneo.ch
@@ -656,6 +660,7 @@ apaz.ch
 apaza.ch
 apazidis.ch
 apb-architekten.ch
+apb-burger.ch
 apb-consulting.ch
 apb-galli.ch
 apb-holding.ch
@@ -963,6 +968,7 @@ apeiro.ch
 apeirogon-supervision.ch
 apeirogon.ch
 apeiron-trading.ch
+apeiron.ch
 apeironspace.ch
 apeirostudio.ch
 apeirum.ch
@@ -986,6 +992,7 @@ apelina.ch
 apelino.ch
 apelio.ch
 apelk.ch
+apell.ch
 apella.ch
 apellis-rm.ch
 apellis.ch
@@ -1471,6 +1478,7 @@ apexcoaching.ch
 apexcoin.ch
 apexcollective.ch
 apexconnect.ch
+apexconseil.ch
 apexconstructions.ch
 apexcore.ch
 apexcraft.ch
@@ -1544,9 +1552,11 @@ apexmotors.ch
 apexmotorsport.ch
 apexo-bank.ch
 apexo.ch
+apexoclo.ch
 apexone.ch
 apexora.ch
 apexoraclean.ch
+apexorecruiting.ch
 apexpartners.ch
 apexparts.ch
 apexperf.ch
@@ -1597,6 +1607,7 @@ apextradinggroup.ch
 apextrainingpulse.ch
 apextrans.ch
 apextuning.ch
+apexvanguard.ch
 apexvector.ch
 apexverbier.ch
 apexvideomarketing.ch
@@ -1609,7 +1620,6 @@ apexx-swiss.ch
 apexx.ch
 apexx01.ch
 apexxswiss.ch
-apexzonegrappling.ch
 apey.ch
 apf-advisory.ch
 apf-ag.ch
@@ -1627,7 +1637,6 @@ apf-hev-tise.ch
 apf-holding.ch
 apf-menuiserie.ch
 apf-michaud.ch
-apf-profi.ch
 apf-sarine.ch
 apf-services.ch
 apf-suisse.ch
@@ -1789,7 +1798,6 @@ apformdesign.ch
 apfp-ge.ch
 apfp.ch
 apfpasa.ch
-apfprofi.ch
 apfr.ch
 apfs.ch
 apfsi.ch
@@ -1817,7 +1825,6 @@ apgadvisors.ch
 apgaffichage.ch
 apgames.ch
 apgar.ch
-apgarage.ch
 apgc.ch
 apgci.ch
 apgead.ch
@@ -2057,6 +2064,7 @@ api.ch
 api0.ch
 api1.ch
 api2taxi.ch
+api3dwizard.ch
 api3valli.ch
 api500.ch
 apia.ch
@@ -2115,6 +2123,7 @@ apices.ch
 apichainstaff.ch
 apichamossaire.ch
 apici.ch
+apicius.ch
 apicius09.ch
 apickert.ch
 apicloud.ch
@@ -2267,6 +2276,7 @@ apimec.ch
 apimedi.ch
 apimedia.ch
 apimemo.ch
+apimetrium.ch
 apimiel.ch
 apimmo.ch
 apimmoag.ch
@@ -2300,6 +2310,7 @@ apintra.ch
 apinura.ch
 apinvest.ch
 apinvestment.ch
+apio.ch
 apiona.ch
 apiora.ch
 apiorbe.ch
@@ -2516,6 +2527,7 @@ aplifilms-csapub.ch
 aplifilms.ch
 aplika.ch
 aplikant.ch
+aplikanto.ch
 aplikids.ch
 aplin.ch
 apline-esg.ch
@@ -2539,6 +2551,7 @@ aplo.ch
 apload.ch
 aplodi.ch
 aploiq.ch
+aplomb-studio.ch
 aplomb.ch
 aplona.ch
 aplora.ch
@@ -2813,6 +2826,7 @@ apnoetest.ch
 apnoevision.ch
 apnordwest.ch
 apnova.ch
+apnovis.ch
 apnp.ch
 apnpraxis.ch
 apnr.ch
@@ -3054,6 +3068,7 @@ apohub.ch
 apoi.ch
 apoia.ch
 apoil.ch
+apoindex.ch
 apoint-baubegleitung.ch
 apoint-film.ch
 apoint-gmbh.ch
@@ -3092,6 +3107,7 @@ apolar.ch
 apolarion.ch
 apolearn.ch
 apoleben.ch
+apoletta.ch
 apolex.ch
 apolia.ch
 apoliestal.ch
@@ -3102,6 +3118,7 @@ apolinario.ch
 apoline.ch
 apolino.ch
 apolio.ch
+apoliti.ch
 apoll.ch
 apollar.ch
 apollaris.ch
@@ -3363,6 +3380,7 @@ aposite.ch
 aposites.ch
 apositiveimpact.ch
 aposmart.ch
+aposono.ch
 aposphere.ch
 apospringer.ch
 aposs.ch
@@ -3942,6 +3960,7 @@ apotheker-geschichte.ch
 apotheker-geschichten.ch
 apotheker-im-dialog.ch
 apotheker-jobs.ch
+apotheker-kongress.ch
 apotheker-mueller.ch
 apotheker-panel.ch
 apotheker-shop.ch
@@ -4002,7 +4021,6 @@ apotheketagundnacht.ch
 apothekethun.ch
 apothekethusis.ch
 apotheketschupp.ch
-apotheketschupp1.ch
 apothekeunispital.ch
 apothekeunispitalzh.ch
 apothekeusz.ch
@@ -4115,7 +4133,6 @@ app-entwickler-basel.ch
 app-entwickler-verzeichnis.ch
 app-entwickler-zuerich.ch
 app-entwickler.ch
-app-entwicklung-agentur.ch
 app-entwicklung-schweiz.ch
 app-entwicklung-zuerich.ch
 app-entwicklung.ch
@@ -4125,6 +4142,7 @@ app-erstellen.ch
 app-espas.ch
 app-experten.ch
 app-fabrik.ch
+app-factory.ch
 app-finder-maria.ch
 app-fitnesspark.ch
 app-fix.ch
@@ -4263,6 +4281,7 @@ app1908.ch
 app24.ch
 app2api.ch
 app2date.ch
+app2fly.ch
 app2print.ch
 app2protect.ch
 app365.ch
@@ -4510,6 +4529,7 @@ appartementsproteges.ch
 appartementstmoritz.ch
 appartementthyon.ch
 appartementthyon2000.ch
+appartementvd.ch
 appartementvendrevaud.ch
 appartementvente.ch
 appartementzermatt.ch
@@ -4518,6 +4538,7 @@ appartenances.ch
 appartensuisse.ch
 appartetudes.ch
 appartex.ch
+appartfinder.ch
 appartgeneve.ch
 apparthotel-leysin.ch
 apparthotel-mountain-river.ch
@@ -4658,6 +4679,7 @@ appeconomy.ch
 appee.ch
 appeez.ch
 appel-avs.ch
+appel-bausupport.ch
 appel-biodiversitad.ch
 appel-biodiversite.ch
 appel-choc.ch
@@ -4703,6 +4725,7 @@ appelektro-peter.ch
 appelermoinscher.ch
 appelezmoi.ch
 appelhoes.ch
+appelio.ch
 appelite.ch
 appelium.ch
 appell-ase.ch
@@ -5345,6 +5368,7 @@ appertshofladen.ch
 apperture.ch
 appertus.ch
 appery.ch
+appeti.ch
 appetini.ch
 appetis.ch
 appetit-auf-mehr.ch
@@ -5472,6 +5496,7 @@ appipower.ch
 appiqlabs.ch
 appis.ch
 appisberg.ch
+appisflora.ch
 appismine.ch
 appit.ch
 appital.ch
@@ -5503,6 +5528,7 @@ appla.ch
 applab-dev.ch
 applab.ch
 applabor.ch
+applai-hiring.ch
 applai.ch
 applaid.ch
 applaio.ch
@@ -5644,7 +5670,6 @@ applepark.ch
 appleparts.ch
 applepay.ch
 applepaycash.ch
-applepaycasino.ch
 applepaycasinossuisse.ch
 applepaymerchantsupplies.ch
 applepaysupplies.ch
@@ -5959,7 +5984,9 @@ applyrate.ch
 applysia.ch
 applystudio.ch
 applyswiss.ch
+applytonic.ch
 applytysingagency.ch
+applywell.ch
 appm.ch
 appmacher.ch
 appmail.ch
@@ -6071,6 +6098,7 @@ appprogrammierer.ch
 appproved.ch
 appquest.ch
 appr.ch
+appracadabra.ch
 appradio.ch
 appraiffeisen.ch
 appraisal.ch
@@ -6098,12 +6126,14 @@ apprendistato-aldi.ch
 apprendistato-carpentiere.ch
 apprendistato-costruzione.ch
 apprendistato-live.ch
+apprendistato-solare.ch
 apprendistato.ch
 apprendistatoaldi.ch
 apprendistatoavvocatura.ch
 apprendistatodicommercio.ch
 apprendistatoelettrotecnico.ch
 apprendistatolive.ch
+apprendistatosolare.ch
 apprendistatosportivo.ch
 apprendiste.ch
 apprendisti-pensionati.ch
@@ -6259,6 +6289,7 @@ approximate.ch
 approximative.ch
 apprun.ch
 apprunner.ch
+appry.ch
 apps-agentur.ch
 apps-bejune.ch
 apps-ceg.ch
@@ -6395,6 +6426,7 @@ appteam.ch
 apptec360.ch
 apptech.ch
 apptelemetry.ch
+apptend.ch
 apptennis.ch
 apptesting.ch
 appthecleaner.ch
@@ -6461,6 +6493,7 @@ appunto.ch
 appup.ch
 appuser.ch
 appvantage.ch
+appvecta.ch
 appventure.ch
 appverkauf.ch
 appvers.ch
@@ -6575,12 +6608,14 @@ apresandice.ch
 apresbeach.ch
 apresbeachparty.ch
 aprescarriere.ch
+apreschantier.ch
 apresdemain-holding.ch
 apresdemain.ch
 apresenti.ch
 apresfejset.ch
 apresgarde.ch
 apresgardemusic.ch
+apresinondation.ch
 apreski.ch
 apreslapluie.ch
 apresle-bip.ch
@@ -6598,6 +6633,7 @@ apressail.ch
 apresschool.ch
 apresschweiz.ch
 apresshisha.ch
+apressinistre.ch
 apresski-andermatt.ch
 apresski-arosa.ch
 apresski.ch
@@ -7085,6 +7121,7 @@ apt.ch
 apt301.ch
 apt5.ch
 apta.ch
+aptaas.ch
 aptac.ch
 aptaclub.ch
 aptadvisory.ch
@@ -7341,6 +7378,7 @@ apwag.ch
 apweddingplanner.ch
 apwein.ch
 apwg.ch
+apwiget.ch
 apwschweiz.ch
 apx-delta.ch
 apx-engineering.ch

@@ -14,9 +14,11 @@ kt-couture.ch
 kt-daemmsysteme.ch
 kt-design.ch
 kt-desinfect.ch
+kt-dialog-trainer.ch
 kt-disinfect.ch
 kt-global-swiss.ch
 kt-gmbh.ch
+kt-hallau.ch
 kt-immobilien.ch
 kt-impuls.ch
 kt-kinesiologie.ch
@@ -26,6 +28,7 @@ kt-lasertec-3dprint.ch
 kt-lasertech-3dprint.ch
 kt-law.ch
 kt-legal.ch
+kt-lernen.ch
 kt-lgl.ch
 kt-ls.ch
 kt-lueftung.ch
@@ -34,7 +37,6 @@ kt-med.ch
 kt-montage.ch
 kt-praxis-mh.ch
 kt-praxis.ch
-kt-premiumcoaching.ch
 kt-productions.ch
 kt-schweiz.ch
 kt-sg.ch
@@ -48,6 +50,7 @@ kt-therapie.ch
 kt-tools.ch
 kt-treuhand.ch
 kt-u.ch
+kt-unil-chuv.ch
 kt-upnts.ch
 kt-weiterbildung.ch
 kt-werkstatt.ch
@@ -136,7 +139,6 @@ ktf2023.ch
 ktf2028.ch
 ktf2029.ch
 ktf2030.ch
-ktf24.ch
 ktf27.ch
 ktf28.ch
 ktf29.ch
@@ -265,7 +267,6 @@ ktmwebshop.ch
 ktmxbow.ch
 ktn.ch
 ktnm.ch
-ktnvi.ch
 ktnx.ch
 kto-za.ch
 kto.ch

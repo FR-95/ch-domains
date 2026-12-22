@@ -27,7 +27,6 @@ km-h.ch
 km-handwerk.ch
 km-holzdesign.ch
 km-holzshop.ch
-km-immo-haus.ch
 km-immo.ch
 km-immobilien.ch
 km-individual.ch
@@ -98,6 +97,7 @@ kmakkordbau.ch
 kman.ch
 kmann.ch
 kmantei.ch
+kmanufacture.ch
 kmanufaktur.ch
 kmapp.ch
 kmapper.ch
@@ -339,7 +339,6 @@ kmphotos.ch
 kmphyto.ch
 kmpl.ch
 kmplanet.ch
-kmplt.ch
 kmplus.ch
 kmplusrun.ch
 kmplx.ch
@@ -515,6 +514,7 @@ kmu-backoffice.ch
 kmu-backup.ch
 kmu-barometer.ch
 kmu-base.ch
+kmu-baukasten.ch
 kmu-bausoftware.ch
 kmu-be.ch
 kmu-beats.ch
@@ -599,6 +599,7 @@ kmu-consulting.ch
 kmu-control.ch
 kmu-controller.ch
 kmu-core.ch
+kmu-crm.ch
 kmu-cyberguard.ch
 kmu-cybersecurity.ch
 kmu-cybersicherheit.ch
@@ -616,7 +617,6 @@ kmu-dev.ch
 kmu-development.ch
 kmu-devisen.ch
 kmu-diagnose.ch
-kmu-dialog.ch
 kmu-diemtigtal.ch
 kmu-dienste.ch
 kmu-dienstleistungen.ch
@@ -668,6 +668,7 @@ kmu-faktor.ch
 kmu-familie.ch
 kmu-favorit.ch
 kmu-fenster.ch
+kmu-finance-plus.ch
 kmu-financial-trust.ch
 kmu-financialtrust.ch
 kmu-finanz.ch
@@ -823,6 +824,7 @@ kmu-leaders.ch
 kmu-leads.ch
 kmu-leasing.ch
 kmu-lebensqualitaet-coach.ch
+kmu-lebenswerk.ch
 kmu-lehrbetriebsverbund.ch
 kmu-lehrgang.ch
 kmu-lifecycle.ch
@@ -1053,6 +1055,7 @@ kmu-symposium.ch
 kmu-taeuffelen.ch
 kmu-tag.ch
 kmu-tagung.ch
+kmu-takeover.ch
 kmu-tax.ch
 kmu-team.ch
 kmu-tech-radar.ch
@@ -1118,6 +1121,7 @@ kmu-verzeichnis.ch
 kmu-video.ch
 kmu-vital.ch
 kmu-vorsorge.ch
+kmu-vorsorgecheck.ch
 kmu-vr.ch
 kmu-wachstum.ch
 kmu-wahlen.ch
@@ -1415,6 +1419,7 @@ kmuinvestor.ch
 kmuiq.ch
 kmuit-support.ch
 kmuit.ch
+kmuitcheck.ch
 kmuitsecurity.ch
 kmujob.ch
 kmujobs.ch
@@ -1438,9 +1443,11 @@ kmukonto.ch
 kmukrankenversicherung.ch
 kmukredit-schweiz.ch
 kmukredit.ch
+kmukrisenfit.ch
 kmulab.ch
 kmuland.ch
 kmuleasing.ch
+kmulebenswerk.ch
 kmulegal.ch
 kmulifecycle.ch
 kmulight.ch
@@ -1461,6 +1468,7 @@ kmumarkt.ch
 kmumarktplatz.ch
 kmumasken.ch
 kmumaster.ch
+kmumatch.ch
 kmumax.ch
 kmumedia.ch
 kmumediapool.ch
@@ -1675,6 +1683,7 @@ kmutools.ch
 kmutoolwerk.ch
 kmutotal.ch
 kmutrainer.ch
+kmutransfer.ch
 kmutransformation.ch
 kmutreff.ch
 kmutreffpunkt.ch
@@ -1770,9 +1779,11 @@ kmvw.ch
 kmvzh.ch
 kmw-designwerks.ch
 kmw-electric.ch
+kmw-mobility.ch
 kmw-sanitaer.ch
 kmw.ch
 kmwedding25.ch
+kmwmobility.ch
 kmwv.ch
 kmx.ch
 kmxkarts.ch

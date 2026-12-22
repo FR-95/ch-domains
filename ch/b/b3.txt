@@ -40,6 +40,7 @@ b3cgroup.ch
 b3communication.ch
 b3d-druck.ch
 b3d.ch
+b3dev-acme.ch
 b3dev.ch
 b3dlab.ch
 b3dstudio.ch
@@ -69,6 +70,7 @@ b3rn.ch
 b3rn3r.ch
 b3s.ch
 b3sson.ch
+b3swiss.ch
 b3t.ch
 b3ta.ch
 b3trading.ch

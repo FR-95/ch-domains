@@ -102,6 +102,7 @@ fm-nova.ch
 fm-offerten.ch
 fm-oldtimer.ch
 fm-online.ch
+fm-peinture.ch
 fm-performance.ch
 fm-physio.ch
 fm-planung.ch
@@ -335,6 +336,7 @@ fmck.ch
 fmckleindoettingen.ch
 fmcloud.ch
 fmcluster.ch
+fmcmed.ch
 fmco-wernli.ch
 fmconcept.ch
 fmconnect.ch
@@ -602,7 +604,6 @@ fmlehmann.ch
 fmli.ch
 fmloth.ch
 fmlp.ch
-fmlpwr.ch
 fmlry.ch
 fmltg.ch
 fmlupfig.ch

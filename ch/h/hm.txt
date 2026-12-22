@@ -62,6 +62,7 @@ hm-production.ch
 hm-produktion.ch
 hm-projektmanagement.ch
 hm-racing.ch
+hm-renovation.ch
 hm-sat-shop.ch
 hm-sat.ch
 hm-schluesselservice.ch
@@ -185,7 +186,6 @@ hmdoessegger.ch
 hmdorthe.ch
 hmds.ch
 hmdynamo.ch
-hme-ag.ch
 hme-bern-wallis.ch
 hme-immo.ch
 hme-immobilien.ch
@@ -249,7 +249,6 @@ hmi-design.ch
 hmi-exor.ch
 hmi-group.ch
 hmi-informatique.ch
-hmi-master.ch
 hmi-swiss.ch
 hmi.ch
 hmia.ch
@@ -257,6 +256,7 @@ hmiag.ch
 hmiblog.ch
 hmidanconcierge.ch
 hmidanswissconcierge.ch
+hmidantravel.ch
 hmidou.ch
 hmif.ch
 hmiles.ch

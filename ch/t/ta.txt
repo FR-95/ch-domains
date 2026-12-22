@@ -1,6 +1,5 @@
 ta-101.ch
 ta-aargau.ch
-ta-ad.ch
 ta-ai.ch
 ta-akademie.ch
 ta-app-hslu.ch
@@ -155,6 +154,7 @@ taassociates.ch
 taat.ch
 taata.ch
 taausbildung.ch
+taavicaboussat.ch
 taawilium.ch
 taawoo.ch
 taax.ch
@@ -444,7 +444,6 @@ tabellab.ch
 tabellarius.ch
 tabelle.ch
 tabellen-support.ch
-tabellenbuch.ch
 tabellenwerk-services.ch
 tabellenwerk.ch
 tabellio.ch
@@ -462,6 +461,7 @@ tabernaespanola.ch
 tabernam.ch
 tabernanaturalis.ch
 tabernaportuguesayverdon.ch
+tabernatuga.ch
 taberner.ch
 tabeshu.ch
 tabeska.ch
@@ -637,7 +637,6 @@ tabledhote.ch
 tabledhotes-marcodi.ch
 tabledhotesduvillage.ch
 tabledjin.ch
-tabledo.ch
 tabledubonheur.ch
 tableducotton.ch
 tableduroy.ch
@@ -682,6 +681,7 @@ tablerino.ch
 tablerocker.ch
 tablerockers.ch
 tableronde.ch
+tablerondo.ch
 tablerunner.ch
 tables-de-massages.ch
 tables-granit-jardin.ch
@@ -977,7 +977,6 @@ tabyou.ch
 tac-advisory.ch
 tac-app.ch
 tac-cloud.ch
-tac-e.ch
 tac-et-tique.ch
 tac-events.ch
 tac-force.ch
@@ -1052,7 +1051,6 @@ tacheles.ch
 tachelesgesprochen.ch
 tachelesmut.ch
 tachelli.ch
-tacheney.ch
 tachentra.ch
 tacheron.ch
 taches-de-pigmentation.ch
@@ -1094,6 +1092,7 @@ tacholine.ch
 tachometer.ch
 tachometerpunk.ch
 tachon.ch
+tachoo.ch
 tachoparts.ch
 tachoplus.ch
 tachoreparatur.ch
@@ -1146,12 +1145,14 @@ tack-ticki.ch
 tack-tmi.ch
 tack-training.ch
 tack.ch
+tacka.ch
 tackelberry.ch
 tackenberg.ch
 tacker.ch
 tackernadel.ch
 tackersystem.ch
 tackl.ch
+tackla.ch
 tackle-business.ch
 tackle-junkies.ch
 tackle.ch
@@ -1234,7 +1235,6 @@ tacos-giga.ch
 tacos-grill-grellingen.ch
 tacos-grill.ch
 tacos-hermanos.ch
-tacos-king-belp.ch
 tacos-king-bienne.ch
 tacos-king.ch
 tacos-plaza-zuerich.ch
@@ -1257,6 +1257,7 @@ tacosdurhone.ch
 tacosfactory-villars-sur-glane.ch
 tacosfactory.ch
 tacosgeneve.ch
+tacosgrill-grellingen.ch
 tacosgrill.ch
 tacoshermanos.ch
 tacoshome.ch
@@ -1312,6 +1313,7 @@ tactacchezhuso.ch
 tactactacos.ch
 tactandmethod.ch
 tactax.ch
+tactcal.ch
 tacteam.ch
 tactfinder.ch
 tactgps.ch
@@ -1347,7 +1349,6 @@ tacticaladvantage.ch
 tacticalairsoftunit.ch
 tacticalassaultsyndicate.ch
 tacticalbabygear.ch
-tacticalcare.ch
 tacticalcenter.ch
 tacticalcombatacademy.ch
 tacticalcombatfitness.ch
@@ -1425,6 +1426,7 @@ tactimedia.ch
 tactio.ch
 tactipad.ch
 tactipro.ch
+tactiq.ch
 tactique.ch
 tactiques.ch
 tactis.ch
@@ -1444,6 +1446,7 @@ tacto.ch
 tactocaisse.ch
 tactplan.ch
 tactrade.ch
+tactry.ch
 tactuel.ch
 tactummotum.ch
 tactura.ch
@@ -1465,6 +1468,7 @@ taczone.ch
 tad.ch
 tada-residency.ch
 tada.ch
+tadaa-webdesign.ch
 tadaa.ch
 tadaaa.ch
 tadaaam.ch
@@ -2002,6 +2006,8 @@ tafiopoke.ch
 tafit.ch
 tafitnutri.ch
 tafiynadesign.ch
+tafl.ch
+tafla.ch
 taflux.ch
 tafmap.ch
 tafnews.ch
@@ -2099,7 +2105,6 @@ tag-des-sports.ch
 tag-des-standorts.ch
 tag-des-tees.ch
 tag-des-waldes.ch
-tag-ein.ch
 tag-engineering.ch
 tag-family-office.ch
 tag-familyoffice.ch
@@ -2115,7 +2120,6 @@ tag-me.ch
 tag-nacht-gmbh.ch
 tag-nacht.ch
 tag-office.ch
-tag-on.ch
 tag-partners.ch
 tag-private-office.ch
 tag-privateoffice.ch
@@ -2370,6 +2374,7 @@ tagescreme.ch
 tagesdeal.ch
 tagesdecke.ch
 tagesdecken.ch
+tagesdosis.ch
 tageseinsatz.ch
 tageseltern-emmen.ch
 tageseltern-verein-hinterthurgau.ch
@@ -2565,6 +2570,7 @@ tagesmutter-biel.ch
 tagesmutter-bruettisellen.ch
 tagesmutter-daniela.ch
 tagesmutter-diana.ch
+tagesmutter-domenica.ch
 tagesmutter-egg.ch
 tagesmutter-entfelden.ch
 tagesmutter-fislisbach.ch
@@ -2771,6 +2777,7 @@ tageszentrumtoggenburg.ch
 tagesziel.ch
 tageszimmer-buchen.ch
 tageszimmer.ch
+tageszuerich.ch
 tagetege.ch
 tagetes.ch
 tagetik.ch
@@ -2916,6 +2923,7 @@ tagnovum.ch
 tagnugna.ch
 tago.ch
 tagoffice.ch
+tagogolf.ch
 tagogroup.ch
 tagomagoisland.ch
 tagon.ch
@@ -2946,6 +2954,7 @@ tagsfm.ch
 tagsi.ch
 tagsiag.ch
 tagsolutions.ch
+tagspaces.ch
 tagsrestaurant.ch
 tagstein.ch
 tagster.ch
@@ -3083,6 +3092,7 @@ tahiraj.ch
 tahiri.ch
 tahiriag.ch
 tahiriholding.ch
+tahiripatrimoine.ch
 tahirolabs.ch
 tahirpardhan.ch
 tahirukaj.ch
@@ -3248,6 +3258,7 @@ taicon-maler.ch
 taid.ch
 taidasbox.ch
 taiden.ch
+taidla-box.ch
 taidla.ch
 taidos.ch
 taieb-dentiste.ch
@@ -3255,6 +3266,7 @@ taieb-ortho.ch
 taieb.ch
 taiebortho.ch
 taieborthodontie.ch
+taif.ch
 taifun-software.ch
 taifun-taekwondo.ch
 taifun-tofu.ch
@@ -3487,6 +3499,7 @@ tailormason.ch
 tailormation.ch
 tailorme.ch
 tailormovie.ch
+tailorqueen.ch
 tailors-basel.ch
 tailors-communication.ch
 tailors.ch
@@ -3514,7 +3527,6 @@ tailrisk.ch
 tails.ch
 tailscale.ch
 tailsinformatik.ch
-tailsoft.ch
 tailsusb.ch
 tailtales.ch
 tailtrail.ch
@@ -3664,7 +3676,6 @@ taj-palace-zuerich.ch
 taj-restaurant.ch
 taj.ch
 taja-gut.ch
-taja.ch
 tajamali.ch
 tajana-igienista.ch
 tajana-moser.ch
@@ -3980,6 +3991,7 @@ takefitline.ch
 takefive.ch
 takefivetheatre.ch
 takefood.ch
+takeform.ch
 takefour.ch
 takefriss.ch
 takegive.ch
@@ -4060,6 +4072,7 @@ takeoffprod.ch
 takeoffproduction.ch
 takeoffproductions.ch
 takeoffreisen.ch
+takeoffsagl.ch
 takeofftime.ch
 takeone.ch
 takeonemedia.ch
@@ -4171,6 +4184,7 @@ takjoe.ch
 takk-ab.ch
 takk-abe.ch
 takk.ch
+takkd.ch
 takki-thai-kitchen.ch
 takki-thai.ch
 takkithai.ch
@@ -4227,6 +4241,7 @@ takt-tanja.ch
 takt-taumel.ch
 takt-traumaadaptive-kunsttherapie.ch
 takt-und-ton.ch
+takt-vier.ch
 takt-voll.ch
 takt.ch
 takt3-uznach.ch
@@ -4294,6 +4309,7 @@ taktiqo.ch
 taktis.ch
 taktischeerstehilfe.ch
 taktischemedizin.ch
+taktium.ch
 taktiv.ch
 taktivas.ch
 taktkin.ch
@@ -4328,6 +4344,7 @@ taktundtaumel.ch
 taktundton.ch
 taktung.ch
 taktura.ch
+taktvier.ch
 taktvoll-basel.ch
 taktvoll-bern.ch
 taktvoll-luzern.ch
@@ -4413,7 +4430,6 @@ talak-nepaltrekking.ch
 talal.ch
 talaled.ch
 talalicht.ch
-talalife.ch
 talalpsee.ch
 talama.ch
 talamanca.ch
@@ -4434,7 +4450,6 @@ talanton.ch
 talantry.ch
 talanx.ch
 talaos.ch
-talaplant.ch
 talarchitekten.ch
 talarek-treuhand.ch
 talarek.ch
@@ -4579,6 +4594,8 @@ talent-finden.ch
 talent-finder-regional.ch
 talent-flow.ch
 talent-foerderung.ch
+talent-fox.ch
+talent-fuchs.ch
 talent-gain.ch
 talent-garden.ch
 talent-genie-coaching.ch
@@ -4766,9 +4783,11 @@ talentfoerderung.ch
 talentfoerderungplus.ch
 talentforce.ch
 talentforderungplus.ch
+talentfox.ch
 talentfrogs.ch
 talentfromindia.ch
 talentfrontier.ch
+talentfuchs.ch
 talentfunnel.ch
 talentfusion.ch
 talentgarage.ch
@@ -4819,6 +4838,7 @@ talentis-coaching.ch
 talentis-schweiz.ch
 talentis-therapie.ch
 talentis.ch
+talentiscope.ch
 talentislab.ch
 talentismus.ch
 talentispa.ch
@@ -4977,7 +4997,6 @@ talentship.ch
 talentshotels.ch
 talentshow.ch
 talentsichtung.ch
-talentsieb.ch
 talentsinside.ch
 talentsleague.ch
 talentslibres.ch
@@ -5062,6 +5081,7 @@ taleonacademy.ch
 taleoo.ch
 taler-ops.ch
 taler.ch
+talerdorf.ch
 talerhome.ch
 taleria.ch
 talerico.ch
@@ -5073,7 +5093,6 @@ tales.ch
 talesandjoy.ch
 talesandpleasure.ch
 talesandpleasures.ch
-talesandtails.ch
 talesandterroir.ch
 talesandwheels.ch
 talesbyprecise.ch
@@ -5103,6 +5122,7 @@ talewindworkout.ch
 taley.ch
 talf.ch
 talfahrt.ch
+talfair.ch
 talfco.ch
 talfrisch.ch
 talfrischer.ch
@@ -5188,6 +5208,7 @@ talineuren.ch
 talino.ch
 talinparfums.ch
 talinx.ch
+talio.ch
 taliom.ch
 talion.ch
 talionis.ch
@@ -5399,7 +5420,6 @@ talkstoomu.ch
 talkstoryseestory.ch
 talkswiss.ch
 talkswissgerman.ch
-talksy.ch
 talktaeglich.ch
 talktalk.ch
 talktalkbusiness.ch
@@ -5469,7 +5489,6 @@ talleyrand.ch
 talleyrandavocats.ch
 tallfigure.ch
 tallfinds.ch
-tallfits.ch
 tallgirls.ch
 tallguys.ch
 tallichet.ch
@@ -5556,6 +5575,7 @@ talogytech.ch
 talogytechnology.ch
 talon-aiguille.ch
 talon.ch
+talonata.ch
 talonclips.ch
 talondor.ch
 talonet.ch
@@ -5669,6 +5689,7 @@ talvia.ch
 talvikki-management.ch
 talvin.ch
 talvio.ch
+talvion.ch
 talvior.ch
 talviora.ch
 talviorlongevity.ch
@@ -5686,6 +5707,7 @@ talweg-bureau.ch
 talweg.ch
 talwegeins.ch
 talweid.ch
+talwerk-it.ch
 talwerk.ch
 talwies-aathal.ch
 talwiesaathal.ch
@@ -5732,6 +5754,7 @@ tamabe.ch
 tamabo.ch
 tamac.ch
 tamaclean.ch
+tamacoda.ch
 tamades.ch
 tamadeus.ch
 tamado.ch
@@ -5803,6 +5826,7 @@ tamara-camenzind.ch
 tamara-de-wehr.ch
 tamara-dentiste.ch
 tamara-faceyoga.ch
+tamara-fakhreddine.ch
 tamara-fischer.ch
 tamara-fit-healthy.ch
 tamara-funiciello.ch
@@ -5961,6 +5985,7 @@ tamaraundcorsin.ch
 tamaraundmanuel.ch
 tamaravon-arx.ch
 tamaravonarx.ch
+tamaravorort.ch
 tamarawaeber.ch
 tamarawenk.ch
 tamarawernli.ch
@@ -6039,6 +6064,7 @@ tamate-studio.ch
 tamatools.ch
 tamatu.ch
 tamatwine.ch
+tamava.ch
 tamavai.ch
 tamavakeesan.ch
 tamax.ch
@@ -6159,7 +6185,6 @@ tamburro.ch
 tambuti.ch
 tambuurehuus.ch
 tambylab.ch
-tamca.ch
 tamcan.ch
 tamco-geneve.ch
 tamco.ch
@@ -6234,7 +6259,6 @@ tameren.ch
 tamerion.ch
 tamerkaraoglu.ch
 tamerna.ch
-tamerza.ch
 tameshi.ch
 tameson.ch
 tamessa.ch
@@ -6660,6 +6684,7 @@ tanance.ch
 tananceos.ch
 tanandbeauty.ch
 tanang.ch
+tanapark.ch
 tanapro.ch
 tanarapay.ch
 tanard.ch
@@ -6778,6 +6803,7 @@ tandembaselland.ch
 tandemblog.ch
 tandembox.ch
 tandemcal.ch
+tandemcanin.ch
 tandemclub-schweiz.ch
 tandemclub.ch
 tandemcoa.ch
@@ -6859,7 +6885,6 @@ tandoori.ch
 tandooriflames.ch
 tandooriinterlaken.ch
 tandooriluzern.ch
-tandoorimahal.ch
 tandoorinterlaken.ch
 tandooritakeaway-luzern.ch
 tandooritakeaway.ch
@@ -7220,6 +7245,7 @@ taniahoesli.ch
 taniahonla.ch
 tanialehmann.ch
 taniamartinez.ch
+taniamesserli.ch
 taniamoretto.ch
 taniapraz.ch
 taniareiss.ch
@@ -7350,6 +7376,7 @@ tanja-sascha.ch
 tanja-scagnetti.ch
 tanja-schaub.ch
 tanja-schellenberg.ch
+tanja-schilly.ch
 tanja-scholze.ch
 tanja-schuldig.ch
 tanja-soland.ch
@@ -7723,6 +7750,7 @@ tankplan.ch
 tankpool.ch
 tankpool24.ch
 tankportal.ch
+tankpreise.ch
 tankr.ch
 tankradar.ch
 tankraum.ch
@@ -7971,6 +7999,7 @@ tannenmattli.ch
 tannenmobilhome.ch
 tannenmodul.ch
 tannenmodule.ch
+tannenrain.ch
 tannenrauch.ch
 tannenrose.ch
 tannenschleipfeten.ch
@@ -8050,6 +8079,7 @@ tanner-kulinarium.ch
 tanner-lab.ch
 tanner-limo.ch
 tanner-macher.ch
+tanner-mail.ch
 tanner-maler.ch
 tanner-malerei.ch
 tanner-management.ch
@@ -8444,7 +8474,6 @@ tantinet.ch
 tantmassage.ch
 tanto.ch
 tantocanto.ch
-tantoli.ch
 tantor.ch
 tantos.ch
 tantossy.ch
@@ -8547,7 +8576,6 @@ tantraescort.ch
 tantraessence.ch
 tantraexpertin.ch
 tantrafeelings.ch
-tantrafemme.ch
 tantrafest.ch
 tantrafestival.ch
 tantrafestivalswitzerland.ch
@@ -8637,7 +8665,6 @@ tantraunivers.ch
 tantraverissimo.ch
 tantraversum.ch
 tantraviola.ch
-tantrawoman.ch
 tantrayoga.ch
 tantrazen.ch
 tantrazuerich.ch
@@ -8758,7 +8785,6 @@ tanz-der-haende.ch
 tanz-der-kraniche.ch
 tanz-des-herzens.ch
 tanz-dich-fit.ch
-tanz-dich-frau.ch
 tanz-ding.ch
 tanz-eifach.ch
 tanz-eleganz.ch
@@ -8863,7 +8889,6 @@ tanzanian-maasai.ch
 tanzanian-maassai.ch
 tanzanie-safari.ch
 tanzanie.ch
-tanzanieendirect.ch
 tanzanimation.ch
 tanzanite.ch
 tanzapp.ch
@@ -9925,6 +9950,7 @@ tapentadol.ch
 tapeo-takeaway.ch
 tapeo.ch
 tapeops.ch
+taper.ch
 tapereader.ch
 taperia.ch
 taperider.ch
@@ -10104,6 +10130,7 @@ tapislogo.ch
 tapismaret.ch
 tapison.ch
 tapispro.ch
+tapisproclean.ch
 tapisrenaissance.ch
 tapisrouge.ch
 tapisroyalsuisse.ch
@@ -10116,6 +10143,7 @@ tapissier-geneve-winterstein.ch
 tapissier-lausanne.ch
 tapissier-matron.ch
 tapissier-montreux.ch
+tapissier-pere-et-fils.ch
 tapissier-suisse.ch
 tapissier-switzerland.ch
 tapissier-vaud.ch
@@ -10203,6 +10231,7 @@ tappezzeriatappetiticino.ch
 tappharma.ch
 tapphat.ch
 tapping-soft.ch
+tapping.ch
 tappingforbeauty.ch
 tappingintofreedom.ch
 tapply.ch
@@ -10324,7 +10353,6 @@ tar-elendil.ch
 tar-film.ch
 tar-lefilm.ch
 tar-pond.ch
-tar-swiss.ch
 tar.ch
 tara-activewear.ch
 tara-animal-talk.ch
@@ -10861,7 +10889,9 @@ tariansolutions.ch
 tariax.ch
 tarib.ch
 taric.ch
+tarica.ch
 tariche.ch
+tarielgabrielyan.ch
 tariello.ch
 tarier.ch
 tarif-590.ch
@@ -10922,6 +10952,7 @@ tarife-vergleichen.ch
 tarife.ch
 tarife24.ch
 tariff-master.ch
+tariff-simulator.ch
 tariff-updates.ch
 tariff.ch
 tariffa.ch
@@ -10939,6 +10970,7 @@ tarifkontrolle.ch
 tarifli.ch
 tarifmanager.ch
 tarifmeister.ch
+tarifmonitor.ch
 tarifnest.ch
 tarifo.ch
 tarifora.ch
@@ -10950,6 +10982,7 @@ tarifpool.ch
 tarifradar.ch
 tarifrechner-testsieger.ch
 tarifrechner.ch
+tarifrechnung.ch
 tarifs-dentaires.ch
 tarifs-electricite-dynamiques.ch
 tarifs-medicaux-ambulatoires.ch
@@ -11057,6 +11090,8 @@ tarmedsuisse.ch
 tarmes.ch
 tarmex.ch
 tarmin.ch
+tarmion-capital.ch
+tarmion.ch
 tarmo.ch
 tarn.ch
 tarnai.ch
@@ -11120,7 +11155,6 @@ taron.ch
 tarone.ch
 taroni.ch
 taroo.ch
-taroom.ch
 taros.ch
 tarosophie.ch
 tarot-aargau.ch
@@ -11136,6 +11170,7 @@ tarot-demarseille.ch
 tarot-events.ch
 tarot-genf.ch
 tarot-gratuit.ch
+tarot-im-business.ch
 tarot-luzern.ch
 tarot-michelebueschi.ch
 tarot-online.ch
@@ -11455,6 +11490,7 @@ tas-versicherungen.ch
 tas.ch
 tas24.ch
 tasa-immobilien.ch
+tasa-ing.ch
 tasa.ch
 tasabeautystudo.ch
 tasaki.ch
@@ -11574,7 +11610,6 @@ taschenmesser.ch
 taschenmesserbuch.ch
 taschenmoench.ch
 taschenmonster.ch
-taschenmontage.ch
 taschenmunition.ch
 taschenmuschi.ch
 taschenonline.ch
@@ -11708,6 +11743,7 @@ taskcess.ch
 taskcrew.ch
 taskeleven.ch
 tasker.ch
+taskers.ch
 taskerservice.ch
 taskery.ch
 taskesen-dermatologie.ch
@@ -11928,6 +11964,7 @@ tassenwelt.ch
 tassettodragan.ch
 tassi-ipotecari.ch
 tassi.ch
+tassico.ch
 tassile.ch
 tassilmangamarabout.ch
 tassilo.ch
@@ -11987,7 +12024,6 @@ tastaturwerk.ch
 tastbar.ch
 tastdiagnostik.ch
 taste-and-more.ch
-taste-and-win.ch
 taste-basel.ch
 taste-by-black-pearl.ch
 taste-club.ch
@@ -12047,9 +12083,7 @@ tasteandtell.ch
 tasteandtravel.ch
 tasteandtune.ch
 tasteandvoice.ch
-tasteandwin.ch
 tasteaway.ch
-tastebangkok.ch
 tastebasel.ch
 tastebyloli.ch
 tastecard.ch
@@ -12470,6 +12504,7 @@ tatc.ch
 tatchi.ch
 tate.ch
 tatec.ch
+tatech.ch
 tatecorp.ch
 tateishi.ch
 tatele.ch
@@ -12525,6 +12560,7 @@ tatianaley.ch
 tatianalorenz.ch
 tatiananazarova.ch
 tatianaporoli.ch
+tatianaradkevich.ch
 tatianareber.ch
 tatianart.ch
 tatianasaric.ch
@@ -14089,6 +14125,7 @@ tavata.ch
 tavau.ch
 tavaufund.ch
 tavaus.ch
+tavaus1213.ch
 tavauswissfund.ch
 tavawear.ch
 tavax.ch
@@ -14202,6 +14239,7 @@ tavillon-tavillonneur-chalet.ch
 tavillon.ch
 tavillonneurs.ch
 tavillons.ch
+tavilo.ch
 tavio.ch
 tavion.ch
 tavira-apartment.ch
@@ -14214,6 +14252,7 @@ tavita.ch
 tavitian-sertissage.ch
 tavium.ch
 tavive.ch
+tavivo.ch
 tavix.ch
 tavla.ch
 tavleed.ch
@@ -14288,6 +14327,7 @@ tavolataschweiz.ch
 tavolatastmoritz.ch
 tavolax.ch
 tavoledifumetto.ch
+tavolex.ch
 tavoli-granito.ch
 tavoli.ch
 tavoliamo.ch
@@ -14337,7 +14377,6 @@ tavu.ch
 tavulin.ch
 tavuno.ch
 tavus.ch
-tavush.ch
 tavylby.ch
 tavyro.ch
 tavys.ch
@@ -14371,6 +14410,7 @@ tawe.ch
 taweb.ch
 tawego.ch
 tawera.ch
+tawfekh.ch
 tawhana.ch
 tawhid.ch
 tawie.ch
@@ -14750,11 +14790,11 @@ taxfill.ch
 taxfin.ch
 taxfit.ch
 taxfix.ch
-taxflake.ch
 taxflix.ch
 taxflow.ch
 taxfolio.ch
 taxforce.ch
+taxforexpats.ch
 taxforum.ch
 taxfox-schweiz.ch
 taxfox.ch
@@ -14827,7 +14867,6 @@ taxi-andermatt.ch
 taxi-anieres.ch
 taxi-app.ch
 taxi-ascona.ch
-taxi-asmayt.ch
 taxi-aubonne.ch
 taxi-baar-neuheim.ch
 taxi-baar.ch
@@ -14983,7 +15022,6 @@ taxi-fuer-alle.ch
 taxi-fully.ch
 taxi-g.ch
 taxi-garage.ch
-taxi-ge.ch
 taxi-gelterkinden.ch
 taxi-geneva-airport.ch
 taxi-geneva.ch
@@ -15162,6 +15200,7 @@ taxi-online-bestellen.ch
 taxi-online.ch
 taxi-opportunity.ch
 taxi-ostschweiz.ch
+taxi-paradise.ch
 taxi-paradiso.ch
 taxi-pascal.ch
 taxi-pass.ch
@@ -15623,7 +15662,7 @@ taxichiasso.ch
 taxichiassocomunale.ch
 taxichrist.ch
 taxichristophe.ch
-taxichrono.ch
+taxicira.ch
 taxicircle.ch
 taxicite-lausanne.ch
 taxicittalugano.ch
@@ -15679,6 +15718,7 @@ taxidoudou.ch
 taxidrive.ch
 taxidriver-pc.ch
 taxidriverbulle.ch
+taxidriversion.ch
 taxidriverticino.ch
 taxidrivethurgau.ch
 taxidrohne.ch
@@ -15696,6 +15736,7 @@ taxieinbau.ch
 taxielectrique.ch
 taxielite.ch
 taxielsener.ch
+taxierlenbach.ch
 taxiernesto.ch
 taxiestavayer.ch
 taxietoile.ch
@@ -15722,6 +15763,7 @@ taxiflatrate.ch
 taxiflawil.ch
 taxiflight.ch
 taxiflorida.ch
+taxiflow.ch
 taxiflug-zug.ch
 taxiflughafen.ch
 taxiflughafenbasel.ch
@@ -15770,6 +15812,7 @@ taxigonzen.ch
 taxigoranstaefa.ch
 taxigordola.ch
 taxigrandgeneve.ch
+taxigreg.ch
 taxigrenchen.ch
 taxigrindelwald.ch
 taxigroupe.ch
@@ -15873,10 +15916,12 @@ taxilink.ch
 taxilinkticino.ch
 taxilitolenzerheide.ch
 taxilocal-biel-bienne.ch
+taxilocal.ch
 taxilocarnese.ch
 taxilocarno.ch
 taxilocarno24.ch
 taxilocarnoservice.ch
+taxiloop.ch
 taxilouest.ch
 taxiloz.ch
 taxilsn.ch
@@ -15986,7 +16031,6 @@ taxinidwalden.ch
 taxinightbird.ch
 taxinm.ch
 taxinnovation.ch
-taxino.ch
 taxinobel.ch
 taxinoegstaad.ch
 taxinordvaudois.ch
@@ -16090,6 +16134,7 @@ taxiprive.ch
 taxiprivelugano.ch
 taxipro.ch
 taxiprofi.ch
+taxiprolugano.ch
 taxipromotion.ch
 taxiproxi.ch
 taxiproxy.ch
@@ -16337,6 +16382,7 @@ taxithun.ch
 taxithusis.ch
 taxiti.ch
 taxiticino.ch
+taxiticinoaeroporti.ch
 taxiticket.ch
 taxitilo.ch
 taxitiran.ch
@@ -16410,6 +16456,7 @@ taxivo.ch
 taxivollenweider.ch
 taxivouvry.ch
 taxivs.ch
+taxivtc-suisse.ch
 taxivtc.ch
 taxivtclausanne.ch
 taxiwadi.ch
@@ -16537,19 +16584,20 @@ taxme-online.ch
 taxme.ch
 taxmebe.ch
 taxmedia.ch
+taxmeless.ch
 taxmen.ch
 taxmeonline.ch
 taxmeter.ch
 taxmi.ch
 taxmilo.ch
 taxmind.ch
+taxminus.ch
 taxminute.ch
 taxmio.ch
 taxmit.ch
 taxmoins.ch
 taxmonkey.ch
 taxnchat.ch
-taxnet-zupeuc.ch
 taxnet.ch
 taxnetwork.ch
 taxnimo.ch
@@ -16592,6 +16640,7 @@ taxorbit.ch
 taxorganizer.ch
 taxos.ch
 taxoss.ch
+taxova.ch
 taxpage.ch
 taxpal.ch
 taxparency.ch
@@ -16606,7 +16655,6 @@ taxperience-interimsolutions.ch
 taxperience.ch
 taxpert.ch
 taxperta.ch
-taxpertize.ch
 taxperts.ch
 taxpertzug.ch
 taxpilot.ch
@@ -16772,6 +16820,7 @@ taxx.ch
 taxxi.ch
 taxxy.ch
 taxy.ch
+taxyo.ch
 taxyou.ch
 taxz.ch
 taxzero.ch
@@ -16827,6 +16876,7 @@ taylorandclarke.ch
 taylorandcolledge.ch
 taylorandtaylor.ch
 taylorcolledge.ch
+taylorconsulting.ch
 taylordickson.ch
 taylordream.ch
 taylored.ch
@@ -16881,13 +16931,11 @@ tayyibat.ch
 taz-and-co.ch
 taz-bodendesign.ch
 taz-communication.ch
-taz-mittelland.ch
 taz.ch
 taza.ch
 tazabricot.ch
 tazama.ch
 tazboot.ch
-tazdb.ch
 taze.ch
 tazebau.ch
 tazecik.ch

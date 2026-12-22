@@ -86,6 +86,7 @@ cla-val.ch
 cla-vem.ch
 cla.ch
 cla45.ch
+claai.ch
 claan.ch
 claans.ch
 claap.ch
@@ -177,6 +178,7 @@ claim2win.ch
 claim4success.ch
 claim720.ch
 claimangel.ch
+claimben.ch
 claimcheck.ch
 claimcloud.ch
 claimer.ch
@@ -257,6 +259,7 @@ claire-duport-sophrologue.ch
 claire-et-gilles.ch
 claire-fontaine.ch
 claire-friends.ch
+claire-gaschen.ch
 claire-glowbuddy.ch
 claire-hoerdt.ch
 claire-immo.ch
@@ -304,12 +307,14 @@ clairecompensation.ch
 claireconte.ch
 clairedalloz.ch
 clairedechartres.ch
+clairedesign.ch
 claireduchamp.ch
 claireegert.ch
 clairefaller.ch
 clairefontaine.ch
 claireforclaz.ch
 clairefrachebourg.ch
+clairegaschen.ch
 clairegeneve.ch
 clairegirardet.ch
 clairegirollet.ch
@@ -377,6 +382,7 @@ clairevue.ch
 clairewagner.ch
 clairewermeille.ch
 claireyoga.ch
+clairezahnd.ch
 clairfid.ch
 clairfield.ch
 clairford.ch
@@ -407,6 +413,7 @@ clairon-muri.ch
 clairon.ch
 clairos.ch
 clairphotography.ch
+clairpilier.ch
 clairre.ch
 clairs.ch
 clairseuil.ch
@@ -512,6 +519,7 @@ clan.ch
 clan9.ch
 clana-interieurs.ch
 clana.ch
+clanb.ch
 clancatamaran.ch
 clancats.ch
 clancegarden.ch
@@ -639,7 +647,6 @@ clara-cares.ch
 clara-catlan.ch
 clara-data.ch
 clara-deldeseo.ch
-clara-devlabs.ch
 clara-electrolyse.ch
 clara-elisabeth.ch
 clara-energie.ch
@@ -830,6 +837,7 @@ clareety.ch
 claregoodwin.ch
 clarelo.ch
 clarelys.ch
+clarem.ch
 claremed.ch
 claremont.ch
 claren-gravuren.ch
@@ -845,6 +853,7 @@ clarence.ch
 clarenceborne.ch
 clarencechollet.ch
 clarendis.ch
+clareno.ch
 clarens-mediation.ch
 clarens.ch
 clarensmosquee.ch
@@ -1041,6 +1050,7 @@ claritine-pollen.ch
 claritine.ch
 claritis.ch
 claritos.ch
+claritum-advisory.ch
 clarity-aa.ch
 clarity-ai.ch
 clarity-builder.ch
@@ -1051,6 +1061,7 @@ clarity-design.ch
 clarity-finance.ch
 clarity-finanzen.ch
 clarity-first.ch
+clarity-holdings.ch
 clarity-it.ch
 clarity-languagecenter.ch
 clarity-one.ch
@@ -1271,6 +1282,7 @@ claroswitzerland.ch
 clarotax.ch
 clarothusis.ch
 clarova.ch
+clarovis.ch
 clarovit.ch
 clarowaedi.ch
 claroweb.ch
@@ -1331,6 +1343,7 @@ clarvia.ch
 clarvio.ch
 clarvion.ch
 clarvox.ch
+clarx.ch
 clary-app.ch
 clary-jolie.ch
 clary.ch
@@ -1344,6 +1357,7 @@ clarys.ch
 claryscope.ch
 claryss.ch
 clarywork.ch
+clas-consol.ch
 clas-expeditions.ch
 clas.ch
 clasa-art.ch
@@ -1354,6 +1368,7 @@ clasam.ch
 clasana.ch
 clasawa.ch
 clasch-art.ch
+clasconsol.ch
 clascoteron.ch
 clascoterone.ch
 claseazul.ch
@@ -1459,6 +1474,7 @@ classe-moyenne.ch
 classe.ch
 classe1.ch
 classe11.ch
+classe1935.ch
 classe1963.ch
 classe1980.ch
 classe2.ch
@@ -1507,7 +1523,6 @@ classes-decouvertes.ch
 classes-environnement.ch
 classes-moyennes.ch
 classes-neige.ch
-classes.ch
 classesbarbershop.ch
 classescape.ch
 classesciences.ch
@@ -2061,6 +2076,7 @@ classrooms.ch
 classroomscreen.ch
 classroomwalkthrough-software.ch
 classroute.ch
+classsicars.ch
 classtime.ch
 classtransfert.ch
 classtuce.ch
@@ -2117,8 +2133,8 @@ claudanova.ch
 claudcare.ch
 claude--dangerously-skip-permissions.ch
 claude-ads.ch
+claude-agency.ch
 claude-agent.ch
-claude-ai.ch
 claude-andre.ch
 claude-balmat.ch
 claude-barbey.ch
@@ -2151,9 +2167,9 @@ claude-hosting.ch
 claude-hunkeler.ch
 claude-jaquenod.ch
 claude-jaquiery.ch
-claude-ki.ch
 claude-lachat.ch
 claude-legal.ch
+claude-lernen.ch
 claude-mahler.ch
 claude-martin.ch
 claude-mayor.ch
@@ -2173,6 +2189,7 @@ claude-treuhand.ch
 claude-wigert.ch
 claude.ch
 claude13.ch
+claudeagency.ch
 claudeai.ch
 claudealves.ch
 claudeammann.ch
@@ -2188,6 +2205,7 @@ claudeblanc.ch
 claudebonfils.ch
 claudebrannen.ch
 claudebrosy.ch
+claudebucherag.ch
 claudebuehler.ch
 claudebuerki.ch
 claudechristophi.ch
@@ -2241,6 +2259,7 @@ claudelauper.ch
 claudelechenne.ch
 claudelegal.ch
 claudelehmann.ch
+claudelernen.ch
 claudelimat.ch
 claudeluethi.ch
 claudemarchandsa.ch
@@ -2270,6 +2289,7 @@ clauderitter.ch
 claudermont.ch
 clauderotti.ch
 clauderouiller.ch
+clauders.ch
 claudertasche.ch
 claudery.ch
 claudes-genussevent.ch
@@ -2526,7 +2546,6 @@ claudia-winiger.ch
 claudia-winkler.ch
 claudia-witticke.ch
 claudia-wolf.ch
-claudia-wyss.ch
 claudia-wyssbrod.ch
 claudia-yoga.ch
 claudia-zahler.ch
@@ -2549,6 +2568,7 @@ claudiaandres.ch
 claudiaanesini.ch
 claudiaara.ch
 claudiaarnold.ch
+claudiaarslan.ch
 claudiabach.ch
 claudiabacher.ch
 claudiabachmann.ch
@@ -2616,6 +2636,7 @@ claudiaburri.ch
 claudiabuser.ch
 claudiabutz.ch
 claudiacahenzli.ch
+claudiacandeloro.ch
 claudiacapaul.ch
 claudiacarigiet.ch
 claudiacarolina.ch
@@ -2654,6 +2675,7 @@ claudiadonata.ch
 claudiadonatsch.ch
 claudiaduarte.ch
 claudiaduebendorfer.ch
+claudiadunkel.ch
 claudiadutli.ch
 claudiaeandrea.ch
 claudiaeasymarketing.ch
@@ -3196,6 +3218,7 @@ claudio-clematide.ch
 claudio-conte.ch
 claudio-dilligo.ch
 claudio-gisler.ch
+claudio-landmesser.ch
 claudio-mettler.ch
 claudio-monaco.ch
 claudio-monstein.ch
@@ -3515,6 +3538,7 @@ clavida.ch
 clavien-associes.ch
 clavien.ch
 clavieneric.ch
+claviennettoyage.ch
 clavienrossier.ch
 clavierunterricht.ch
 clavierwerkstatt-steiner.ch
@@ -3813,6 +3837,7 @@ clea-carmin.ch
 clea-fedelich.ch
 clea-immo.ch
 clea-projektdesign.ch
+clea.ch
 clea17.ch
 cleabatschelet.ch
 cleacarmin.ch
@@ -4495,6 +4520,7 @@ cleaningguru.ch
 cleaninghelp.ch
 cleaninghero.ch
 cleaningheroes.ch
+cleaningindex.ch
 cleaninginplace.ch
 cleaningisfun.ch
 cleaningjob.ch
@@ -4581,6 +4607,7 @@ cleanlaser.ch
 cleanlastmiledelivery.ch
 cleanlean.ch
 cleanleben93.ch
+cleanlegend.ch
 cleanleman.ch
 cleanless.ch
 cleanli.ch
@@ -4596,6 +4623,7 @@ cleanlinev.ch
 cleanlink.ch
 cleanlist.ch
 cleanlive.ch
+cleanlog.ch
 cleanlux.ch
 cleanly.ch
 cleanly24.ch
@@ -4842,6 +4870,7 @@ cleansybern.ch
 cleansync.ch
 cleansys.ch
 cleansystem.ch
+cleansystems.ch
 cleantalk.ch
 cleantapisgeneve.ch
 cleantaste.ch
@@ -4999,6 +5028,7 @@ cleanxpert.ch
 cleanxpress.ch
 cleany-swiss.ch
 cleany.ch
+cleany2go.ch
 cleanyourcar.ch
 cleanyourmindset.ch
 cleanyqueeny.ch
@@ -5006,11 +5036,9 @@ cleanyx.ch
 cleanz.ch
 cleanzen.ch
 cleanzh.ch
-cleanzly.ch
 cleanzo.ch
 cleanzone-services.ch
 cleanzone.ch
-cleap.ch
 cleapetitpierre.ch
 cleaphotography.ch
 clear-21.ch
@@ -5179,6 +5207,7 @@ clearfram.ch
 clearframe-consulting.ch
 clearframe-media.ch
 clearframe.ch
+cleargrid.ch
 cleargridex.ch
 clearground.ch
 cleargroup.ch
@@ -5188,6 +5217,7 @@ clearhealth.ch
 clearhome.ch
 clearhomeswitzerland.ch
 clearhost.ch
+clearhours.ch
 clearice.ch
 cleariceclub.ch
 clearify.ch
@@ -5195,6 +5225,7 @@ clearifywater.ch
 clearimage.ch
 clearinbox.ch
 clearing.ch
+clearingcenter.ch
 clearinghouse.ch
 clearings.ch
 clearingstelle.ch
@@ -5267,7 +5298,6 @@ clearquality.ch
 clearqualitygroup.ch
 clearquant.ch
 clearquence.ch
-clearrock.ch
 clearscope.ch
 clearscore.ch
 clearscoring.ch
@@ -5583,6 +5613,7 @@ clementbada.ch
 clementbarral.ch
 clementberteaux.ch
 clementbongini.ch
+clementbuffiere.ch
 clementdesign.ch
 clemente-maler.ch
 clemente.ch
@@ -5609,6 +5640,7 @@ clementine-physio.ch
 clementine.ch
 clementineautoecole.ch
 clementineb.ch
+clementinebern.ch
 clementinebossard.ch
 clementinehypnose.ch
 clementinekrauss.ch
@@ -5664,6 +5696,7 @@ clemovit.ch
 clemozzi.ch
 clemp.ch
 clempiller.ch
+clempure.ch
 clems-fabs.ch
 clems.ch
 clemsandfabs.ch
@@ -5774,6 +5807,7 @@ cleqia.ch
 cler-academy.ch
 cler-bau.ch
 cler-i.ch
+cler-intern.ch
 cler-tech.ch
 cler-zak.ch
 cler.ch
@@ -5794,6 +5828,7 @@ clerc-kapelle.ch
 clerc-online.ch
 clerc-podologues.ch
 clerc-solutions.ch
+clerc-thalmann.ch
 clerc-transports.ch
 clerc-vins.ch
 clerc-weitblick.ch
@@ -5833,8 +5868,10 @@ clerina.ch
 clerion.ch
 clerion9.ch
 cleriona.ch
+clerionai.ch
 clerita-sviluppar.ch
 clerita.ch
+cleritad.ch
 clerius.ch
 cleriva.ch
 clerivo.ch
@@ -6044,7 +6081,6 @@ clever-miet-arbeiter.ch
 clever-minds.ch
 clever-mobil.ch
 clever-mobile.ch
-clever-mobility-solutions.ch
 clever-nature.ch
 clever-online.ch
 clever-ordnen.ch
@@ -6258,7 +6294,6 @@ cleverfarm.ch
 cleverfarmer.ch
 cleverfenster.ch
 cleverfinance.ch
-cleverfinds.ch
 cleverfit-news.ch
 cleverfit-shop.ch
 cleverfit.ch
@@ -6277,6 +6312,7 @@ cleverfox.ch
 cleverfoxes.ch
 cleverfreight.ch
 cleverfriendsolutions.ch
+cleverfux.ch
 cleverfuxx.ch
 clevergames.ch
 clevergarage.ch
@@ -6929,6 +6965,7 @@ clicker-ring.ch
 clicker-trainer.ch
 clicker-zentrum.ch
 clicker.ch
+clickerbar.ch
 clickercat.ch
 clickerdogs.ch
 clickerkids.ch
@@ -6950,7 +6987,6 @@ clickfix.ch
 clickflick.ch
 clickforbike.ch
 clickforgastro.ch
-clickform3d.ch
 clickfoto.ch
 clickfrog.ch
 clickfront.ch
@@ -7050,6 +7086,7 @@ clickreach.ch
 clickready.ch
 clickremit.ch
 clickreview.ch
+clickrisultato.ch
 clickrocket.ch
 clicks.ch
 clicksale.ch
@@ -7124,7 +7161,9 @@ clicky.ch
 clickyourcar.ch
 clickzen.ch
 clickzone.ch
+cliclac.ch
 clicleclown.ch
+clicleman.ch
 cliclesebrille.ch
 cliclic.ch
 cliclife.ch
@@ -7712,7 +7751,6 @@ climateplus.ch
 climatepoints.ch
 climateportal.ch
 climatepositive.ch
-climatepositiveflooring.ch
 climatepower.ch
 climateprotectionfund.ch
 climateprotectionplanner.ch
@@ -7787,6 +7825,7 @@ climatisationmontreaux.ch
 climatisations.ch
 climatisationsuisse.ch
 climatisationswisskitsolaire.ch
+climatisationvalais.ch
 climatisationvaud.ch
 climatisationvevey.ch
 climatiser.ch
@@ -7879,7 +7918,6 @@ climberfund.ch
 climbers-paradise.ch
 climbers.ch
 climbersclub.ch
-climbflow.ch
 climbike.ch
 climbinator.ch
 climbing-academy.ch
@@ -7949,6 +7987,7 @@ climelange.ch
 climenti.ch
 climeo-solutions.ch
 climeo.ch
+climeoweb.ch
 climer.ch
 climera.ch
 climero.ch
@@ -7960,6 +7999,7 @@ climeworks.ch
 climeworkssolutions.ch
 climgeneve.ch
 climia.ch
+climikon.ch
 climinfo.ch
 climinute.ch
 climinvisible.ch
@@ -8032,6 +8072,7 @@ clinic-aura.ch
 clinic-avanti.ch
 clinic-badragaz.ch
 clinic-beaurivage.ch
+clinic-beethoven.ch
 clinic-beethovenstrasse-ag.ch
 clinic-beethovenstrasse.ch
 clinic-bellerive.ch
@@ -8781,6 +8822,7 @@ clipclub.ch
 clipcrew.ch
 clipdancecenter-event.ch
 clipdesign.ch
+clipepo.ch
 cliperie.ch
 clipexpress.ch
 clipfabrik.ch
@@ -8841,6 +8883,7 @@ clippers14.ch
 clippertime.ch
 clipperton-favre-musique.ch
 clipperton-immo.ch
+clipperton-sora.ch
 clipperton.ch
 clippie.ch
 clippies.ch
@@ -8878,7 +8921,6 @@ clipspace.ch
 clipspots.ch
 clipstar.ch
 clipster.ch
-clipstorm.ch
 clipstream.ch
 clipsum.ch
 clipthis.ch
@@ -8999,7 +9041,6 @@ cljorand.ch
 cljp.ch
 clk.ch
 clkbank.ch
-clkeducation.ch
 clkistudio.ch
 clkosmetik.ch
 clkpearls.ch
@@ -9082,6 +9123,7 @@ clocher.ch
 cloches-artisanales.ch
 cloches-roulin.ch
 cloches.ch
+clochette.ch
 clochey.ch
 clock-doc.ch
 clock-in.ch
@@ -9101,6 +9143,7 @@ clockhouse.ch
 clockit.ch
 clockjob.ch
 clockle.ch
+clockless.ch
 clocklounge.ch
 clockly.ch
 clockmaker.ch
@@ -9238,7 +9281,6 @@ clooney.ch
 cloood.ch
 cloooud.ch
 cloop-checked.ch
-cloop.ch
 cloos-electronic.ch
 cloos-mcp.ch
 cloos.ch
@@ -9309,6 +9351,7 @@ clos-selection.ch
 clos-soleil.ch
 clos-sur-labbaye.ch
 clos-sur-vent.ch
+clos-treille.ch
 clos-tschachtela.ch
 clos-vessy.ch
 clos.ch
@@ -9385,6 +9428,7 @@ closecombat.ch
 closecombatclub.ch
 closed-circle.ch
 closed.ch
+closedai.ch
 closedbaazar.ch
 closedcircle.ch
 closedcircuit.ch
@@ -9661,6 +9705,7 @@ cloud-employment.ch
 cloud-energy.ch
 cloud-engine.ch
 cloud-engineer.ch
+cloud-erp-vergleich.ch
 cloud-erp.ch
 cloud-esport.ch
 cloud-estate.ch
@@ -9983,6 +10028,7 @@ cloudbag.ch
 cloudbakery.ch
 cloudballwil.ch
 cloudbangs.ch
+cloudbank.ch
 cloudbanking.ch
 cloudbar.ch
 cloudbase.ch
@@ -10078,6 +10124,7 @@ cloudcom.ch
 cloudcomp.ch
 cloudcompare.ch
 cloudcompute.ch
+cloudcomputer.ch
 cloudcomputing-insider.ch
 cloudcomputing.ch
 cloudcomputinginsider.ch
@@ -10444,7 +10491,9 @@ cloudnomads.ch
 cloudnotaire.ch
 cloudnotfound.ch
 cloudnotification.ch
+cloudnova24.ch
 cloudnovum.ch
+cloudnow.ch
 cloudns.ch
 cloudnumbers.ch
 cloudo.ch
@@ -10597,7 +10646,6 @@ cloudscraper.ch
 cloudscreen.ch
 cloudsdale.ch
 cloudsear.ch
-cloudseb.ch
 cloudsec.ch
 cloudsecretary.ch
 cloudsecurity.ch
@@ -10866,7 +10914,6 @@ cloverleaf-swiss.ch
 cloverleaf.ch
 clovero.ch
 cloverpat.ch
-cloverpool.ch
 cloverpos.ch
 clovers.ch
 cloverscrews.ch
@@ -11057,7 +11104,6 @@ clr.ch
 clrecycle.ch
 clrenova.ch
 clrenovations.ch
-clreyfusbank.ch
 clrgroup.ch
 clrm.ch
 clrn.ch
@@ -11252,7 +11298,6 @@ club-des-amis.ch
 club-dezent.ch
 club-diagonal.ch
 club-diplomats.ch
-club-diskret.ch
 club-divino.ch
 club-doson.ch
 club-dream.ch
@@ -11263,6 +11308,7 @@ club-echangiste-berne.ch
 club-echangiste-fribourg.ch
 club-echangiste-geneve.ch
 club-echangiste-jura.ch
+club-echangiste-lausanne.ch
 club-echangiste-neuchatel.ch
 club-echangiste-suisse-romande.ch
 club-echangiste-valais.ch
@@ -11600,6 +11646,7 @@ club30-hochdorf.ch
 club30.ch
 club300.ch
 club3000bingo.ch
+club34.ch
 club36.ch
 club37.ch
 club38.ch
@@ -11908,6 +11955,7 @@ clubdergoettinnen.ch
 clubderheissenpfannen.ch
 clubderheldinnen.ch
 clubdernachfolger.ch
+clubderpfeifen.ch
 clubderradfernfahrer.ch
 clubderrotenbaender.ch
 clubdersystemiker.ch
@@ -12018,6 +12066,7 @@ clubfotografie.ch
 clubfotos.ch
 clubfrancaisduvin.ch
 clubfreundefcruswil.ch
+clubfuchs.ch
 clubfuehrer.ch
 clubfwd.ch
 clubgada.ch
@@ -12237,11 +12286,11 @@ clubnapolizrh.ch
 clubnation.ch
 clubnaturamedicin.ch
 clubnature.ch
-clubnauticgampelen.ch
 clubnautico.ch
 clubnauticosassalto.ch
 clubnautiquelausanne.ch
 clubnaval.ch
+clubnesh.ch
 clubnet.ch
 clubnetwork.ch
 clubnetzwerk.ch
@@ -12374,7 +12423,6 @@ clubsandwich.ch
 clubsangottardo.ch
 clubsanmurezzan.ch
 clubsante.ch
-clubsaphir.ch
 clubsax.ch
 clubsbelambra.ch
 clubsc.ch
@@ -12474,6 +12522,7 @@ clubssportifs.ch
 clubstahlwerk.ch
 clubstanza.ch
 clubstar.ch
+clubstart.ch
 clubstation.ch
 clubstempel.ch
 clubster.ch
@@ -12485,10 +12534,8 @@ clubsuissedelapresse.ch
 clubsuite.ch
 clubsuizoderojales.ch
 clubsummit.ch
-clubsunited.ch
 clubsuperb.ch
 clubsupercar.ch
-clubsupport.ch
 clubsvm.ch
 clubswatch.ch
 clubswiss.ch
@@ -12626,6 +12673,7 @@ clujine.ch
 clukers.ch
 clumbers.ch
 clumedia.ch
+clumigo.ch
 clumpnflush.ch
 clumpzero.ch
 clumsy.ch

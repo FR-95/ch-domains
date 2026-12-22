@@ -330,7 +330,6 @@ cvmaker.ch
 cvmakers.ch
 cvmanager.ch
 cvmanufaktur.ch
-cvmarkt.ch
 cvmassage.ch
 cvmatch.ch
 cvmatchswiss.ch
@@ -339,11 +338,11 @@ cvmauricio.ch
 cvmbat.ch
 cvmc.ch
 cvmentor.ch
-cvmetaverse.ch
 cvmetodomerenda.ch
 cvmeup.ch
 cvmfiduciaire.ch
 cvmh.ch
+cvminuteapp.ch
 cvml.ch
 cvmsuisse.ch
 cvn-burgdorf.ch
@@ -358,12 +357,15 @@ cvo.ch
 cvoa.ch
 cvofcontentmarketing.ch
 cvogt.ch
+cvoila.ch
 cvolution.ch
 cvonarburg.ch
 cvonline.ch
 cvonoff.ch
 cvonrohr.ch
 cvoptimal.ch
+cvotreavenir.ch
+cvotreemploi.ch
 cvotreparcours.ch
 cvoutaz.ch
 cvp-aargau.ch
@@ -404,6 +406,7 @@ cvp-muri.ch
 cvp-nw.ch
 cvp-oberaargau.ch
 cvp-oberwallis.ch
+cvp-olten.ch
 cvp-roeschenz.ch
 cvp-rueti.ch
 cvp-sachseln.ch

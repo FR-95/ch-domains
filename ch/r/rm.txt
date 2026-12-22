@@ -3,6 +3,7 @@ rm-adam.ch
 rm-aerogommage.ch
 rm-ag.ch
 rm-alliance.ch
+rm-amlikon.ch
 rm-appart.ch
 rm-armierungen.ch
 rm-auto.ch
@@ -266,6 +267,7 @@ rmcf.ch
 rmcgossau.ch
 rmch.ch
 rmchampagne.ch
+rmcimmobau.ch
 rmcl.ch
 rmclean.ch
 rmcleaning.ch
@@ -468,7 +470,6 @@ rmlaw.ch
 rmlcoaching.ch
 rmld.ch
 rmlegal.ch
-rmlegale.ch
 rmliestal.ch
 rmlittleart.ch
 rmlocation.ch

@@ -20,7 +20,6 @@ my-adecco.ch
 my-adlershop.ch
 my-admin.ch
 my-aduana.ch
-my-advent.ch
 my-adventure.ch
 my-advokat.ch
 my-adwords.ch
@@ -278,7 +277,6 @@ my-casino-joa.ch
 my-casino-poker.ch
 my-casino.ch
 my-castel.ch
-my-casual-date.ch
 my-cat.ch
 my-catch.ch
 my-catering.ch
@@ -319,6 +317,7 @@ my-chollet.ch
 my-christchindli.ch
 my-ci.ch
 my-cigar-corner.ch
+my-cigars.ch
 my-cio.ch
 my-cit.ch
 my-city.ch
@@ -374,6 +373,7 @@ my-corner.ch
 my-cornercard.ch
 my-coupons.ch
 my-course.ch
+my-coverband.ch
 my-covid-bag.ch
 my-covid-vac.ch
 my-cp.ch
@@ -519,7 +519,6 @@ my-e-drive.ch
 my-e-health.ch
 my-e-office.ch
 my-e.ch
-my-ea.ch
 my-early-retirement-plan.ch
 my-early-retirement.ch
 my-easy-order.ch
@@ -644,6 +643,7 @@ my-final-backup.ch
 my-finance-coach.ch
 my-finance-world.ch
 my-finance.ch
+my-finances.ch
 my-financial-advisor.ch
 my-financial-coach.ch
 my-finanzguru.ch
@@ -847,6 +847,7 @@ my-hotel-website.ch
 my-hotel.ch
 my-hotspot.ch
 my-house-avenches.ch
+my-house-search.ch
 my-house.ch
 my-houseportal.ch
 my-houz.ch
@@ -1061,7 +1062,6 @@ my-locker.ch
 my-logic.ch
 my-login.ch
 my-logistix.ch
-my-logo.ch
 my-logope.ch
 my-lokal.ch
 my-lona.ch
@@ -1091,6 +1091,7 @@ my-magicshop.ch
 my-magnets.ch
 my-mail.ch
 my-mailbox.ch
+my-mails.ch
 my-maitre.ch
 my-maler.ch
 my-man-can.ch
@@ -1110,6 +1111,7 @@ my-massagetraum.ch
 my-matcha-routine.ch
 my-matelas.ch
 my-matrix.ch
+my-maybe.ch
 my-mazda.ch
 my-meal.ch
 my-med-escape.ch
@@ -1246,6 +1248,7 @@ my-odec.ch
 my-offer.ch
 my-offering.ch
 my-offerte.ch
+my-office-and-me.ch
 my-office-team.ch
 my-office.ch
 my-officeteam.ch
@@ -2075,7 +2078,6 @@ my3a.ch
 my3b.ch
 my3cx.ch
 my3d-printer.ch
-my3dconfigurator.ch
 my3ddruck.ch
 my3dfarm.ch
 my3dgold.ch
@@ -2091,7 +2093,6 @@ my3dprojects.ch
 my3dseminar.ch
 my3dseminare.ch
 my3dsign.ch
-my3dsimulator.ch
 my3dwatch.ch
 my3dworld.ch
 my4.ch
@@ -2139,6 +2140,7 @@ myability.ch
 myabilitytalent.ch
 myabo.ch
 myaboabo.ch
+myabos.ch
 myabu.ch
 myac.ch
 myacademypmi.ch
@@ -2186,7 +2188,6 @@ myadonia.ch
 myadress.ch
 myadress24.ch
 myads.ch
-myadvent.ch
 myadventcalendar.ch
 myadventure.ch
 myadventurebed.ch
@@ -2227,6 +2228,7 @@ myagriturismo.ch
 myagrofoodnetwork.ch
 myags.ch
 myah.ch
+myahkeys.ch
 myahv-iv.ch
 myahv.ch
 myai360.ch
@@ -2328,11 +2330,13 @@ myamelie.ch
 myamendes.ch
 myamericanmarket.ch
 myamericanshop.ch
+myamikrasniqi.ch
 myamino.ch
 myammo.ch
 myana.ch
 myanapro.ch
 myanarrative.ch
+myancestors.ch
 myandermatt.ch
 myandermattguide.ch
 myandrey.ch
@@ -2430,7 +2434,6 @@ myart-kb.ch
 myart.ch
 myart4u.ch
 myart4you.ch
-myartbyclaudia.ch
 myartemide.ch
 myartgallery.ch
 myartifex.ch
@@ -2503,6 +2506,7 @@ myaudioart.ch
 myaudiopet.ch
 myaudiopets.ch
 myaudiorent.ch
+myaudit.ch
 myaudit360.ch
 myauditreport.ch
 myauer.ch
@@ -2604,7 +2608,6 @@ mybackup24.ch
 mybackyardultra.ch
 mybacs.ch
 mybactolab.ch
-mybad.ch
 mybaden.ch
 mybadragaz.ch
 mybaechtelen.ch
@@ -2661,6 +2664,7 @@ mybariton.ch
 mybarkat.ch
 mybarkeeper.ch
 mybarnaby.ch
+mybaroque.ch
 mybarros.ch
 mybas.ch
 mybase.ch
@@ -3040,6 +3044,7 @@ myboat.ch
 mybob.ch
 mybob4you.ch
 mybodensee.ch
+mybodenwerk.ch
 mybody-myjoy.ch
 mybody-x.ch
 mybodyandhealth.ch
@@ -3062,6 +3067,7 @@ mybodymindsoul.ch
 mybodymychoice.ch
 mybodymyjoy.ch
 mybodymyrights.ch
+mybodymysoul-zofingen.ch
 mybodymysoul.ch
 mybodyreset.ch
 mybodyspace.ch
@@ -3097,6 +3103,7 @@ mybookmark.ch
 mybooks.ch
 mybookshelf.ch
 mybookstore.ch
+myboolou.ch
 myboomer.ch
 mybooq.ch
 myboostbizz.ch
@@ -3149,6 +3156,7 @@ myboxstorage.ch
 myboxvod.ch
 myboxx.ch
 myboxy.ch
+mybpk.ch
 mybrady.ch
 mybraidsparty.ch
 mybrain.ch
@@ -3316,6 +3324,7 @@ mybyd.ch
 mybytes.ch
 mybzu.ch
 myc-infinito.ch
+myc-transport.ch
 myc.ch
 myc30.ch
 myc7.ch
@@ -3593,6 +3602,7 @@ mycellar.ch
 mycellia-swiss.ch
 mycellia.ch
 mycelltechnology.ch
+mycellution.ch
 mycelrevolution.ch
 mycelyon.ch
 mycena-sec.ch
@@ -3700,6 +3710,7 @@ mychopard.ch
 mychopper.ch
 mychoupette.ch
 mychoyce.ch
+mychristmassuperpower.ch
 mychrono.ch
 mychucks.ch
 mychur.ch
@@ -3963,6 +3974,7 @@ mycolope.ch
 mycolor.ch
 mycolorgroup.ch
 mycolormatch.ch
+mycolors-profil.ch
 mycolors.ch
 mycolortherapy.ch
 mycolorworld.ch
@@ -4144,6 +4156,7 @@ mycoty.ch
 mycou.ch
 mycouch.ch
 mycough.ch
+mycount-test.ch
 mycount.ch
 mycounterstrike.ch
 mycounterstrike2.ch
@@ -4162,6 +4175,7 @@ mycoworkingspace.ch
 mycoxinha.ch
 mycoyote.ch
 mycpa.ch
+mycpb.ch
 mycpm.ch
 mycpmbg.ch
 mycpnv.ch
@@ -4502,7 +4516,6 @@ mydid.ch
 mydiemtigtal.ch
 mydieselclaim.ch
 mydiet.ch
-mydigi.ch
 mydigicoach-aitron.ch
 mydigicoach.ch
 mydigicomp.ch
@@ -4510,6 +4523,7 @@ mydigipass.ch
 mydigipoint.ch
 mydigit.ch
 mydigital.ch
+mydigitalapp.ch
 mydigitalassistant.ch
 mydigitalbuildings.ch
 mydigitalbutler.ch
@@ -4549,7 +4563,6 @@ mydiploma.ch
 mydirectmarket.ch
 mydirectory.ch
 mydirenzo.ch
-mydirndl.ch
 mydirty-hobby.ch
 mydirtygarage.ch
 mydirtyhobby.ch
@@ -4637,7 +4650,6 @@ mydogtraining.ch
 mydogworld.ch
 mydok.ch
 mydokidoki.ch
-mydoktor.ch
 mydolcevilla.ch
 mydolcevita.ch
 mydoli.ch
@@ -4661,6 +4673,7 @@ mydooh.ch
 mydoor.ch
 mydoorling.ch
 mydor.ch
+mydorigny.ch
 mydos.ch
 mydose.ch
 mydosecare.ch
@@ -4687,6 +4700,7 @@ mydream-club.ch
 mydream-girl.ch
 mydream-media.ch
 mydream.ch
+mydreamband.ch
 mydreamcar.ch
 mydreamdays.ch
 mydreamdesign.ch
@@ -4842,7 +4856,6 @@ myecologix.ch
 myecology.ch
 myecom.ch
 myecommerce.ch
-myeconomy.ch
 myecoparts.ch
 myecosun.ch
 myecosystem365.ch
@@ -4936,6 +4949,7 @@ myembassy.ch
 myemergency.ch
 myemfit.ch
 myemh.ch
+myemigo.ch
 myemmental.ch
 myemo.ch
 myemobility.ch
@@ -5040,10 +5054,12 @@ myescort.ch
 myescortgirl.ch
 myescortladies.ch
 myescorts.ch
+myesede-portail.ch
 myesg.ch
 myesgacademy.ch
 myeshop.ch
 myeshop24.ch
+myesim.ch
 myesip.ch
 myeskimo.ch
 myesmart.ch
@@ -5118,6 +5134,7 @@ myexpo-martigny.ch
 myexpo.ch
 myexpomartigny.ch
 myexport.ch
+myexpovina.ch
 myextensions.ch
 myextra.ch
 myextranet.ch
@@ -5308,6 +5325,7 @@ myfincoach.ch
 myfinder.ch
 myfindesk.ch
 myfindo.ch
+myfindtag.ch
 myfines.ch
 myfinfox.ch
 myfingerpay.ch
@@ -5321,7 +5339,6 @@ myfire.ch
 myfireplan.ch
 myfirewood.ch
 myfirm.ch
-myfirma.ch
 myfirst.ch
 myfirstaid.ch
 myfirstatm.ch
@@ -5379,6 +5396,7 @@ myfix.ch
 myfixio.ch
 myfixpoint.ch
 myfkb.ch
+myflab.ch
 myflair-lounge.ch
 myflair.ch
 myflamingo.ch
@@ -5548,7 +5566,6 @@ myfragrance.ch
 myfragrances.ch
 myfragrancestation.ch
 myfram.ch
-myframes.ch
 myfranchise.ch
 myfraporlux.ch
 myfrauenfeld.ch
@@ -5603,6 +5620,7 @@ myfrigo.ch
 myfritz.ch
 myfrogblue.ch
 myfront.ch
+myfrontdesk.ch
 myfrontdoor.ch
 myfrontwork.ch
 myfructufy.ch
@@ -5647,6 +5665,7 @@ myfuture.ch
 myfuturebox.ch
 myfuturegarden.ch
 myfutureguide.ch
+myfuturehome.ch
 myfuturenow.ch
 myfuturespark.ch
 myfuxx.ch
@@ -5826,7 +5845,6 @@ mygmuesly.ch
 mygmx.ch
 mygn1885.ch
 mygnet.ch
-mygnrx.ch
 mygo.ch
 mygo2market.ch
 mygoal.ch
@@ -5837,6 +5855,7 @@ mygold.ch
 mygoldbachneo.ch
 mygoldberry.ch
 mygolden.ch
+mygoldennails.ch
 mygoldgroup.ch
 mygoldi.ch
 mygoldpunkt.ch
@@ -6177,6 +6196,7 @@ myhelicoptersolutions.ch
 myhelios.ch
 myheliotis.ch
 myhelix.ch
+myhello.ch
 myhellocash.ch
 myhellotea.ch
 myhelmet.ch
@@ -6701,6 +6721,7 @@ myis24.ch
 myisenau.ch
 myislam.ch
 myisland.ch
+myisms.ch
 myisp.ch
 myisrael.ch
 myissue.ch
@@ -6819,6 +6840,7 @@ myjuristo.ch
 myjustbe.ch
 myjustice.ch
 myjustine.ch
+myjuwelier.ch
 myjvm.ch
 myk.ch
 myka.ch
@@ -6887,6 +6909,7 @@ mykibe.ch
 mykick.ch
 mykickoff.ch
 mykid.ch
+mykiddies.ch
 mykidis.ch
 mykids.ch
 mykidsbooks.ch
@@ -7001,6 +7024,7 @@ mykonos-restaurant.ch
 mykonos.ch
 mykonosdeluxe.ch
 mykonosevents.ch
+mykonoskitchen.ch
 mykonosparty.ch
 mykonosrestaurantfaulensee-spiez.ch
 mykonoszuerich.ch
@@ -7046,7 +7070,6 @@ mykromos.ch
 mykronos.ch
 mykronoz.ch
 mykrypto.ch
-myks.ch
 myksbl.ch
 myksuite.ch
 myksw.ch
@@ -7082,6 +7105,7 @@ myla-steinschmuck.ch
 myla.ch
 mylab.ch
 mylab19.ch
+mylabco.ch
 mylabels.ch
 mylabomgd.ch
 mylabor.ch
@@ -7100,6 +7124,7 @@ myladyship.ch
 mylaen.ch
 mylaenderli.ch
 mylaeus.ch
+mylagerbox.ch
 mylagom.ch
 mylagoon.ch
 mylaguna.ch
@@ -7219,7 +7244,6 @@ mylebensenergie.ch
 mylebern.ch
 mylechner.ch
 myled.ch
-myledger.ch
 myleds.ch
 myledshop.ch
 myledticino.ch
@@ -7261,6 +7285,7 @@ mylenutrition.ch
 myleny.ch
 mylenzi.ch
 myleomat.ch
+myleona.ch
 myleopharma.ch
 myleopharmasupport.ch
 myleos.ch
@@ -7328,6 +7353,7 @@ mylifedirect.ch
 mylifegestion.ch
 mylifeincars.ch
 mylifeinone.ch
+mylifeinswitzerland.ch
 mylifematters.ch
 mylifemyrules.ch
 mylifemysmile.ch
@@ -7345,7 +7371,6 @@ mylifestar.ch
 mylifestory.ch
 mylifestyle.ch
 mylifestylediary.ch
-mylifestyleluxury.ch
 mylifestylemedicine.ch
 mylifetime.ch
 mylifetime24.ch
@@ -7850,7 +7875,6 @@ mymediations.ch
 mymediatool.ch
 mymediavpn.ch
 mymediaworld.ch
-mymedical.ch
 mymedicaldirective.ch
 mymedicalrecord.ch
 mymedicalservicetest.ch
@@ -8255,6 +8279,7 @@ myneovac.ch
 myneox.ch
 myneqah.ch
 myner.ch
+mynera.ch
 mynerva.ch
 myness.ch
 mynest.ch
@@ -8279,6 +8304,7 @@ myneuronutriconsult.ch
 myneuronutrition.ch
 myneva.ch
 mynevacloud.ch
+mynevox.ch
 mynew.ch
 mynewapp.ch
 mynewbody.ch
@@ -8307,6 +8333,7 @@ mynewswisshome.ch
 mynewwork.ch
 mynewyork.ch
 mynexeo.ch
+mynexora.ch
 mynext.ch
 mynextbus.ch
 mynextcar.ch
@@ -8541,6 +8568,7 @@ myofonctionnel.ch
 myofuan.ch
 myofunctional.ch
 myofunktionelle-therapie.ch
+myofunktionelletherapie.ch
 myog.ch
 myoga.ch
 myogashop.ch
@@ -8590,7 +8618,6 @@ myomegawatches.ch
 myomektomie.ch
 myomeris.ch
 myomesis.ch
-myomino.ch
 myomnia.ch
 myomnicheck.ch
 myomnipod.ch
@@ -8611,6 +8638,7 @@ myoncompass.ch
 myonda.ch
 myone-magazines.ch
 myone.ch
+myoneforge.ch
 myoneid.ch
 myonelife.ch
 myonenote.ch
@@ -8965,6 +8993,7 @@ mypdgr.ch
 mypdm.ch
 mypdp.ch
 mypdr.ch
+mypdu.ch
 mype-baukoordinator.ch
 mype.ch
 mypea.ch
@@ -8990,6 +9019,7 @@ mypenis.ch
 mypensa.ch
 mypension.ch
 mypensionfund.ch
+mypensionplan.ch
 mypensionplanning.ch
 mypensionportal-corp.ch
 mypensionportal.ch
@@ -9034,6 +9064,7 @@ mypersonalchina.ch
 mypersonalcoach.ch
 mypersonaldeveloper.ch
 mypersonaldogleash.ch
+mypersonaleasymoney.ch
 mypersonalfinance.ch
 mypersonalgym.ch
 mypersonalhealth.ch
@@ -9169,6 +9200,7 @@ mypilatesjura.ch
 mypilatesplus.ch
 mypilatesroom.ch
 mypilatus.ch
+mypilier3.ch
 mypillar.ch
 mypillar3.ch
 mypillar3a.ch
@@ -9208,6 +9240,7 @@ mypkso.ch
 myplace-jungeswohnen.ch
 myplace-meilen.ch
 myplace.ch
+myplacebook.ch
 myplacedesign.ch
 myplacefashion.ch
 myplaceglobal.ch
@@ -9273,6 +9306,7 @@ mypodologie.ch
 mypodology.ch
 mypodomanager.ch
 mypoint.ch
+mypointages.ch
 mypointofsale.ch
 mypoints.ch
 mypoison.ch
@@ -9376,6 +9410,8 @@ mypraxis.ch
 myprecious.ch
 myprefikar.ch
 mypreludio.ch
+mypremigo.ch
+mypremio.ch
 mypremium.ch
 mypremiumdesign.ch
 mypremiumhair.ch
@@ -9467,7 +9503,9 @@ myprivatetoy.ch
 myprivatetoys.ch
 myprivator.ch
 myprize.ch
+myprizecasino.ch
 myprm.ch
+mypro.ch
 myprocert.ch
 myprocess.ch
 myprod.ch
@@ -9660,6 +9698,7 @@ myralpin.ch
 myramaison.ch
 myramedical.ch
 myrami.ch
+myranc.ch
 myrando-jura.ch
 myrandom.ch
 myrandstad.ch
@@ -9742,6 +9781,7 @@ myregiofarm.ch
 myregion.ch
 myregister.ch
 myregulus.ch
+myreikifribourg.ch
 myreinigung.ch
 myreininghorse.ch
 myreis.ch
@@ -9788,6 +9828,7 @@ myreports.ch
 myrepose.ch
 myres.ch
 myresear.ch
+myresearch.ch
 myreservation.ch
 myresidence.ch
 myresidhome.ch
@@ -9935,6 +9976,7 @@ myriamspielmann.ch
 myriamstaub.ch
 myriamstebler.ch
 myriamstreiff.ch
+myriamsturdza.ch
 myriamuzor.ch
 myriamvaucher.ch
 myriamvoltz.ch
@@ -10046,7 +10088,6 @@ myrooms.ch
 myroot.ch
 myrootine.ch
 myrootines.ch
-myroots.ch
 myrootsconsulting.ch
 myropes.ch
 myropo.ch
@@ -10203,6 +10244,7 @@ mysandwich.ch
 mysandwicherie.ch
 mysandwiches.ch
 mysanela.ch
+mysanicsoft.ch
 mysanitaire.ch
 mysano.ch
 mysanoflore.ch
@@ -10513,6 +10555,7 @@ mysicherung.ch
 mysick.ch
 myside.ch
 mysideproject.ch
+mysidequest.ch
 mysides.ch
 mysidler.ch
 mysidmar.ch
@@ -10653,6 +10696,7 @@ mysmarthome.ch
 mysmarthomenet.ch
 mysmarthouse.ch
 mysmartindustries.ch
+mysmartiptv.ch
 mysmartjarvis.ch
 mysmartlease.ch
 mysmartliving.ch
@@ -10817,6 +10861,7 @@ mysparringpartner.ch
 myspass.ch
 myspc.ch
 myspecial.ch
+myspecialist-pro.ch
 myspecialist.ch
 myspecialk.ch
 myspecialtycoffee.ch
@@ -10903,6 +10948,7 @@ myssion.ch
 myst-gmbh.ch
 mysta.ch
 mystable.ch
+mystablecoin.ch
 mystableflow.ch
 mystack.ch
 mystadtzug.ch
@@ -10928,6 +10974,7 @@ mystall.ch
 mystallikon.ch
 mystammtisch.ch
 mystamp.ch
+mystampy.ch
 mystar.ch
 mystara.ch
 mystarbucksrewards.ch
@@ -10935,6 +10982,7 @@ mystarfire.ch
 mystarkoch.ch
 mystarlight-outdoor.ch
 mystarlight.ch
+mystars.ch
 mystarshop.ch
 mystart.ch
 mystarterpack.ch
@@ -11090,6 +11138,8 @@ mysterynomad.ch
 mysteryofgod.ch
 mysteryout.ch
 mysterypack24.ch
+mysterypaket.ch
+mysterypakete.ch
 mysterypark.ch
 mysterypatient.ch
 mysterypizza.ch
@@ -11198,6 +11248,7 @@ mystikdesweines.ch
 mystikerin.ch
 mystikos.ch
 mystikraft.ch
+mystikschule.ch
 mystikschweiz.ch
 mystil.ch
 mystile.ch
@@ -11256,6 +11307,7 @@ mystorm.ch
 mystory.ch
 mystorymyshow.ch
 mystorytherapy.ch
+mystorywithgod.ch
 mystral.ch
 mystratolabs.ch
 mystrausak.ch
@@ -11579,6 +11631,7 @@ myswissline.ch
 myswisslink.ch
 myswisslinth.ch
 myswisslogin.ch
+myswissmade.ch
 myswissmail.ch
 myswissmailaddress.ch
 myswissmailbox.ch
@@ -11708,6 +11761,7 @@ mysysinf.ch
 mysystem.ch
 mysz.ch
 mysza.ch
+myszka.ch
 myszkowski.ch
 myt-hospitality.ch
 myt.ch
@@ -11737,6 +11791,7 @@ mytailwind.ch
 mytakeaway.ch
 mytakko-fashion.ch
 mytakko.ch
+mytalent.ch
 mytalentbooster.ch
 mytalentflow.ch
 mytalents.ch
@@ -11867,7 +11922,6 @@ myteresa.ch
 mytergon.ch
 myterium-fidei.ch
 mytermin.ch
-myterminal.ch
 mytermio.ch
 myterra.ch
 myterrasign.ch
@@ -11882,12 +11936,13 @@ mytess.ch
 mytessin.ch
 mytest.ch
 mytestdomain.ch
+mytestground.ch
 mytestlab.ch
 mytestpage.ch
 mytests.ch
 mytestwebsite.ch
 mytetragarden.ch
-mytexstyle.ch
+mytext.ch
 mytextart.ch
 mytextil.ch
 mytextilservice.ch
@@ -11905,6 +11960,7 @@ mythailand.ch
 mythaimassage-malix.ch
 mythaimassage.ch
 mythaler.ch
+mythali.ch
 mythanexis.ch
 mythangam.ch
 mythbuster.ch
@@ -11976,6 +12032,7 @@ mythengay.ch
 mythengebiet.ch
 mythenhaus.ch
 mythenheilkraeuterkerzen.ch
+mythenhof.ch
 mythenhypnose.ch
 mytheninformatik.ch
 mythenit.ch
@@ -12036,6 +12093,8 @@ mythesetlegendes.ch
 mythesis.ch
 mytheum.ch
 mythhoswin.ch
+mythhoswin1.ch
+mythhoswinch.ch
 mythi.ch
 mythic-study.ch
 mythic.ch
@@ -12357,7 +12416,6 @@ mytrustbox.ch
 mytrustsympany.ch
 mytrustweb.ch
 mytrustworld.ch
-mytry.ch
 mytryingart.ch
 mytsbl.ch
 mytsc.ch
@@ -12399,6 +12457,7 @@ mytutorbasel.ch
 mytutorbern.ch
 mytutorial.ch
 mytutorzuerich.ch
+mytv-app.ch
 mytv-prosieben.ch
 mytv.ch
 mytv24.ch
@@ -12660,7 +12719,6 @@ myvirtualweb.ch
 myvis-restaurant-zuerich.ch
 myvisana.ch
 myvisavis.ch
-myvisig.ch
 myvisilab.ch
 myvision-tv.ch
 myvision.ch
@@ -12674,6 +12732,8 @@ myvita-plus.ch
 myvita.ch
 myvitacheck.ch
 myvitae.ch
+myvitagarde.ch
+myvitalfitinforma.ch
 myvitality.ch
 myvitals.ch
 myvitalway.ch
@@ -12820,6 +12880,7 @@ mywealth360.ch
 mywealthcoach.ch
 mywealthcompliance.ch
 mywealthfortress.ch
+mywealthkompass.ch
 mywealthmanager.ch
 mywealthplan.ch
 mywealthsolutions.ch
@@ -12879,6 +12940,7 @@ myweddingday.ch
 myweddingdress.ch
 myweddinggown.ch
 myweddingmoment.ch
+myweddingmovie.ch
 myweddingpage.ch
 myweddingpictures.ch
 myweddingplanner.ch

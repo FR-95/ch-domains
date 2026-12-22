@@ -90,7 +90,6 @@ sv-immo.ch
 sv-ing.ch
 sv-ingenieurs.ch
 sv-it.ch
-sv-jobs.ch
 sv-kappel.ch
 sv-kinderverpflegung.ch
 sv-klima.ch
@@ -242,6 +241,7 @@ sva-aargau.ch
 sva-admin.ch
 sva-ag.ch
 sva-attelage.ch
+sva-bern.ch
 sva-bi.ch
 sva-bl.ch
 sva-capital.ch
@@ -253,6 +253,7 @@ sva-gr.ch
 sva-ioot.ch
 sva-kiosque.ch
 sva-lehrstellen.ch
+sva-luzern.ch
 sva-nw.ch
 sva-praxisarena.ch
 sva-schwyz.ch
@@ -264,7 +265,9 @@ sva-thurgau.ch
 sva-wiki.ch
 sva-zg.ch
 sva-zh.ch
+sva-zuerich.ch
 sva-zug.ch
+sva-zurich.ch
 sva.ch
 sva1830.ch
 svaaargau.ch
@@ -311,12 +314,14 @@ svain.ch
 svais.ch
 svajc.ch
 svajcarska.ch
+svajcexit.ch
 svajci-iranytu.ch
 svajci-kisokos.ch
 svajci-munka.ch
 svajcibicska.ch
 svajcibiztositas.ch
 svajcibiztositasok.ch
+svajciiranytu.ch
 svajcikisokos.ch
 svajcimunka.ch
 svajcimunkamagyaroknak.ch
@@ -855,6 +860,7 @@ svencrafter.ch
 svencremer.ch
 svencycles.ch
 svend.ch
+svendallapalma.ch
 svendel.ch
 svendelsole.ch
 svendita.ch
@@ -924,6 +930,7 @@ svenja-harnisch.ch
 svenja-held.ch
 svenja-kaufmann.ch
 svenja-luana.ch
+svenja-michel.ch
 svenja-nico.ch
 svenja-ochsner.ch
 svenja-plessl.ch
@@ -1118,7 +1125,6 @@ svenwerkmann.ch
 svenwey.ch
 svenwicki.ch
 svenwidmer.ch
-svenwinkler.ch
 svenwismer.ch
 svenwittwer.ch
 sveny.ch
@@ -1464,6 +1470,7 @@ svityoungbern.ch
 svityoungostschweiz.ch
 svityoungromandie.ch
 svitzh.ch
+sviu.ch
 svivlo.ch
 sviz.ch
 svizia.ch
@@ -1532,6 +1539,7 @@ svizzera-modellodisuccesso.ch
 svizzera-naturalmente.ch
 svizzera-nel-silenzio.ch
 svizzera-netto.ch
+svizzera-oggi.ch
 svizzera-opensky.ch
 svizzera-ora.ch
 svizzera-palestina.ch
@@ -1590,13 +1598,13 @@ svizzeramotos.ch
 svizzeramountainclinic.ch
 svizzeramuove.ch
 svizzeranaturalmente.ch
+svizzeraoggi.ch
 svizzerapadel.ch
 svizzerapervoi.ch
 svizzerapriva.ch
 svizzeraresponsabile.ch
 svizzerarossocarte.ch
 svizzerasociale.ch
-svizzerasolida.ch
 svizzerastabile.ch
 svizzeratascabile.ch
 svizzeratastico.ch
@@ -1731,6 +1739,7 @@ svm-sa.ch
 svm.ch
 svma.ch
 svmaerwil.ch
+svmail.ch
 svmalans.ch
 svmalix.ch
 svmariage2016.ch
@@ -1811,7 +1820,6 @@ svodesign.ch
 svodka.ch
 svoe.ch
 svoeb.ch
-svoevent.ch
 svoffice.ch
 svogellisi.ch
 svoi-asoi.ch
@@ -2196,7 +2204,6 @@ svp-kulm.ch
 svp-lachen.ch
 svp-laeufelfingen.ch
 svp-lampenberg.ch
-svp-landwirtschaft.ch
 svp-langenbruck.ch
 svp-langendorf.ch
 svp-langenthal.ch
@@ -2225,7 +2232,6 @@ svp-lupsingen.ch
 svp-luterbach.ch
 svp-luthern.ch
 svp-luzern.ch
-svp-lwg.ch
 svp-lyss-busswil.ch
 svp-lyssach.ch
 svp-maegenwil.ch
@@ -2506,6 +2512,7 @@ svp-utzenstorf.ch
 svp-uznach.ch
 svp-vechigen.ch
 svp-villmergen.ch
+svp-visp.ch
 svp-vitznau.ch
 svp-volketswil.ch
 svp-vorderland.ch
@@ -2981,7 +2988,6 @@ svvs.ch
 svvsolution.ch
 svvsolutionag.ch
 svvw.ch
-svw-aargau.ch
 svw-asc.ch
 svw-wildcard.ch
 svw-zh.ch

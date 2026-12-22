@@ -176,7 +176,6 @@ h2m-recycling.ch
 h2m.ch
 h2mag.ch
 h2marketing.ch
-h2marktplatz.ch
 h2mb-software.ch
 h2medica.ch
 h2medien.ch
@@ -273,7 +272,6 @@ h2only.ch
 h2onlybattery.ch
 h2op.ch
 h2ope.ch
-h2ophotography.ch
 h2opiscine.ch
 h2opiscines.ch
 h2oporrentruy.ch
@@ -281,6 +279,7 @@ h2opt.ch
 h2osa.ch
 h2osensation.ch
 h2osensations.ch
+h2oservices.ch
 h2oshift.ch
 h2osolutions.ch
 h2osports.ch

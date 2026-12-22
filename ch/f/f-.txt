@@ -3,6 +3,7 @@ f-1-total.ch
 f-1.ch
 f-104g-starfighter.ch
 f-150.ch
+f-17.ch
 f-18.ch
 f-2.ch
 f-200.ch
@@ -371,6 +372,7 @@ f-widmer.ch
 f-willich.ch
 f-wipf.ch
 f-works.ch
+f-wort-festival.ch
 f-x.ch
 f-y.ch
 f-z.ch

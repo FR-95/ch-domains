@@ -26,8 +26,6 @@ du-bist-der-teamchef.ch
 du-bist-die-blume-meiner-berge.ch
 du-bist-dran.ch
 du-bist-du.ch
-du-bist-ein-arschlo.ch
-du-bist-ein-kleines-arschlo.ch
 du-bist-einmalig.ch
 du-bist-geliebt.ch
 du-bist-genau-richtig.ch
@@ -76,6 +74,7 @@ du-lac-locarno.ch
 du-lac.ch
 du-mich-auch.ch
 du-mit-deinem-hund.ch
+du-naj.ch
 du-nord.ch
 du-pain.ch
 du-parc.ch
@@ -318,6 +317,7 @@ duartebau.ch
 duartedesign.ch
 duartedossantos.ch
 duarteentertainment.ch
+duartereinigung.ch
 duarteworks.ch
 duartwealth.ch
 duas-almas.ch
@@ -339,6 +339,7 @@ duax.ch
 duay-tech.ch
 duay.ch
 duayconsulting.ch
+duayfinance.ch
 duayfinancialcoaching.ch
 duaysa.ch
 duaysaxon.ch
@@ -408,7 +409,6 @@ dubai-estates.ch
 dubai-expat.ch
 dubai-expats.ch
 dubai-ferien.ch
-dubai-fondue.ch
 dubai-fragrances.ch
 dubai-go.ch
 dubai-gold-basel.ch
@@ -488,7 +488,7 @@ dubailiner.ch
 dubailink.ch
 dubailiving.ch
 dubailounge.ch
-dubaimeetsdjalan.ch
+dubaipilot.ch
 dubaiprime-invest.ch
 dubaiproperties.ch
 dubaipropertyguide.ch
@@ -568,6 +568,7 @@ dubey.ch
 dubeyandschaldenbrand.ch
 dubeyfinance.ch
 dubeygestion.ch
+dubeylogiservice.ch
 dubeyschaldenbrand.ch
 dubeywatch.ch
 dubezahlst.ch
@@ -862,6 +863,7 @@ dubuisweb.ch
 dubuit.ch
 dubuy.ch
 dubverdi.ch
+dubversive.ch
 dubx.ch
 duby.ch
 dubys.ch
@@ -905,6 +907,7 @@ ducati-approved.ch
 ducati-archives.ch
 ducati-breganzona.ch
 ducati-club.ch
+ducati-events.ch
 ducati-frauenfeld.ch
 ducati-fribourg.ch
 ducati-labs.ch
@@ -1029,6 +1032,7 @@ duck-squad.ch
 duck-tape.ch
 duck.ch
 duck7.ch
+duckacademy.ch
 duckandrabbit.ch
 duckandsoup.ch
 duckandumpling.ch
@@ -1114,6 +1118,7 @@ ducommun-informatique.ch
 ducommun-menuiserie.ch
 ducommun-menuisiers.ch
 ducommun-sarl.ch
+ducommun-solutions.ch
 ducommun.ch
 ducommunbois.ch
 ducommunconsulting.ch
@@ -1190,6 +1195,7 @@ ductia.ch
 ductile.ch
 ductivo.ch
 ductora.ch
+ductos.ch
 ducttape.ch
 ductu.ch
 ductus-luzern.ch
@@ -1229,6 +1235,7 @@ dude-zermatt.ch
 dude.ch
 dudebag.ch
 dudecom.ch
+dudego.ch
 dudeintier.ch
 dudek-paragliders.ch
 dudek-swiss.ch
@@ -1464,7 +1471,6 @@ dueda.ch
 duedal-ag.ch
 duedal.ch
 duedate.ch
-duedates.ch
 duededuerst.ch
 duedesk.ch
 duedex.ch
@@ -1534,8 +1540,10 @@ dueldepiano.ch
 dueldesastres.ch
 dueleoni.ch
 dueleu.ch
+duelgard.ch
 duelgeroglu.ch
 duelgi.ch
+duelia.ch
 duelintercommunalcoop.ch
 duelio.ch
 duell-am-mittag.ch
@@ -1548,6 +1556,7 @@ duellmann.ch
 duellwiese.ch
 duelmaster.ch
 duelmgraniti.ch
+duelom.ch
 duelplay.ch
 duelscasino.ch
 duelte.ch
@@ -1598,6 +1607,8 @@ duenki.ch
 duenkitrans.ch
 duenkiundroth.ch
 duenndarm.ch
+duenne-bodenheizung.ch
+duennebodenheizung.ch
 duenneisen.ch
 duennenberger-baar.ch
 duennenberger-parkettpflege.ch
@@ -1868,7 +1879,6 @@ duffnertc.ch
 duffour.ch
 duffs.ch
 duffspin.ch
-duffspin1.ch
 duffybau.ch
 duffyduck.ch
 duffys.ch
@@ -2034,7 +2044,6 @@ duftdeal.ch
 duftdealerin-carmen.ch
 duftdeko.ch
 duftdernatur.ch
-duftdex.ch
 duftdialog.ch
 duftdose.ch
 dufte-durchs-leben.ch
@@ -2086,7 +2095,6 @@ duftibus.ch
 dufties.ch
 duftii.ch
 duftinsel.ch
-duftinspiration.ch
 duftique.ch
 duftis.ch
 duftix.ch
@@ -2099,7 +2107,6 @@ duftkerzen.ch
 duftkerzenshop.ch
 duftkissen.ch
 duftkiste.ch
-duftknete.ch
 duftkoenig.ch
 duftkommunikation.ch
 duftkompass.ch
@@ -2131,7 +2138,6 @@ duftmoment.ch
 duftmuseum.ch
 duftmuster.ch
 duftnote.ch
-duftnote36.ch
 duftnoten.ch
 dufto.ch
 duftoase-shop.ch
@@ -2141,7 +2147,6 @@ duftoele.ch
 duftorgel.ch
 duftort.ch
 duftparadies.ch
-duftparfum.ch
 duftpendler.ch
 duftpflanzen.ch
 duftpfote.ch
@@ -2195,13 +2200,11 @@ duftverliebt.ch
 duftwachszauber.ch
 duftweg.ch
 duftweidli.ch
-duftwelle.ch
 duftwelt-shop.ch
 duftwelt.ch
 duftwelt24.ch
 duftwelten.ch
 duftweltschweiz.ch
-duftwerk.ch
 duftwerke.ch
 duftwerkstatt.ch
 duftwohl.ch
@@ -2219,6 +2222,7 @@ dufux.ch
 dug.ch
 duga.ch
 dugain-immo.ch
+duganova.ch
 dugas.ch
 dugbach.ch
 dugdugsuck.ch
@@ -2385,7 +2389,6 @@ dukesr.ch
 dukestrauss.ch
 duki.ch
 duki4you.ch
-dukibowl.ch
 dukic-transporte.ch
 dukic.ch
 dukidaso.ch
@@ -2419,6 +2422,8 @@ duktus.ch
 dukultur.ch
 dukup.ch
 dukurs.ch
+dukytoon.ch
+dukytoons.ch
 dul-x.ch
 dul.ch
 dula-carrelage.ch
@@ -2498,6 +2503,7 @@ duli-isolierungen.ch
 duli-reinigung.ch
 duli.ch
 dulia.ch
+dulianovskyi-services.ch
 duliba.ch
 dulibat.ch
 dulic.ch
@@ -2768,9 +2774,7 @@ dumplings.ch
 dumplink.ch
 dumply.ch
 dumpper.ch
-dumpster-daddy.ch
 dumpster.ch
-dumpsterdaddy.ch
 dumpsters.ch
 dumpworld.ch
 dumrese.ch
@@ -2811,6 +2815,7 @@ dunand.ch
 dunandbradstreet.ch
 dunani.ch
 dunant-museum.ch
+dunant-wissen.ch
 dunant.ch
 dunantnews.ch
 dunapanda.ch
@@ -2943,7 +2948,6 @@ dunimmo.ch
 duniq.ch
 duniversum.ch
 dunja-gemuese.ch
-dunja-spicher.ch
 dunja.ch
 dunjabulinsky.ch
 dunjaflueckiger.ch
@@ -2956,7 +2960,6 @@ dunjakosmetik.ch
 dunjamariabischof.ch
 dunjasatelier.ch
 dunjascha.ch
-dunjaspicher.ch
 dunjasworld.ch
 dunjatonnemacher.ch
 dunjatorroni.ch
@@ -3031,6 +3034,7 @@ dunkleaura.ch
 dunkler.ch
 dunkles-bier.ch
 dunklesbier.ch
+dunlarti.ch
 dunlin.ch
 dunlop-motorsport.ch
 dunlop-passion.ch
@@ -3142,6 +3146,7 @@ duo-blausee.ch
 duo-bois.ch
 duo-campanula.ch
 duo-casanovas.ch
+duo-cc.ch
 duo-coaching.ch
 duo-colibris.ch
 duo-concept.ch
@@ -3166,6 +3171,7 @@ duo-funebre.ch
 duo-gala-music.ch
 duo-geneve.ch
 duo-giocondo.ch
+duo-gipf-oberfrick.ch
 duo-graphic.ch
 duo-group.ch
 duo-hairsalon.ch
@@ -3381,6 +3387,7 @@ duonet.ch
 duonetcloud.ch
 duong-consulting.ch
 duong.ch
+duonia.ch
 duoniq.ch
 duonix.ch
 duonna.ch
@@ -3476,6 +3483,7 @@ duovita.ch
 duovivace.ch
 duovivo.ch
 duovontobel-mock.ch
+duovox.ch
 duovulcain.ch
 duowabu.ch
 duoweischwieso.ch
@@ -3543,6 +3551,7 @@ dupin-reisen.ch
 dupin1820.ch
 dupingdao.ch
 dupinreisen.ch
+dupio.ch
 dupix.ch
 dupixent.ch
 dupla.ch
@@ -3553,7 +3562,6 @@ duplain.ch
 duplais.ch
 duplan-peinture.ch
 duplan.ch
-duplecastplaylist.ch
 duplex-architekten.ch
 duplex-baden.ch
 duplex-bern.ch
@@ -3748,6 +3756,7 @@ durag-immobilien.ch
 durag-motion.ch
 durag.ch
 duragmotion.ch
+duragno.ch
 duraguard.ch
 durahaustechnik.ch
 durain.ch
@@ -4087,6 +4096,7 @@ durisch-software.ch
 durisch.ch
 durischholzgmbh.ch
 durischnolli.ch
+durishnolli.ch
 durisin.ch
 duriska.ch
 durisol.ch
@@ -4213,6 +4223,7 @@ durrermode.ch
 durrernet.ch
 durrerplattenleger.ch
 durrertec.ch
+durres.ch
 durretauto.ch
 durretford.ch
 durrieu.ch
@@ -4422,6 +4433,7 @@ duschpaneelen.ch
 duschplatte.ch
 duschplatz.ch
 duschprofi.ch
+duschprofis.ch
 duschrenovation.ch
 duschrinne-aqua.ch
 duschrinne-haenni.ch
@@ -4848,7 +4860,6 @@ duundichbasel.ch
 duundihr.ch
 duundtv.ch
 duuo.ch
-duupay.ch
 duuq.ch
 duur.ch
 duursema-beratungen.ch
@@ -4862,6 +4873,7 @@ duv.ch
 duva.ch
 duvacosmetics.ch
 duvafix.ch
+duvag.ch
 duvaguealame.ch
 duvaker.ch
 duval.ch

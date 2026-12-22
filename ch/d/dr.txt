@@ -131,7 +131,6 @@ dr-buse.ch
 dr-cadez.ch
 dr-caicedo.ch
 dr-capital.ch
-dr-care.ch
 dr-carmine.ch
 dr-carolin-schaefer.ch
 dr-castelberg.ch
@@ -269,6 +268,7 @@ dr-fornaciari.ch
 dr-forouzan.ch
 dr-fox.ch
 dr-frangenheim.ch
+dr-frei-kids.ch
 dr-frei.ch
 dr-frick.ch
 dr-frigg.ch
@@ -390,7 +390,6 @@ dr-hypo.ch
 dr-hysek.ch
 dr-i-motion.ch
 dr-iacob.ch
-dr-ice.ch
 dr-ijaouane.ch
 dr-ikg.ch
 dr-imesch.ch
@@ -536,6 +535,7 @@ dr-maria-turrianbadda.ch
 dr-marion.ch
 dr-mark-nussberger.ch
 dr-mark-wolter.ch
+dr-maroske.ch
 dr-martin.ch
 dr-martinphilippe.ch
 dr-massing-cosmetics.ch
@@ -672,7 +672,6 @@ dr-peterhartich.ch
 dr-peterhartig.ch
 dr-pfeiffer.ch
 dr-philipp.ch
-dr-philipson.ch
 dr-phone.ch
 dr-pi.ch
 dr-piasecki-chirurgie-orthopedique-et-traumatologie.ch
@@ -734,7 +733,6 @@ dr-rochat-ophtalmologue.ch
 dr-rock.ch
 dr-rodoni.ch
 dr-roeckle.ch
-dr-roehr.ch
 dr-roehrich.ch
 dr-roesch.ch
 dr-roger-gmuer.ch
@@ -822,6 +820,7 @@ dr-seo.ch
 dr-serious.ch
 dr-seufert.ch
 dr-sgl.ch
+dr-sha.ch
 dr-shafighi.ch
 dr-shamon.ch
 dr-shiba.ch
@@ -885,6 +884,7 @@ dr-thalmann.ch
 dr-thede.ch
 dr-thiel.ch
 dr-thieme.ch
+dr-thierry.ch
 dr-thoma.ch
 dr-thomas-schroeter.ch
 dr-thomas.ch
@@ -1284,6 +1284,7 @@ draghi.ch
 draghinda.ch
 dragi-plattenbelaege.ch
 dragi-timeforyourbeauty.ch
+dragi.ch
 dragibeautymore.ch
 dragic.ch
 dragica-vrhovac.ch
@@ -1305,7 +1306,6 @@ drago-costruzioni.ch
 drago-media.ch
 drago-petrovic.ch
 drago-rail.ch
-dragobet.ch
 dragobet1.ch
 dragocollector.ch
 dragocycles.ch
@@ -1401,7 +1401,6 @@ dragonchess.ch
 dragonchild.ch
 dragoncopilot.ch
 dragoncore.ch
-dragoncorp.ch
 dragoncorr.ch
 dragoncraft.ch
 dragondeau.ch
@@ -1440,6 +1439,7 @@ dragonflyphotofilm.ch
 dragonflys.ch
 dragonflysun.ch
 dragonflyzurich.ch
+dragonfolio.ch
 dragonfruit.ch
 dragongateintelligence.ch
 dragongirlkitchen.ch
@@ -1455,9 +1455,9 @@ dragonhorse.ch
 dragonhorsecoaching.ch
 dragonhorseranch.ch
 dragonhorsetherapy.ch
+dragonhouse.ch
 dragonhunter.ch
 dragonia-casino-ch.ch
-dragonia-casino.ch
 dragonia-casinos.ch
 dragonia-ch.ch
 dragonia-suisse.ch
@@ -1556,6 +1556,7 @@ dragontreeelixir.ch
 dragontwins.ch
 dragonultra.ch
 dragonultras.ch
+dragonvault.ch
 dragonview.ch
 dragonvolant.ch
 dragonwan.ch
@@ -1744,7 +1745,6 @@ drakestore.ch
 draki.ch
 drakiko.ch
 drakkar-bar.ch
-drakkar-conseils.ch
 drakkar-fitness.ch
 drakkar-geneve.ch
 drakkar-pallanterie.ch
@@ -1792,6 +1792,7 @@ drama-king.ch
 drama-queen.ch
 drama.ch
 dramababy.ch
+dramababycosmetics.ch
 dramababydrama.ch
 dramabolica.ch
 dramaclothes.ch
@@ -1812,7 +1813,6 @@ dramaris.ch
 dramascapes.ch
 dramastudio.ch
 dramatec.ch
-dramateque.ch
 dramateure.ch
 dramatherapie-association.ch
 dramatherapie-basel.ch
@@ -1877,6 +1877,7 @@ dranse-inspire.ch
 dranse.ch
 dransecable.ch
 dransenergie.ch
+dransesmusicshow.ch
 dransfeld.ch
 dransfeldarchitekten.ch
 dransgrid.ch
@@ -1970,7 +1971,6 @@ drausbuettel.ch
 drausderau-bern.ch
 drausderau.ch
 drausderaubern.ch
-draussein.ch
 draussen-daheim.ch
 draussen-einzigartig.ch
 draussen-erleben.ch
@@ -2125,6 +2125,7 @@ drbarbuti.ch
 drbark.ch
 drbaronowski.ch
 drbarras.ch
+drbarrerauso.ch
 drbasi.ch
 drbasso.ch
 drbattery.ch
@@ -2281,6 +2282,7 @@ drcare.ch
 drcarolinabrandle.ch
 drcarollo.ch
 drcars.ch
+drcarton.ch
 drcasella.ch
 drcaspari.ch
 drcassan.ch
@@ -2299,6 +2301,7 @@ drchediger.ch
 drchen.ch
 drchens.ch
 drchianese.ch
+drchichan.ch
 drchliisiebaeschlaefer.ch
 drchloemathezloic.ch
 drchoffel.ch
@@ -2337,6 +2340,7 @@ drcojonness.ch
 drcollectionplus.ch
 drcoman.ch
 drcombe.ch
+drcomfort.ch
 drcommunications.ch
 drcomoi.ch
 drconcept.ch
@@ -2361,6 +2365,7 @@ drcs.ch
 drct.ch
 drcunningham.ch
 drcw.ch
+drd-medical.ch
 drd-software.ch
 drd-systems.ch
 drd.ch
@@ -2395,7 +2400,6 @@ drdeppe.ch
 drderder.ch
 drderma.ch
 drdesign.ch
-drdeutsch.ch
 drdeutschmann.ch
 drdiabetes.ch
 drdieckmann.ch
@@ -2430,6 +2434,7 @@ drdoro.ch
 drdorow.ch
 drdouggilbert.ch
 drdr.ch
+drdraenert.ch
 drdragieva.ch
 drdrkreutz.ch
 drdrmedunivsiebert.ch
@@ -2590,6 +2595,7 @@ dream-solution.ch
 dream-space.ch
 dream-stars.ch
 dream-strip.ch
+dream-studio.ch
 dream-te.ch
 dream-team.ch
 dream-teams.ch
@@ -2618,10 +2624,10 @@ dream4life.ch
 dreama.ch
 dreamachine.ch
 dreamact.ch
-dreamage.ch
 dreamagent.ch
 dreamagility.ch
 dreamagine.ch
+dreamai.ch
 dreamair.ch
 dreamality.ch
 dreamalliance.ch
@@ -2717,6 +2723,7 @@ dreamcatcher-intyamon.ch
 dreamcatcher-shelties.ch
 dreamcatcher.ch
 dreamcatcherconsulting.ch
+dreamcatcherinn.ch
 dreamcatchers-ontheroad.ch
 dreamcatchers.ch
 dreamcatchersconsulting.ch
@@ -2930,6 +2937,7 @@ dreamlashes.ch
 dreamleap.ch
 dreamlens.ch
 dreamler.ch
+dreamlife-app.ch
 dreamlife.ch
 dreamlift.ch
 dreamliftlash.ch
@@ -3078,6 +3086,7 @@ dreamsdeferred.ch
 dreamseeker.ch
 dreamsengine.ch
 dreamsequence.ch
+dreamserver.ch
 dreamsevent.ch
 dreamsfactory.ch
 dreamsgarage.ch
@@ -3117,7 +3126,6 @@ dreamsports.ch
 dreamspot.ch
 dreamsprint.ch
 dreamsquare.ch
-dreamsshop.ch
 dreamstar-entertainment.ch
 dreamstar.ch
 dreamstarentertainment.ch
@@ -3257,7 +3265,6 @@ dreavin.ch
 dreavo-studio.ch
 dreb.ch
 dreba.ch
-drebag.ch
 drebert.ch
 drebes.ch
 drebo.ch
@@ -3276,7 +3283,6 @@ drechsel.ch
 drechselartikel.ch
 drechselatelier.ch
 drechselbedarf.ch
-drechselboutique.ch
 drechselbude-maetteli.ch
 drechselbude.ch
 drechseldesign.ch
@@ -3443,6 +3449,7 @@ drehbarer-schnellwechsler.ch
 drehbarerschnellwechsler.ch
 drehbetrieb.ch
 drehbu.ch
+drehbuch-beratung.ch
 drehbuch.ch
 drehbuchkueche.ch
 drehbuchschreiben.ch
@@ -3640,7 +3647,6 @@ drei-eck.ch
 drei-eichen-zumikon.ch
 drei-eichen.ch
 drei-eidgenoss.ch
-drei-eidgenossen-altstjohann.ch
 drei-eidgenossen.ch
 drei-er-lei.ch
 drei-erlei.ch
@@ -3754,6 +3760,7 @@ dreieckspitz.ch
 dreiecktechnik.ch
 dreiecktransfer.ch
 dreiegg.ch
+dreieichen-fricktal.ch
 dreieidgenossen.ch
 dreieinheitpraxis.ch
 dreieinigkeit.ch
@@ -3913,6 +3920,7 @@ dreiland-wassertechnik.ch
 dreiland.ch
 dreilandautohus.ch
 dreilandbiokiste.ch
+dreilanddigitale.ch
 dreilandereckkaffee.ch
 dreilandfinanzen.ch
 dreilandpraxis.ch
@@ -4272,7 +4280,6 @@ dressed.ch
 dressedtokill.ch
 dressel.ch
 dresselhaus.ch
-dresser-mon-chien.ch
 dresser.ch
 dresserbach.ch
 dresserwayne.ch
@@ -4494,6 +4501,7 @@ drfelixbertram.ch
 drfeller.ch
 drfenner-urologie.ch
 drferrario.ch
+drferrazzini.ch
 drferre.ch
 drfest.ch
 drfeucht.ch
@@ -4591,6 +4599,7 @@ drginvestments.ch
 drgiovannaperren.ch
 drgipser.ch
 drgiudici.ch
+drgiuliano.ch
 drgkalkulation.ch
 drglauser.ch
 drglens.ch
@@ -4605,6 +4614,7 @@ drgnmedia.ch
 drgnmoney.ch
 drgnotes.ch
 drgo.ch
+drgoat.ch
 drgoerg.ch
 drgoessi.ch
 drgoetze.ch
@@ -4975,6 +4985,7 @@ dringenderaufruf.ch
 dringendereform.ch
 dringendgesucht.ch
 dringli.ch
+dringo.ch
 drini-automobile.ch
 drini.ch
 driniautomobile.ch
@@ -5067,6 +5078,7 @@ drinkanddonate.ch
 drinkanddraw-bielbienne.ch
 drinkanddraw-winti.ch
 drinkanddraw.ch
+drinkanddrawaarau.ch
 drinkanddrive.ch
 drinkandeatcompany.ch
 drinkandfood.ch
@@ -5180,6 +5192,7 @@ drinklusty.ch
 drinklyte.ch
 drinkmaker.ch
 drinkmana.ch
+drinkmanufaktur.ch
 drinkmate.ch
 drinkmatic.ch
 drinkme.ch
@@ -5229,6 +5242,8 @@ drinkprimo.ch
 drinkpure.ch
 drinkpureswiss.ch
 drinkraptor.ch
+drinkrefrisk.ch
+drinkrepet.ch
 drinkrevolution.ch
 drinks-and-more.ch
 drinks-and-style.ch
@@ -5306,7 +5321,6 @@ drinkxpress.ch
 drinky-gastro.ch
 drinky-handel.ch
 drinky.ch
-drinkyourmeal.ch
 drinkypet.ch
 drinkyz.ch
 drinkz.ch
@@ -5339,6 +5353,7 @@ drip-strategy.ch
 drip.ch
 dripadvisor.ch
 dripandsip.ch
+driparcade.ch
 dripbag.ch
 dripcartel.ch
 dripcasino-ch.ch
@@ -5406,12 +5421,14 @@ drissig.ch
 drissigscht.ch
 drit.ch
 drita.ch
+dritadigital.ch
 dritaelumi.ch
 dritafriedli.ch
 dritan-sinani.ch
 dritanova.ch
 dritansinani.ch
 dritchino.ch
+dritec.ch
 dritimes.ch
 dritivo.ch
 driton.ch
@@ -5490,6 +5507,7 @@ drivax.ch
 drivaya.ch
 drivaze.ch
 drivclub.ch
+drivdue-shop.ch
 drive-24.ch
 drive-4-life.ch
 drive-4life.ch
@@ -5642,7 +5660,6 @@ drive18.ch
 drive2.ch
 drive200.ch
 drive24.ch
-drive2gether.ch
 drive2go.ch
 drive2surviveclassic.ch
 drive2you.ch
@@ -5748,7 +5765,6 @@ driveddy.ch
 drivedeal.ch
 drivedeal24.ch
 drivedesicion24.ch
-drivedesk.ch
 drivedex.ch
 drivedifferent.ch
 drivedive.ch
@@ -5829,6 +5845,7 @@ drivemagazin.ch
 drivemanager.ch
 drivemarket.ch
 drivemarketing.ch
+drivemarkt.ch
 drivemaster.ch
 drivemasterpro.ch
 drivematch.ch
@@ -5869,6 +5886,7 @@ drivenet.ch
 drivenfriends.ch
 drivenhub.ch
 driveninthealps.ch
+driveno.ch
 drivenol.ch
 drivenovanova.ch
 drivenow.ch
@@ -5972,7 +5990,6 @@ driverscircle.ch
 driversclub.ch
 driversclubservices.ch
 driversday.ch
-driverseat.ch
 driversforum.ch
 driversgaragegeneve.ch
 driverskool.ch
@@ -6445,7 +6462,9 @@ drleenarts.ch
 drlegal.ch
 drlehmann.ch
 drlehner.ch
+drleib.ch
 drleisebach.ch
+drleiser.ch
 drleissing.ch
 drlemmer.ch
 drleonard.ch
@@ -6504,6 +6523,7 @@ drmaeve.ch
 drmaibach.ch
 drmaienfisch.ch
 drmail.ch
+drmakispapadopoulos.ch
 drmalicevic.ch
 drmaloca.ch
 drmami.ch
@@ -7178,6 +7198,7 @@ drohnen-gr.ch
 drohnen-gutachten.ch
 drohnen-haftung.ch
 drohnen-inspektion.ch
+drohnen-inspektionen.ch
 drohnen-job.ch
 drohnen-kameras.ch
 drohnen-kaufen.ch
@@ -7547,9 +7568,11 @@ droitfederal.ch
 droitfiscal.ch
 droithabitation.ch
 droithumain.ch
+droitlibre.ch
 droitmatrimonial.ch
 droitne.ch
 droitobut.ch
+droitopensource.ch
 droitparental.ch
 droitpenal.ch
 droitpenaldesaffaires.ch
@@ -7929,6 +7952,7 @@ droneshop.ch
 droneshot.ch
 droneshots.ch
 droneshow.ch
+droneshowinternational.ch
 dronesideoflife.ch
 dronesky.ch
 dronesmagister.ch
@@ -7955,6 +7979,7 @@ dronestudio.ch
 dronesuisse.ch
 dronesummit.ch
 dronesvs.ch
+droneswiss.ch
 dronetalks.ch
 dronetalksjobs.ch
 dronetarget.ch
@@ -8149,7 +8174,6 @@ dropin-snow.ch
 dropin.ch
 dropina.ch
 dropinlab.ch
-dropinmag.ch
 dropinmountainchalet.ch
 dropino.ch
 dropinshop.ch
@@ -8175,6 +8199,7 @@ dropmarket.ch
 dropme.ch
 dropname.ch
 dropnet.ch
+dropnook.ch
 dropnote.ch
 dropnow.ch
 dropo.ch
@@ -8261,6 +8286,7 @@ dropvault.ch
 dropview.ch
 dropvital.ch
 dropwat.ch
+dropwater.ch
 dropwise.ch
 dropwize.ch
 dropwonder.ch
@@ -8522,6 +8548,7 @@ drs1.ch
 drs2.ch
 drs2blog.ch
 drs3.ch
+drs4news.ch
 drs5.ch
 drsa.ch
 drsabinebruckert.ch
@@ -8616,6 +8643,7 @@ drscotejardins.ch
 drscott.ch
 drsdrone.ch
 drsebagh.ch
+drsebastianhaas.ch
 drsebastianhesse.ch
 drsebastiankreis.ch
 drsebi.ch
@@ -8647,6 +8675,7 @@ drshop.ch
 drshoponline.ch
 drsidler.ch
 drsiegi.ch
+drsilu.ch
 drsimeon.ch
 drsimon.ch
 drsimonehermanns.ch
@@ -8718,6 +8747,7 @@ drsteiner.ch
 drsteinmann.ch
 drsternina.ch
 drstetten.ch
+drsticker.ch
 drstine.ch
 drstineskincare.ch
 drstinesupplement.ch
@@ -8764,7 +8794,6 @@ drtaxcloud.ch
 drtaxi.ch
 drtaxilugano.ch
 drtb.ch
-drte.ch
 drtec.ch
 drtech.ch
 drteresacarminho.ch
@@ -8780,6 +8809,7 @@ drtheo.ch
 drtherapeut.ch
 drthiel.ch
 drthieme.ch
+drthierry.ch
 drthomas.ch
 drthomasleiber.ch
 drthomaslutz.ch
@@ -8864,7 +8894,6 @@ druck-management.ch
 druck-manager.ch
 druck-manger.ch
 druck-mich-mal.ch
-druck-mich.ch
 druck-mir-was.ch
 druck-mit-wir.ch
 druck-montag.ch
@@ -9003,7 +9032,6 @@ drucke.ch
 druckecht.ch
 druckeinfach.ch
 druckeinlagen.ch
-drucken-binden.ch
 drucken-mit-wir.ch
 drucken.ch
 drucken24.ch
@@ -9137,6 +9165,7 @@ druckereilandquart.ch
 druckereilutz.ch
 druckereiluzern.ch
 druckereimengis.ch
+druckereimittner.ch
 druckereimueller.ch
 druckereinetzwerk.ch
 druckereiodermatt.ch
@@ -9364,6 +9393,7 @@ druckmaxx.ch
 druckmeister.ch
 druckmesstechnik.ch
 druckmessumformer.ch
+druckmi.ch
 druckmich.ch
 druckmich3d.ch
 druckmichmal.ch
@@ -9486,6 +9516,7 @@ drucktech.ch
 drucktechedo.ch
 drucktechnik.ch
 drucktechnologie.ch
+druckteile.ch
 druckterminal.ch
 drucktest.ch
 druckteufel.ch
@@ -9566,6 +9597,7 @@ druckzumschnell.ch
 druconsult.ch
 druconsulting.ch
 drudel11.ch
+drudenfuss.ch
 drudge.ch
 drudo.ch
 drue-a.ch
@@ -9744,6 +9776,7 @@ drumgolf.ch
 drumherum.ch
 drumi.ch
 drumian.ch
+drumish.ch
 drumkey.ch
 drumlab.ch
 drumless-records.ch
@@ -9811,7 +9844,6 @@ drumshop-schule.ch
 drumshop.ch
 drumshow.ch
 drumside.ch
-drumsights.ch
 drumsland.ch
 drumsmith.ch
 drumsmoker.ch
@@ -9842,6 +9874,7 @@ drunar.ch
 drunderdrueber.ch
 drunemetons-great-danes.ch
 drungerunddrueber.ch
+druni.ch
 drunk.ch
 drunkart.ch
 drunkbeard.ch
@@ -10058,6 +10091,7 @@ drwuff.ch
 drwullimann.ch
 drwunder.ch
 drwurlod.ch
+drwww.ch
 drwysocka.ch
 drwyss.ch
 drx-racingteam.ch
@@ -10067,6 +10101,7 @@ drxpack.ch
 drxr.ch
 drxtom.ch
 drxund.ch
+drxv.ch
 dry-age.ch
 dry-aged-beef.ch
 dry-aged-game-meat.ch
@@ -10185,7 +10220,6 @@ drydrop.ch
 dryeco-lavage.ch
 dryekbunelmas.ch
 dryelly.ch
-dryentry.ch
 dryer.ch
 dryeroptimizer.ch
 dryeye-center.ch
@@ -10243,7 +10277,6 @@ dryjanuarybe.ch
 dryjanuaryso.ch
 dryjanuaryswitzerland.ch
 dryk.ch
-drykats.ch
 drykorn.ch
 drylakes.ch
 dryland.ch
@@ -10352,6 +10385,7 @@ drz.ch
 drz192.ch
 drzachsuchy.ch
 drzahn.ch
+drzahner.ch
 drzaremba.ch
 drzdderm.ch
 drzehetner.ch

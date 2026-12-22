@@ -39,7 +39,6 @@ aqbuchhaltung.ch
 aqc-asso.ch
 aqc.ch
 aqcapital.ch
-aqccs.ch
 aqcenio.ch
 aqd.ch
 aqde.ch
@@ -55,7 +54,7 @@ aqfbita.ch
 aqfeu.ch
 aqfibta.ch
 aqfsa.ch
-aqgcs.ch
+aqh.ch
 aqha.ch
 aqi.ch
 aqia.ch
@@ -104,7 +103,6 @@ aqplus.ch
 aqpr.ch
 aqpu.ch
 aqq.ch
-aqqay.ch
 aqqistia.ch
 aqqo.ch
 aqqu.ch
@@ -330,7 +328,6 @@ aqua-progress.ch
 aqua-protect.ch
 aqua-punkt.ch
 aqua-pur.ch
-aqua-pura-e-fina.ch
 aqua-pura.ch
 aqua-pure.ch
 aqua-rain.ch
@@ -424,6 +421,7 @@ aqua-yoga.ch
 aqua-z.ch
 aqua-zellular.ch
 aqua-zen.ch
+aqua-zon.ch
 aqua-zone.ch
 aqua-zug.ch
 aqua-zumbakurse.ch
@@ -442,6 +440,7 @@ aquaagentur.ch
 aquaaging.ch
 aquaalimenta.ch
 aquaallalin.ch
+aquaalpine.ch
 aquaalta.ch
 aquaart.ch
 aquaautodata.ch
@@ -491,6 +490,7 @@ aquablast.ch
 aquablasting.ch
 aquablation.ch
 aquablick.ch
+aquabloom.ch
 aquablu-services.ch
 aquablu.ch
 aquablue.ch
@@ -825,6 +825,7 @@ aqualife.ch
 aqualift.ch
 aqualiftindustrie.ch
 aqualight.ch
+aqualigne.ch
 aqualilium.ch
 aqualilypad.ch
 aqualin.ch
@@ -872,7 +873,6 @@ aqualu.ch
 aqualuc.ch
 aqualucerna.ch
 aqualudeau.ch
-aqualuma.ch
 aqualumen.ch
 aqualumina.ch
 aqualuna.ch
@@ -1081,6 +1081,7 @@ aquaplanning4you.ch
 aquaplant.ch
 aquaplausch.ch
 aquaplay.ch
+aquapleasure.ch
 aquaplue.ch
 aquaplus-drinks.ch
 aquaplus.ch
@@ -1118,6 +1119,7 @@ aquapowertec.ch
 aquapresen.ch
 aquapresenfital.ch
 aquapressa.ch
+aquaprime.ch
 aquaprint.ch
 aquapro-schwimmschule.ch
 aquapro-vaud.ch
@@ -1247,7 +1249,6 @@ aquarior.ch
 aquarios.ch
 aquaris.ch
 aquarise.ch
-aquariseia.ch
 aquarisgroup.ch
 aquarisk-analyse.ch
 aquarisk.ch
@@ -1263,7 +1264,6 @@ aquaristik-utzinger-versand.ch
 aquaristik.ch
 aquaristikbox.ch
 aquaristikforum.ch
-aquaristikglobal.ch
 aquaristikmarkt.ch
 aquaristikonline.ch
 aquaristikservice.ch
@@ -1328,6 +1328,7 @@ aquariumsystems.ch
 aquariumtechnik.ch
 aquariumteich.ch
 aquariumtisch.ch
+aquariumtunes.ch
 aquariumundteich.ch
 aquariumundteichag.ch
 aquariumvoegeli.ch
@@ -1395,7 +1396,6 @@ aquascope.ch
 aquascopen.ch
 aquasec-zo.ch
 aquasec.ch
-aquasecservice-wetzikon.ch
 aquasecservice.ch
 aquasecur.ch
 aquased.ch
@@ -1456,7 +1456,6 @@ aquasportstadl.ch
 aquasportwelt.ch
 aquaspring.ch
 aquaspy.ch
-aquassence.ch
 aquastar-waterpolo.ch
 aquastar.ch
 aquastarwaterpolo.ch
@@ -1507,6 +1506,7 @@ aquatec.ch
 aquatecag.ch
 aquatecgmbh.ch
 aquatech-diem.ch
+aquatech-haustechnik.ch
 aquatech-services.ch
 aquatech-solution.ch
 aquatech.ch
@@ -1811,6 +1811,7 @@ aquilas.ch
 aquilaundlabi.ch
 aquilaunited.ch
 aquilavision.ch
+aquilavt.ch
 aquilaw.ch
 aquilaweiss.ch
 aquilax-software.ch
@@ -1822,6 +1823,7 @@ aquilegia-gaerten.ch
 aquilegia.ch
 aquilegiamassage.ch
 aquilegiamassotherapie.ch
+aquileo-group.ch
 aquileo.ch
 aquileogroup.ch
 aquiles.ch

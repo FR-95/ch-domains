@@ -57,6 +57,7 @@ jo-posso-scegliere.ch
 jo-production.ch
 jo-productions.ch
 jo-rhein.ch
+jo-sac-baselland.ch
 jo-sac-pfannenstiel.ch
 jo-sac-zaniglas.ch
 jo-sac.ch
@@ -214,7 +215,6 @@ joanelly.ch
 joanes.ch
 joanevoumard.ch
 joangelcider.ch
-joanidoebbelerelterncoachingfruehekindheit.ch
 joanieperroud.ch
 joaninha.ch
 joankuenzler.ch
@@ -247,6 +247,7 @@ joannametz.ch
 joannamoehr.ch
 joannamongelli.ch
 joannamusic.ch
+joannanowotny.ch
 joannareinigung.ch
 joannaschweizer.ch
 joannashama.ch
@@ -257,7 +258,6 @@ joannawilliams.ch
 joannazajac.ch
 joanne-daniel.ch
 joanne-et-lucas.ch
-joanne-raphael.ch
 joanne.ch
 joanneazariah.ch
 joannebaratta.ch
@@ -307,6 +307,7 @@ joaquinfernandez.ch
 joaquinsanchez.ch
 joar.ch
 joaraesthetic.ch
+joarc.ch
 joarf.ch
 joaro.ch
 joas.ch
@@ -849,7 +850,6 @@ jobaround.ch
 jobart.ch
 jobary.ch
 jobask.ch
-jobassist.ch
 jobassistance.ch
 jobassistent.ch
 jobassurance.ch
@@ -1225,6 +1225,7 @@ joberry.ch
 jobers.ch
 jobert.ch
 jobertech.ch
+joberto.ch
 jobertundpancetta.ch
 joberwork.ch
 jobes.ch
@@ -1283,6 +1284,7 @@ jobfinder1962.ch
 jobfindmaschine.ch
 jobfindr.ch
 jobfinity.ch
+jobfishing.ch
 jobfit-online.ch
 jobfit.ch
 jobfitcheck.ch
@@ -1705,6 +1707,7 @@ jobnido.ch
 jobnight.ch
 jobninja.ch
 jobninjas.ch
+jobnova.ch
 jobnovum.ch
 jobnow.ch
 jobnowag.ch
@@ -1789,6 +1792,7 @@ jobpit.ch
 jobpitch.ch
 jobpix.ch
 jobplace.ch
+jobplano.ch
 jobplattform.ch
 jobplatz.ch
 jobplaza.ch
@@ -1889,11 +1893,13 @@ jobrienz.ch
 jobriviera.ch
 jobrna.ch
 jobrob.ch
+jobrobin.ch
 jobrobot.ch
 jobroboter.ch
 jobrocket.ch
 jobrocks.ch
 jobrom.ch
+jobromand.ch
 jobromandie.ch
 jobrondo.ch
 jobroom.ch
@@ -2008,6 +2014,7 @@ jobs-herisau.ch
 jobs-hiob.ch
 jobs-homeoffice.ch
 jobs-hotel.ch
+jobs-hp-arch.ch
 jobs-hunting.ch
 jobs-hustech.ch
 jobs-im-gastro.ch
@@ -2142,7 +2149,6 @@ jobs-stiftungdreitannen.ch
 jobs-suedostschweiz.ch
 jobs-suisse.ch
 jobs-svztg.ch
-jobs-swiss.ch
 jobs-swissfineline.ch
 jobs-tessin.ch
 jobs-textilien.ch
@@ -2185,7 +2191,6 @@ jobs-zuerich.ch
 jobs-zug.ch
 jobs-zurich.ch
 jobs.ch
-jobs1.ch
 jobs24.ch
 jobs24swiss.ch
 jobs2get.ch
@@ -2412,6 +2417,7 @@ jobsinuri.ch
 jobsinzermatt.ch
 jobsite-lighting-pro-reseller.ch
 jobsite.ch
+jobsitter.ch
 jobsjetzt.ch
 jobsjobs.ch
 jobsjura.ch
@@ -2581,6 +2587,7 @@ jobsuche-solothurn.ch
 jobsuche-stellenboerse.ch
 jobsuche-zug.ch
 jobsuche.ch
+jobsuche24.ch
 jobsuchen.ch
 jobsuchende.ch
 jobsucheportal.ch
@@ -2708,6 +2715,7 @@ jobu.ch
 jobuergy.ch
 jobuh.ch
 jobuilder.ch
+jobundchrist.ch
 jobundfamilie.ch
 jobundkarriere.ch
 jobundkarriereblog.ch
@@ -2756,6 +2764,7 @@ jobvia.ch
 jobvibe.ch
 jobvid.ch
 jobvideo.ch
+jobvie.ch
 jobview.ch
 jobvisible.ch
 jobvision-ownw.ch
@@ -2766,7 +2775,6 @@ jobvista.ch
 jobvitae.ch
 jobvite.ch
 jobvollzeit.ch
-jobvolution.ch
 jobwaadt.ch
 jobwaerts.ch
 jobwall.ch
@@ -2868,6 +2876,7 @@ jocars.ch
 jocas.ch
 jocasino.ch
 jocasta.ch
+jocav.ch
 jocca.ch
 jocconseils.ch
 jocdedoi.ch
@@ -2887,6 +2896,7 @@ jocelynemichel.ch
 jocelynemiller.ch
 jocelynephillip.ch
 jocelynevilloz.ch
+jocelynevito.ch
 jocelynezbinden.ch
 jocelynthode.ch
 joch-davos.ch
@@ -2942,6 +2952,7 @@ jochums.ch
 jochumtechnik.ch
 joci.ch
 jocic.ch
+jocionis.ch
 jock.ch
 jockel-dtp.ch
 jockel.ch
@@ -2991,6 +3002,7 @@ jodametal.ch
 jodapasi.ch
 jodar.ch
 jodari.ch
+jodataxi.ch
 jodavision.ch
 jodbe.ch
 jodby.ch
@@ -3217,7 +3229,6 @@ jodlerfescht.ch
 jodlerfest-altstaetten.ch
 jodlerfest-andermatt.ch
 jodlerfest-appenzell.ch
-jodlerfest-brig.ch
 jodlerfest-davos.ch
 jodlerfest-horw.ch
 jodlerfest-langnau.ch
@@ -3304,7 +3315,6 @@ jodlerklub-grosswangen.ch
 jodlerklub-gstaad.ch
 jodlerklub-guggershoernli.ch
 jodlerklub-gunzgen-olten.ch
-jodlerklub-gunzgen.ch
 jodlerklub-hasenmatt.ch
 jodlerklub-hasliberg.ch
 jodlerklub-heimelig-baar.ch
@@ -4001,6 +4011,7 @@ joelzink.ch
 joelzuercher.ch
 joemah.ch
 joemcmahon.ch
+joemerenda.ch
 joemerino.ch
 joemigurumi.ch
 joemueller.ch
@@ -4027,6 +4038,7 @@ joerg-bucherer-foundation.ch
 joerg-bucherer-stiftung.ch
 joerg-buechi.ch
 joerg-buechli.ch
+joerg-concepts.ch
 joerg-g-bucherer-foundation.ch
 joerg-g-bucherer-stiftung.ch
 joerg-g-bucherer.ch
@@ -4474,6 +4486,7 @@ johanna-spyri-museum.ch
 johanna-spyri-stiftung.ch
 johanna-spyri.ch
 johanna-tomas.ch
+johanna-und-samuel.ch
 johanna-unternaehrer.ch
 johanna-weinfelden.ch
 johanna-wolfer.ch
@@ -4567,6 +4580,7 @@ johanneroten.ch
 johannes-baldauf.ch
 johannes-bucher.ch
 johannes-deck.ch
+johannes-e28.ch
 johannes-ecker.ch
 johannes-felchlin.ch
 johannes-friedemann.ch
@@ -4729,6 +4743,7 @@ johanniegueissaz.ch
 johanniewaber.ch
 johanning.ch
 johanninger.ch
+johannis.ch
 johannisbeere.ch
 johannisbeeren.ch
 johannisberg.ch
@@ -4759,6 +4774,7 @@ johannjacobs.ch
 johannjacobsmuseum.ch
 johannjakob.ch
 johannjungag.ch
+johannkaufmann.ch
 johannkleider.ch
 johannkopp.ch
 johannlanz.ch
@@ -4905,6 +4921,7 @@ johnbieri.ch
 johnbonvin.ch
 johnbost.ch
 johnbowdit.ch
+johnbowler.ch
 johnbox.ch
 johnbrack-music.ch
 johnbrack.ch
@@ -4969,6 +4986,7 @@ johnerundpartner.ch
 johnett.ch
 johnf.ch
 johnfaberfotografie.ch
+johnfairhurst.ch
 johnfelber.ch
 johnfilbertband.ch
 johnfitcoach.ch
@@ -5033,9 +5051,9 @@ johnmayer.ch
 johnmeier.ch
 johnmikaelflaux.ch
 johnmilano.ch
+johnmoeri.ch
 johnmoerisolutions.ch
 johnmullet.ch
-johnmusic.ch
 johnnet.ch
 johnnicolet.ch
 johnnie-lee-restaurant.ch
@@ -5123,6 +5141,7 @@ johnpaul.ch
 johnpeinture.ch
 johnpepe.ch
 johnper.ch
+johnphilipgreen.ch
 johnphilippss.ch
 johnpinto.ch
 johnprivy.ch
@@ -5591,6 +5610,7 @@ jojosthai.ch
 jojoszenflow.ch
 jojotest.ch
 jojovial.ch
+joju.ch
 jojubluch.ch
 jojue.ch
 jojuergens.ch
@@ -5723,7 +5743,6 @@ jokic.ch
 jokigo.ch
 jokimport.ch
 jokinen.ch
-joking.ch
 jokipii.ch
 jokirstein.ch
 jokis.ch
@@ -5764,7 +5783,6 @@ joksimovic.ch
 joksy.ch
 joku-vocals.ch
 joku.ch
-jokull.ch
 jokumed-homecare.ch
 jol-art.ch
 jol.ch
@@ -6135,6 +6153,7 @@ jolly-vm.ch
 jolly.ch
 jollyandbo.ch
 jollyandtheflytrap.ch
+jollyapp.ch
 jollybeanroastery.ch
 jollyberna.ch
 jollyboy.ch
@@ -6203,6 +6222,8 @@ jolu.ch
 jolumali.ch
 jolumnezia.ch
 joluna.ch
+jolunara.ch
+jolunarasoul.ch
 jolune.ch
 joluo.ch
 jolux.ch
@@ -6325,7 +6346,6 @@ jomoo.ch
 jomoplotterperium.ch
 jomoro.ch
 jomos.ch
-jomosbrandschutzag.ch
 jomosshop.ch
 jomotools.ch
 jomottanalunsscuol.ch
@@ -6404,7 +6424,6 @@ jonaquai.ch
 jonarappi-brocki.ch
 jonarappibrocki.ch
 jonardini.ch
-jonart.ch
 jonarvid.ch
 jonarvidflury.ch
 jonas-althaus.ch
@@ -6813,7 +6832,6 @@ jonathan-ben-vuilleumier.ch
 jonathan-boegli.ch
 jonathan-crespo.ch
 jonathan-d.ch
-jonathan-defago.ch
 jonathan-falk.ch
 jonathan-furrer.ch
 jonathan-hanhart.ch
@@ -6961,6 +6979,7 @@ jonclark.ch
 jonco-erb.ch
 jonconsulting.ch
 joncordova.ch
+jonction-ai.ch
 jonction-en-douceur.ch
 jonction-studio.ch
 jonction-therapies.ch
@@ -7001,6 +7020,7 @@ joneslanglasalle.ch
 jonesmusic.ch
 jonespayroll.ch
 jonesthala.ch
+jonesventures.ch
 jonet.ch
 jonetsu.ch
 jonetsuclothes.ch
@@ -7084,11 +7104,9 @@ jonin-schuetz.ch
 jonin.ch
 jonina.ch
 joninaeff.ch
-joningram.ch
 joninherzig.ch
 jonira.ch
 joniresines.ch
-jonis.ch
 jonisa.ch
 jonisarl.ch
 jonischalung.ch
@@ -7392,6 +7410,7 @@ joouls.ch
 joouly.ch
 joounii.ch
 joovels.ch
+joovivo.ch
 jooxi.ch
 jooy.ch
 joozan.ch
@@ -7480,6 +7499,7 @@ joranfonjallaz.ch
 joranforecast.ch
 jorat-basket.ch
 jorat-brick.ch
+jorat-dentiste.ch
 jorat-immobilier.ch
 jorat-joie.ch
 jorat-menthue.ch
@@ -7559,6 +7579,7 @@ jordan.ch
 jordan1.ch
 jordan63.ch
 jordanacosta.ch
+jordanadmin.ch
 jordanbarber.ch
 jordanbat.ch
 jordanbau.ch
@@ -7624,6 +7645,7 @@ jordi-elektro.ch
 jordi-euronics.ch
 jordi-family.ch
 jordi-floristik.ch
+jordi-group.ch
 jordi-hairdesign.ch
 jordi-hof.ch
 jordi-immo.ch
@@ -7791,6 +7813,7 @@ joris-egger.ch
 joris-mueller.ch
 joris-zahnd.ch
 joris.ch
+jorisaubert.ch
 jorisboillatcycles.ch
 jorisburla.ch
 joriscar.ch
@@ -7814,6 +7837,9 @@ joriswenk.ch
 jorit-studer.ch
 jorit.ch
 joriva.ch
+jorive-ag.ch
+jorive.ch
+joriveag.ch
 jorix.ch
 jorj.ch
 jorjani.ch
@@ -7840,6 +7866,7 @@ jornot-design.ch
 jornot.ch
 jorns-ag.ch
 jorns-maschinen.ch
+jorns-partner.ch
 jorns-transporte.ch
 jorns-treuhand.ch
 jorns.ch
@@ -7862,7 +7889,6 @@ josa-dn.ch
 josa.ch
 josaco.ch
 josafe.ch
-josafety.ch
 josaloro.ch
 josam.ch
 josancroos.ch
@@ -7922,7 +7948,6 @@ josebonnelame.ch
 josecaceres.ch
 josecaride.ch
 josecharriere.ch
-josecontreras.ch
 josedelavega.ch
 joseduarte.ch
 josee.ch
@@ -8062,6 +8087,7 @@ josefkuffner.ch
 josefkunz.ch
 joseflang.ch
 joseflisibach.ch
+josefmariaberg.ch
 josefmeyer.ch
 josefmeyercontrail.ch
 josefmeyerstahl.ch
@@ -8102,6 +8128,7 @@ josefsutter.ch
 josefsverein-einsiedeln.ch
 josefsverein.ch
 josefswiese.ch
+josefumzugsservice.ch
 josefus.ch
 josefvoegelistiftung.ch
 josefvollenweider.ch
@@ -8360,8 +8387,10 @@ joshualyn.ch
 joshuamelliger.ch
 joshuamuhl.ch
 joshuamusic.ch
+joshuaneelpinter.ch
 joshuanohanathanael.ch
 joshuaone.ch
+joshuapinter.ch
 joshuapitteloud.ch
 joshuarichard.ch
 joshuart.ch
@@ -8379,12 +8408,14 @@ joshuastebler.ch
 joshuastrahm.ch
 joshuastrub-coaching.ch
 joshuategtmeier.ch
+joshuavalentin.ch
 joshuaventurino.ch
 joshuawidmer.ch
 joshuawyss.ch
 joshuazihler.ch
 joshundchantal.ch
 joshv.ch
+joshwa.ch
 joshwatamukiteschool.ch
 joshwel.ch
 joshwirth.ch
@@ -8846,6 +8877,7 @@ joubert.ch
 joubertfamilie.ch
 joubili.ch
 joucon.ch
+joud.ch
 joudi.ch
 joudlabs.ch
 joudw.ch
@@ -9001,8 +9033,8 @@ journal-de-l-immobilier.ch
 journal-des-therapeutes.ch
 journal-des-tribunaux.ch
 journal-diplomatique-geneve.ch
+journal-du-seeland.ch
 journal-du-therapeute.ch
-journal-du-valais.ch
 journal-energies-renouvelables.ch
 journal-enr.ch
 journal-entrepreneurs.ch
@@ -9046,7 +9078,6 @@ journalcossonay.ch
 journalcreatif.ch
 journaldebale.ch
 journaldebienne.ch
-journaldebord.ch
 journaldec.ch
 journaldecossonay.ch
 journaldefully.ch
@@ -9071,9 +9102,9 @@ journaldufumeur.ch
 journalduhaut.ch
 journaldujura.ch
 journaldunecodeuse.ch
+journalduseeland.ch
 journaldusommelier.ch
 journaldutempsquipasse.ch
-journalduvalais.ch
 journalduvalaisarchives.ch
 journalemploi.ch
 journalenr.ch
@@ -9614,7 +9645,6 @@ joy2lead.ch
 joy2sail.ch
 joy2world.ch
 joy4foil.ch
-joy4men.ch
 joy4school.ch
 joy4u.ch
 joy6.ch
@@ -9642,6 +9672,7 @@ joyaimhof.ch
 joyajoya.ch
 joyalandry.ch
 joyall.ch
+joyamanagement.ch
 joyance.ch
 joyandco.ch
 joyandhealth.ch
@@ -9651,6 +9682,7 @@ joyanova.ch
 joyapp.ch
 joyarennt.ch
 joyart.ch
+joyart3d.ch
 joyas.ch
 joyasana.ch
 joyaschuhe.ch
@@ -9814,7 +9846,6 @@ joyfulnoise-biel.ch
 joyfulnoise-bienne.ch
 joyfulnoise.ch
 joyfultech.ch
-joyfulveda.ch
 joyfulvoices.ch
 joygeiger.ch
 joygesundheitspraxis.ch
@@ -9902,6 +9933,7 @@ joyofwork.ch
 joyoga.ch
 joyorscooter.ch
 joyotech.ch
+joyotime.ch
 joyoung.ch
 joyourself.ch
 joyoyoy.ch
@@ -9923,6 +9955,7 @@ joyride-jw.ch
 joyride-paragliding.ch
 joyride-rentals.ch
 joyride.ch
+joyrides.ch
 joyriding.ch
 joyroom.ch
 joys-art.ch
@@ -9934,7 +9967,6 @@ joys-kleine-racker.ch
 joys-kombuchabar.ch
 joys-schnueffelblog.ch
 joys-thai-delivery.ch
-joys-thai.ch
 joysabai-handmade.ch
 joysailing.ch
 joysbasel.ch

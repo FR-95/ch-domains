@@ -3,6 +3,7 @@ wl-beratungen.ch
 wl-caravaning.ch
 wl-carrosserie.ch
 wl-engineering.ch
+wl-ikt.ch
 wl-immobilien.ch
 wl-investment.ch
 wl-kaffee.ch
@@ -86,6 +87,7 @@ wlc.ch
 wlcfranchise.ch
 wlcimmobilien.ch
 wlclassic.ch
+wlclub.ch
 wlcmhome.ch
 wlconsulting.ch
 wld-toiture-et-ferblanterie.ch
@@ -108,11 +110,11 @@ wlf.ch
 wlfm.ch
 wlg.ch
 wlh.ch
-wlhs.ch
 wli.ch
 wlijh.ch
 wline.ch
 wlink.ch
+wlink123.ch
 wlit.ch
 wlj.ch
 wlk-architektur.ch
@@ -147,9 +149,7 @@ wlp-music.ch
 wlp.ch
 wlpatchtest.ch
 wlpfb.ch
-wlpga.ch
 wlpost.ch
-wlpservices.ch
 wlpsychology.ch
 wlq.ch
 wlr-immogroup.ch

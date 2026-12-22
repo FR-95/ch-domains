@@ -7,6 +7,7 @@ fu-liestal.ch
 fu-lin.ch
 fu-transport.ch
 fu-turismo.ch
+fu-zuerich.ch
 fu-zukunft.ch
 fu2go.ch
 fu2u.ch
@@ -417,7 +418,6 @@ fuchsundigel.ch
 fuchsundpartner.ch
 fuchsundschmid.ch
 fuchsundspecht.ch
-fuchswedding.ch
 fuchsweib.ch
 fuchsweine.ch
 fuchswerk.ch
@@ -462,6 +462,7 @@ fuckamelia.ch
 fuckavailablelight.ch
 fuckbeary.ch
 fuckbigtech.ch
+fuckbit.ch
 fuckbook.ch
 fuckbuddy.ch
 fuckcancer.ch
@@ -641,6 +642,7 @@ fueeg.ch
 fueegfrutiger.ch
 fueessli.ch
 fueferundweggli.ch
+fueffliber.ch
 fuefibrot.ch
 fuefstaernegastro.ch
 fuefvor.ch
@@ -666,6 +668,7 @@ fueglistaller-treuhand.ch
 fueglistaller.ch
 fueglistallerag.ch
 fueglister.ch
+fuego-arch.ch
 fuego-chips.ch
 fuego-clothing.ch
 fuego-empanadas.ch
@@ -837,6 +840,7 @@ fuehrungsstab.ch
 fuehrungsstark.ch
 fuehrungsstart.ch
 fuehrungsstil.ch
+fuehrungssuche.ch
 fuehrungssystem.ch
 fuehrungssysteme.ch
 fuehrungstrainer.ch
@@ -864,6 +868,7 @@ fuelandfood.ch
 fuelandride.ch
 fuelapi.ch
 fuelaria.ch
+fuelatelier.ch
 fuelatpublicismedia.ch
 fuelbag.ch
 fuelbite.ch
@@ -896,7 +901,6 @@ fuelhunter.ch
 fueli.ch
 fuelian.ch
 fuelinside.ch
-fuelix.ch
 fuell-group.ch
 fuellbar.ch
 fuelle-des-lebens.ch
@@ -981,6 +985,7 @@ fuemm.ch
 fuenaandco.ch
 fuendig-gewuerze.ch
 fuendig.ch
+fuendli.ch
 fuenf-achs-maschine-alternative.ch
 fuenf-doerfer-kebab.ch
 fuenf-elemente-cafe.ch
@@ -1094,6 +1099,7 @@ fuer-gesunde-familien.ch
 fuer-gute-arbeit.ch
 fuer-immer-bi-ues.ch
 fuer-immer-schlank.ch
+fuer-immer-und-ewig.ch
 fuer-immer.ch
 fuer-jeden-anlass.ch
 fuer-kinder-der-neuen-zeit.ch
@@ -1139,7 +1145,6 @@ fuerchuchi.ch
 fuerdasbesondere.ch
 fuerdashandwerk.ch
 fuerdaskind.ch
-fuerdaspferd.ch
 fuerdeinegesundheit.ch
 fuerdenfall.ch
 fuerdengast.ch
@@ -1286,6 +1291,7 @@ fuersinger.ch
 fuerskind.ch
 fuersklima.ch
 fuerslebengut.ch
+fuersorge-mit-herz.ch
 fuersorge-zwang.ch
 fuersorge.ch
 fuersorgerischezwangsmassnahmen.ch
@@ -1636,7 +1642,6 @@ fugenlose-bodenbelage.ch
 fugenlose-bodenbeschichtung.ch
 fugenlose-boeden.ch
 fugenlose-duschtassen.ch
-fugenlose-oberflaechen.ch
 fugenlose-wandbelaege.ch
 fugenlose.ch
 fugenlosebelaege.ch
@@ -1847,7 +1852,6 @@ fuhrhalterei-roth.ch
 fuhrhalterei.ch
 fuhrhof.ch
 fuhri.ch
-fuhrimann-andres.ch
 fuhrimann-gmbh.ch
 fuhrimann-rj.ch
 fuhrimann-storen.ch
@@ -2011,6 +2015,7 @@ fuku.ch
 fukuda.ch
 fukuneko-do.ch
 fukuoka.ch
+fukuro.ch
 fukurou.ch
 fukushima.ch
 ful-coaching.ch
@@ -2275,7 +2280,6 @@ fullnat.ch
 fullness.ch
 fullofenergy.ch
 fulloflava.ch
-fullofsilenzio.ch
 fullol.ch
 fullon.ch
 fullord.ch
@@ -2333,6 +2337,7 @@ fullstack-developer.ch
 fullstack-engineers.ch
 fullstack-entwicker-jobs.ch
 fullstack-jobs.ch
+fullstack-studio.ch
 fullstack.ch
 fullstack1001.ch
 fullstackattorney.ch
@@ -2703,6 +2708,7 @@ fun-tastic-horgen.ch
 fun-team.ch
 fun-time-toggenburg.ch
 fun-time.ch
+fun-tour.ch
 fun-tours-einsiedeln.ch
 fun-tower.ch
 fun-trips.ch
@@ -2982,6 +2988,7 @@ fund-grube.ch
 fund-grueb.ch
 fund-gruebe.ch
 fund-it.ch
+fund-lens.ch
 fund-management.ch
 fund-manager.ch
 fund-of-funds.ch
@@ -3212,12 +3219,12 @@ fundloq.ch
 fundly.ch
 fundm.ch
 fundmanagement.ch
+fundmanager.ch
 fundmarket.ch
 fundmaster.ch
 fundmatch.ch
 fundmatcher.ch
 fundmatching.ch
-fundme.ch
 fundmin.ch
 fundmonitor.ch
 fundmotor.ch
@@ -3499,6 +3506,7 @@ funeris.ch
 funero.ch
 funeros.ch
 funerpoint.ch
+funerswiss.ch
 funertech.ch
 funes.ch
 funesta.ch
@@ -3558,6 +3566,7 @@ fungarden.ch
 fungate.ch
 fungest.ch
 fungex.ch
+fungexin.ch
 funghettadesign.ch
 funghi-arte.ch
 funghi-ti.ch
@@ -3605,6 +3614,7 @@ fungishop.ch
 fungiswiss.ch
 fungit.ch
 fungitastisch.ch
+fungivo.ch
 fungizid.ch
 funglebonk.ch
 funglishpiano.ch
@@ -3855,6 +3865,7 @@ funkerparadies.ch
 funkerschule.ch
 funkershop.ch
 funkerstation.ch
+funkerstrasse.ch
 funkertbuildingsolutions.ch
 funkertreffen.ch
 funkes.ch
@@ -3993,13 +4004,11 @@ funktionales-stimmtraining.ch
 funktionalesicherheit.ch
 funktionalweb.ch
 funktionart.ch
-funktionelle-brille.ch
 funktionelle-diagnostik.ch
 funktionelle-massage.ch
 funktionelle-medizin.ch
 funktionelle-rheumatologie.ch
 funktionelle-zahnmedizin.ch
-funktionellebrille.ch
 funktionellediagnostik.ch
 funktionellemassage.ch
 funktionellemedizin-uster.ch
@@ -4039,7 +4048,6 @@ funktionsunterwaesche.ch
 funktionswaesche.ch
 funktionswagen.ch
 funktionswerk.ch
-funkturm33.ch
 funkueche.ch
 funkuhr-fernsehprogramm.ch
 funkuhr-tv-programm.ch
@@ -4056,6 +4064,7 @@ funkwerk-mobility-solutions.ch
 funkwerk.ch
 funkwetterstation.ch
 funkwhale.ch
+funkwissen.ch
 funkwund.ch
 funky-al-paka.ch
 funky-angebote.ch
@@ -4236,6 +4245,7 @@ funnelsystem.ch
 funnelup.ch
 funnelux.ch
 funnelwerk.ch
+funnelwerkstatt.ch
 funnet.ch
 funneveclub.ch
 funnl.ch
@@ -4341,7 +4351,6 @@ funplace-academy.ch
 funplace-e.ch
 funplace.ch
 funplan.ch
-funplanet-bulle.ch
 funplanet-rennaz.ch
 funplanet.ch
 funplanetbrig.ch
@@ -4726,10 +4735,8 @@ furgglenalp.ch
 furgglis.ch
 furggstalden.ch
 furgi.ch
-furgler-beratungen.ch
 furgler-web.ch
 furgler.ch
-furglerberatungen.ch
 furglerlabs.ch
 furgo.ch
 furgoeasy.ch
@@ -4783,6 +4790,7 @@ furka-arch.ch
 furka-bergstrecke.ch
 furka-dampfbahn.ch
 furka-heritage.ch
+furka-switzerland.ch
 furka-uzwil.ch
 furka.ch
 furka1.ch
@@ -4799,8 +4807,10 @@ furkanakin.ch
 furkanaydin.ch
 furkanbildungszentrum.ch
 furkanfidan.ch
+furkanimmo.ch
 furkankulturverein.ch
 furkansertdemir.ch
+furkanshop.ch
 furkapass-events.ch
 furkapass.ch
 furkasteamrailway.ch
@@ -4808,6 +4818,7 @@ furkastrasse-schaffhausen.ch
 furkastrasse21.ch
 furkawirt.ch
 furkels.ch
+furkisshop.ch
 furla.ch
 furlacasa.ch
 furlahome.ch
@@ -4815,6 +4826,7 @@ furlan.ch
 furlanetto.ch
 furlanmarri.ch
 furlanprezios.ch
+furlato-gmbh.ch
 furlato.ch
 furlenmeier.ch
 furler-geschichte-schweiz.ch
@@ -4834,6 +4846,7 @@ furlove.ch
 furluma.ch
 furly.ch
 furlymo.ch
+furma.ch
 furmacy.ch
 furman.ch
 furmanite.ch
@@ -4856,6 +4869,7 @@ furmicloud.ch
 furmicount.ch
 furminator-onlineshop.ch
 furmint-februar.ch
+furmint-february.ch
 furmint-magic.ch
 furmint.ch
 furmintfebruar.ch
@@ -4873,6 +4887,7 @@ furnari.ch
 furnaria-schlatter.ch
 furnarilaw.ch
 furnaritech.ch
+furnatec.ch
 furnawasser.ch
 furnclick.ch
 furncompass.ch
@@ -5022,6 +5037,7 @@ furrer-kieferorthopaedie.ch
 furrer-kmo.ch
 furrer-kuechen.ch
 furrer-lutzenberg.ch
+furrer-marco.ch
 furrer-markus.ch
 furrer-medien.ch
 furrer-meta-x.ch
@@ -5105,6 +5121,7 @@ furrerlutzenberg.ch
 furrermail.ch
 furrermanagement.ch
 furrermarcel.ch
+furrermarco.ch
 furrermassagen.ch
 furrermedien.ch
 furrermetax.ch
@@ -5141,7 +5158,6 @@ furries4kids.ch
 furrilla.ch
 furriy.ch
 furrore.ch
-furry-baby.ch
 furry-disco.ch
 furry-nose.ch
 furry.ch
@@ -5360,6 +5376,7 @@ fusengine.ch
 fuseon-media.ch
 fusepoint.ch
 fuseproject.ch
+fusereply.ch
 fusetea.ch
 fusetti.ch
 fusevo.ch
@@ -5539,6 +5556,7 @@ fusionstorage.ch
 fusionstore.ch
 fusionsystems.ch
 fusiontech.ch
+fusiontechstudio.ch
 fusionten.ch
 fusiontoiture.ch
 fusionvernayazmartigny.ch
@@ -5640,7 +5658,6 @@ fuss-und-wund-zentrum.ch
 fuss-uri.ch
 fuss-velo-verkehr.ch
 fuss-vital.ch
-fuss-weg.ch
 fuss-werk-grande.ch
 fuss-werk.ch
 fuss-werkzeuge.ch
@@ -5898,7 +5915,6 @@ fussballschule.ch
 fussballschuleboedeli.ch
 fussballschuleschweiz.ch
 fussballschulesiebnen.ch
-fussballschweiz.ch
 fussballscout24.ch
 fussballshop.ch
 fussballshop24.ch
@@ -5998,6 +6014,7 @@ fussboden-praxis.ch
 fussboden-werbung.ch
 fussboden.ch
 fussbodenbelag.ch
+fussbodenheizung-nachruesten.ch
 fussbodenheizung-sanieren.ch
 fussbodenheizung-schiene.ch
 fussbodenheizung-shop.ch
@@ -6288,6 +6305,7 @@ fusspflege-francine.ch
 fusspflege-franziskameier.ch
 fusspflege-frauen.ch
 fusspflege-frei.ch
+fusspflege-freund.ch
 fusspflege-frey.ch
 fusspflege-frick.ch
 fusspflege-fritschi.ch
@@ -6548,7 +6566,6 @@ fusspflegeamsee.ch
 fusspflegeandbeautyandrea.ch
 fusspflegeandrea.ch
 fusspflegeatelier.ch
-fusspflegeauszeit.ch
 fusspflegebacher.ch
 fusspflegebasel.ch
 fusspflegebeiihnenzuhause.ch
@@ -6593,6 +6610,7 @@ fusspflegelounge.ch
 fusspflegeluzern.ch
 fusspflegemagdalena.ch
 fusspflegemanuela.ch
+fusspflegemarta.ch
 fusspflegemitherz.ch
 fusspflegemobil-ai.ch
 fusspflegemobil.ch
@@ -6719,6 +6737,7 @@ fussprodukte.ch
 fussprofi.ch
 fusspunkt-erlen.ch
 fussrastenstuhl.ch
+fussraum-atelier.ch
 fussraum.ch
 fussreflex-aesch.ch
 fussreflex-bern.ch
@@ -7350,6 +7369,7 @@ futurdigitaln8n.ch
 futurdomizil.ch
 futurdomus.ch
 futurdutravail.ch
+future-3000.ch
 future-4-commons.ch
 future-academy.ch
 future-advice.ch
@@ -7384,6 +7404,7 @@ future-champions.ch
 future-champs.ch
 future-change.ch
 future-children.ch
+future-city.ch
 future-classics.ch
 future-cloud.ch
 future-competence.ch
@@ -7575,6 +7596,7 @@ future-x.ch
 future.ch
 future2000.ch
 future3.ch
+future3000.ch
 future3d.ch
 future4.ch
 future42.ch
@@ -7837,7 +7859,6 @@ futuremedia.ch
 futuremediasolutions.ch
 futuremedicine.ch
 futuremedics.ch
-futurememory.ch
 futuremind.ch
 futureminds-academy.ch
 futureminds.ch
@@ -8072,7 +8093,6 @@ futurewealth.ch
 futurewealthgroup.ch
 futureweb.ch
 futurewebconsulting.ch
-futurewell.ch
 futurewings.ch
 futurewir.ch
 futurewise.ch
@@ -8328,6 +8348,7 @@ fuxam.ch
 fuxart.ch
 fuxbauag.ch
 fuxbit.ch
+fuxbox.ch
 fuxbunt.ch
 fuxburger.ch
 fuxcampagna.ch
@@ -8417,6 +8438,7 @@ fuzionic.ch
 fuzly.ch
 fuzo.ch
 fuzora.ch
+fuzy.ch
 fuzyx.ch
 fuzz.ch
 fuzzbit.ch

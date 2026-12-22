@@ -56,6 +56,7 @@ sp-bezirk-horgen.ch
 sp-bezirk-meilen.ch
 sp-bezirk-pfaeffikon.ch
 sp-bezirk-rheinfelden.ch
+sp-bezirk-uster.ch
 sp-bezirk-waldenburg.ch
 sp-bezirk-zofingen.ch
 sp-bezirk-zurzach.ch
@@ -64,6 +65,7 @@ sp-bezirkmeilen.ch
 sp-bezirkmuenchwilen.ch
 sp-bezirkmuri.ch
 sp-biberist.ch
+sp-biel-madretsch.ch
 sp-biel.ch
 sp-bielmadretsch.ch
 sp-biglen.ch
@@ -231,6 +233,7 @@ sp-ittigen.ch
 sp-itze.ch
 sp-jegenstorf.ch
 sp-jonschwa.ch
+sp-julietaschildknecht.ch
 sp-jurasuedfuss.ch
 sp-kaiseraugst.ch
 sp-kappel.ch
@@ -859,6 +862,7 @@ space4art.ch
 space4cars.ch
 space4commerce.ch
 space4impact.ch
+space4me.ch
 space4mindfulness.ch
 space4people.ch
 space4rent.ch
@@ -899,6 +903,7 @@ spacebase.ch
 spacebasel.ch
 spacebetween.ch
 spacebluecloud.ch
+spaceboards.ch
 spacebok.ch
 spacebook.ch
 spacebox.ch
@@ -920,7 +925,6 @@ spacecamper-schweiz.ch
 spacecamper-shop.ch
 spacecamper.ch
 spacecampershop.ch
-spacecapsule.ch
 spacecapture.ch
 spacecar.ch
 spacecase.ch
@@ -993,6 +997,7 @@ spaceforce.ch
 spaceforchange.ch
 spaceforgrowth.ch
 spaceforhumans.ch
+spaceforme.ch
 spacefornails.ch
 spaceforpeople.ch
 spaceforplants.ch
@@ -1024,7 +1029,6 @@ spacehills-casino.ch
 spacehills.ch
 spacehillscasino.ch
 spacehome.ch
-spacehost.ch
 spacehouse.ch
 spacehub.ch
 spacehummus.ch
@@ -1138,6 +1142,7 @@ spaceproperties.ch
 spacept.ch
 spacer.ch
 spacera.ch
+spacerace2.ch
 spacerat.ch
 spacerave.ch
 spacereference.ch
@@ -1298,7 +1303,6 @@ spacprod.ch
 spacsa.ch
 spacsoft.ch
 spacube.ch
-spaculture.ch
 spacy.ch
 spacymotion.ch
 spacyriders.ch
@@ -1492,6 +1496,7 @@ spageneve.ch
 spagetti.ch
 spaggiari.ch
 spaggiarisa.ch
+spaghettata.ch
 spaghetteria.ch
 spaghetti-eis.ch
 spaghetti-express.ch
@@ -1666,6 +1671,7 @@ spalen.ch
 spalenberg-basel.ch
 spalenberg.ch
 spalenberg44.ch
+spalenbergwaerts.ch
 spalenbrunnen.ch
 spalenkaese.ch
 spalenkirche.ch
@@ -1714,6 +1720,7 @@ spaltabdichtungen.ch
 spaltag.ch
 spaltanlage.ch
 spaltanlagen.ch
+spaltbar.ch
 spaltbox.ch
 spalte.ch
 spaltenboden.ch
@@ -1761,6 +1768,7 @@ spam-mail.ch
 spam-nein-danke.ch
 spam-protect.ch
 spam-protector.ch
+spam-radar.ch
 spam.ch
 spam0.ch
 spam01.ch
@@ -1818,6 +1826,7 @@ spampinato.ch
 spamplus.ch
 spamprotect.ch
 spamprotector.ch
+spamradar.ch
 spamrock.ch
 spams.ch
 spamsam.ch
@@ -2002,6 +2011,7 @@ spanischkurse-kreuzlingen.ch
 spanischkurse-schwyz.ch
 spanischkurse.ch
 spanischkursluzern.ch
+spanischkursonline.ch
 spanischkursstgallen.ch
 spanischkurswinterthur.ch
 spanischkurszuerich.ch
@@ -2021,6 +2031,7 @@ spanischmitpaulina.ch
 spanischmitspass.ch
 spanischole.ch
 spanischprivatlehrerzuerich.ch
+spanischprivatunterrichtonline.ch
 spanischprivatunterrichtzuerich.ch
 spanischprof.ch
 spanischraum.ch
@@ -2453,6 +2464,7 @@ spargelundweinfest.ch
 spargenie.ch
 spargewinnspiel-kitchenaid.ch
 spargilapoesia.ch
+spargipfel.ch
 spargo.ch
 spargreen.ch
 spargruppe.ch
@@ -2549,8 +2561,8 @@ spark4impact.ch
 sparkably.ch
 sparkacademy.ch
 sparkaesseli.ch
-sparkaffee.ch
 sparkagency.ch
+sparkaiser.ch
 sparkalender.ch
 sparkaligners.ch
 sparkalliance.ch
@@ -2598,7 +2610,6 @@ sparkcreations.ch
 sparkcycle.ch
 sparkcycling.ch
 sparkd.ch
-sparkdate.ch
 sparkday.ch
 sparkdesign.ch
 sparkdrive.ch
@@ -2658,6 +2669,7 @@ sparklehandmade.ch
 sparkleit.ch
 sparklemuffins.ch
 sparklenshare.ch
+sparklepay.ch
 sparkles-and-more.ch
 sparkles-drinks.ch
 sparkles.ch
@@ -2792,11 +2804,13 @@ sparkstudio.ch
 sparkstudiosa.ch
 sparksuperplasma.ch
 sparkswitzerland.ch
+sparktastic.ch
 sparkte.ch
 sparkteam.ch
 sparkteams.ch
 sparktech.ch
 sparktheory.ch
+sparktotable.ch
 sparkuf.ch
 sparkular.ch
 sparkunst.ch
@@ -3002,6 +3016,7 @@ spartan-sport.ch
 spartan-strategies.ch
 spartan.ch
 spartanconseil.ch
+spartaner.ch
 spartanfitness.ch
 spartanfx.ch
 spartangym.ch
@@ -3037,6 +3052,8 @@ spartatradingsagl.ch
 spartax.ch
 spartaxi.ch
 spartaza.ch
+spartaza1.ch
+spartazach.ch
 spartcuisine.ch
 sparte-martigny.ch
 sparte-properties.ch
@@ -3141,6 +3158,7 @@ spasmarquis.ch
 spasmellowrecords.ch
 spasmo-aide.ch
 spasmo.ch
+spasmodische-dysphonie.ch
 spaso.ch
 spasocode.ch
 spasoft.ch
@@ -3583,7 +3601,6 @@ spb-preiswerk.ch
 spb-taa.ch
 spb.ch
 spba.ch
-spbachtel.ch
 spbaden.ch
 spbaselstadt.ch
 spbaselwest.ch
@@ -3642,6 +3659,7 @@ spc-aufzug.ch
 spc-basel.ch
 spc-coaching.ch
 spc-consulting.ch
+spc-culture.ch
 spc-dancecrew.ch
 spc-gmbh.ch
 spc-gr.ch
@@ -3713,7 +3731,6 @@ spcs-cloud.ch
 spcs.ch
 spcsa.ch
 spcsarl.ch
-spcsdemy.ch
 spcservices.ch
 spcsg.ch
 spcshop.ch
@@ -4453,6 +4470,7 @@ spectacle-magicien.ch
 spectacle-nous.ch
 spectacle-services.ch
 spectacle.ch
+spectacle750.ch
 spectacledemagie.ch
 spectacleimpro.ch
 spectaclepourenfant.ch
@@ -4694,6 +4712,7 @@ spedition-maier.ch
 spedition-restaurant.ch
 spedition-schaffhausen.ch
 spedition-schweiz.ch
+spedition-sperger.ch
 spedition-stgallen.ch
 spedition-transporte.ch
 spedition-transuisse.ch
@@ -4894,7 +4913,6 @@ speed2net.ch
 speed4all.ch
 speed4lab.ch
 speed4trade.ch
-speed4you.ch
 speed69.ch
 speedaccess.ch
 speedadmin.ch
@@ -4905,6 +4923,7 @@ speedair.ch
 speedancing.ch
 speedandart.ch
 speedandclean.ch
+speedandstyles-garage.ch
 speedandtime.ch
 speedarts.ch
 speedating-lausanne.ch
@@ -5119,6 +5138,7 @@ speedmask.ch
 speedmaster-moebelteile.ch
 speedmaster.ch
 speedmasterracing.ch
+speedmates.ch
 speedmax.ch
 speedme.ch
 speedmedia.ch
@@ -5198,6 +5218,7 @@ speedrecruiting.ch
 speedrecruitingchablais.ch
 speedreisen.ch
 speedrennen-stoos.ch
+speedrent.ch
 speedrep.ch
 speedriding.ch
 speedridingtandem.ch
@@ -5381,7 +5402,6 @@ speedyservice.ch
 speedyserviceinfo.ch
 speedyserviceplus.ch
 speedyservicesagl.ch
-speedyshop.ch
 speedysolutions.ch
 speedyspeed.ch
 speedytaxi.ch
@@ -5409,6 +5429,7 @@ speeka.ch
 speekas.ch
 speekr.ch
 speekrapp.ch
+speer-bank.ch
 speer-braui.ch
 speer-immo.ch
 speer-ing.ch
@@ -5437,6 +5458,7 @@ speetch.ch
 speete.ch
 speewin.ch
 speex.ch
+speexcreations.ch
 speexx.ch
 spefa-immo.ch
 spefa-immobilien.ch
@@ -5451,6 +5473,7 @@ spehar.ch
 spehr.ch
 spehrag.ch
 spei-ics.ch
+spei-office.ch
 spei.ch
 speibi.ch
 speich-bau-garten.ch
@@ -5462,6 +5485,7 @@ speich.ch
 speichae36.ch
 speichaer.ch
 speichair.ch
+speiche.ch
 speicheldiagnostik.ch
 speichelhormone.ch
 speichelhormontest.ch
@@ -5492,6 +5516,7 @@ speichercheminee.ch
 speicherdiagnostik.ch
 speicherertrag.ch
 speicherguide.ch
+speicherheizung-ersetzen.ch
 speicherheizung.ch
 speicherheizungen.ch
 speicherhosting.ch
@@ -5702,6 +5727,7 @@ spela.ch
 spelaion.ch
 speldutg.ch
 spelemat.ch
+spelemines.ch
 speleo-cheseaux.ch
 speleo-lausanne.ch
 speleo-secours.ch
@@ -6120,6 +6146,7 @@ spenglerkunst.ch
 spenglermaxx.ch
 spenglermeister.ch
 spenglermodeversand.ch
+spenglerofferte.ch
 spenglerpark.ch
 spenglerparkbl.ch
 spenglers.ch
@@ -6188,6 +6215,7 @@ sperbe.ch
 sperber-consulting.ch
 sperber-gmbh.ch
 sperber-kollegium.ch
+sperber-treuhand.ch
 sperber.ch
 sperbersholz.ch
 sperberweg.ch
@@ -6344,6 +6372,7 @@ spesaonline.ch
 spesaquit.ch
 spesasicura.ch
 spesaversdirect.ch
+spescan.ch
 spescha-ag.ch
 spescha-consulting.ch
 spescha-gebaeudetechnik.ch
@@ -6374,8 +6403,6 @@ speschel.ch
 spese.ch
 spesen-analyse-tool.ch
 spesen-app.ch
-spesen-cloud.ch
-spesen-digital.ch
 spesen-management.ch
 spesen-online.ch
 spesen-software.ch
@@ -6451,6 +6478,7 @@ spexx.ch
 spexxfittery.ch
 speycasting.ch
 speyer.ch
+speystattoo.ch
 speyzer.ch
 speyzergroup.ch
 spez-ag.ch
@@ -6753,6 +6781,7 @@ speziga.ch
 spezim.ch
 spezimen.ch
 spezimetzger.ch
+spezimods.ch
 spezio.ch
 spezioriginal.ch
 spezizero.ch
@@ -6966,7 +6995,6 @@ spheos.ch
 sphera-avocates.ch
 sphera-research.ch
 sphera.ch
-spheragroup.ch
 spheraskin.ch
 sphere-ai.ch
 sphere-csp.ch
@@ -7039,6 +7067,7 @@ sphertical.ch
 sphery.ch
 spherya.ch
 sphexa.ch
+sphgarage.ch
 sphighelectronics.ch
 sphiinx.ch
 sphiit-gym.ch
@@ -7055,6 +7084,7 @@ sphinx-book.ch
 sphinx-computer.ch
 sphinx-connect.ch
 sphinx-design.ch
+sphinx-dialogues.ch
 sphinx-immo.ch
 sphinx-licht.ch
 sphinx-lichttechnik.ch
@@ -7069,6 +7099,7 @@ sphinxchtools.ch
 sphinxcomputer.ch
 sphinxconnect.ch
 sphinxdesign.ch
+sphinxdialogues.ch
 sphinxelektronik.ch
 sphinxenherz.ch
 sphinxfolierungen.ch
@@ -7453,7 +7484,6 @@ spidersoft-services.ch
 spidersoft.ch
 spidersolitaire.ch
 spiderstudios.ch
-spidersys.ch
 spidersystem.ch
 spidersystems.ch
 spiderte.ch
@@ -7518,6 +7548,7 @@ spiegel21.ch
 spiegel24.ch
 spiegelacker.ch
 spiegeladler.ch
+spiegelaeffchen.ch
 spiegelaffen.ch
 spiegelando.ch
 spiegelarbeit.ch
@@ -7597,6 +7628,8 @@ spiegelschrank24.ch
 spiegelschrankdirekt.ch
 spiegelschrift.ch
 spiegelschule.ch
+spiegelseele.ch
+spiegelseelen.ch
 spiegelshop.ch
 spiegelstrich.ch
 spiegelsystem.ch
@@ -7646,7 +7679,6 @@ spiel-casino.ch
 spiel-dein-leben.ch
 spiel-des-jahres.ch
 spiel-des-lebens.ch
-spiel-dich-durch-adelboden.ch
 spiel-dich-durch-burgdorf.ch
 spiel-dich-durch-die-stadt.ch
 spiel-dich-durch-langnau.ch
@@ -7715,6 +7747,7 @@ spiel-welten.ch
 spiel-werkstatt.ch
 spiel-z-immer.ch
 spiel-zeit.ch
+spiel-zeitlos.ch
 spiel-zeug.ch
 spiel.ch
 spiel365.ch
@@ -8043,6 +8076,7 @@ spielfux.ch
 spielgaertli.ch
 spielgalaxy.ch
 spielgarten.ch
+spielgeld.ch
 spielgemeinschaft-dmb-mgk.ch
 spielgemeinschaft-staefa-hombrechtikon.ch
 spielgeraet.ch
@@ -8099,6 +8133,7 @@ spielgruppe-bibeli-nest.ch
 spielgruppe-biber.ch
 spielgruppe-biel-benken.ch
 spielgruppe-bilten.ch
+spielgruppe-bimbi.ch
 spielgruppe-bischofszell.ch
 spielgruppe-bleiken.ch
 spielgruppe-bodesurri.ch
@@ -8355,6 +8390,7 @@ spielgruppe-pinguin.ch
 spielgruppe-piuzli.ch
 spielgruppe-pixls.ch
 spielgruppe-plappergarten.ch
+spielgruppe-plauderzwergli.ch
 spielgruppe-plus.ch
 spielgruppe-porzelhuus.ch
 spielgruppe-purzelbaum.ch
@@ -8416,6 +8452,7 @@ spielgruppe-schwarzenburg.ch
 spielgruppe-schwyz.ch
 spielgruppe-seebach.ch
 spielgruppe-seetal.ch
+spielgruppe-seezwergli.ch
 spielgruppe-seltisberg.ch
 spielgruppe-sempach.ch
 spielgruppe-sensorium.ch
@@ -8891,6 +8928,7 @@ spielimex.ch
 spielinfo.ch
 spielino.ch
 spieliweida.ch
+spieliziit.ch
 spielkabinett.ch
 spielkafi.ch
 spielkaiser.ch
@@ -9023,6 +9061,7 @@ spielpiraten.ch
 spielplaetze-wallis.ch
 spielplaetze.ch
 spielplan.ch
+spielplan24.ch
 spielplan26.ch
 spielplatz-ausruestung.ch
 spielplatz-balsthal.ch
@@ -9585,7 +9624,6 @@ spieth-wensky.ch
 spieth.ch
 spiewi.ch
 spiewok.ch
-spiexalpina.ch
 spiez-360.ch
 spiez-computer.ch
 spiez-drive.ch
@@ -9921,7 +9959,6 @@ spina.ch
 spina29.ch
 spinabad-davos.ch
 spinaconda-casino.ch
-spinaconda.ch
 spinadavin.ch
 spinadent.ch
 spinaeggi.ch
@@ -9930,7 +9967,6 @@ spinal-energetics.ch
 spinal-flow.ch
 spinal.ch
 spinalchirurgie.ch
-spinalconnection.ch
 spinale-chirurgie.ch
 spinale-deformitaeten.ch
 spinalenergetics.ch
@@ -9962,7 +9998,6 @@ spinalstenose.ch
 spinalsurgery.ch
 spinalto.ch
 spinaluna-casino.ch
-spinaluna.ch
 spinalunacasino.ch
 spinalysis.ch
 spinalyzs.ch
@@ -10006,6 +10041,8 @@ spinanzia.ch
 spinanzia1.ch
 spinanziaa.ch
 spinanziacasino.ch
+spinanziach.ch
+spinanziach1.ch
 spinanzias-ch.ch
 spinanzias-switzerland.ch
 spinanzias.ch
@@ -10058,7 +10095,6 @@ spinbarach.ch
 spinbaraonline.ch
 spinbaraplay.ch
 spinbarawin.ch
-spinbet99.ch
 spinbeter-casino.ch
 spinbeter.ch
 spinbets.ch
@@ -10072,6 +10108,7 @@ spinbetter-kasino.ch
 spinbetter.ch
 spinbob.ch
 spinbobcasino.ch
+spinbobs.ch
 spinbos.ch
 spinboss-casino.ch
 spinboss-official.ch
@@ -10088,10 +10125,7 @@ spincasinos-lugano.ch
 spincasinos-neuchatel.ch
 spincasinos.ch
 spincasinosbern.ch
-spinch-casino.ch
-spinch.ch
 spinchat.ch
-spinchcasino.ch
 spinchester.ch
 spinciti.ch
 spincity.ch
@@ -10173,6 +10207,7 @@ spine-planner.ch
 spine-platform.ch
 spine-private-leu-zurich.ch
 spine-surgeon.ch
+spine-surgery.ch
 spine-team.ch
 spine-unit.ch
 spine-zug.ch
@@ -10226,6 +10261,7 @@ spinelli-caffe.ch
 spinelli-propuls.ch
 spinelli-tech.ch
 spinelli.ch
+spinelliautomazione.ch
 spinellicaffe.ch
 spinelliholding.ch
 spinello.ch
@@ -10296,7 +10332,9 @@ spinfo.ch
 spinforfuture.ch
 spinform.ch
 spinformula.ch
+spinformula1.ch
 spinformulacasino.ch
+spinformulach1.ch
 spinfusor.ch
 sping.ch
 spingler.ch
@@ -10310,6 +10348,7 @@ spingrannycasino-ch.ch
 spingrannycasino.ch
 spingrannych.ch
 spingrannylogin.ch
+spingrannyo.ch
 spingrannyofficial.ch
 spingrannysuisse.ch
 spingrany.ch
@@ -10342,6 +10381,7 @@ spinit-ch.ch
 spinit.ch
 spinit1.ch
 spinita-casino.ch
+spinita-ch.ch
 spinita-official.ch
 spinita.ch
 spinita1.ch
@@ -10361,7 +10401,6 @@ spink.ch
 spinkey.ch
 spinkids.ch
 spinko-ch.ch
-spinko.ch
 spinkocasino.ch
 spinkong.ch
 spinkong1.ch
@@ -10380,12 +10419,8 @@ spinlord.ch
 spinlynx.ch
 spinlynx1.ch
 spinmacho-casino-ch.ch
-spinmacho-casino.ch
-spinmacho-ch.ch
 spinmacho.ch
 spinmachocasino-ch.ch
-spinmachocasino.ch
-spinmachoslots.ch
 spinmad.ch
 spinmama-anmeldung.ch
 spinmama-appbonus.ch
@@ -10708,6 +10743,7 @@ spinstella-casino.ch
 spinstellacasino.ch
 spinstudios.ch
 spinsup-casino.ch
+spinsup-online.ch
 spinsup.ch
 spinsupcasino.ch
 spinsy-casino-ch.ch
@@ -11470,9 +11506,7 @@ spiritualhealth.ch
 spiritualia.ch
 spiritualis.ch
 spiritualismus.ch
-spiritualist.ch
 spiritualisten.ch
-spiritualitaet-erfahren.ch
 spiritualitaet-fuer-skeptiker.ch
 spiritualitaet-im-alltag.ch
 spiritualitaet.ch
@@ -11543,7 +11577,6 @@ spirituelle-trauerbegleitung.ch
 spirituelle-webseiten.ch
 spirituelle-wegbegleitung.ch
 spirituelle-weggemeinschaft.ch
-spirituelle-weisheit.ch
 spirituelle-welt.ch
 spirituelle-zeit.ch
 spirituelleastrologie.ch
@@ -11593,6 +11626,7 @@ spirituelletheologie.ch
 spirituelletrauerbegleitung.ch
 spirituelletraumarbeit.ch
 spirituelletraumwelten.ch
+spirituellewegbegleitung-breu.ch
 spirituellewelt.ch
 spirituellewelten.ch
 spirituellheilen.ch
@@ -12007,6 +12041,7 @@ spitalmenziken.ch
 spitalmonitor.ch
 spitalmonitoring.ch
 spitalmuensingen.ch
+spitalmuri.ch
 spitalmurl.ch
 spitalnetz.ch
 spitalnetzbern.ch
@@ -12123,7 +12158,6 @@ spitalwalenstadt.ch
 spitalwallis.ch
 spitalwandel.ch
 spitalwattwil.ch
-spitalweg.ch
 spitalwil.ch
 spitalzentrum-biel.ch
 spitalzentrum-freiamt.ch
@@ -12463,6 +12497,7 @@ spitex-gruppe.ch
 spitex-gsund.ch
 spitex-hallau.ch
 spitex-harmony.ch
+spitex-hausarzt.ch
 spitex-hausen.ch
 spitex-heiligkreuz.ch
 spitex-heitersberg.ch
@@ -12660,7 +12695,6 @@ spitex-molla.ch
 spitex-mollis.ch
 spitex-mr.ch
 spitex-ms.ch
-spitex-ms24.ch
 spitex-mst.ch
 spitex-muellheim.ch
 spitex-multiple-sklerose.ch
@@ -12801,6 +12835,7 @@ spitex-qualitaetsmanual.ch
 spitex-rafz.ch
 spitex-rain.ch
 spitex-rao.ch
+spitex-rapperswil.ch
 spitex-ratgeber.ch
 spitex-re.ch
 spitex-recht.ch
@@ -12994,7 +13029,6 @@ spitex-sz.ch
 spitex-tagundnacht.ch
 spitex-talrose.ch
 spitex-tatli.ch
-spitex-team.ch
 spitex-teamflex.ch
 spitex-tel.ch
 spitex-telefon.ch
@@ -13331,6 +13365,7 @@ spitexeulachtal.ch
 spitexevilard.ch
 spitexexperten.ch
 spitexfaellanden.ch
+spitexfahrtenbuch.ch
 spitexfamcare.ch
 spitexfamilie.ch
 spitexfamilycare.ch
@@ -13465,6 +13500,7 @@ spitexlengnau.ch
 spitexlenzburg.ch
 spitexlerch.ch
 spitexleubringen.ch
+spitexlichtblick.ch
 spitexlight.ch
 spitexlilien.ch
 spitexlimmat.ch
@@ -13480,6 +13516,7 @@ spitexlu.ch
 spitexlueg.ch
 spitexlugano.ch
 spitexlumara.ch
+spitexluzern.ch
 spitexly.ch
 spitexmacolin.ch
 spitexmaennedorf.ch
@@ -13590,6 +13627,7 @@ spitexperten.ch
 spitexpfannenstiel.ch
 spitexpflege-vergleich.ch
 spitexpflege.ch
+spitexpflege365.ch
 spitexpflegeaufraedern.ch
 spitexpflegeherz.ch
 spitexpflegekompass.ch
@@ -13794,6 +13832,7 @@ spitexverein-stgallen-ost.ch
 spitexverein-stgallen.ch
 spitexverein.ch
 spitexvergleich-aargau.ch
+spitexvergleich-zuerich.ch
 spitexvergleich.ch
 spitexvergleichen.ch
 spitexvermittlung.ch
@@ -14091,6 +14130,7 @@ spizzipizza.ch
 spj-geneve.ch
 spj.ch
 spjbc.ch
+spjulietaschildknecht.ch
 spk-arcibald.ch
 spk-cirih.ch
 spk-gleisbau.ch
@@ -14098,11 +14138,13 @@ spk-hebo.ch
 spk-hegau-bodensee.ch
 spk-immo.ch
 spk-mm-li-mn.ch
+spk-reiss.ch
 spk-sailingexperience.ch
 spk-swiss.ch
 spk.ch
 spka.ch
 spkantonzh.ch
+spkar.ch
 spkconseil.ch
 spkd.ch
 spkf.ch
@@ -14170,7 +14212,6 @@ splashcommunications.ch
 splashcosmetiques.ch
 splashcult.ch
 splashdaheat.ch
-splashdog.ch
 splashdown.ch
 splashespa.ch
 splashforce.ch
@@ -14413,6 +14454,7 @@ splittgerber.ch
 splitting.ch
 splittplanie.ch
 splitup.ch
+splitwerk.ch
 splitwindow.ch
 splivalo.ch
 splix.ch
@@ -14912,9 +14954,11 @@ spontan-piercing.ch
 spontan-tattoo.ch
 spontan-theater.ch
 spontan.ch
+spontan365.ch
 spontan500.ch
 spontan6.ch
 spontanbewerbung.ch
+spontandeal.ch
 spontaneo.ch
 spontaneos.ch
 spontanestheater.ch
@@ -14977,6 +15021,7 @@ spoods.ch
 spoof.ch
 spoofer.ch
 spoofing.ch
+spooftake.ch
 spook.ch
 spooki.ch
 spooklight.ch
@@ -15016,6 +15061,7 @@ spoon-spoon.ch
 spoon.ch
 spoonapp.ch
 spoonballads.ch
+spooncare.ch
 spoonclassics.ch
 spooncollection.ch
 spoondab.ch
@@ -15062,7 +15108,6 @@ spopfikon.ch
 spopiel.ch
 spopro.ch
 spoq.ch
-spor-group.ch
 spor-logistik.ch
 spor-security.ch
 spor.ch
@@ -15100,6 +15145,7 @@ sporrerpark.ch
 sporrerparkag.ch
 sporri-archery.ch
 sporri.ch
+sporribesh.ch
 sport--hotel.ch
 sport-13.ch
 sport-2000.ch
@@ -15125,6 +15171,7 @@ sport-anmeldung.ch
 sport-anwalt.ch
 sport-anzeigetafel.ch
 sport-apartments.ch
+sport-appareil-respiratoire-suisse.ch
 sport-apps.ch
 sport-arena.ch
 sport-art.ch
@@ -15136,6 +15183,7 @@ sport-ausbildung.ch
 sport-auspuff.ch
 sport-auto-staub.ch
 sport-auto.ch
+sport-autorespiratore-svizzera.ch
 sport-aventure.ch
 sport-award.ch
 sport-awards.ch
@@ -15299,7 +15347,6 @@ sport-hobby.ch
 sport-hole.ch
 sport-home.ch
 sport-horse-management.ch
-sport-horse-training.ch
 sport-hort.ch
 sport-hotel.ch
 sport-hotels.ch
@@ -15319,6 +15366,7 @@ sport-index.ch
 sport-ingenieur.ch
 sport-ingenieurs.ch
 sport-innovation44.ch
+sport-insider.ch
 sport-insignes.ch
 sport-insurance.ch
 sport-intelligence-development.ch
@@ -15490,6 +15538,7 @@ sport-presse.ch
 sport-print-service.ch
 sport-pro.ch
 sport-projekt.ch
+sport-protecziun-respiratorica-svizra.ch
 sport-psychiatrie.ch
 sport-psychologe.ch
 sport-psychologie.ch
@@ -15571,6 +15620,7 @@ sport-thing.ch
 sport-thun.ch
 sport-thurgau.ch
 sport-ti.ch
+sport-ticker.ch
 sport-tiedje.ch
 sport-time.ch
 sport-timing.ch
@@ -15636,6 +15686,7 @@ sport-wellness-solutions.ch
 sport-welt.ch
 sport-werk.ch
 sport-wetten.ch
+sport-wettenschweiz-ch.ch
 sport-wissen.ch
 sport-woche.ch
 sport-world.ch
@@ -16243,6 +16294,7 @@ sportdialog.ch
 sportdialog44.ch
 sportdiamant.ch
 sportdidaktik.ch
+sportdienst.ch
 sportdigital.ch
 sportdimanche.ch
 sportding.ch
@@ -16281,6 +16333,7 @@ sportegge.ch
 sportegration.ch
 sportehrungen.ch
 sporteinlage.ch
+sporteinlagen.ch
 sporteka.ch
 sportelan.ch
 sportelec.ch
@@ -16575,6 +16628,7 @@ sporthave-filebase.ch
 sporthd.ch
 sportheart.ch
 sportheartbeat.ch
+sportheck.ch
 sportheilpraktiker.ch
 sportheilpraxis.ch
 sportheld.ch
@@ -16585,6 +16639,7 @@ sportherapsy.ch
 sportheroes.ch
 sportherzzentrum.ch
 sporthg.ch
+sporthiitclub.ch
 sporthilfe-franken.ch
 sporthilfe-schweiz.ch
 sporthilfe.ch
@@ -16729,6 +16784,7 @@ sportinn.ch
 sportinnovation.ch
 sportino-sport.ch
 sportino.ch
+sportinsider.ch
 sportinsieme.ch
 sportintegralcoach.ch
 sportintegrity.ch
@@ -16813,6 +16869,7 @@ sportkind.ch
 sportkinder.ch
 sportkindergarten.ch
 sportkinderuni.ch
+sportkinesiologie.ch
 sportking.ch
 sportkiosk-basel.ch
 sportkiosk.ch
@@ -17111,6 +17168,7 @@ sportmentaltraining.ch
 sportmentaltrainingzug.ch
 sportmentalwerk.ch
 sportmentor.ch
+sportmentoring.ch
 sportmenu.ch
 sportmenue.ch
 sportmerch.ch
@@ -17218,6 +17276,7 @@ sportoptometrist.ch
 sportorama.ch
 sportorg.ch
 sportort.ch
+sportorte.ch
 sportortho-beo.ch
 sportortho-zentrum.ch
 sportortho.ch
@@ -17234,9 +17293,6 @@ sportosteo.ch
 sportosteopath.ch
 sportosteopathie-zug.ch
 sportosteopathie.ch
-sportosteopathieschweiz.ch
-sportosteopathiezuerich.ch
-sportosteopathiezurich.ch
 sportosteopathy.ch
 sportotal.ch
 sportoutfit.ch
@@ -17284,6 +17340,7 @@ sportperform.ch
 sportperformance.ch
 sportperformanceclub.ch
 sportperformancelab.ch
+sportperformancenutrition.ch
 sportpergliadulti.ch
 sportpermanence-zuerich.ch
 sportpermanence.ch
@@ -17392,7 +17449,6 @@ sportportal24.ch
 sportpotenzial.ch
 sportpotenziale.ch
 sportpourlavie.ch
-sportpourtous.ch
 sportpourtouscugy.ch
 sportpower.ch
 sportpraxis.ch
@@ -17440,6 +17496,7 @@ sportpsychologie-mm.ch
 sportpsychologie-schubert.ch
 sportpsychologie-testung.ch
 sportpsychologie.ch
+sportpsychologiezuerich.ch
 sportpsychologin.ch
 sportpsychologische-interventionen.ch
 sportpsychologisches-training.ch
@@ -17922,6 +17979,7 @@ sportschuletg.ch
 sportschutz.ch
 sportschweiz.ch
 sportscience.ch
+sportsciencelab.ch
 sportscity.ch
 sportsclinic.ch
 sportsclinicnumber1.ch
@@ -18146,6 +18204,7 @@ sportspassion.ch
 sportspeaker.ch
 sportsperformance.ch
 sportsperformanceclub.ch
+sportsperformancenutrition.ch
 sportspermanence.ch
 sportspersuit.ch
 sportspex.ch
@@ -18218,6 +18277,8 @@ sportstecharena.ch
 sportstechcommunity.ch
 sportstechmat.ch
 sportstechsummit.ch
+sportstechswitzerland.ch
+sportstechswitzerland2038.ch
 sportstelle.ch
 sportstellen.ch
 sportster.ch
@@ -18401,6 +18462,7 @@ sportundlehre.ch
 sportundmode.ch
 sportundmusik.ch
 sportundplausch.ch
+sportundschiessen-luzern.ch
 sportundschule.ch
 sportundspass.ch
 sportundspiel.ch
@@ -18606,6 +18668,7 @@ sportwettenportal.ch
 sportwettenpro.ch
 sportwettenprofi.ch
 sportwettens.ch
+sportwettenschweiz-ch.ch
 sportwettenschweiz.ch
 sportwettenschweizlegal.ch
 sportwettentipps.ch
@@ -18643,7 +18706,6 @@ sporty40.ch
 sportycamps.ch
 sportyclub.ch
 sportydogs.ch
-sportyfai.ch
 sportyfed.ch
 sportyforty.ch
 sportyful.ch
@@ -18665,6 +18727,7 @@ sportz-edu.ch
 sportz-education.ch
 sportz-educations.ch
 sportz.ch
+sportz48.ch
 sportzacademy.ch
 sportzaeme.ch
 sportzahnaerzte-winterthur.ch
@@ -18781,6 +18844,8 @@ spot2ride.ch
 spotad.ch
 spotagency.ch
 spotahome.ch
+spotandeal.ch
+spotapp.ch
 spotaround.ch
 spotarthub.ch
 spotawheel.ch
@@ -18875,7 +18940,6 @@ spotlighttrends.ch
 spotlightwhitening.ch
 spotlite.ch
 spotliteproductions.ch
-spotloop.ch
 spotluzern.ch
 spotly.ch
 spotmagazin.ch
@@ -18959,6 +19023,7 @@ spottydog.ch
 spotumfragen.ch
 spotup.ch
 spotvanlife.ch
+spotverbier.ch
 spotvib.ch
 spotvision.ch
 spotvttaubonne.ch
@@ -19180,6 +19245,7 @@ sprachbuerobuehler.ch
 sprachburka.ch
 sprachburkafrei.ch
 sprachcafe-basel.ch
+sprachcafe-luzern.ch
 sprachcafe.ch
 sprachcafee.ch
 sprachcaffe-reisen.ch
@@ -19300,7 +19366,6 @@ sprachenzertifikate.ch
 sprachenzuerich.ch
 sprachenzurich.ch
 spracherkennung.ch
-spracherlebnis.ch
 spracherwerb.ch
 spracheundkunst.ch
 sprachevaluation.ch
@@ -19320,7 +19385,6 @@ sprachfitmitstefan.ch
 sprachfluss.ch
 sprachflussmeister.ch
 sprachfoerderung.ch
-sprachform.ch
 sprachforscher.ch
 sprachfragen.ch
 sprachfrau.ch
@@ -19416,7 +19480,6 @@ sprachlos-ade.ch
 sprachlos.ch
 sprachlupe.ch
 sprachlust.ch
-sprachly.ch
 sprachmacht.ch
 sprachmanufaktur.ch
 sprachmarkt.ch
@@ -19872,6 +19935,7 @@ sprecherweb.ch
 sprecherzaehner.ch
 sprecherzirkel.ch
 sprechfabrik.ch
+sprechfreunde.ch
 sprechfunk.ch
 sprechgarnitur.ch
 sprechgarnituren.ch
@@ -19989,7 +20053,6 @@ sprengel.ch
 sprengen.ch
 sprenger-bauteile.ch
 sprenger-capital.ch
-sprenger-dentaltechnik.ch
 sprenger-gmbh.ch
 sprenger-holzbau.ch
 sprenger-hospitality.ch
@@ -20312,6 +20375,7 @@ springinfo.ch
 springinn.ch
 springinsfeldmaler.ch
 springinsfeldmalergmbh.ch
+springinv.ch
 springinvest.ch
 springip.ch
 springkonkurrenz.ch
@@ -20381,6 +20445,7 @@ springuin.ch
 springwater.ch
 springwatercapital.ch
 springwealth.ch
+springwire.ch
 springwood.ch
 springworks.ch
 springyoak.ch
@@ -20414,6 +20479,7 @@ sprinklerplaner.ch
 sprinklerplanung.ch
 sprinklerschule.ch
 sprinklerschutz.ch
+sprinklertank-inspektion.ch
 sprinklertank.ch
 sprinklertechnik.ch
 sprinklerventil.ch
@@ -20753,6 +20819,7 @@ sproutworld.ch
 sprouty.ch
 sproutz.ch
 sprouzz.ch
+sprphotovision.ch
 sprplus.ch
 sprramseier.ch
 sprretail.ch
@@ -20838,6 +20905,7 @@ sprungbrett-agentur.ch
 sprungbrett-digitalagentur.ch
 sprungbrett-event.ch
 sprungbrett-events.ch
+sprungbrett-research.ch
 sprungbrett-uri.ch
 sprungbrett-wohnungsbau.ch
 sprungbrett.ch
@@ -21324,6 +21392,7 @@ spurkgolf.ch
 spurlaut.ch
 spurlegen.ch
 spurli.ch
+spurline.ch
 spurlos.ch
 spurmacher.ch
 spurn.ch
@@ -21425,7 +21494,6 @@ spvgutachter.ch
 spvj.ch
 spvolketswil.ch
 spvspps.ch
-spvta.ch
 spvvdg.ch
 spw-heubode.ch
 spw.ch
@@ -21524,6 +21592,7 @@ spycher-und-mehr.ch
 spycher-visperterminen.ch
 spycher-zermatt.ch
 spycher.ch
+spycher1677.ch
 spycherbaumpflege.ch
 spycherbox.ch
 spycherbrig.ch

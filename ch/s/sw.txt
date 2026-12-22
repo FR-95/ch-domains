@@ -3,6 +3,7 @@ sw-2.ch
 sw-360.ch
 sw-advisory.ch
 sw-ag.ch
+sw-ai.ch
 sw-akupunktmassage.ch
 sw-aqua.ch
 sw-art.ch
@@ -71,6 +72,7 @@ sw-s.ch
 sw-schreinerei.ch
 sw-shop-chur.ch
 sw-shop-luzern.ch
+sw-shop-romandie.ch
 sw-shop-stgallen.ch
 sw-sichwohlfuehlen.ch
 sw-sieber.ch
@@ -89,7 +91,6 @@ sw-wireterminal.ch
 sw-works.ch
 sw-xpert.ch
 sw-zuerich.ch
-sw0rd.ch
 sw1.ch
 sw17.ch
 sw17t.ch
@@ -124,7 +125,6 @@ swa-laserschutzkurs.ch
 swa-lu.ch
 swa-mediacheck.ch
 swa-sachkundenachweis.ch
-swa-surf.ch
 swa-tec.ch
 swa.ch
 swaa.ch
@@ -259,7 +259,6 @@ swan-tec.ch
 swan.ch
 swan21.ch
 swan65-saida.ch
-swan73.ch
 swananalytical.ch
 swananalyticalinstruments.ch
 swanassociation.ch
@@ -301,7 +300,6 @@ swanpromotion.ch
 swanproperties.ch
 swanrad.ch
 swans.ch
-swansafc.ch
 swansea.ch
 swansika.ch
 swansinvest.ch
@@ -312,7 +310,6 @@ swansonreed.ch
 swansonvitamins.ch
 swansysteme.ch
 swansystems.ch
-swantastic.ch
 swantec.ch
 swanwat.ch
 swanwine.ch
@@ -350,6 +347,7 @@ swapaswitzerland.ch
 swapato.ch
 swapattack.ch
 swapazip.ch
+swapback.ch
 swapbay.ch
 swapbazar.ch
 swapboi.ch
@@ -357,6 +355,7 @@ swapbord.ch
 swapbox.ch
 swapbt.ch
 swapcard.ch
+swapch.ch
 swapco.ch
 swape.ch
 swapelo.ch
@@ -377,7 +376,6 @@ swaphypothek.ch
 swapi.ch
 swapia.ch
 swapify.ch
-swapimmo.ch
 swaping.ch
 swapino.ch
 swapinternational.ch
@@ -577,6 +575,7 @@ swaxx.ch
 sway-app.ch
 sway-group.ch
 sway-skincare.ch
+sway-zuerich.ch
 sway.ch
 swaya.ch
 swaybrook.ch
@@ -654,6 +653,7 @@ swconsult.ch
 swconsultants.ch
 swcp.ch
 swcpoker.ch
+swcraft.ch
 swcs.ch
 swd-gmbh.ch
 swd-schweiz.ch
@@ -833,6 +833,8 @@ sweedzerland.ch
 sweeek.ch
 sweef.ch
 sweegy.ch
+sweek-preview.ch
+sweek.ch
 sweekflow.ch
 sweekombucha.ch
 sweelinck-geneve.ch
@@ -1051,6 +1053,7 @@ sweetboutique.ch
 sweetbox.ch
 sweetbreath.ch
 sweetbunny.ch
+sweetbyfanny.ch
 sweetcake.ch
 sweetcakes-sh.ch
 sweetcakes.ch
@@ -1339,6 +1342,7 @@ sweetsunday.ch
 sweetsunshine.ch
 sweetswiss.ch
 sweettaiyaki.ch
+sweetteacherlife.ch
 sweettemptation.ch
 sweetthings.ch
 sweettigen.ch
@@ -1423,7 +1427,6 @@ swelist.ch
 swell-bottle.ch
 swell-surfhouse.ch
 swell.ch
-swella.ch
 swellbottle.ch
 swellbottles.ch
 swellconsulting.ch
@@ -1624,6 +1627,7 @@ swibox-automation.ch
 swibox.ch
 swiboxautomation.ch
 swibrace-sonosolutions.ch
+swibridge.ch
 swibro.ch
 swibs.ch
 swibu.ch
@@ -1718,6 +1722,7 @@ swicto.ch
 swicura.ch
 swicure.ch
 swicuro.ch
+swicut.ch
 swicyba.ch
 swid.ch
 swida.ch
@@ -1865,6 +1870,7 @@ swiftshift.ch
 swiftsite.ch
 swiftsport.ch
 swifttax.ch
+swifttaxdesk.ch
 swifttaxi-zurich.ch
 swiftui.ch
 swiftwatch.ch
@@ -1874,7 +1880,6 @@ swiftweb.ch
 swiftwing.ch
 swiftwire.ch
 swiftxp.ch
-swifty.ch
 swiftylaun.ch
 swiftysign.ch
 swifurn.ch
@@ -1901,6 +1906,7 @@ swigt.ch
 swiguive.ch
 swiho.ch
 swii.ch
+swiibo.ch
 swiieb.ch
 swiight.ch
 swiiiss.ch
@@ -1925,7 +1931,6 @@ swijob.ch
 swiju.ch
 swik.ch
 swikamin.ch
-swikang-tcm.ch
 swikco.ch
 swike.ch
 swiki.ch
@@ -2230,6 +2235,7 @@ swimzurich.ch
 swin-golf-ju.ch
 swin-golf.ch
 swin.ch
+swina.ch
 swinag.ch
 swinai.ch
 swinance.ch
@@ -2245,7 +2251,6 @@ swindi.ch
 swindings.ch
 swindredli.ch
 swindu.ch
-swine.ch
 swinec.ch
 swinet.ch
 swinfinitely.ch
@@ -2280,6 +2285,7 @@ swing-scouts.ch
 swing-sixtyten.ch
 swing-sleep.ch
 swing-station.ch
+swing-studie.ch
 swing-time.ch
 swing-trader.ch
 swing-travel.ch
@@ -2346,6 +2352,7 @@ swingercruise.ch
 swingerdates.ch
 swingerdating.ch
 swingerglueck.ch
+swingerguide.ch
 swingerhotel.ch
 swingerkontakte.ch
 swingerparty.ch
@@ -2382,7 +2389,6 @@ swingingate-records.ch
 swingingate.ch
 swingingbamix.ch
 swingingbells.ch
-swingingbox.ch
 swingingboys.ch
 swingingchurch.ch
 swingingemotion.ch
@@ -2404,6 +2410,7 @@ swingkitchen.ch
 swingkulturbasel.ch
 swingkulturbaselweb.ch
 swinglab.ch
+swinglabgolf.ch
 swinglc.ch
 swingler.ch
 swingles.ch
@@ -2490,7 +2497,6 @@ swinx.ch
 swion.ch
 swios.ch
 swiot.ch
-swiotass.ch
 swip-swiss.ch
 swip-switzerland.ch
 swip.ch
@@ -2924,7 +2930,6 @@ swiss-air-deluxe.ch
 swiss-air-lines.ch
 swiss-air-rescue.ch
 swiss-air-shoe.ch
-swiss-air.ch
 swiss-airbrush.ch
 swiss-airdata.ch
 swiss-airfreight.ch
@@ -2977,7 +2982,6 @@ swiss-alpin-essence.ch
 swiss-alpin-flavour.ch
 swiss-alpin-kreativ.ch
 swiss-alpin.ch
-swiss-alpine-cloud.ch
 swiss-alpine-cosmetic.ch
 swiss-alpine-crystal.ch
 swiss-alpine-design.ch
@@ -3054,6 +3058,7 @@ swiss-analyse.ch
 swiss-analysis.ch
 swiss-analytics.ch
 swiss-android-system.ch
+swiss-android.ch
 swiss-anesthesia.ch
 swiss-angel.ch
 swiss-angels-escort.ch
@@ -3076,6 +3081,7 @@ swiss-apertura.ch
 swiss-apes.ch
 swiss-aphotheke.ch
 swiss-api.ch
+swiss-apk.ch
 swiss-apo.ch
 swiss-app-hero.ch
 swiss-appartements.ch
@@ -3088,6 +3094,7 @@ swiss-appz.ch
 swiss-aprentist.ch
 swiss-aqua.ch
 swiss-aquaculture.ch
+swiss-aquaponics.ch
 swiss-aquapower.ch
 swiss-aquatec.ch
 swiss-aquatechnik.ch
@@ -3338,7 +3345,6 @@ swiss-barakah.ch
 swiss-baraqa.ch
 swiss-barbecue.ch
 swiss-barber-academy.ch
-swiss-barber.ch
 swiss-barbershop.ch
 swiss-barkeeper.ch
 swiss-barrister.ch
@@ -3424,6 +3430,7 @@ swiss-beschriftungen.ch
 swiss-best-chef.ch
 swiss-best.ch
 swiss-bestseller.ch
+swiss-bet.ch
 swiss-beta.ch
 swiss-bewertungen.ch
 swiss-bi-cloud.ch
@@ -3536,6 +3543,7 @@ swiss-blockchain.ch
 swiss-blockchaintech.ch
 swiss-blocked-account.ch
 swiss-blockhaus.ch
+swiss-blocks.ch
 swiss-blogchain.ch
 swiss-blue-energy.ch
 swiss-blue-liner.ch
@@ -3613,7 +3621,6 @@ swiss-braincenter.ch
 swiss-brainfoundation.ch
 swiss-brainhealth.ch
 swiss-brainteam.ch
-swiss-branchenverzeichnis.ch
 swiss-brand-expert.ch
 swiss-brand-experts.ch
 swiss-brands.ch
@@ -3743,7 +3750,6 @@ swiss-c-office.ch
 swiss-c-research.ch
 swiss-c3.ch
 swiss-cab.ch
-swiss-cabin.ch
 swiss-cable.ch
 swiss-cabz.ch
 swiss-cad.ch
@@ -4063,6 +4069,7 @@ swiss-cinematographers-society.ch
 swiss-circle.ch
 swiss-circuit.ch
 swiss-circular-quality.ch
+swiss-circusvalor.ch
 swiss-circuvalor.ch
 swiss-cis.ch
 swiss-citizens-abroad.ch
@@ -4097,7 +4104,6 @@ swiss-claw.ch
 swiss-clean-drone.ch
 swiss-clean-facility.ch
 swiss-clean-group.ch
-swiss-clean-pro.ch
 swiss-clean-service.ch
 swiss-clean-solar.ch
 swiss-clean-swiss-green.ch
@@ -4180,7 +4186,6 @@ swiss-cola.ch
 swiss-coldbrew.ch
 swiss-colis.ch
 swiss-collaborative-law.ch
-swiss-collagen.ch
 swiss-colle.ch
 swiss-collect-trade.ch
 swiss-collect.ch
@@ -4206,7 +4211,6 @@ swiss-comiccon.ch
 swiss-commandos.ch
 swiss-commerce.ch
 swiss-commercial-finance.ch
-swiss-commercial-hub.ch
 swiss-commercial.ch
 swiss-commissioning.ch
 swiss-commodities.ch
@@ -4216,7 +4220,6 @@ swiss-communication-factory.ch
 swiss-communication.ch
 swiss-communicators.ch
 swiss-communities.ch
-swiss-community.ch
 swiss-companies.ch
 swiss-company-predictor.ch
 swiss-company-setup.ch
@@ -4271,6 +4274,7 @@ swiss-content-creator.ch
 swiss-contest.ch
 swiss-contests.ch
 swiss-continence-foundation.ch
+swiss-continental.ch
 swiss-continuum.ch
 swiss-contractor.ch
 swiss-contractors.ch
@@ -4484,6 +4488,7 @@ swiss-dab.ch
 swiss-dach.ch
 swiss-daemmungen.ch
 swiss-dahomey.ch
+swiss-damage.ch
 swiss-dance-award.ch
 swiss-dance-performance.ch
 swiss-dance.ch
@@ -4557,7 +4562,6 @@ swiss-defibrillator.ch
 swiss-deko.ch
 swiss-delice.ch
 swiss-delicious.ch
-swiss-delights.ch
 swiss-delikatessen.ch
 swiss-delivery.ch
 swiss-deluxe-beauty.ch
@@ -4614,6 +4618,7 @@ swiss-derivative-map.ch
 swiss-derivatives-map.ch
 swiss-derm-academy.ch
 swiss-derm.ch
+swiss-derma-care.ch
 swiss-derma-center.ch
 swiss-derma-clinic.ch
 swiss-derma-cosmetic.ch
@@ -4886,7 +4891,6 @@ swiss-easygov.ch
 swiss-eat.ch
 swiss-eau-sarl.ch
 swiss-eau.ch
-swiss-eben.ch
 swiss-ebike-congress.ch
 swiss-ebike-days.ch
 swiss-ebike-festival.ch
@@ -5249,6 +5253,7 @@ swiss-fashion-agency.ch
 swiss-fashion-label.ch
 swiss-fashion-stores.ch
 swiss-fashion.ch
+swiss-fassaden.ch
 swiss-fast.ch
 swiss-fatigue-centre.ch
 swiss-faustball.ch
@@ -5326,8 +5331,6 @@ swiss-finest.ch
 swiss-finestproperties.ch
 swiss-finma.ch
 swiss-finop.ch
-swiss-fintech-legal.ch
-swiss-fintech.ch
 swiss-fippp.ch
 swiss-fire-art.ch
 swiss-fire-devils.ch
@@ -5429,8 +5432,6 @@ swiss-fotoart.ch
 swiss-fotograf.ch
 swiss-fotografie.ch
 swiss-fotoshooting.ch
-swiss-foundation-house.ch
-swiss-foundation-office.ch
 swiss-foundation.ch
 swiss-founder.ch
 swiss-founders-club.ch
@@ -5518,6 +5519,7 @@ swiss-gas-invest.ch
 swiss-gas-trading.ch
 swiss-gas.ch
 swiss-gastro-card.ch
+swiss-gastro-pos.ch
 swiss-gastrobau.ch
 swiss-gastrodesign.ch
 swiss-gastrokonzept.ch
@@ -5778,7 +5780,6 @@ swiss-health-concepts.ch
 swiss-health-data-space.ch
 swiss-health-experts.ch
 swiss-health-group.ch
-swiss-health-hub.ch
 swiss-health-insurance-guide.ch
 swiss-health-insurance.ch
 swiss-health-nutrition.ch
@@ -6017,6 +6018,7 @@ swiss-iam.ch
 swiss-iands.ch
 swiss-ias.ch
 swiss-iban.ch
+swiss-iberiantrade.ch
 swiss-ibs.ch
 swiss-ibt.ch
 swiss-ic.ch
@@ -6033,6 +6035,7 @@ swiss-ico.ch
 swiss-icon.ch
 swiss-icons.ch
 swiss-ict-cloud.ch
+swiss-ict-group.ch
 swiss-ict.ch
 swiss-icu-cert.ch
 swiss-icu.ch
@@ -6121,7 +6124,6 @@ swiss-industrial-design.ch
 swiss-industrial-finance.ch
 swiss-industrial.ch
 swiss-industries.ch
-swiss-industry.ch
 swiss-infertility.ch
 swiss-infidelity.ch
 swiss-infiny-security.ch
@@ -6240,6 +6242,7 @@ swiss-intraoperative-monitoring.ch
 swiss-invaders.ch
 swiss-invent.ch
 swiss-inventions.ch
+swiss-invest-group.ch
 swiss-invest-investissement.ch
 swiss-invest-partners.ch
 swiss-invest.ch
@@ -6260,6 +6263,7 @@ swiss-investors.ch
 swiss-invictus.ch
 swiss-invoice-generator.ch
 swiss-io.ch
+swiss-ios.ch
 swiss-iot-solutions.ch
 swiss-iot.ch
 swiss-ip.ch
@@ -6431,7 +6435,6 @@ swiss-kitesurf.ch
 swiss-klee-kai.ch
 swiss-klima.ch
 swiss-klinik.ch
-swiss-kmgt-petroleum.ch
 swiss-kmu-academy.ch
 swiss-kmu-akademie.ch
 swiss-kmu-beratung.ch
@@ -6465,6 +6468,7 @@ swiss-kobudo.ch
 swiss-kolleg.ch
 swiss-kombucha.ch
 swiss-kompass.ch
+swiss-kompromiss.ch
 swiss-konfigurator.ch
 swiss-kongresstechnik.ch
 swiss-konsortium.ch
@@ -6600,7 +6604,6 @@ swiss-lifewave.ch
 swiss-lifi.ch
 swiss-lift-electronic.ch
 swiss-lift-service.ch
-swiss-lift-solution.ch
 swiss-lift.ch
 swiss-light-source-analysis.ch
 swiss-light.ch
@@ -6772,7 +6775,6 @@ swiss-maiergrill.ch
 swiss-mail-exchange.ch
 swiss-mail.ch
 swiss-mail24.ch
-swiss-mailbox.ch
 swiss-mailer.ch
 swiss-maintenance.ch
 swiss-mak-charity.ch
@@ -6844,7 +6846,6 @@ swiss-martialarts.ch
 swiss-maschinencenter.ch
 swiss-maske.ch
 swiss-mass-spec.ch
-swiss-massage.ch
 swiss-massages.ch
 swiss-massiv.ch
 swiss-massotherapie.ch
@@ -6897,6 +6898,7 @@ swiss-medadvise.ch
 swiss-medcare.ch
 swiss-medcity.ch
 swiss-medexpert.ch
+swiss-medi-kids.ch
 swiss-media-design.ch
 swiss-media-group.ch
 swiss-media-hub.ch
@@ -6925,7 +6927,6 @@ swiss-medical-detox.ch
 swiss-medical-excellence.ch
 swiss-medical-group.ch
 swiss-medical-hemp.ch
-swiss-medical-hub.ch
 swiss-medical-informatics.ch
 swiss-medical-instruments.ch
 swiss-medical-int.ch
@@ -7135,6 +7136,7 @@ swiss-mountain-gastro.ch
 swiss-mountain-gin.ch
 swiss-mountain-guiding.ch
 swiss-mountain-hotel-group.ch
+swiss-mountain-inn.ch
 swiss-mountain-lodge.ch
 swiss-mountain-market.ch
 swiss-mountain-music.ch
@@ -7193,6 +7195,7 @@ swiss-myluxurycars.ch
 swiss-myomax.ch
 swiss-myopie.ch
 swiss-mysterybox.ch
+swiss-myths.ch
 swiss-nacelles.ch
 swiss-nachfolge-hub.ch
 swiss-nail.ch
@@ -7233,7 +7236,6 @@ swiss-nepal.ch
 swiss-neptune.ch
 swiss-nervesurgeon.ch
 swiss-nest.ch
-swiss-net.ch
 swiss-netshop.ch
 swiss-nettle.ch
 swiss-network-dubai.ch
@@ -7331,7 +7333,6 @@ swiss-offerten.ch
 swiss-office-concept.ch
 swiss-office-management.ch
 swiss-office-support.ch
-swiss-office.ch
 swiss-officeshop.ch
 swiss-officials-swimming.ch
 swiss-offline-ai.ch
@@ -7643,7 +7644,6 @@ swiss-petfood.ch
 swiss-petroleum.ch
 swiss-pets.ch
 swiss-phamily.ch
-swiss-pharma-hub.ch
 swiss-pharma-qs.ch
 swiss-pharma.ch
 swiss-pharmaceutical.ch
@@ -7662,7 +7662,6 @@ swiss-photographers.ch
 swiss-photographic-museum.ch
 swiss-photographies.ch
 swiss-photography-museum.ch
-swiss-photography.ch
 swiss-photonics-industry.ch
 swiss-photonics.ch
 swiss-phototours.ch
@@ -7826,6 +7825,7 @@ swiss-powertech.ch
 swiss-powertube.ch
 swiss-poxy.ch
 swiss-pp.ch
+swiss-pr.ch
 swiss-praline-factory.ch
 swiss-precision-aligner.ch
 swiss-precision-branding.ch
@@ -7877,7 +7877,6 @@ swiss-print-shop.ch
 swiss-print-supplies.ch
 swiss-print.ch
 swiss-print24.ch
-swiss-printed.ch
 swiss-printer.ch
 swiss-privacy-law-representative.ch
 swiss-privacy-properties.ch
@@ -7901,6 +7900,7 @@ swiss-privatedriver.ch
 swiss-privateschools.ch
 swiss-pro-ag.ch
 swiss-pro-nutrition.ch
+swiss-pro-packaging.ch
 swiss-pro-vape.ch
 swiss-pro.ch
 swiss-probat.ch
@@ -8080,6 +8080,7 @@ swiss-rare-liver.ch
 swiss-rarity-clocks.ch
 swiss-rat.ch
 swiss-rate.ch
+swiss-raum.ch
 swiss-raumkonzept.ch
 swiss-raw.ch
 swiss-ray.ch
@@ -8192,6 +8193,7 @@ swiss-repair-assistant.ch
 swiss-repair.ch
 swiss-repat.ch
 swiss-repo.ch
+swiss-report.ch
 swiss-representation.ch
 swiss-representations.ch
 swiss-repro.ch
@@ -8601,6 +8603,7 @@ swiss-share.ch
 swiss-shares.ch
 swiss-shaving.ch
 swiss-shavingcream.ch
+swiss-sheep.ch
 swiss-shell.ch
 swiss-shelter.ch
 swiss-sherpa.ch
@@ -8638,6 +8641,8 @@ swiss-shoulder.ch
 swiss-show.ch
 swiss-showcases.ch
 swiss-showdown.ch
+swiss-shower-solution.ch
+swiss-shower-solutions.ch
 swiss-shows.ch
 swiss-shredder.ch
 swiss-shrimp.ch
@@ -8821,6 +8826,7 @@ swiss-social-award.ch
 swiss-social-brands.ch
 swiss-social-cloud.ch
 swiss-social-media-forum.ch
+swiss-social.ch
 swiss-socialcloud.ch
 swiss-societylab.ch
 swiss-socmint.ch
@@ -9112,6 +9118,7 @@ swiss-succession.ch
 swiss-suchhunde-team.ch
 swiss-suchhunde.ch
 swiss-sugar.ch
+swiss-sugardaddy.ch
 swiss-suiseki-association.ch
 swiss-suisse.ch
 swiss-suite.ch
@@ -9262,7 +9269,6 @@ swiss-tech.ch
 swiss-tech8.ch
 swiss-techjobs.ch
 swiss-technical-college.ch
-swiss-technics.ch
 swiss-technik.ch
 swiss-techno-science-park.ch
 swiss-technologie.ch
@@ -9355,7 +9361,6 @@ swiss-timesheet.ch
 swiss-timing.ch
 swiss-tims.ch
 swiss-tinnitus.ch
-swiss-tiny-house.ch
 swiss-tinyhome.ch
 swiss-tinyhouse.ch
 swiss-tip.ch
@@ -9401,6 +9406,7 @@ swiss-tourguide.ch
 swiss-tourism-awards.ch
 swiss-tourism-network.ch
 swiss-tourism.ch
+swiss-touristik.ch
 swiss-tours.ch
 swiss-towns.ch
 swiss-toys.ch
@@ -9521,7 +9527,6 @@ swiss-trust.ch
 swiss-trustee.ch
 swiss-trustees.ch
 swiss-trusty.ch
-swiss-truth.ch
 swiss-ts.ch
 swiss-tscm.ch
 swiss-tsds-association.ch
@@ -9697,7 +9702,6 @@ swiss-viewstours.ch
 swiss-vignette.ch
 swiss-vikes.ch
 swiss-viking.ch
-swiss-village.ch
 swiss-villages.ch
 swiss-ville.ch
 swiss-vintage-rail.ch
@@ -9733,6 +9737,7 @@ swiss-vitapherese.ch
 swiss-viz.ch
 swiss-vm.ch
 swiss-vodka.ch
+swiss-voice-center.ch
 swiss-voice.ch
 swiss-voima.ch
 swiss-volley.ch
@@ -9820,6 +9825,7 @@ swiss-web.ch
 swiss-webadmin-certificate.ch
 swiss-webcams.ch
 swiss-webdesign-certificate.ch
+swiss-webdesign.ch
 swiss-webdeveloper-certificate.ch
 swiss-webdevelopers.ch
 swiss-webhosting.ch
@@ -10099,7 +10105,6 @@ swiss400.ch
 swiss41.ch
 swiss420.ch
 swiss47.ch
-swiss4africa.ch
 swiss4all.ch
 swiss4d.ch
 swiss4dent.ch
@@ -10224,6 +10229,7 @@ swissaccountingexperts.ch
 swissaccountingleitfadenvereine.ch
 swissaccountingnet.ch
 swissaccountingvereine.ch
+swissaccountmanager.ch
 swissaccounts.ch
 swissace.ch
 swissaced.ch
@@ -10268,6 +10274,7 @@ swissadm.ch
 swissadme.ch
 swissadmin.ch
 swissadminaward.ch
+swissadmindesk.ch
 swissadminhelp.ch
 swissadministration.ch
 swissadminpro.ch
@@ -10286,6 +10293,7 @@ swissadvantage.ch
 swissadventure.ch
 swissadventureboys.ch
 swissadventureproposal.ch
+swissadventurer.ch
 swissadventures.ch
 swissadventuretech.ch
 swissadventuretour.ch
@@ -10450,6 +10458,7 @@ swissaiautomation.ch
 swissaibank.ch
 swissaibarometer.ch
 swissaibook.ch
+swissaibuilders.ch
 swissaibulletin.ch
 swissaibusiness.ch
 swissaica.ch
@@ -10469,6 +10478,7 @@ swissaiddogs.ch
 swissaide.ch
 swissaidscare.ch
 swissaiedu.ch
+swissaievolution.ch
 swissaiexam.ch
 swissaiexcellence.ch
 swissaiexperience.ch
@@ -10590,6 +10600,7 @@ swissairways-va.ch
 swissais.ch
 swissaisafetydays.ch
 swissaischool.ch
+swissaisecurity.ch
 swissaishapers.ch
 swissaisolutions.ch
 swissaisovereignty.ch
@@ -10658,6 +10669,7 @@ swissalive.ch
 swissalkselftrack.ch
 swissall.ch
 swissalla.ch
+swissallabordage.ch
 swissallacademy.ch
 swissalladvice.ch
 swissallcad.ch
@@ -10709,7 +10721,6 @@ swissalpineartist.ch
 swissalpinebiodiversity.ch
 swissalpinechalet.ch
 swissalpinecleaning.ch
-swissalpinecloud.ch
 swissalpinecollection.ch
 swissalpineconcierge.ch
 swissalpinecosmetic.ch
@@ -10726,6 +10737,7 @@ swissalpineexperiences.ch
 swissalpineexpress.ch
 swissalpinefactory.ch
 swissalpinefeeling.ch
+swissalpinefishing.ch
 swissalpinegin.ch
 swissalpinegrandtours.ch
 swissalpinegroup.ch
@@ -10767,6 +10779,7 @@ swissalpinetrek.ch
 swissalpinetreks.ch
 swissalpinetrips.ch
 swissalpinetrust.ch
+swissalpinevaults.ch
 swissalpinevillage.ch
 swissalpinewagyu.ch
 swissalpinlodges.ch
@@ -10818,6 +10831,7 @@ swissalpsresorts.ch
 swissalpsshop.ch
 swissalpstays.ch
 swissalpstour.ch
+swissalpstours.ch
 swissalpstransfers.ch
 swissalpstyle.ch
 swissalpswalks.ch
@@ -10891,7 +10905,6 @@ swissanalytic.ch
 swissanalytica.ch
 swissanalytics.ch
 swissanalyticsconsulting.ch
-swissandafrica.ch
 swissandco.ch
 swissandcruise.ch
 swissandfamous.ch
@@ -11019,6 +11032,7 @@ swissaquatechnik.ch
 swissaquatics.ch
 swissaquaticsfriends.ch
 swissar.ch
+swissara.ch
 swissarab-cap.ch
 swissarab.ch
 swissarabian.ch
@@ -11100,6 +11114,7 @@ swissarmytape.ch
 swissarmyte.ch
 swissarmywatch.ch
 swissarmyworld.ch
+swissarnaques.ch
 swissaro.ch
 swissaroid.ch
 swissaroma.ch
@@ -11272,7 +11287,6 @@ swissatwork.ch
 swissaua.ch
 swissaubracbeef.ch
 swissauctio.ch
-swissauction.ch
 swissauctioneer.ch
 swissauctioneers.ch
 swissauctions.ch
@@ -11307,6 +11321,7 @@ swissauris.ch
 swissaurum.ch
 swissausbildung.ch
 swissaustral.ch
+swissauszug.ch
 swissauth.ch
 swissauthenticshop.ch
 swissauthentis.ch
@@ -11369,7 +11384,6 @@ swissautomazioni.ch
 swissautomobil.ch
 swissautomobilesociety.ch
 swissautomobilia.ch
-swissautomotive.ch
 swissautomotiveforum.ch
 swissautomotivegroup.ch
 swissautomotivehub.ch
@@ -11473,6 +11487,7 @@ swissbabys.ch
 swissbabysbest.ch
 swissbabyservice.ch
 swissbabysitter.ch
+swissbabysitting.ch
 swissbabyspa.ch
 swissbaccalaureate.ch
 swissbach.ch
@@ -11644,6 +11659,7 @@ swissbased.ch
 swissbaseimmo.ch
 swissbasel.ch
 swissbasicconsulting.ch
+swissbasics.ch
 swissbasileaventures.ch
 swissbasket.ch
 swissbasketball.ch
@@ -11763,6 +11779,7 @@ swissbearded.ch
 swissbearing.ch
 swissbears.ch
 swissbeat.ch
+swissbeatboxfamily.ch
 swissbeatz.ch
 swissbeaute.ch
 swissbeauty.ch
@@ -11871,6 +11888,7 @@ swissbert.ch
 swissberuf.ch
 swissbes.ch
 swissbeschriftungen.ch
+swissbess.ch
 swissbest.ch
 swissbestbookies.ch
 swissbestcare.ch
@@ -12262,7 +12280,6 @@ swissboiz.ch
 swissbol.ch
 swissbold.ch
 swissbollards.ch
-swissbollywood.ch
 swissbolsagl.ch
 swissbon.ch
 swissbonbon.ch
@@ -12513,6 +12530,7 @@ swissbrokeracademie.ch
 swissbrokeracademy.ch
 swissbrokerage.ch
 swissbrokerhouse.ch
+swissbrokermatch.ch
 swissbrokerpartners.ch
 swissbrokerpro.ch
 swissbrokers-geneva.ch
@@ -12545,7 +12563,6 @@ swissbuckles.ch
 swissbud.ch
 swissbuddy.ch
 swissbudget.ch
-swissbudgetapp.ch
 swissbudgethotels.ch
 swissbudgetvpn.ch
 swissbudo.ch
@@ -12749,6 +12766,7 @@ swissbyessence.ch
 swissbyme.ch
 swissbynature.ch
 swissbyrubis.ch
+swissbysamour.ch
 swissbyte.ch
 swissbytes.ch
 swissbyz.ch
@@ -12990,6 +13008,7 @@ swisscapitalofculture.ch
 swisscapitalpartner.ch
 swisscapitalpartners.ch
 swisscapitalprotect.ch
+swisscapitalrecovery.ch
 swisscapitalregion.ch
 swisscapitalsclub.ch
 swisscapitalsupport.ch
@@ -13122,7 +13141,6 @@ swisscarehorizon.ch
 swisscarehotels.ch
 swisscareinsurance.ch
 swisscarejob.ch
-swisscarejobs.ch
 swisscarekids.ch
 swisscaremedical.ch
 swisscareprestige.ch
@@ -13155,7 +13173,6 @@ swisscarinfo-mail.ch
 swisscarinfo.ch
 swisscaring.ch
 swisscarinspect.ch
-swisscarisma.ch
 swisscarlab.ch
 swisscarlounge.ch
 swisscarmarket.ch
@@ -13189,6 +13206,7 @@ swisscars-luzern.ch
 swisscars.ch
 swisscars24.ch
 swisscarsales.ch
+swisscarsbid.ch
 swisscarselection.ch
 swisscarservice.ch
 swisscarsfinder.ch
@@ -13431,6 +13449,7 @@ swissceramicimplants.ch
 swissceramics.ch
 swisscert.ch
 swisscertacademy.ch
+swisscertifaied.ch
 swisscertificate.ch
 swisscertification.ch
 swisscertified.ch
@@ -13620,6 +13639,7 @@ swisscigaretteshop.ch
 swisscigarlounge.ch
 swisscigarnight.ch
 swisscim.ch
+swisscime.ch
 swisscine-productions.ch
 swisscinema.ch
 swisscinemas.ch
@@ -13637,6 +13657,7 @@ swisscitizenship.ch
 swisscitrus.ch
 swisscitvmarathon.ch
 swisscity-collection.ch
+swisscity-lejeu.ch
 swisscity.ch
 swisscitybootcamp.ch
 swisscitycars.ch
@@ -13736,6 +13757,7 @@ swisscleanenergy.ch
 swisscleanenergyinfrastructure.ch
 swisscleaner.ch
 swisscleaners.ch
+swisscleanglove.ch
 swisscleangroup.ch
 swisscleanhands.ch
 swisscleaning.ch
@@ -14066,7 +14088,6 @@ swisscom-sme-kampagne.ch
 swisscom-snowday.ch
 swisscom-snowdays.ch
 swisscom-suisse.ch
-swisscom-support.ch
 swisscom-svizzera.ch
 swisscom-switzerland.ch
 swisscom-tv-air.ch
@@ -14313,10 +14334,10 @@ swisscontent.ch
 swisscontentcloud.ch
 swisscontestclub.ch
 swisscontinencefoundation.ch
+swisscontinental.ch
 swisscontingent.ch
 swisscontinuum.ch
 swisscontor.ch
-swisscontract.ch
 swisscontracting.ch
 swisscontrol.ch
 swisscontroleoibt.ch
@@ -14485,8 +14506,6 @@ swisscovery.ch
 swisscovid-app-facts.ch
 swisscovid.ch
 swisscovid19.ch
-swisscovidfail.ch
-swisscow.ch
 swisscowboykiss.ch
 swisscowers.ch
 swisscowgold.ch
@@ -14550,6 +14569,7 @@ swisscreativesclub.ch
 swisscreator.ch
 swisscreatoracademy.ch
 swisscreatorlab.ch
+swisscreatornetwork.ch
 swisscreators.ch
 swisscred.ch
 swisscredit.ch
@@ -14630,7 +14650,6 @@ swisscrypt.ch
 swisscrypto.ch
 swisscryptoacademy.ch
 swisscryptoaccounting.ch
-swisscryptoadvisors.ch
 swisscryptoadvisory.ch
 swisscryptoag.ch
 swisscryptoart.ch
@@ -14799,6 +14818,7 @@ swisscyberacademy.ch
 swisscyberaccelerator.ch
 swisscyberai.ch
 swisscyberaware.ch
+swisscybercare.ch
 swisscybercheck.ch
 swisscybercom.ch
 swisscyberdefence.ch
@@ -14811,12 +14831,14 @@ swisscybergate.ch
 swisscyberguard.ch
 swisscyberhub.ch
 swisscyberinstitute.ch
+swisscyberinsurance.ch
 swisscybermeter.ch
 swisscybermuseum.ch
 swisscybernetics.ch
 swisscyberprotec.ch
 swisscyberprotect.ch
 swisscyberprotection.ch
+swisscyberrisk.ch
 swisscybersafe.ch
 swisscybersec.ch
 swisscybersecurity.ch
@@ -14834,6 +14856,7 @@ swisscybersolutions.ch
 swisscyberstorm.ch
 swisscybertech.ch
 swisscybertrust.ch
+swisscyberwat.ch
 swisscyberwatch.ch
 swisscycle.ch
 swisscycleprotection.ch
@@ -14934,6 +14957,7 @@ swissdatacurl.ch
 swissdatacustodian.ch
 swissdataengineering.ch
 swissdataevents.ch
+swissdatafabrics.ch
 swissdatafail.ch
 swissdatafails.ch
 swissdatafirst.ch
@@ -14990,6 +15014,7 @@ swissdayclinic.ch
 swissdaydeal.ch
 swissdayhiking.ch
 swissdays.ch
+swissdaytours.ch
 swissdaytrips.ch
 swissdayz.ch
 swissdb.ch
@@ -15003,6 +15028,7 @@ swissdeal-sg.ch
 swissdeal-shop.ch
 swissdeal.ch
 swissdeal24.ch
+swissdealauto.ch
 swissdealmarket.ch
 swissdealradar.ch
 swissdeals.ch
@@ -15103,6 +15129,7 @@ swissdendro.ch
 swissdenim.ch
 swissdent-club.ch
 swissdent-member.ch
+swissdent-test.ch
 swissdent.ch
 swissdent4you.ch
 swissdentacare.ch
@@ -15247,6 +15274,7 @@ swissdesignmarket.ch
 swissdesignmarkt.ch
 swissdesignmuseum.ch
 swissdesignnetwork.ch
+swissdesignposter.ch
 swissdesignproduct.ch
 swissdesigns.ch
 swissdesignschools.ch
@@ -15271,7 +15299,6 @@ swissdetail.ch
 swissdetailbe.ch
 swissdetailing-zh.ch
 swissdetailing.ch
-swissdetailingschool.ch
 swissdetailmasters.ch
 swissdetatouage.ch
 swissdetect.ch
@@ -15368,6 +15395,7 @@ swissdigit.ch
 swissdigital-agency.ch
 swissdigital-ecosystem.ch
 swissdigital-home.ch
+swissdigital-lab.ch
 swissdigital-tax.ch
 swissdigital.ch
 swissdigitalact.ch
@@ -15436,7 +15464,6 @@ swissdigitalscience.ch
 swissdigitalsignage.ch
 swissdigitalsolution.ch
 swissdigitalsolutions.ch
-swissdigitalsovereignty.ch
 swissdigitalsovereigntyforum.ch
 swissdigitalstudio.ch
 swissdigitaltalk.ch
@@ -15448,7 +15475,6 @@ swissdigitaluniversity.ch
 swissdigitalvault.ch
 swissdigitalwallet.ch
 swissdigitalwatch.ch
-swissdigitalwealth.ch
 swissdigitalworks.ch
 swissdigitization.ch
 swissdigits.ch
@@ -15608,6 +15634,7 @@ swissdogarena.ch
 swissdogbox.ch
 swissdogcare.ch
 swissdogdesign.ch
+swissdogfood.ch
 swissdoggies.ch
 swissdognutritioncenter.ch
 swissdogpark.ch
@@ -15685,19 +15712,18 @@ swissdots.ch
 swissdoubleaxethrowing.ch
 swissdouche.ch
 swissdoula.ch
-swissdove.ch
 swissdown.ch
 swissdownhilllongboarding.ch
 swissdownstreamline.ch
 swissdox.ch
 swissdp.ch
 swissdpa.ch
+swissdpep.ch
 swissdpfservice.ch
 swissdpi.ch
 swissdpo.ch
 swissdr.ch
 swissdr1ver.ch
-swissdraft.ch
 swissdragon.ch
 swissdragonfly.ch
 swissdragons.ch
@@ -15896,7 +15922,6 @@ swisseat.ch
 swisseats.ch
 swisseau.ch
 swisseazy.ch
-swisseben.ch
 swissebene.ch
 swissebics.ch
 swissebikepower.ch
@@ -15940,7 +15965,6 @@ swissecoline.ch
 swissecology.ch
 swissecom.ch
 swissecomaudit.ch
-swissecommerce.ch
 swissecommercegarantie.ch
 swissecomove.ch
 swisseconomic.ch
@@ -16069,7 +16093,6 @@ swisselectrician.ch
 swisselectricity.ch
 swisselectricmovement.ch
 swisselectrics.ch
-swisselectro-shop.ch
 swisselectro.ch
 swisselectron.ch
 swisselectronic.ch
@@ -16091,6 +16114,7 @@ swisseleven.ch
 swisself.ch
 swisselfcare.ch
 swisseli.ch
+swisselite-it.ch
 swisselite.ch
 swisseliteacademy.ch
 swisseliteadvisory.ch
@@ -16412,7 +16436,6 @@ swisseurotours.ch
 swisseutic.ch
 swissev.ch
 swisseva.ch
-swissevade.ch
 swisseval.ch
 swissevals.ch
 swissevaluation.ch
@@ -16464,6 +16487,8 @@ swissexcellency.ch
 swissexchange.ch
 swissexchanges.ch
 swissexclusive.ch
+swissexcursion.ch
+swissexcursions.ch
 swissexecutive-airlines.ch
 swissexecutive-golfmasters.ch
 swissexecutive-jet.ch
@@ -16503,6 +16528,7 @@ swissexperience.ch
 swissexperiences-dmc.ch
 swissexperiences.ch
 swissexperimentalbuild.ch
+swissexpert-health.ch
 swissexpert.ch
 swissexpertconcierge.ch
 swissexpertendo.ch
@@ -16530,7 +16556,6 @@ swissexpresso.ch
 swissexpresspayment.ch
 swissexpresspayments.ch
 swissexpressplus.ch
-swissexpresssh.ch
 swissextent.ch
 swissextract-pharma.ch
 swissextract.ch
@@ -16778,6 +16803,7 @@ swissfidconsulting.ch
 swissfiddlers.ch
 swissfidelis.ch
 swissfidelity.ch
+swissfidelityinvestment.ch
 swissfidfer.ch
 swissfidget.ch
 swissfidu.ch
@@ -16890,6 +16916,7 @@ swissfinanzkompass.ch
 swissfinanzmanagement.ch
 swissfinanzpartner.ch
 swissfinanzsteuber.ch
+swissfincacare.ch
 swissfincert.ch
 swissfinco.ch
 swissfincoach.ch
@@ -17136,6 +17163,7 @@ swissfog.ch
 swissfogging.ch
 swissfoia.ch
 swissfoil.ch
+swissfoilcouple.ch
 swissfoilers.ch
 swissfoilexpress.ch
 swissfoiling.ch
@@ -17191,6 +17219,7 @@ swissfoodlaw.ch
 swissfoodlovers.ch
 swissfoodmarketing.ch
 swissfoodmobil.ch
+swissfoodnet.ch
 swissfoodnetwork.ch
 swissfoodnutritionvalley.ch
 swissfoodpartners.ch
@@ -17227,6 +17256,7 @@ swissfootballnight.ch
 swissfootballschool.ch
 swissfootballscouting.ch
 swissfootballshop.ch
+swissfootballstickers.ch
 swissfootballstories.ch
 swissfootcarelaboratories.ch
 swissfootgolf.ch
@@ -17238,6 +17268,7 @@ swissforages.ch
 swissforbuteni.ch
 swissforce.ch
 swissforcepharma.ch
+swissforces.ch
 swissforecast.ch
 swissforeignexchange.ch
 swissforensic.ch
@@ -17295,9 +17326,7 @@ swissfotostudio.ch
 swissfound.ch
 swissfoundation.ch
 swissfoundationcode.ch
-swissfoundationhouse.ch
 swissfoundationkintsugi.ch
-swissfoundationoffice.ch
 swissfoundations.ch
 swissfounder.ch
 swissfounders.ch
@@ -17377,7 +17406,6 @@ swissfreshwater.ch
 swissfret.ch
 swissfretsolutions.ch
 swissfrgrance.ch
-swissfribourgtours.ch
 swissfriedchicken-zuerich.ch
 swissfriend.ch
 swissfriends-concertgebouworkest.ch
@@ -17396,6 +17424,7 @@ swissfrontier.ch
 swissfrost.ch
 swissfru.ch
 swissfruit.ch
+swissfruitlove.ch
 swissfruitonline.ch
 swissfruits.ch
 swissfs.ch
@@ -17457,6 +17486,7 @@ swissfuneralholding.ch
 swissfunerals.ch
 swissfunghini.ch
 swissfungi.ch
+swissfunk.ch
 swissfunkart.ch
 swissfunkers.ch
 swissfunleague.ch
@@ -17607,6 +17637,7 @@ swissgastrojobs.ch
 swissgastronomie.ch
 swissgastronomy.ch
 swissgastronomydays.ch
+swissgastropos.ch
 swissgastrosolutions.ch
 swissgastroventures.ch
 swissgate.ch
@@ -17784,7 +17815,6 @@ swissglamour.ch
 swissglamp.ch
 swissglamping.ch
 swissglampinn.ch
-swissglamstore.ch
 swissglanz.ch
 swissglanzgarage.ch
 swissglas.ch
@@ -17839,6 +17869,7 @@ swissglobalmobilityconference.ch
 swissglobalmoving.ch
 swissglobalmusic.ch
 swissglobalpharma.ch
+swissglobalprojects.ch
 swissglobalrelations.ch
 swissglobalrelief.ch
 swissglobalsa.ch
@@ -18187,6 +18218,7 @@ swissgrowshop.ch
 swissgrowtechnis.ch
 swissgrowth.ch
 swissgrowthacademy.ch
+swissgrowthalpha.ch
 swissgrowthengine.ch
 swissgrowthhacker.ch
 swissgrowthlab.ch
@@ -18240,6 +18272,7 @@ swissgut.ch
 swissgutschein.ch
 swissgutscheine.ch
 swissgwm.ch
+swissgxpmedia.ch
 swissgym.ch
 swissgymcoaches.ch
 swissgymnasium.ch
@@ -18448,6 +18481,7 @@ swisshealthexcellencealliance.ch
 swisshealthgroup.ch
 swisshealthguide.ch
 swisshealthhub.ch
+swisshealthindex.ch
 swisshealthinnovation.ch
 swisshealthinsurance.ch
 swisshealthjobs.ch
@@ -18697,7 +18731,6 @@ swissholidays.ch
 swissholidaysapartment.ch
 swissholidayservices.ch
 swissholidaystars.ch
-swissholistic.ch
 swissholisticbeauty.ch
 swissholisticconcepts.ch
 swissholistics.ch
@@ -18710,6 +18743,7 @@ swissholz.ch
 swissholzbaupower.ch
 swissholzpower.ch
 swissholzshop.ch
+swisshom.ch
 swisshome-hc.ch
 swisshome-interior.ch
 swisshome-services.ch
@@ -18788,7 +18822,6 @@ swisshorizon.ch
 swisshorizonfenetres.ch
 swisshorizongroup.ch
 swisshorizonprestige.ch
-swisshorizons.ch
 swisshorizonsafari.ch
 swisshorizontrading.ch
 swisshorizontravel.ch
@@ -18867,12 +18900,14 @@ swisshotels.ch
 swisshotelsdata.ch
 swisshotelsdirectory.ch
 swisshotelsupply.ch
+swisshoteltransfer.ch
 swisshotfondue.ch
 swisshotline.ch
 swisshotpot.ch
 swisshotsauce.ch
 swisshotsauceexpo.ch
 swisshotspots.ch
+swisshour.ch
 swisshouse-aerolux.ch
 swisshouse-simbabwe.ch
 swisshouse.ch
@@ -18898,6 +18933,7 @@ swisshousesale.ch
 swisshousespirits.ch
 swisshousetechnik.ch
 swisshousing.ch
+swisshousingdesk.ch
 swisshow.ch
 swisshpa.ch
 swisshq.ch
@@ -18950,6 +18986,7 @@ swisshustler.ch
 swisshut.ch
 swisshutless.ch
 swisshutlessracing.ch
+swisshutte.ch
 swisshuuschuchi.ch
 swisshvac.ch
 swisshw.ch
@@ -18972,6 +19009,7 @@ swisshydroxygen.ch
 swisshygiene.ch
 swisshygienesolutions.ch
 swisshygienics.ch
+swisshyp.ch
 swisshype.ch
 swisshyperbaric.ch
 swisshypertec-shop.ch
@@ -19013,10 +19051,12 @@ swissic.ch
 swissica.ch
 swissicap.ch
 swissicapital.ch
+swissice.ch
 swissiceacademy.ch
 swissiceatelier.ch
 swissicebank.ch
 swissicebath.ch
+swissicebox.ch
 swissicecap.ch
 swissiceclub.ch
 swissicecoin.ch
@@ -19123,7 +19163,6 @@ swissimmersive.ch
 swissimmersivesolutions.ch
 swissimmigration-consulting.ch
 swissimmigration.ch
-swissimmigrationdesk.ch
 swissimmigrationjournal.ch
 swissimmigrationpro.ch
 swissimmigrationsolutions.ch
@@ -19437,6 +19476,8 @@ swissinsurancestart.ch
 swissinsuranceunion.ch
 swissinsurers.ch
 swissinsurevolutionpartners.ch
+swissinsurtech.ch
+swissinsurtechgroup.ch
 swissinsushi.ch
 swissint.ch
 swissintec.ch
@@ -19494,7 +19535,6 @@ swissinternationaltradeacademy.ch
 swissinternet.ch
 swissinternetsecurityalliance.ch
 swissinterns.ch
-swissinterpreter.ch
 swissinterpreters.ch
 swissinterpreting.ch
 swissinterpro.ch
@@ -19557,6 +19597,7 @@ swissinvestorsdubai.ch
 swissinvestorsummit.ch
 swissinvestplan.ch
 swissinvestrade.ch
+swissinvitation.ch
 swissinvoice-generator.ch
 swissinvoice.ch
 swissinx.ch
@@ -19845,6 +19886,7 @@ swisskalk-immobilien.ch
 swisskalk.ch
 swisskalkmagnet.ch
 swisskalkmobile.ch
+swisskalyna.ch
 swisskam.ch
 swisskamel.ch
 swisskamper.ch
@@ -19928,7 +19970,6 @@ swisskeysolution.ch
 swisskeysolutions.ch
 swisskeystore.ch
 swisskh.ch
-swisski-activity.ch
 swisski.ch
 swisskick.ch
 swisskickbox.ch
@@ -19947,6 +19988,7 @@ swisskidshotel.ch
 swisskidshotels.ch
 swisskidsjourney.ch
 swisskidslife.ch
+swisskidsphilarmony.ch
 swisskidsrun.ch
 swisskidssafety.ch
 swisskidstennis.ch
@@ -20111,6 +20153,7 @@ swisskrono.ch
 swisskronogroup.ch
 swisskross.ch
 swisskryo.ch
+swisskrypt.ch
 swisskrypto.ch
 swissksubiotech.ch
 swisskubb.ch
@@ -20229,7 +20272,6 @@ swisslandgroup.ch
 swisslanding.ch
 swisslandlease.ch
 swisslandmark.ch
-swisslando.ch
 swisslandsa.ch
 swisslandscape.ch
 swisslandy.ch
@@ -20283,6 +20325,7 @@ swisslaundry.ch
 swisslaundryservice.ch
 swisslavori.ch
 swisslavoro.ch
+swisslaw-ai.ch
 swisslaw-tv.ch
 swisslaw.ch
 swisslaw2go.ch
@@ -20484,6 +20527,7 @@ swissless.ch
 swisslete.ch
 swissletic.ch
 swissletics.ch
+swissletterbox.ch
 swissletters.ch
 swisslevel.ch
 swissleverage.ch
@@ -20576,7 +20620,6 @@ swisslifebox.ch
 swisslifebrannhof.ch
 swisslifecare.ch
 swisslifechampion.ch
-swisslifeclinics.ch
 swisslifecompass.ch
 swisslifecyclemanagement.ch
 swisslifedirect.ch
@@ -20590,6 +20633,7 @@ swisslifenetwork.ch
 swisslifepensionservices.ch
 swisslifeplus.ch
 swisslifepower.ch
+swissliferp.ch
 swisslifes.ch
 swisslifesavingtrophy.ch
 swisslifesci.ch
@@ -20725,7 +20769,9 @@ swisslitigation.ch
 swisslitigator.ch
 swisslitigators.ch
 swisslittlegreenhouse.ch
+swissliv.ch
 swisslive.ch
+swisslive24.ch
 swissliveauction.ch
 swissliveband.ch
 swisslivecam.ch
@@ -21230,6 +21276,7 @@ swissmanufactures.ch
 swissmanufacturing.ch
 swissmanufacturinghub.ch
 swissmap.ch
+swissmap3d.ch
 swissmapai.ch
 swissmapant.ch
 swissmapper.ch
@@ -21240,7 +21287,6 @@ swissmarathon.ch
 swissmarathonclub.ch
 swissmarathonis.ch
 swissmarathonrunners.ch
-swissmaravie.ch
 swissmarble.ch
 swissmarc.ch
 swissmarcap.ch
@@ -21334,6 +21380,7 @@ swissmarketrise.ch
 swissmarketselection.ch
 swissmarketsolutions.ch
 swissmarketways.ch
+swissmarking.ch
 swissmarko.ch
 swissmarks.ch
 swissmarksmen.ch
@@ -21389,7 +21436,6 @@ swissmastersathletics.ch
 swissmastersrun.ch
 swissmastersrunning.ch
 swissmastery.ch
-swissmatch.ch
 swissmatcha.ch
 swissmatchgroup.ch
 swissmatchraceteam.ch
@@ -21423,6 +21469,7 @@ swissmcmedicalcenter.ch
 swissmcp.ch
 swissmd.ch
 swissmdf.ch
+swissmdm.ch
 swissmdr.ch
 swissmds.ch
 swissme.ch
@@ -21447,6 +21494,7 @@ swissmechatronics.ch
 swissmeclic.ch
 swissmectools.ch
 swissmed-24.ch
+swissmed-ai.ch
 swissmed-connection.ch
 swissmed-consulting.ch
 swissmed-hair.ch
@@ -21863,7 +21911,6 @@ swissmiceawards.ch
 swissmick.ch
 swissmico.ch
 swissmicro.ch
-swissmicroarch.ch
 swissmicrobiology.ch
 swissmicrobiome.ch
 swissmicrocredentials.ch
@@ -22101,6 +22148,7 @@ swissmoneyexplorer.ch
 swissmoneyformula.ch
 swissmoneyguide.ch
 swissmoneyholding.ch
+swissmoneylab.ch
 swissmoneymap.ch
 swissmoneyparfum.ch
 swissmoneypenny.ch
@@ -22143,7 +22191,6 @@ swissmoonwalk.ch
 swissmoonwood.ch
 swissmoose.ch
 swissmootcourt.ch
-swissmop.ch
 swissmopar.ch
 swissmor.ch
 swissmorel.ch
@@ -22240,6 +22287,7 @@ swissmountaindome.ch
 swissmountaineers.ch
 swissmountainexpress.ch
 swissmountainfestung.ch
+swissmountainfishing.ch
 swissmountainforge.ch
 swissmountainfun.ch
 swissmountaingastro.ch
@@ -22603,8 +22651,6 @@ swissnethosting.ch
 swissnetid.ch
 swissnetimmo.ch
 swissnetinc.ch
-swissnetinfluence.ch
-swissnetix.ch
 swissnetizen.ch
 swissnetlife.ch
 swissnetmedia.ch
@@ -22680,6 +22726,7 @@ swissnewsnow.ch
 swissnewspaper.ch
 swissnewsradar.ch
 swissnewsroom.ch
+swissnewstart.ch
 swissnewstoday.ch
 swissnewswire.ch
 swissnex-sf.ch
@@ -22789,6 +22836,7 @@ swissnotaries.ch
 swissnotary.ch
 swissnote.ch
 swissnotes.ch
+swissnou.ch
 swissnova-connexion.ch
 swissnova-entreprises.ch
 swissnova-sarl.ch
@@ -22888,8 +22936,6 @@ swissobjectservice.ch
 swissobjekt.ch
 swissoboeband.ch
 swissobserver.ch
-swissobsession.ch
-swissobsessions.ch
 swissobst.ch
 swissobstacleacademy.ch
 swissoc.ch
@@ -23217,7 +23263,6 @@ swissorganics.ch
 swissorient.ch
 swissorientalpartners.ch
 swissorientation.ch
-swissorienteering.ch
 swissorifice.ch
 swissorigami.ch
 swissorigin.ch
@@ -23673,6 +23718,7 @@ swisspension.ch
 swisspensionadvice.ch
 swisspensionadvisers.ch
 swisspensionadvisors.ch
+swisspensionassistance.ch
 swisspensioncalculator.ch
 swisspensionclub.ch
 swisspensionconsulting.ch
@@ -23723,6 +23769,8 @@ swissperfume.ch
 swissperfumes.ch
 swissperfusion.ch
 swissperga.ch
+swisspergola.ch
+swissperia.ch
 swissperience.ch
 swissperiences.ch
 swissperinat.ch
@@ -23772,6 +23820,8 @@ swisspetrangers.ch
 swisspetro.ch
 swisspetroleumhq.ch
 swisspets.ch
+swisspetscompagny.ch
+swisspetscompany.ch
 swisspetshipping.ch
 swisspetshop.ch
 swisspetsitter.ch
@@ -23798,6 +23848,7 @@ swisspharmaag.ch
 swisspharmacan.ch
 swisspharmacert.ch
 swisspharmachain.ch
+swisspharmacloud.ch
 swisspharmaco.ch
 swisspharmacycosmeceuticals.ch
 swisspharmacycosmetics.ch
@@ -23847,6 +23898,7 @@ swissphosphor.ch
 swissphoto-shop.ch
 swissphoto.ch
 swissphoto77.ch
+swissphotoandfilm.ch
 swissphotoart.ch
 swissphotoaward.ch
 swissphotoawards.ch
@@ -23957,6 +24009,7 @@ swisspins.ch
 swisspinsa.ch
 swisspioneers.ch
 swisspipe.ch
+swisspipeline.ch
 swisspipers.ch
 swisspipes.ch
 swisspipeshop.ch
@@ -24109,7 +24162,6 @@ swisspmuacademy.ch
 swisspmualliance.ch
 swisspn.ch
 swisspneu.ch
-swisspneumobile.ch
 swisspneus.ch
 swisspnp.ch
 swisspo.ch
@@ -24169,7 +24221,6 @@ swisspoletheatre.ch
 swisspolice-international.ch
 swisspolice.ch
 swisspoliceict.ch
-swisspolish.ch
 swisspolishblockchain.ch
 swisspolishbusiness.ch
 swisspolishinnovation.ch
@@ -24187,7 +24238,7 @@ swisspolyglot.ch
 swisspolymers.ch
 swisspolymerscluster.ch
 swisspolytechnik.ch
-swisspomme.ch
+swisspommy.ch
 swisspomogusto.ch
 swisspomperegistry.ch
 swisspomsky.ch
@@ -24611,6 +24662,7 @@ swissprivateselection.ch
 swissprivateservices.ch
 swissprivatestaff.ch
 swissprivatetour.ch
+swissprivatetours.ch
 swissprivatetraders.ch
 swissprivatetransfer.ch
 swissprivatevault.ch
@@ -24746,7 +24798,6 @@ swisspronet.ch
 swisspronutrition.ch
 swissproof.ch
 swissproortho.ch
-swissprop.ch
 swisspropai.ch
 swissproper.ch
 swissproperti.ch
@@ -25095,6 +25146,7 @@ swissquests.ch
 swissqueya.ch
 swissquickfood.ch
 swissquilt.ch
+swissquiss.ch
 swissquiz.ch
 swissquizz.ch
 swissquizzes.ch
@@ -25144,6 +25196,7 @@ swissrabeauty.ch
 swissrace-shop.ch
 swissrace.ch
 swissraceacademy.ch
+swissraceace.ch
 swissraceassociation.ch
 swissracecars.ch
 swissracecustoms-b2b.ch
@@ -25160,6 +25213,7 @@ swissracingcup.ch
 swissracingforfun.ch
 swissracinglab.ch
 swissracingmedia.ch
+swissracingsection.ch
 swissracingteam.ch
 swissrack.ch
 swissracket.ch
@@ -25201,6 +25255,7 @@ swissradioworld.ch
 swissraeumung.ch
 swissraeumungen.ch
 swissraffer.ch
+swissrafiki.ch
 swissraft-activity.ch
 swissraft.ch
 swissraftingfederation.ch
@@ -25256,7 +25311,6 @@ swissrallyproject.ch
 swissrallyteam.ch
 swissram.ch
 swissramesh.ch
-swissramp.ch
 swissran.ch
 swissranceas.ch
 swissranch.ch
@@ -25346,6 +25400,7 @@ swissrealestatetrade.ch
 swissrealfinance.ch
 swissrealimmoag.ch
 swissrealinvest.ch
+swissrealist.ch
 swissreality.ch
 swissrealmanagement.ch
 swissrealsitegroup.ch
@@ -25409,7 +25464,6 @@ swissreefer.ch
 swissreel.ch
 swissref.ch
 swissreference.ch
-swissrefine.ch
 swissreformer.ch
 swissrefoundation.ch
 swissreframe.ch
@@ -25454,6 +25508,7 @@ swissreha.ch
 swissrehab.ch
 swissrehabilitation.ch
 swissrehamed.ch
+swissrehasportcenter.ch
 swissrehateam.ch
 swissrehatechnik.ch
 swissrei.ch
@@ -25521,7 +25576,6 @@ swissrent.ch
 swissrent24.ch
 swissrentabike.ch
 swissrentacar.ch
-swissrentacargroupe.ch
 swissrental.ch
 swissrentals.ch
 swissrentandride.ch
@@ -25667,12 +25721,12 @@ swissrhinoplasty.ch
 swissrhythm.ch
 swissrhythmicgymnastics.ch
 swissri.ch
+swissriagom.ch
 swissrican.ch
 swissriconoscimento.ch
 swissride-sarl.ch
 swissride.ch
 swissride24.ch
-swissrideactivity.ch
 swissrideon.ch
 swissrider.ch
 swissriders.ch
@@ -25739,7 +25793,6 @@ swissroad-safety.ch
 swissroad.ch
 swissroadcaptain.ch
 swissroadcargo.ch
-swissroadmap.ch
 swissroadrider.ch
 swissroadrules.ch
 swissroads.ch
@@ -25801,9 +25854,9 @@ swissrolex.ch
 swissrolfer.ch
 swissrolfing.ch
 swissroll.ch
-swissrollator.ch
 swissroller.ch
 swissrollerbag.ch
+swissrollerclub.ch
 swissrollercoaster.ch
 swissrollerschool.ch
 swissrollingcampers.ch
@@ -25937,6 +25990,7 @@ swisssafetyfirst.ch
 swisssafevault.ch
 swisssafewallet.ch
 swisssafran.ch
+swisssai.ch
 swisssail.ch
 swisssailing.ch
 swisssailingcard.ch
@@ -26052,13 +26106,13 @@ swissscienceindustry.ch
 swisssciencemediacenter.ch
 swisssciencetoday.ch
 swisssciencetutors.ch
-swissscientificinstrument.ch
 swissscientificlab.ch
 swissscom-mobile.ch
 swissscom.ch
 swissscooter.ch
 swissscootershop.ch
 swissscoots.ch
+swissscope.ch
 swissscore.ch
 swissscores.ch
 swissscout.ch
@@ -26203,6 +26257,7 @@ swissshirts.ch
 swissshoe.ch
 swissshoecare.ch
 swissshoes.ch
+swissshooting-academy.ch
 swissshooting-competitions.ch
 swissshooting.ch
 swissshootingarmory.ch
@@ -26329,6 +26384,7 @@ swissskinsolution.ch
 swissskip.ch
 swissskipatrol.ch
 swissskipper.ch
+swissskiradar.ch
 swissskirental.ch
 swissskiroom.ch
 swissskisafari.ch
@@ -26336,6 +26392,7 @@ swissskischool.ch
 swissskischools.ch
 swissskischoolvillars.ch
 swissskiteacher.ch
+swissskitransfer.ch
 swissskogkatt.ch
 swissskulls.ch
 swissskulpturen.ch
@@ -26388,6 +26445,7 @@ swisssmartmobility.ch
 swisssmartpark.ch
 swisssmartphonerepair.ch
 swisssmartsoftwares.ch
+swisssmarttools.ch
 swisssmash.ch
 swisssmashcircuit.ch
 swisssmex.ch
@@ -26688,6 +26746,7 @@ swissstart.ch
 swissstarter.ch
 swissstarterpack.ch
 swissstarters.ch
+swissstartkit.ch
 swissstartmarketing.ch
 swissstartup.ch
 swissstartupassociation.ch
@@ -26786,6 +26845,7 @@ swisssubnet.ch
 swisssubpartners.ch
 swisssuccession.ch
 swisssugar.ch
+swisssugardaddy.ch
 swisssuite.ch
 swisssuites.ch
 swisssummer.ch
@@ -26942,6 +27002,7 @@ swisstales.ch
 swisstalesmasters.ch
 swisstalk-solutions.ch
 swisstalk.ch
+swisstalkapp.ch
 swisstalks.ch
 swisstallow.ch
 swisstallowbalm.ch
@@ -26980,6 +27041,7 @@ swisstaplabel.ch
 swisstaprun.ch
 swisstar-umzug.ch
 swisstar.ch
+swisstargetcrew.ch
 swisstargetprediction.ch
 swisstargets.ch
 swisstargetshooting.ch
@@ -26988,6 +27050,7 @@ swisstariffhub.ch
 swisstarmed.ch
 swisstarpv.ch
 swisstart.ch
+swisstartan.ch
 swisstarter.ch
 swisstartupjob.ch
 swisstartupjobs.ch
@@ -27030,6 +27093,7 @@ swisstaxeasy.ch
 swisstaxexpert.ch
 swisstaxexperts.ch
 swisstaxfile.ch
+swisstaxglobal.ch
 swisstaxgroup.ch
 swisstaxhelper.ch
 swisstaxi-aarau.ch
@@ -27084,6 +27148,7 @@ swisstcc.ch
 swisstcg-events.ch
 swisstcg.ch
 swisstcgbox.ch
+swisstcgevents.ch
 swisstcgforge.ch
 swisstcghorizon.ch
 swisstcgpilot.ch
@@ -27124,6 +27189,7 @@ swisstec-flachdach.ch
 swisstec-gmbh.ch
 swisstec-services.ch
 swisstec.ch
+swisstec24.ch
 swissteca.ch
 swisstecag.ch
 swisstecc.ch
@@ -27292,7 +27358,6 @@ swisstempfamily.ch
 swisstemplogistics.ch
 swisstemporary.ch
 swisstempowork.ch
-swisstemps.ch
 swisstemptraining.ch
 swisstemptrend.ch
 swisstemptrust.ch
@@ -27413,6 +27478,7 @@ swissthirst.ch
 swissthomas.ch
 swissthor.ch
 swissthoracicsurgery.ch
+swissthreatwatch.ch
 swissthrowdown.ch
 swissthunder.ch
 swissthyroid.ch
@@ -27552,6 +27618,7 @@ swisstoolbox.ch
 swisstoolmaker.ch
 swisstoolrent.ch
 swisstools.ch
+swisstoolslab.ch
 swisstoolsofempire.ch
 swisstoolz.ch
 swisstoons.ch
@@ -27622,7 +27689,6 @@ swisstourismaward.ch
 swisstourismawards.ch
 swisstourismheritage.ch
 swisstourismus.ch
-swisstouristik.ch
 swisstouristpass.ch
 swisstourmed.ch
 swisstournet.ch
@@ -27799,6 +27865,7 @@ swisstransfusion.ch
 swisstransgirls.ch
 swisstransgroup.ch
 swisstransit.ch
+swisstransition.ch
 swisstransitions.ch
 swisstransitlab.ch
 swisstranslate.ch
@@ -27839,7 +27906,6 @@ swisstravelcircle.ch
 swisstravelclub.ch
 swisstravelcommunicators.ch
 swisstravelcommunity.ch
-swisstravelcompanion.ch
 swisstravelday.ch
 swisstraveler.ch
 swisstravelers.ch
@@ -27874,7 +27940,6 @@ swisstraveltest.ch
 swisstraveltour.ch
 swisstraveltransfer.ch
 swisstraveltribe.ch
-swisstravelwritersclub.ch
 swisstraverse.ch
 swisstrawler.ch
 swisstrax.ch
@@ -27940,6 +28005,7 @@ swisstrips.ch
 swisstrix.ch
 swisstro.ch
 swisstroll.ch
+swisstrolleyplus.ch
 swisstrombonedays.ch
 swisstron.ch
 swisstronic-technologies.ch
@@ -28331,6 +28397,7 @@ swissvcfinance.ch
 swissvd.ch
 swissvdc.ch
 swissvdesk.ch
+swissve.ch
 swissvector.ch
 swissvectorproject.ch
 swissveeamguy.ch
@@ -28375,6 +28442,7 @@ swissvenue.ch
 swissveo.ch
 swissvera.ch
 swissveranda.ch
+swissverb.ch
 swissverdict.ch
 swissverein.ch
 swissvergleich.ch
@@ -28405,7 +28473,6 @@ swissvertrieb.ch
 swissvertriebs.ch
 swissverzeichnis.ch
 swissvespa.ch
-swissvest.ch
 swissvesto.ch
 swissvet.ch
 swissvetcare.ch
@@ -28494,9 +28561,11 @@ swissvirtualserver.ch
 swissvirtualtour.ch
 swissvis.ch
 swissvisa.ch
+swissvisaassistance.ch
 swissvisainfo.ch
 swissvisasolutions.ch
 swissvisceralsurgeons.ch
+swissviscoflex.ch
 swissvisibility.ch
 swissvisible.ch
 swissvisio.ch
@@ -28706,6 +28775,7 @@ swisswatcheshome.ch
 swisswatchesoutlet.ch
 swisswatchesparts.ch
 swisswatchface.ch
+swisswatchguide.ch
 swisswatchhome.ch
 swisswatchhorizon.ch
 swisswatchhub.ch
@@ -28723,7 +28793,6 @@ swisswatchregistery.ch
 swisswatchretail.ch
 swisswatchselection.ch
 swisswatchservices.ch
-swisswatchshop.ch
 swisswatchtech.ch
 swisswatchtechnology.ch
 swisswatchtime.ch
@@ -28733,7 +28802,6 @@ swisswatchtv.ch
 swisswatchvalley.ch
 swisswatchverification.ch
 swisswatchweek.ch
-swisswatchworld.ch
 swisswater-liner.ch
 swisswater.ch
 swisswater4you.ch
@@ -28806,6 +28874,7 @@ swissweb3jobs.ch
 swisswebacademy.ch
 swisswebagency.ch
 swisswebagentur.ch
+swisswebai.ch
 swisswebapps.ch
 swisswebart.ch
 swisswebartistry.ch
@@ -28909,7 +28978,6 @@ swissweldart.ch
 swisswelders.ch
 swisswelding.ch
 swissweldingfactory.ch
-swissweldingsolution.ch
 swissweldsolutions.ch
 swisswell.ch
 swisswellbeingconcierge.ch
@@ -29171,7 +29239,6 @@ swissworkconnect.ch
 swissworkelite.ch
 swissworker.ch
 swissworker24.ch
-swissworkers.ch
 swissworkers24.ch
 swissworkerslabel.ch
 swissworkflow.ch
@@ -29208,7 +29275,6 @@ swissworldstore.ch
 swissworldtaxi.ch
 swissworldtrade.ch
 swissworldwideinvestment.ch
-swissworship.ch
 swissworth.ch
 swissworx-security.ch
 swissworx-service.ch
@@ -29447,7 +29513,6 @@ switch-u.ch
 switch-up.ch
 switch-vibration.ch
 switch.ch
-switch2.ch
 switch2crypto.ch
 switch2eco.ch
 switch5.ch
@@ -29621,6 +29686,7 @@ switline.ch
 switlo.ch
 switmedia.ch
 switools.ch
+switop.ch
 switoy.ch
 switplus.ch
 switra.ch
@@ -29709,7 +29775,6 @@ switzerland-events.ch
 switzerland-excursions.ch
 switzerland-executive-protection.ch
 switzerland-executive.ch
-switzerland-expat.ch
 switzerland-experts.ch
 switzerland-explorer.ch
 switzerland-first-1291.ch
@@ -29871,6 +29936,7 @@ switzerlandactivities.ch
 switzerlandadventure.ch
 switzerlandai.ch
 switzerlandair.ch
+switzerlandairporttransfer.ch
 switzerlandallessauber.ch
 switzerlandalpine.ch
 switzerlandapartments.ch
@@ -30087,12 +30153,14 @@ switzerlandtourism.ch
 switzerlandtourismus.ch
 switzerlandtourist.ch
 switzerlandtouristcenter.ch
+switzerlandtours.ch
 switzerlandtov.ch
 switzerlandtrade.ch
 switzerlandtrades.ch
 switzerlandtrain.ch
 switzerlandtrains.ch
 switzerlandtransfers.ch
+switzerlandtransfers360.ch
 switzerlandtravel.ch
 switzerlandtravelacademy.ch
 switzerlandtravelcenter.ch
@@ -30592,7 +30660,6 @@ sworkshopcustom.ch
 sworm.ch
 sworntranslate.ch
 sworp.ch
-swortec.ch
 sworx.ch
 swos.ch
 swosco.ch
@@ -30638,7 +30705,6 @@ swpg.ch
 swphoto.ch
 swphotography.ch
 swphotos.ch
-swpi.ch
 swpic.ch
 swpp.ch
 swpr.ch
@@ -30804,6 +30870,8 @@ swte.ch
 swtec.ch
 swtech.ch
 swtelecom.ch
+swtextildruck.ch
+swtextilvertrieb.ch
 swtf.ch
 swtg.ch
 swtgmbh.ch
@@ -30851,7 +30919,6 @@ swws.ch
 swwv.ch
 swww.ch
 swwwiss.ch
-swwyw.ch
 swx-test.ch
 swx.ch
 swxdev.ch
@@ -30873,6 +30940,7 @@ swynoo.ch
 swypay.ch
 swypchat.ch
 swype.ch
+swypebus.ch
 swypechat.ch
 swypee.ch
 swypeeyallo.ch

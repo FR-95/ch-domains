@@ -7,7 +7,6 @@ nt-concepts.ch
 nt-consulting.ch
 nt-cutter.ch
 nt-digital.ch
-nt-engineering.ch
 nt-flachdach.ch
 nt-gipsermaler.ch
 nt-gmbh.ch
@@ -36,6 +35,7 @@ nt7.ch
 ntaimplant.ch
 ntalk.ch
 ntallemann.ch
+ntam.ch
 ntana.ch
 ntarerushatsi.ch
 ntaudio.ch
@@ -165,6 +165,7 @@ ntkclub.ch
 ntkd.ch
 ntkd24.ch
 ntl.ch
+ntlabs.ch
 ntls.ch
 ntlwy.ch
 ntm-coaching.ch
@@ -186,7 +187,6 @@ ntnettoyages.ch
 ntnetwork.ch
 ntnhouse.ch
 ntnk.ch
-ntnmodels.ch
 ntnn.ch
 ntnphotonics.ch
 ntnprogroup.ch

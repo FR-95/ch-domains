@@ -3,6 +3,7 @@ jf-art.ch
 jf-audio.ch
 jf-automobiles.ch
 jf-bau.ch
+jf-beauty.ch
 jf-box.ch
 jf-capital.ch
 jf-coaching.ch
@@ -87,6 +88,7 @@ jfbs.ch
 jfbsa.ch
 jfbuem.ch
 jfbxu.ch
+jfc-app.ch
 jfc-design.ch
 jfc-europe.ch
 jfc-online.ch
@@ -101,6 +103,7 @@ jfcgroup.ch
 jfcharmillot-transport.ch
 jfcharriere.ch
 jfcinema.ch
+jfclement.ch
 jfclimat.ch
 jfcloud.ch
 jfco.ch
@@ -166,6 +169,7 @@ jfhirsbrunner.ch
 jfhuguelet.ch
 jfi.ch
 jfilli.ch
+jfinance.ch
 jfinder.ch
 jfink.ch
 jfis.ch
@@ -247,6 +251,7 @@ jfoberwallis.ch
 jfoehn.ch
 jfolke.ch
 jfontana.ch
+jfontes.ch
 jfor.ch
 jforex.ch
 jforjoy.ch
@@ -400,7 +405,6 @@ jfwu.ch
 jfwv.ch
 jfwyrsch.ch
 jfwz.ch
-jfx.ch
 jfxrp.ch
 jfy.ch
 jfz-building.ch

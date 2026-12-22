@@ -2,6 +2,7 @@ sd-aerzte.ch
 sd-agrar.ch
 sd-app.ch
 sd-arzier-le-muids.ch
+sd-aufbereitung.ch
 sd-automobile.ch
 sd-bauservice.ch
 sd-be.ch
@@ -17,6 +18,7 @@ sd-coiffure.ch
 sd-conseils.ch
 sd-consulting.ch
 sd-corsier.ch
+sd-creative.ch
 sd-credit.ch
 sd-dental.ch
 sd-design.ch
@@ -94,6 +96,7 @@ sd-studio.ch
 sd-suisse.ch
 sd-support.ch
 sd-systemgruppe.ch
+sd-team.ch
 sd-tools.ch
 sd-travel.ch
 sd-treuhand.ch
@@ -364,7 +367,6 @@ sdgastrogmbh.ch
 sdgeneve.ch
 sdgeruestbau.ch
 sdgexperience.ch
-sdggroup.ch
 sdgholding.ch
 sdgipser.ch
 sdgital2030-input.ch
@@ -484,6 +486,7 @@ sdisjuravaudois.ch
 sdisjv.ch
 sdismorget.ch
 sdisnv.ch
+sdisnvf4.ch
 sdisol.ch
 sdisolazioni.ch
 sdispe.ch
@@ -613,7 +616,6 @@ sdninvestment.ch
 sdnl.ch
 sdns.ch
 sdntt.ch
-sdo-group.ch
 sdo-rheintal.ch
 sdo-solutions.ch
 sdo.ch
@@ -670,6 +672,7 @@ sdr-datarecovery.ch
 sdr-jegenstorf.ch
 sdr-peinture.ch
 sdr-platrerie-peinture.ch
+sdr-renovation.ch
 sdr-romainmotier.ch
 sdr-web.ch
 sdr.ch
@@ -730,7 +733,6 @@ sds-water.ch
 sds.ch
 sds2018.ch
 sds2019.ch
-sds2020.ch
 sds2022.ch
 sds2023.ch
 sds2024.ch

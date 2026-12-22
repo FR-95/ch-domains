@@ -292,6 +292,7 @@ vacancier.ch
 vacanciers.ch
 vacancies.ch
 vacancy.ch
+vacancygauge.ch
 vacando.ch
 vacans.ch
 vacansa.ch
@@ -647,6 +648,7 @@ vademecum-infektiologie.ch
 vademecum.ch
 vademekum.ch
 vadenuzzo.ch
+vadeo.ch
 vader.ch
 vadera.ch
 vaderetropatriarcas.ch
@@ -696,6 +698,7 @@ vadoetorno.ch
 vadoli.ch
 vadoliteratur.ch
 vador.ch
+vadors.ch
 vados.ch
 vadosano-physio.ch
 vadosano.ch
@@ -704,6 +707,7 @@ vadra.ch
 vadret-consulting.ch
 vadret-pilze.ch
 vadret.ch
+vadrex.ch
 vadria.ch
 vadrouille.ch
 vadrouilles.ch
@@ -717,7 +721,6 @@ vaduzadvisory.ch
 vaduzer-hotel.ch
 vadvuc.ch
 vadymkolle.ch
-vadymsbcollection.ch
 vadypro.ch
 vadz.ch
 vae-design.ch
@@ -733,6 +736,8 @@ vaei.ch
 vaeis.ch
 vaekst.ch
 vaekstbank.ch
+vaekstfonds.ch
+vaekstfund.ch
 vaekstholding.ch
 vaekstholdings.ch
 vaekstkapital.ch
@@ -1033,6 +1038,7 @@ vaia-awareness.ch
 vaia-beauty.ch
 vaia.ch
 vaiacon.ch
+vaiaimmo.ch
 vaiakaruna.ch
 vaiamo-shop.ch
 vaiamoag.ch
@@ -1064,6 +1070,7 @@ vaidoro-ag.ch
 vaidoro.ch
 vaidra.ch
 vaidrina.ch
+vaidrive.ch
 vaids.ch
 vaidum.ch
 vaidy.ch
@@ -1220,6 +1227,7 @@ vakiki.ch
 vakil.ch
 vakilspremedia.ch
 vakizelten.ch
+vakk.ch
 vakko.ch
 vakkosa.ch
 vakna.ch
@@ -1270,6 +1278,7 @@ vakuumbrandau.ch
 vakuumbrecher.ch
 vakuumbremse.ch
 vakuumdaemmung.ch
+vakuumedelweiss.ch
 vakuumentgaser.ch
 vakuumentgasung.ch
 vakuumfeinguss.ch
@@ -1318,6 +1327,7 @@ vakw.ch
 vakzine.ch
 val-ag.ch
 val-ai.ch
+val-alpine.ch
 val-b.ch
 val-bavona.ch
 val-bern.ch
@@ -1417,6 +1427,7 @@ val-orthocenter.ch
 val-osteo.ch
 val-poschiavo.ch
 val-prino.ch
+val-pro.ch
 val-promo.ch
 val-promotion.ch
 val-properties.ch
@@ -1445,6 +1456,7 @@ val3d.ch
 vala-innen-architektur.ch
 vala-innenarchitektur.ch
 vala.ch
+valaa.ch
 valab.ch
 valabg.ch
 valac.ch
@@ -1528,7 +1540,6 @@ valais-events.ch
 valais-excellence.ch
 valais-experience.ch
 valais-fiduciaire.ch
-valais-finest.ch
 valais-gold.ch
 valais-homes.ch
 valais-homeservices.ch
@@ -1631,7 +1642,6 @@ valais-velo-tour.ch
 valais-velotour.ch
 valais-ventures.ch
 valais-verl.ch
-valais-veterinaire.ch
 valais-vin.ch
 valais-voyage.ch
 valais-vtc.ch
@@ -1737,7 +1747,6 @@ valaisfestival.ch
 valaisfiduciaire.ch
 valaisfilmcommission.ch
 valaisfilms.ch
-valaisfinest.ch
 valaisfleetcare.ch
 valaisfleurs.ch
 valaisflyacademy.ch
@@ -1802,6 +1811,7 @@ valaisnetgroup.ch
 valaisnotaire.ch
 valaisoenotourisme.ch
 valaisolive.ch
+valaisone.ch
 valaisonline.ch
 valaisoutdoor.ch
 valaispano.ch
@@ -1820,6 +1830,7 @@ valaisphysio.ch
 valaisphysique.ch
 valaisplaisir.ch
 valaisplaisirs.ch
+valaispreneur.ch
 valaisprestigemecanique.ch
 valaisprestigetransport.ch
 valaisprime.ch
@@ -1911,10 +1922,10 @@ valandy.ch
 valanghe.ch
 valangin.ch
 valangin24.ch
-valangines19.ch
 valango.ch
 valanir.ch
 valannonces.ch
+valano.ch
 valantas.ch
 valante.ch
 valantic-cx.ch
@@ -1929,6 +1940,7 @@ valapex.ch
 valaquenta.ch
 valar.ch
 valara-board.ch
+valare.ch
 valarea.ch
 valarezo.ch
 valaria.ch
@@ -1988,6 +2000,7 @@ valbellabiobeef.ch
 valbellaferien.ch
 valbellainn.ch
 valbellaresort.ch
+valben.ch
 valbenazine.ch
 valbenne.ch
 valbeton.ch
@@ -2248,9 +2261,11 @@ valdorz.ch
 valdovital.ch
 valdoxan.ch
 valdr.ch
+valdra.ch
 valdrane.ch
 valdraus.ch
 valdreh.ch
+valdren.ch
 valdret.ch
 valdrift.ch
 valdrin.ch
@@ -2346,6 +2361,7 @@ valemcaf.ch
 valemedica.ch
 valemino.ch
 valemis.ch
+valemodo.ch
 valemont.ch
 valemusic.ch
 valen.ch
@@ -2466,6 +2482,7 @@ valentin-roth.ch
 valentin-rueegg.ch
 valentin-schild.ch
 valentin-schwarz.ch
+valentin-steiner.ch
 valentin-tools.ch
 valentin-trentin.ch
 valentin-vinoteca.ch
@@ -2526,6 +2543,7 @@ valentinacruz.ch
 valentinacurina.ch
 valentinadellasanta.ch
 valentinadenz.ch
+valentinadizerens.ch
 valentinadsora.ch
 valentinaegiacomo.ch
 valentinaengelmann.ch
@@ -2720,6 +2738,7 @@ valentino-gastronomie.ch
 valentino-panico.ch
 valentino-pizza-pasta.ch
 valentino-pizzakurier.ch
+valentino-salon.ch
 valentino-solutions.ch
 valentino-sorpresi.ch
 valentino-storen.ch
@@ -2779,6 +2798,7 @@ valentinsoldo.ch
 valentinspahr.ch
 valentinspinnler.ch
 valentinstag.ch
+valentinsteiner.ch
 valentinstocker.ch
 valentinstuder.ch
 valentinsurber.ch
@@ -2973,9 +2993,6 @@ valerie-maes.ch
 valerie-massage.ch
 valerie-morisod.ch
 valerie-nanchen.ch
-valerie-naturo.ch
-valerie-naturopathe.ch
-valerie-naturopathie.ch
 valerie-nusbaumer.ch
 valerie-piller-carrard.ch
 valerie-preenbulle.ch
@@ -3137,6 +3154,7 @@ valerionursing.ch
 valerioromeo-webdesign.ch
 valeriorum.ch
 valeriosalvetti.ch
+valerioscharer.ch
 valeriq.ch
 valeris-academy.ch
 valeris-healthandfitness.ch
@@ -3232,6 +3250,7 @@ valetscha.ch
 valetshuttle.ch
 valetta.ch
 valettas.ch
+valette-automobiles.ch
 valette-plus.ch
 valette.ch
 valetti.ch
@@ -3418,12 +3437,12 @@ valguardcollective.ch
 valguarnera.ch
 valhabitat.ch
 valhabitation.ch
-valhaenger.ch
 valhalgroup.ch
 valhalla-bar-basel.ch
 valhalla-bar.ch
 valhalla-basel.ch
 valhalla-darters.ch
+valhalla-layers.ch
 valhalla-steel.ch
 valhalla-tigers.ch
 valhalla.ch
@@ -3762,7 +3781,6 @@ valises-etanches.ch
 valises.ch
 valisesetanches.ch
 valisezen.ch
-valishare.ch
 valisichera.ch
 valisnussbrennerei.ch
 valiso.ch
@@ -4026,6 +4044,7 @@ valley-smokery.ch
 valley-station.ch
 valley-vibes.ch
 valley.ch
+valleyart.ch
 valleybasehouse.ch
 valleychristian.ch
 valleyfarm.ch
@@ -4060,7 +4079,6 @@ valli.ch
 valliammai.ch
 vallian.ch
 valliance.ch
-vallianttx.ch
 vallicustom.ch
 vallidelnatisone.ch
 vallier.ch
@@ -4115,6 +4133,7 @@ vallonnette.ch
 vallons-choppers.ch
 vallons-humberts.ch
 vallonscar.ch
+vallonspaces.ch
 vallonventures.ch
 vallora.ch
 vallorbe-tourisme.ch
@@ -4339,6 +4358,7 @@ valora-hauspflege.ch
 valora-immo.ch
 valora-lernende.ch
 valora-office.ch
+valora-partners.ch
 valora-richterswil.ch
 valora-varis.ch
 valora.ch
@@ -4352,7 +4372,6 @@ valoram.ch
 valoramotorcleaning.ch
 valorant.ch
 valorantesports.ch
-valorantiquite.ch
 valorantleague.ch
 valorapressandbooks.ch
 valoraretail.ch
@@ -4555,6 +4574,7 @@ valpeinture.ch
 valpellets.ch
 valper.ch
 valperca.ch
+valperia-renovation.ch
 valpes.ch
 valpex.ch
 valphabet-service.ch
@@ -4742,6 +4762,7 @@ valsol.ch
 valsole.ch
 valsoleil.ch
 valsols.ch
+valsora.ch
 valsorey.ch
 valsorim.ch
 valsot-ref.ch
@@ -4783,6 +4804,7 @@ valtaccompagne.ch
 valtaco.ch
 valtania.ch
 valtaris.ch
+valtaro.ch
 valtax.ch
 valtaxa.ch
 valtaxi.ch
@@ -4819,6 +4841,7 @@ valticate.ch
 valtienne.ch
 valtier.ch
 valtierco.ch
+valtierconcierge.ch
 valtigo.ch
 valtinfluetsch.ch
 valtinsu.ch
@@ -4826,6 +4849,7 @@ valtio.ch
 valtis-generale.ch
 valtis.ch
 valtislaser.ch
+valtisservices.ch
 valtitudemedia.ch
 valtiva.ch
 valtman.ch
@@ -4846,12 +4870,11 @@ valtosa.ch
 valtous-bikes.ch
 valtra.ch
 valtraiteur.ch
+valtrame.ch
 valtrans.ch
 valtransfer.ch
 valtraversabsinthe.ch
 valtrev.ch
-valtrevia-ai.ch
-valtrevia.ch
 valtreviaai.ch
 valtria.ch
 valtriqueut.ch
@@ -4988,6 +5011,7 @@ valuebase.ch
 valuebased.ch
 valuebasedlogistic.ch
 valuebasedlogistics.ch
+valueben.ch
 valuebi.ch
 valueboard.ch
 valueboarding.ch
@@ -5150,7 +5174,6 @@ valuestate.ch
 valuestream.ch
 valuestreameurope.ch
 valuestreameuropemanagement.ch
-valuesunite.ch
 valuesustain.ch
 valuetalker.ch
 valuetalks.ch
@@ -5168,6 +5191,7 @@ valuetracker.ch
 valuetrade.ch
 valuetrans.ch
 valuetreff.ch
+valuetude.ch
 valueup-hub.ch
 valueup.ch
 valueuphub.ch
@@ -5441,6 +5465,7 @@ vamos-shoes.ch
 vamos.ch
 vamosabailar.ch
 vamoscasar.ch
+vamosconsabor.ch
 vamoser.ch
 vamosfilm.ch
 vamosfilms.ch
@@ -5620,6 +5645,7 @@ vanakkamaargau.ch
 vanalphen.ch
 vanaltena.ch
 vanaluna.ch
+vanamericana.ch
 vanameyde.ch
 vanami.ch
 vanamigo.ch
@@ -5966,6 +5992,7 @@ vandoren.ch
 vandorp.ch
 vandort.ch
 vandox.ch
+vandra.ch
 vandrade.ch
 vandre.ch
 vandrelyst.ch
@@ -6115,6 +6142,7 @@ vanessaboppart.ch
 vanessaboth.ch
 vanessabrazil.ch
 vanessabuechel.ch
+vanessabuffato.ch
 vanessacavigelli.ch
 vanessacheyenne.ch
 vanessachristahuwiler.ch
@@ -6160,7 +6188,6 @@ vanessakaufmann.ch
 vanessakeel.ch
 vanessakiefer.ch
 vanessakine.ch
-vanessakreativdesign.ch
 vanessakunz-tierenergetik.ch
 vanessakunz.ch
 vanessalandolt.ch
@@ -6312,6 +6339,7 @@ vangogh-exhibition.ch
 vangogh-immersiv.ch
 vangogh.ch
 vangoghlausanne.ch
+vangoghlugano.ch
 vangoghnautic.ch
 vangoghnautical.ch
 vangold.ch
@@ -6721,7 +6749,6 @@ vannevarlabs.ch
 vanni.ch
 vannier.ch
 vannieuwkoop.ch
-vannigianinazzi.ch
 vannijen.ch
 vannimmo.ch
 vannin.ch
@@ -6734,7 +6761,6 @@ vanniyan.ch
 vannod.ch
 vannoni.ch
 vannotti.ch
-vannow.ch
 vannoy.ch
 vanntura.ch
 vannu.ch
@@ -6825,6 +6851,7 @@ vanride.ch
 vanrietschoten.ch
 vanrijn.ch
 vanrijswijk.ch
+vanro.ch
 vanrocket.ch
 vanrol.ch
 vanrooden.ch
@@ -6895,7 +6922,6 @@ vanstyle.ch
 vanstyles.ch
 vanstyling.ch
 vansummeren.ch
-vanswarpedtour.ch
 vanswigchem.ch
 vanswiss.ch
 vanswoll.ch
@@ -6952,6 +6978,7 @@ vantageadvisory.ch
 vantagecars.ch
 vantageconsultancy.ch
 vantageconsulting.ch
+vantagecore.ch
 vantagedatacenter.ch
 vantagedatacenters.ch
 vantagedesign.ch
@@ -7061,8 +7088,11 @@ vantom.ch
 vantopia.ch
 vantor-bau.ch
 vantor.ch
+vantora-luzern.ch
+vantora-partner.ch
 vantora.ch
 vantordanis.ch
+vantore.ch
 vantorias.ch
 vantorsecurity.ch
 vantosh.ch
@@ -7312,7 +7342,6 @@ vapec.ch
 vapecase.ch
 vapecbd.ch
 vapecellardistribution.ch
-vapecloud.ch
 vapeclouds.ch
 vapeclub-triton.ch
 vapeclub.ch
@@ -7498,7 +7527,6 @@ vaplogpro.ch
 vapme.ch
 vapnet.ch
 vapo-cigarette-electronique.ch
-vapo-clean.ch
 vapo-clope.ch
 vapo-premium.ch
 vapo.ch
@@ -7528,6 +7556,7 @@ vaporflavour.ch
 vaporiamore.ch
 vaporio.ch
 vaporis.ch
+vaporisation.ch
 vaporisator.ch
 vaporiser.ch
 vaporize.ch
@@ -7549,6 +7578,7 @@ vaporsmoothing.ch
 vaporspirit.ch
 vaporstar-schweiz.ch
 vaportek.ch
+vaporwave.ch
 vaporworld.ch
 vapos.ch
 vaposect.ch
@@ -7624,6 +7654,7 @@ varadi-autopflege.ch
 varadidetailing.ch
 varadin.ch
 varadiv.ch
+varaexperiences.ch
 varafredo.ch
 varaint.ch
 varaljailaban.ch
@@ -8198,6 +8229,7 @@ variusflex.ch
 variusimpex.ch
 variussockel.ch
 variustech.ch
+variva.ch
 varivax.ch
 varivello.ch
 varivo.ch
@@ -8416,6 +8448,8 @@ vary-winterthur.ch
 vary.ch
 varyan-online.ch
 varyastarodubova.ch
+varyk-swiss.ch
+varyk.ch
 varyncasino.ch
 varyo.ch
 varyon.ch
@@ -8643,6 +8677,7 @@ vasilicopizza.ch
 vasiliki.ch
 vasilio.ch
 vasilis.ch
+vasilisa.ch
 vasiliu.ch
 vasiliy.ch
 vasilj.ch
@@ -8688,6 +8723,7 @@ vasolution.ch
 vasolutions.ch
 vasomotorsymptoms.ch
 vasone.ch
+vasoneli.ch
 vasoprime.ch
 vasoreisen.ch
 vasos.ch
@@ -8752,6 +8788,7 @@ vassilisvenizelos.ch
 vassin.ch
 vassistant.ch
 vasso.ch
+vasst.ch
 vasswerk.ch
 vassy.ch
 vast-sports.ch
@@ -8860,7 +8897,6 @@ vatan.ch
 vatandtax.ch
 vatandtaxprofessionals.ch
 vatanen.ch
-vatangame.ch
 vatangel.ch
 vatanicarrelages.ch
 vataniprestige.ch
@@ -9094,6 +9130,7 @@ vaud-construction.ch
 vaud-cyber.ch
 vaud-demain.ch
 vaud-demenagements.ch
+vaud-digitalisation.ch
 vaud-dj.ch
 vaud-docs.ch
 vaud-drone.ch
@@ -9107,6 +9144,7 @@ vaud-entrepreneurs.ch
 vaud-evasion.ch
 vaud-events.ch
 vaud-experience.ch
+vaud-experts.ch
 vaud-fiduciaire.ch
 vaud-fiduciaires.ch
 vaud-finance.ch
@@ -9151,7 +9189,6 @@ vaud-produits.ch
 vaud-promotion.ch
 vaud-rando.ch
 vaud-region.ch
-vaud-san.ch
 vaud-sante-beaute-forme-bien-etre-spa-soins-therapeutiques.ch
 vaud-scuba.ch
 vaud-soin-beaute.ch
@@ -9169,7 +9206,6 @@ vaud-terroirs.ch
 vaud-tour.ch
 vaud-unihockey.ch
 vaud-veranda.ch
-vaud-veterinaire.ch
 vaud-vins.ch
 vaud-voyages.ch
 vaud-vtc.ch
@@ -9242,6 +9278,7 @@ vaudevis.ch
 vaudex.ch
 vaudexelimination.ch
 vaudexperience.ch
+vaudexperts.ch
 vaudfamille.ch
 vaudfiduciaire.ch
 vaudfiduciaires.ch
@@ -9462,7 +9499,6 @@ vaultingevents-avenches.ch
 vaultingresults.ch
 vaultinum-kys.ch
 vaultinum.ch
-vaultiq.ch
 vaultique.ch
 vaultis.ch
 vaultix.ch
@@ -9535,6 +9571,7 @@ vautherin.ch
 vauthey-vogt.ch
 vauthey.ch
 vautheyag.ch
+vautheypartner.ch
 vautheytravaux.ch
 vauthier.ch
 vautid.ch
@@ -9663,8 +9700,11 @@ vaya-group.ch
 vaya-immobilien.ch
 vaya-products.ch
 vaya-resorts.ch
+vaya-schweiz.ch
 vaya-snacks.ch
 vaya-sthapan.ch
+vaya-suisse.ch
+vaya-swiss.ch
 vaya-yoga.ch
 vaya.ch
 vayaag.ch
@@ -9715,6 +9755,7 @@ vaylen.ch
 vayleno.ch
 vaylens.ch
 vaylo.ch
+vaylsatisfyinggames.ch
 vaymanart.ch
 vaymanphotography.ch
 vayn-recovery.ch
@@ -9722,6 +9763,7 @@ vayn.ch
 vaynach.ch
 vaynex.ch
 vaynie.ch
+vaynivo.ch
 vaynor.ch
 vaynore.ch
 vaynue.ch

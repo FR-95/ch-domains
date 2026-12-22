@@ -130,6 +130,7 @@ cb-stay.ch
 cb-stayplus.ch
 cb-stiftung.ch
 cb-storys.ch
+cb-systems.ch
 cb-team.ch
 cb-tech.ch
 cb-technik.ch
@@ -148,6 +149,7 @@ cb-vouchers.ch
 cb-wellcare.ch
 cb-wood-art.ch
 cb1.ch
+cb11.ch
 cb1100r.ch
 cb12.ch
 cb123.ch
@@ -184,6 +186,7 @@ cbaag.ch
 cbaas.ch
 cbabc.ch
 cbabern.ch
+cbac.ch
 cbacilieri.ch
 cbaconsulting.ch
 cbadvisory.ch
@@ -334,7 +337,6 @@ cbd-bio-shop.ch
 cbd-bluete.ch
 cbd-blueten-vergleich.ch
 cbd-bro.ch
-cbd-bros.ch
 cbd-by-design.ch
 cbd-cannabis.ch
 cbd-care.ch
@@ -356,6 +358,7 @@ cbd-exchange.ch
 cbd-fabrik.ch
 cbd-farmer.ch
 cbd-feetropfen.ch
+cbd-finder.ch
 cbd-flowers.ch
 cbd-food.ch
 cbd-frick.ch
@@ -518,7 +521,6 @@ cbdev.ch
 cbdevtest.ch
 cbdexport.ch
 cbdextracte.ch
-cbdfarms.ch
 cbdfinder.ch
 cbdflowerfield.ch
 cbdfuchs.ch
@@ -588,7 +590,6 @@ cbdmedic.ch
 cbdmedical.ch
 cbdmedschweiz.ch
 cbdmillesime.ch
-cbdmitrabatt.ch
 cbdmousse.ch
 cbdnano.ch
 cbdnatura.ch
@@ -873,7 +874,6 @@ cbn-verzahnungswerkzeuge.ch
 cbn.ch
 cbn2vk.ch
 cbnails-by-chris.ch
-cbnails-cosmetics.ch
 cbnails.ch
 cbnet.ch
 cbnext.ch
@@ -1017,6 +1017,7 @@ cbsa.ch
 cbsafe.ch
 cbsag.ch
 cbsarl.ch
+cbsbenin.ch
 cbschreinerei.ch
 cbschweiz.ch
 cbschweizer-lebensberatung.ch

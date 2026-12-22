@@ -142,6 +142,7 @@ opal4ever.ch
 opala.ch
 opalag.ch
 opalart.ch
+opalbridge.ch
 opalcenter.ch
 opalconsulting.ch
 opaldentalstudio.ch
@@ -207,6 +208,7 @@ opaltech.ch
 opaltrading.ch
 opaltraum.ch
 opalumpas.ch
+opalunis.ch
 opalus.ch
 opaly.ch
 opalys-project.ch
@@ -431,7 +433,6 @@ opel-ruemlang.ch
 opel-ruswil.ch
 opel-schawalder.ch
 opel-schoenenberger.ch
-opel-schwyz.ch
 opel-shop.ch
 opel-sporthilfe.ch
 opel-stgallen.ch
@@ -606,6 +607,7 @@ open-ge.ch
 open-gever.ch
 open-gmbh-in-switzerland.ch
 open-government.ch
+open-group.ch
 open-hands.ch
 open-heart.ch
 open-hearts-for-mongolia.ch
@@ -673,7 +675,6 @@ open-pharma.ch
 open-pilot.ch
 open-place.ch
 open-pointcloud.ch
-open-poker.ch
 open-positions.ch
 open-post.ch
 open-pr.ch
@@ -757,6 +758,7 @@ open3a.ch
 open4innovation.ch
 open4life.ch
 openaarkino.ch
+openaba.ch
 openacademy.ch
 openaccess-initiative2030.ch
 openaccess.ch
@@ -1090,7 +1092,6 @@ openbrenting.ch
 openbroadcast.ch
 openbsd.ch
 openbuild.ch
-openbuildings.ch
 openbuilds.ch
 openbureau.ch
 openbus.ch
@@ -1110,6 +1111,7 @@ opencampus.ch
 opencanoe.ch
 opencapital.ch
 opencarculture.ch
+opencards.ch
 opencare.ch
 opencart.ch
 opencartspecialist.ch
@@ -1147,6 +1149,7 @@ openclose.ch
 openclosure.ch
 opencloud.ch
 opencloudday.ch
+opencloudservice.ch
 openclub.ch
 openco.ch
 opencoach.ch
@@ -1746,6 +1749,7 @@ openrailmap.ch
 openrange.ch
 openrangeoutdoors.ch
 openranksociety.ch
+openraspy.ch
 openrate.ch
 openrdm.ch
 openrealestate.ch
@@ -1821,7 +1825,6 @@ opensi.ch
 opensight.ch
 opensignage.ch
 opensim.ch
-opensimap.ch
 opensircle.ch
 opensite.ch
 opensix.ch
@@ -1866,11 +1869,13 @@ opensourcelaw.ch
 opensourcelitigation.ch
 opensourcemarketing.ch
 opensourceproject.ch
+opensourcerecht.ch
 opensourcery.ch
 opensourceseeds.ch
 opensourcesociety.ch
 opensourcesoftware.ch
 opensourcesupportcenter.ch
+opensourcetech.ch
 opensourcewatch.ch
 opensourcewater.ch
 opensovereign.ch
@@ -1923,6 +1928,7 @@ openswiss-rexhepi.ch
 openswiss.ch
 openswissbankaccount.ch
 openswisscompany.ch
+openswisslaw.ch
 openswisslawfirm.ch
 openswissparking.ch
 opensynaps.ch
@@ -1995,7 +2001,6 @@ openup360.ch
 openupmedical.ch
 openuptogether.ch
 openurbanism.ch
-openux.ch
 openvalue.ch
 openvas.ch
 openview.ch
@@ -2279,6 +2284,7 @@ operationx.ch
 operationzero.ch
 operative.ch
 operativer-einkauf.ch
+operatives.ch
 operativi.ch
 operativo.ch
 operator-1.ch
@@ -2350,10 +2356,12 @@ operissima.ch
 operisti.ch
 operitia.ch
 operium.ch
+operiva.ch
 operivis.ch
 operix.ch
 operland.ch
 opermalanders.ch
+opermise.ch
 opern-einfuehrungen.ch
 opern-gala.ch
 opern.ch
@@ -2400,6 +2408,7 @@ operriehen.ch
 opers.ch
 operschenkenberg.ch
 operschlosshallwyl.ch
+operside.ch
 opertive.ch
 operton.ch
 opertum.ch
@@ -2479,6 +2488,7 @@ opferlichte.ch
 opferlichter.ch
 opferratgeber.ch
 opferschutz-einheit.ch
+opferschutz.ch
 opfersei6.ch
 opfershopfen.ch
 opfertisch.ch
@@ -2679,7 +2689,6 @@ ophtavergers.ch
 ophtavet.ch
 ophtavis.ch
 ophtavision.ch
-ophtha-campus.ch
 ophtha-compact.ch
 ophtha-cotting.ch
 ophtha-meets-optics.ch
@@ -2687,7 +2696,6 @@ ophtha-shop.ch
 ophtha-suisse.ch
 ophtha.ch
 ophtha2go.ch
-ophthacampus.ch
 ophthacheck.ch
 ophthacoach.ch
 ophthacompact.ch
@@ -2976,6 +2984,7 @@ opord.ch
 oporis.ch
 oportly.ch
 oporto.ch
+oportunidad.ch
 oportunitas.ch
 oportunite.ch
 oportuno.ch
@@ -3040,7 +3049,6 @@ oppermann.ch
 opperskalski.ch
 oppfamily.ch
 oppi.ch
-oppida.ch
 oppidanstudios.ch
 oppidia.ch
 oppido.ch
@@ -3104,6 +3112,7 @@ oppligers.ch
 oppligersa.ch
 oppligersoehne.ch
 oppligertech.ch
+opplini.ch
 opplis.ch
 opplus.ch
 opply.ch
@@ -3269,7 +3278,6 @@ opsdrive.ch
 opsdriver.ch
 opsdrogerie.ch
 opse.ch
-opsec.ch
 opsecresear.ch
 opsecsecurity.ch
 opseditions.ch
@@ -3354,6 +3362,7 @@ opt-all-vision.ch
 opt-fr-dvt.ch
 opt-fr-kurs.ch
 opt-fr-kurse.ch
+opt-gest.ch
 opt-i-store.ch
 opt-immo.ch
 opt-immobilier.ch
@@ -3642,7 +3651,6 @@ opticalinstruments.ch
 opticalmihawk.ch
 opticaloutlet.ch
 opticals.ch
-opticalsolutions.ch
 opticalsquare.ch
 opticalsystem.ch
 opticalweb.ch
@@ -3760,7 +3768,6 @@ optidry.ch
 optiekxl.ch
 optienergie.ch
 optifab.ch
-optifai.ch
 optifeed.ch
 optifen.ch
 optifenetres.ch
@@ -3790,7 +3797,6 @@ optifolio.ch
 optifood.ch
 optifoodgame.ch
 optiform.ch
-optiforme.ch
 optifusion.ch
 optify-gen.ch
 optify-solutions.ch
@@ -3965,10 +3971,10 @@ optikergeschaeft.ch
 optikergeschaefte.ch
 optikergottheil.ch
 optikerin.ch
+optikerjobs.ch
 optikerlehre.ch
 optikermayr.ch
 optikershop.ch
-optikersolothurn.ch
 optikersvec.ch
 optikertermin.ch
 optikertermin2.ch
@@ -4388,7 +4394,6 @@ optimisationimmobiliere.ch
 optimisationpme.ch
 optimisations.ch
 optimiscapital.ch
-optimischt.ch
 optimise-consulting.ch
 optimise-ton-3e-pilier.ch
 optimise.ch
@@ -4416,6 +4421,7 @@ optimission.ch
 optimist-academy.ch
 optimist.ch
 optimista.ch
+optimistcoach.ch
 optimiste.ch
 optimisten-werkstatt.ch
 optimisten.ch
@@ -4857,6 +4863,7 @@ optiqueduvillard.ch
 optiquefribourg.ch
 optiquegargantini.ch
 optiquejeanmonod.ch
+optiquejobs.ch
 optiquelafayette.ch
 optiquelamon.ch
 optiquelatour.ch
@@ -4991,6 +4998,7 @@ optivara.ch
 optivaris-kmu.ch
 optivaris.ch
 optivasystems.ch
+optivd.ch
 optive.ch
 optivel.ch
 optivent.ch
@@ -5272,6 +5280,7 @@ opur.ch
 opura.ch
 opure.ch
 opuris.ch
+opus-5.ch
 opus-8.ch
 opus-advisors.ch
 opus-agencement.ch

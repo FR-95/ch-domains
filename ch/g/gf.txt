@@ -378,7 +378,6 @@ gfl-solutions.ch
 gfl-zollikofen.ch
 gfl.ch
 gflamenities.ch
-gflbgfkblsfgtk.ch
 gflcosmetics.ch
 gfld.ch
 gflecht90.ch
@@ -458,6 +457,7 @@ gfplace2be.ch
 gfpm.ch
 gfpmediconsul.ch
 gfproductions.ch
+gfproducts.ch
 gfps-monthey.ch
 gfps.ch
 gfpsa.ch
@@ -498,6 +498,7 @@ gfs-bern.ch
 gfs-berne.ch
 gfs-immobilien.ch
 gfs-sa.ch
+gfs-sante.ch
 gfs-suisse.ch
 gfs-thayngen.ch
 gfs-zh.ch

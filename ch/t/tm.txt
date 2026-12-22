@@ -109,7 +109,6 @@ tm2.ch
 tm24.ch
 tm2treasury.ch
 tm40.ch
-tm4soul.ch
 tm4u.ch
 tm6.ch
 tm7-beraterin.ch
@@ -214,7 +213,6 @@ tmcomms.ch
 tmconcept.ch
 tmconfiance.ch
 tmconnect.ch
-tmconseil.ch
 tmconsult.ch
 tmcreation.ch
 tmcrew.ch
@@ -275,6 +273,7 @@ tmff.ch
 tmfil.ch
 tmflowers.ch
 tmfm.ch
+tmfnk.ch
 tmfo.ch
 tmfriend.ch
 tmfs.ch
@@ -330,6 +329,7 @@ tminuszero.ch
 tmipromo.ch
 tmiroot.ch
 tmit.ch
+tmitalia.ch
 tmj-surgery.ch
 tmj.ch
 tmjadvisory.ch
@@ -375,6 +375,7 @@ tmmobel.ch
 tmmodels.ch
 tmmoto.ch
 tmmotoswiss.ch
+tmmphysio.ch
 tmms.ch
 tmmsports.ch
 tmmt.ch
@@ -537,7 +538,6 @@ tmsicurezzaelettrica.ch
 tmsimple.ch
 tmsiwin.ch
 tmsk.ch
-tmsklr.ch
 tmslausanne.ch
 tmso.ch
 tmsolution.ch
@@ -599,7 +599,6 @@ tmueller.ch
 tmuv.ch
 tmv.ch
 tmvag.ch
-tmvdorn.ch
 tmvew.ch
 tmvprintag.ch
 tmvtrade.ch

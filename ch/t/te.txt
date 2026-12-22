@@ -14,7 +14,6 @@ te-di.ch
 te-family.ch
 te-holding.ch
 te-home.ch
-te-hydrogen.ch
 te-i.ch
 te-ict.ch
 te-informatik.ch
@@ -112,7 +111,6 @@ teaandmore-online.ch
 teaandstuff.ch
 teaaroni.ch
 teaathome.ch
-teabag.ch
 teabagart.ch
 teabaglabs.ch
 teabags.ch
@@ -159,7 +157,6 @@ teachart.ch
 teachassist.ch
 teachbeyond.ch
 teachclean.ch
-teachcode.ch
 teachdesk.ch
 teachdigital.ch
 teachdrive.ch
@@ -267,6 +264,7 @@ teachsmart.ch
 teachsoft.ch
 teachswiss.ch
 teachsy.ch
+teachtalent.ch
 teachtogo.ch
 teachtools.ch
 teachtoprotect.ch
@@ -394,9 +392,9 @@ team-achilles.ch
 team-activator.ch
 team-adhs.ch
 team-advantage.ch
+team-aero-festival.ch
 team-agentur.ch
 team-agres-val-de-ruz.ch
-team-agroform.ch
 team-aia.ch
 team-akademie.ch
 team-allalin.ch
@@ -409,8 +407,6 @@ team-and-work.ch
 team-angele.ch
 team-app-spirit.ch
 team-app.ch
-team-apprenties.ch
-team-apprentis.ch
 team-arbeit.ch
 team-arbeitstreff.ch
 team-arbitres-neuchatel.ch
@@ -462,7 +458,6 @@ team-boeni.ch
 team-boller.ch
 team-br.ch
 team-braeutigam.ch
-team-brew.ch
 team-brigitta-fredy.ch
 team-brotschi.ch
 team-brown.ch
@@ -497,6 +492,7 @@ team-connect.ch
 team-consulting.ch
 team-cottier.ch
 team-crazy.ch
+team-crepesfamily.ch
 team-cx-group.ch
 team-cxgroup.ch
 team-d365.ch
@@ -542,6 +538,7 @@ team-faessler.ch
 team-faki.ch
 team-farner.ch
 team-fashion.ch
+team-fdp-sh.ch
 team-feuerlauf.ch
 team-finder.ch
 team-firefly.ch
@@ -590,6 +587,7 @@ team-heinzel.ch
 team-herens.ch
 team-hoorscharf.ch
 team-horizon.ch
+team-hospitality.ch
 team-house.ch
 team-hrs.ch
 team-huk.ch
@@ -677,6 +675,7 @@ team-monitor.ch
 team-moretti-racing.ch
 team-motoro.ch
 team-mueller.ch
+team-mwagency.ch
 team-mzp.ch
 team-n1.ch
 team-narex.ch
@@ -707,6 +706,9 @@ team-pak.ch
 team-panther.ch
 team-partners.ch
 team-pc-coaching.ch
+team-physio-glattbrugg.ch
+team-physio-klosters.ch
+team-physio-opfikon.ch
 team-physio.ch
 team-plan.ch
 team-planer.ch
@@ -927,6 +929,7 @@ team4-architekten.ch
 team4.ch
 team41.ch
 team42.ch
+team4478.ch
 team4legs.ch
 team4mazion.ch
 team4winti.ch
@@ -1000,7 +1003,6 @@ teamanlass-ideen.ch
 teamanlass.ch
 teamansermet.ch
 teamapp.ch
-teamapprentis.ch
 teamarbeit.ch
 teamarchitekt.ch
 teamarchitektur.ch
@@ -1038,6 +1040,8 @@ teambase.ch
 teambasel.ch
 teambaselbiet.ch
 teambaselland.ch
+teambattle.ch
+teambattles.ch
 teambau-group.ch
 teambau-so.ch
 teambaumann.ch
@@ -1408,6 +1412,7 @@ teamgreenlane.ch
 teamgrether.ch
 teamgrossen.ch
 teamgroup.ch
+teamgrowamplified.ch
 teamgts.ch
 teamguru.ch
 teamgut.ch
@@ -1487,6 +1492,7 @@ teamjob.ch
 teamjobjuniors.ch
 teamjobs.ch
 teamjospeed.ch
+teamjourney-flon.ch
 teamjpbern.ch
 teamk.ch
 teamkader.ch
@@ -1533,6 +1539,7 @@ teamlaegern.ch
 teamland.ch
 teamlandliebe.ch
 teamlasuisse.ch
+teamlatrace.ch
 teamlaube.ch
 teamlauf.ch
 teamlaun.ch
@@ -1599,6 +1606,7 @@ teammelone.ch
 teammichaelis.ch
 teammicro.ch
 teammind.ch
+teamminiandme.ch
 teammoderation.ch
 teammonar.ch
 teammonica.ch
@@ -1730,6 +1738,7 @@ teamportraet.ch
 teamportrait.ch
 teamportraits.ch
 teampost.ch
+teampostmi.ch
 teampot.ch
 teampotential.ch
 teampower.ch
@@ -1752,6 +1761,7 @@ teamr.ch
 teamra.ch
 teamrace.ch
 teamracing.ch
+teamracing333.ch
 teamradiologie.ch
 teamradiologieplus.ch
 teamraise.ch
@@ -1885,6 +1895,7 @@ teamsip.ch
 teamsisu.ch
 teamsite.ch
 teamsitp.ch
+teamskonfigurator.ch
 teamsl.ch
 teamslab.ch
 teamsle.ch
@@ -2036,6 +2047,7 @@ teamtumult.ch
 teamtune.ch
 teamturnier.ch
 teamtyc.ch
+teamumfrage-emmen.ch
 teamumzuege.ch
 teamumzug.ch
 teamunique.ch
@@ -2165,6 +2177,7 @@ teamzo.ch
 teamzone.ch
 teamzugerland.ch
 teamzukunft.ch
+teamzurfi.ch
 teamzwyssig.ch
 tean.ch
 teantakeawaygrindelwald.ch
@@ -2906,7 +2919,6 @@ tech4energie.ch
 tech4energieag.ch
 tech4eva.ch
 tech4fun.ch
-tech4global.ch
 tech4good.ch
 tech4growth.ch
 tech4hope.ch
@@ -3043,6 +3055,7 @@ techcare-mullis.ch
 techcare.ch
 techcareer.ch
 techcareercoa.ch
+techcareers.ch
 techcat.ch
 techcenter-bl.ch
 techcenter-reinach-bl.ch
@@ -3203,6 +3216,7 @@ techfloor.ch
 techfloordesign.ch
 techflow.ch
 techflows.ch
+techflux.ch
 techfoam-sa.ch
 techfoam.ch
 techfoamsa.ch
@@ -3211,6 +3225,7 @@ techforall.ch
 techforbiz.ch
 techforce.ch
 techforgood.ch
+techforgrowth.ch
 techforhope.ch
 techform.ch
 techforyou.ch
@@ -3230,6 +3245,7 @@ techgeering.ch
 techgefrickel.ch
 techgenius.ch
 techglas.ch
+techgnx.ch
 techgraphisme.ch
 techgrin.ch
 techgroup.ch
@@ -3328,6 +3344,7 @@ techlam.ch
 techlan.ch
 techlancloud.ch
 techland.ch
+techlarp.ch
 techlaser.ch
 techlash.ch
 techlaun.ch
@@ -3350,7 +3367,6 @@ techli.ch
 techlife.ch
 techlift.ch
 techline.ch
-techlinger.ch
 techlink-informatik.ch
 techlink.ch
 techlinks.ch
@@ -3490,7 +3506,6 @@ techniatranscat.ch
 technibat-chauffage.ch
 technibat-immobilier.ch
 technibat.ch
-technibau.ch
 technibel.ch
 technibim.ch
 technibois.ch
@@ -3672,9 +3687,11 @@ technik-mobil.ch
 technik-museum.ch
 technik-nathaliemartin.ch
 technik-netz.ch
+technik-partner.ch
 technik-platten-ofen.ch
 technik-portal.ch
 technik-projekt.ch
+technik-projekte.ch
 technik-recht.ch
 technik-schule.ch
 technik-schweiz.ch
@@ -3694,6 +3711,7 @@ technik4x.ch
 technik7.ch
 technika.ch
 technikaffin.ch
+technikalltag.ch
 technikambau.ch
 technikan.ch
 technikatelier.ch
@@ -3735,7 +3753,9 @@ technikgeek.ch
 technikgoetti.ch
 technikguru.ch
 technikheld.ch
+technikhelden.ch
 technikhelfer.ch
+technikhilfe-unterland.ch
 technikhilfe-winterthur.ch
 technikhilfe.ch
 technikhirsch.ch
@@ -3773,6 +3793,7 @@ technikplaner.ch
 technikpool.ch
 technikportal.ch
 technikprofi.ch
+technikprojekte.ch
 technikraum.ch
 technikraum24.ch
 technikrecht.ch
@@ -3812,7 +3833,6 @@ technikwelt.ch
 technikwelten.ch
 technikwerk.ch
 technikwissen.ch
-technilabel.ch
 technilift.ch
 technilinks.ch
 techniload.ch
@@ -3902,10 +3922,10 @@ technische-analyse.ch
 technische-berufe.ch
 technische-dokumentation.ch
 technische-expertisen.ch
-technische-fachkraeft.ch
 technische-fachkraefte.ch
 technische-fachkraft.ch
 technische-glaeser.ch
+technische-hilfe.ch
 technische-jobs.ch
 technische-kauffrau.ch
 technische-kaufleute.ch
@@ -3975,13 +3995,9 @@ technistores.ch
 techniswiss.ch
 technisys.ch
 technit.ch
-technitampon.ch
-technitampons.ch
 technitank.ch
 technitherm-sarl.ch
 technitherm.ch
-technitimbre.ch
-technitimbres.ch
 technitime.ch
 technitoit.ch
 technitore.ch
@@ -4495,7 +4511,6 @@ techopedia.ch
 techops.ch
 techor.ch
 techora.ch
-techos.ch
 techostswiss.ch
 techotomy.ch
 techouila.ch
@@ -4582,7 +4597,6 @@ techrep.ch
 techrepublic.ch
 techresear.ch
 techresellers.ch
-techretterde.ch
 techrey.ch
 techrider.ch
 techro.ch
@@ -4824,7 +4838,6 @@ techway.ch
 techwe.ch
 techweb-sonetto.ch
 techweb.ch
-techwebinar.ch
 techweek.ch
 techweise.ch
 techwekk.ch
@@ -4902,7 +4915,6 @@ tecklenburg.ch
 tecknau.ch
 tecknau24.ch
 tecknet.ch
-tecknic.ch
 tecknipro.ch
 tecknosound.ch
 tecknow.ch
@@ -5242,7 +5254,6 @@ tecrity.ch
 tecro.ch
 tecroll.ch
 tecron.ch
-tecroom.ch
 tecrostar.ch
 tecs.ch
 tecsa.ch
@@ -5287,6 +5298,7 @@ tecta.ch
 tectake.ch
 tectalk.ch
 tectamax.ch
+tectanis.ch
 tectara.ch
 tectarealestate.ch
 tectaris.ch
@@ -5445,6 +5457,7 @@ tedbin.ch
 tedbuddy.ch
 tedc.ch
 tedcamper.ch
+tedddi.ch
 tedde.ch
 teddi-bebe.ch
 teddies.ch
@@ -5534,7 +5547,6 @@ tede.ch
 tedee.ch
 tedem.ch
 tedenergies.ch
-tedenes.ch
 tedeo.ch
 tedera.ch
 tederic.ch
@@ -5943,7 +5955,6 @@ teentreff.ch
 teenunderware.ch
 teenvogue.ch
 teenwetter.ch
-teeny-massage.ch
 teeny-sex-date.ch
 teeny-tussen.ch
 teeny.ch
@@ -6210,6 +6221,7 @@ tegnosis.ch
 tegnu.ch
 tego-shop.ch
 tego.ch
+tegolia.ch
 tegolino.ch
 tegometall.ch
 tegona.ch
@@ -6539,6 +6551,7 @@ teilo.ch
 teilophoto.ch
 teiloveyou.ch
 teilpensionierung.ch
+teilpilot.ch
 teils.ch
 teilsame-lungern-dorf.ch
 teilsame-obsee.ch
@@ -6587,6 +6600,7 @@ teilzeitparking.ch
 teilzeitprintzessin.ch
 teilzeitprinzessin.ch
 teilzeitquote.ch
+teilzeitrechner.ch
 teilzeitschweiz.ch
 teilzeitstellen.ch
 teilzeitstudium.ch
@@ -6913,6 +6927,7 @@ teksam.ch
 teksamco.ch
 tekscan.ch
 teksearch.ch
+teksen.ch
 teksfashion.ch
 teksi.ch
 teksmart.ch
@@ -6933,11 +6948,15 @@ tektime.ch
 tektiv.ch
 tektiva.ch
 tekto.ch
+tekton-ax.ch
+tekton-axiom.ch
 tekton-immobilien.ch
 tekton-pro.ch
 tekton.ch
 tektona.ch
 tektonaut.ch
+tektonax.ch
+tektonaxiom.ch
 tektone.ch
 tektonia.ch
 tektonic.ch
@@ -7098,7 +7117,6 @@ telcom.ch
 telcoma.ch
 telcomcablenet.ch
 telcomex-ics.ch
-telcomex-network.ch
 telcomex.ch
 telcomexnet.ch
 telcomnet-zuerich.ch
@@ -7370,6 +7388,7 @@ telecom5.ch
 telecomaccess.ch
 telecomando.ch
 telecombern.ch
+telecomcenter-reinach.ch
 telecomcenter.ch
 telecomcenterhinwil.ch
 telecomcenterlugano.ch
@@ -7699,6 +7718,7 @@ telefonsexschweizx.ch
 telefonsexswitzerland.ch
 telefonsexy.ch
 telefonshop.ch
+telefonspam.ch
 telefonspion.ch
 telefonstreich.ch
 telefonstreiche.ch
@@ -7746,6 +7766,7 @@ telegance.ch
 telegartner.ch
 telegastro.ch
 telegate.ch
+telegeneve.ch
 telegenevez.ch
 telegest.ch
 telegestion.ch
@@ -8442,6 +8463,7 @@ telf.ch
 telfastin.ch
 telfbt.ch
 telff.ch
+telfiona.ch
 telfirst.ch
 telfo.ch
 telfort.ch
@@ -8701,6 +8723,7 @@ tellerman.ch
 tellermate-swiss.ch
 tellermate.ch
 tellermatetouch.ch
+tellero.ch
 tellerplan.ch
 tellerrand-philosophen.ch
 tellerrand.ch
@@ -8790,6 +8813,7 @@ tellini-facility-services.ch
 tellini-facility.ch
 tellini-hauswartungen.ch
 tellini.ch
+tellink.ch
 tellino.ch
 tellio.ch
 tellioase.ch
@@ -9025,6 +9049,7 @@ telomerx.ch
 telomit.ch
 telomitbio-vitalpilze.ch
 telon.ch
+telonium.ch
 telono.ch
 teloo.ch
 telooge.ch
@@ -9039,6 +9064,7 @@ telos-foundation.ch
 telos-stiftung.ch
 telos.ch
 telosag.ch
+telosben.ch
 teloschistes.ch
 teloscompute.ch
 telosconsilium.ch
@@ -9133,6 +9159,7 @@ telvet.ch
 telvetia.ch
 telvetica.ch
 telvit.ch
+telvivo.ch
 telvo.ch
 telvoip.ch
 telwin.ch
@@ -9167,7 +9194,6 @@ temaf.ch
 temaform.ch
 temag.ch
 temaki-sushi.ch
-temaki.ch
 temakibar.ch
 temakisushi.ch
 temamontagen.ch
@@ -9287,6 +9313,7 @@ temoins.ch
 temora.ch
 temos.ch
 temot.ch
+temotron.ch
 temp-accommodation.ch
 temp-furniture.ch
 temp-gross-ict.ch
@@ -9321,6 +9348,7 @@ tempadvisor.ch
 tempair.ch
 tempakademie.ch
 tempal.ch
+tempaldo.ch
 tempanesth.ch
 tempapp.ch
 temparus.ch
@@ -9388,7 +9416,9 @@ tempeltanz.ch
 tempeltrinker.ch
 tempelwaechter.ch
 tempelwerk.ch
+tempelzuprometheus.ch
 tempelzurich.ch
+tempemi.ch
 temper.ch
 tempera-toitures.ch
 tempera.ch
@@ -9398,6 +9428,7 @@ temperatocaffe.ch
 temperatur-indikatoren.ch
 temperatur-shop.ch
 temperatur.ch
+temperatura.ch
 temperature-mapping.ch
 temperature-sensor.ch
 temperature.ch
@@ -9455,6 +9486,7 @@ tempexo.ch
 tempfeil.ch
 tempfile.ch
 tempfiles.ch
+tempfinity.ch
 tempgate.ch
 tempgroup.ch
 tempgroupsuisse.ch
@@ -9590,6 +9622,7 @@ tempmatch.ch
 tempmate.ch
 tempmetric.ch
 tempnavi.ch
+tempnurses.ch
 tempo-30.ch
 tempo-aargau.ch
 tempo-ag.ch
@@ -9622,7 +9655,6 @@ tempo-schweiz.ch
 tempo-schweizag.ch
 tempo-schwyz.ch
 tempo-service.ch
-tempo-session.ch
 tempo-sessions.ch
 tempo-sport.ch
 tempo-sportshop.ch
@@ -9650,6 +9682,7 @@ tempo30duernten.ch
 tempo30gelterkinden.ch
 tempo30inmoeriken-neindanke.ch
 tempo30nein.ch
+tempo30richti.ch
 tempo30steffisburg.ch
 tempo30vorsvolk.ch
 tempo365.ch
@@ -9658,7 +9691,6 @@ tempo90.ch
 tempo95.ch
 tempoaargau.ch
 tempoag.ch
-tempoanimale.ch
 tempoart.ch
 tempobat.ch
 tempobet.ch
@@ -9740,6 +9772,7 @@ temporaerbuero-pflege.ch
 temporaerbuero.ch
 temporaerbueros.ch
 temporaerbuerozuerich.ch
+temporaerdomain.ch
 temporaere-leichenhalle.ch
 temporaerebauten.ch
 temporaeretattoo.ch
@@ -9896,7 +9929,6 @@ temptasker.ch
 temptasty.ch
 temptation-seefeld.ch
 temptation.ch
-temptationnails.ch
 temptations.ch
 tempteam.ch
 temptec.ch
@@ -9916,6 +9948,7 @@ tempton.ch
 temptrace.ch
 temptraining.ch
 temptus.ch
+tempulo.ch
 tempur-schweiz.ch
 tempur-shop.ch
 tempur.ch
@@ -10009,7 +10042,6 @@ ten-therapie.ch
 ten-x.ch
 ten-zentrum.ch
 ten.ch
-ten0nine.ch
 ten1.ch
 ten13.ch
 ten2.ch
@@ -10235,6 +10267,7 @@ tenderizer.ch
 tenderlab.ch
 tenderlake.ch
 tenderlift.ch
+tenderlog.ch
 tenderloin-ventures.ch
 tenderloin.ch
 tenderloins.ch
@@ -10289,6 +10322,7 @@ tendinite.ch
 tendino.ch
 tendinopathie.ch
 tendinopatia.ch
+tendion.ch
 tendirections.ch
 tendis.ch
 tendium.ch
@@ -10300,6 +10334,7 @@ tendonitis.ch
 tendora.ch
 tendoro.ch
 tendostrutture.ch
+tendr.ch
 tendra.ch
 tendraverse.ch
 tendre-eveil.ch
@@ -10353,6 +10388,7 @@ teneo-equity.ch
 teneo-ne.ch
 teneo.ch
 teneoequity.ch
+teneou.ch
 teneqs.ch
 tener.ch
 tenera.ch
@@ -10493,6 +10529,7 @@ tenkay.ch
 tenkaymountaininvest.ch
 tenkey.ch
 tenki.ch
+tenkiagency.ch
 tenkichauffeurservice.ch
 tenko-international.ch
 tenko.ch
@@ -10798,6 +10835,7 @@ tenniscenter-ergolz.ch
 tenniscenter-grueze.ch
 tenniscenter-reinach.ch
 tenniscenter-schenkon.ch
+tenniscenter-schiltacker.ch
 tenniscenter-schwyz.ch
 tenniscenter-tafd.ch
 tenniscenter-urdorf.ch
@@ -11167,7 +11205,6 @@ tenniszurich.ch
 tennith-platten.ch
 tennix.ch
 tenniz.ch
-tenno.ch
 tennstein.ch
 tennwil.ch
 teno.ch
@@ -11565,6 +11602,8 @@ teodorovic.ch
 teodors.ch
 teodul.ch
 teoetleonie.ch
+teoferrari.ch
+teofilovic.ch
 teog.ch
 teoh.ch
 teohrinda.ch
@@ -11620,6 +11659,7 @@ teosofia.ch
 teosuter.ch
 teotherm.ch
 teotrade.ch
+teou.ch
 teoxane-beauty.ch
 teoxane-laboratories.ch
 teoxane.ch
@@ -11870,6 +11910,7 @@ teppichreparatur-schweiz.ch
 teppichreparatur.ch
 teppichreparaturfachfrau.ch
 teppichrestaurierung.ch
+teppichrestenshop.ch
 teppichretter.ch
 teppichschaggi.ch
 teppichscheune.ch
@@ -12206,7 +12247,6 @@ terco-meggen.ch
 terco.ch
 tercuman.ch
 tercumo.ch
-tercura.ch
 terd.ch
 terda.ch
 terdav.ch
@@ -12384,7 +12424,9 @@ termalisalinilocarno.ch
 termaloop.ch
 termanthia.ch
 termapond.ch
+termaro.ch
 termbel.ch
+termben.ch
 termcom.ch
 termcotank.ch
 termdat.ch
@@ -12394,6 +12436,7 @@ termedisirmione.ch
 termen-athletics.ch
 termen.ch
 termen24.ch
+termene.ch
 termeneroniane.ch
 termeo.ch
 termer.ch
@@ -12437,6 +12480,7 @@ termin1.ch
 termin24.ch
 termin24x7.ch
 termin2go.ch
+termin4all.ch
 termin4u.ch
 termin8.ch
 termina.ch
@@ -12498,6 +12542,7 @@ terminarena.ch
 terminate.ch
 terminating-rental-agreement.ch
 terminator-pro.ch
+terminator.ch
 terminatordarkfate.ch
 terminators.ch
 terminaux.ch
@@ -12512,6 +12557,7 @@ terminbueche.ch
 terminch.ch
 terminchaos.ch
 terminchecker.ch
+terminclick.ch
 termincode.ch
 termincodes.ch
 termindesk.ch
@@ -12531,6 +12577,7 @@ termineonline.ch
 terminer.ch
 terminfabrik.ch
 terminfee.ch
+terminfinde.ch
 terminfinden.ch
 terminfinder.ch
 terminfix.ch
@@ -12758,6 +12805,7 @@ terra-animalis.ch
 terra-antiqua.ch
 terra-aqua.ch
 terra-arula.ch
+terra-aurelis.ch
 terra-australia.ch
 terra-bauleistungen.ch
 terra-bausysteme.ch
@@ -12889,6 +12937,7 @@ terra-pia.ch
 terra-pie.ch
 terra-plena.ch
 terra-plus.ch
+terra-point.ch
 terra-preta-onlineshop.ch
 terra-preta.ch
 terra-properties.ch
@@ -12997,6 +13046,7 @@ terrabody.ch
 terrabois.ch
 terrabomb.ch
 terrabot.ch
+terrabout.ch
 terrabox.ch
 terrabrasil.ch
 terrabrix.ch
@@ -13065,6 +13115,7 @@ terracredo.ch
 terracreta.ch
 terractive.ch
 terracucina.ch
+terracultura.ch
 terracura.ch
 terracustos.ch
 terracycle.ch
@@ -13175,7 +13226,6 @@ terragni.ch
 terrago.ch
 terragolf.ch
 terragote.ch
-terragpt.ch
 terragram.ch
 terragreca.ch
 terragreen.ch
@@ -13218,6 +13268,7 @@ terrain-sud.ch
 terrain.ch
 terrainabatir.ch
 terrainabatirplus.ch
+terrainavendre.ch
 terrainaventure.ch
 terraincognita.ch
 terraincompass.ch
@@ -13315,6 +13366,9 @@ terramagis.ch
 terramagra.ch
 terramail.ch
 terramaison.ch
+terramama.ch
+terramamaceramics.ch
+terramamakeramik.ch
 terraman.ch
 terramana.ch
 terramanagement.ch
@@ -13462,6 +13516,7 @@ terrapanoramica.ch
 terrapart.ch
 terrapartners.ch
 terraparzifal.ch
+terraparzival.ch
 terrapatris.ch
 terrapatron.ch
 terrapax.ch
@@ -13780,6 +13835,7 @@ terrassesdugurle.ch
 terrassesdusoleil.ch
 terrassevisp.ch
 terrassiere.ch
+terrassio.ch
 terrassisi.ch
 terrastab.ch
 terrastar.ch
@@ -13887,6 +13943,7 @@ terravin.ch
 terravino.ch
 terravinossa.ch
 terravinum.ch
+terravio.ch
 terravis.ch
 terravision.ch
 terravista-schoenbuehl.ch
@@ -13991,6 +14048,7 @@ terre-d-elles.ch
 terre-d-emotions.ch
 terre-d-epargne.ch
 terre-de-bien-etre.ch
+terre-de-culture.ch
 terre-de-jobs.ch
 terre-de-lumiere.ch
 terre-de-lune.ch
@@ -14089,6 +14147,7 @@ terredeciel.ch
 terredecoeur.ch
 terredecoute.ch
 terredecristal.ch
+terredeculture.ch
 terredecybele.ch
 terrededecouverte.ch
 terrededecouvertes.ch
@@ -14372,6 +14431,7 @@ terroir-galicien.ch
 terroir-gdv.ch
 terroir-gourmand.ch
 terroir-ist.ch
+terroir-jura.ch
 terroir-jurabernois.ch
 terroir-juraregion.ch
 terroir-kaffee.ch
@@ -14513,7 +14573,6 @@ tertia.ch
 tertiaererrauch.ch
 tertianium.ch
 tertianum-romandie.ch
-tertianum-winterspecial.ch
 tertianum.ch
 tertianumromandie.ch
 tertilliere.ch
@@ -14583,6 +14642,7 @@ terzimario-sa.ch
 terzini-isolationen.ch
 terzini.ch
 terzio.ch
+terzion.ch
 terziu.ch
 terzium.ch
 terzivini.ch
@@ -14635,14 +14695,11 @@ tesaxe.ch
 tesbase.ch
 tesbau.ch
 tesbaux.ch
-tesbseb20240930.ch
 tesc.ch
 tesca.ch
 tescar.ch
 tescari.ch
-tescco2co2es.ch
 tesch-suter.ch
-tesch.ch
 tesche.ch
 teschendorff.ch
 teschner.ch
@@ -14703,6 +14760,7 @@ tesic-betreuungsdienste.ch
 tesic-consulting.ch
 tesic.ch
 tesicar.ch
+tesici.ch
 tesida.ch
 tesify.ch
 tesign.ch
@@ -14820,6 +14878,7 @@ tesla2rent.ch
 tesla4all.ch
 tesla4you.ch
 teslaabo.ch
+teslaafrosaon.ch
 teslaair.ch
 teslaakku.ch
 teslaamazing.ch
@@ -14978,6 +15037,7 @@ teslax.ch
 teslify.ch
 teslof.ch
 teslon.ch
+teslophotography.ch
 teslord.ch
 tesly.ch
 tesmag.ch
@@ -15090,6 +15150,7 @@ tessaris.ch
 tessarix.ch
 tessarolo.ch
 tessart.ch
+tessastorm.ch
 tessaudiosystems.ch
 tessavollmeier.ch
 tessbeauty.ch
@@ -15284,7 +15345,6 @@ test-1to1.ch
 test-20261105a.ch
 test-29oct26-prod.ch
 test-a.ch
-test-aaaa-swiss.ch
 test-abuse.ch
 test-acc.ch
 test-acquisti-alcol.ch
@@ -15407,6 +15467,7 @@ test-dns-zone-spf-test.ch
 test-doesnt-exist-12345.ch
 test-dogado-exchange.ch
 test-domain-check-123.ch
+test-domain-micwi.ch
 test-domain-test.ch
 test-domain.ch
 test-domain1.ch
@@ -15481,6 +15542,7 @@ test-info.ch
 test-infra.ch
 test-intern-ik-wc.ch
 test-intersim.ch
+test-intrusion.ch
 test-ionos-hosting.ch
 test-iq.ch
 test-it.ch
@@ -15591,7 +15653,6 @@ test-salina-helvetica.ch
 test-sambesi.ch
 test-savvy.ch
 test-sb.ch
-test-sc-ia.ch
 test-schlafapnoe.ch
 test-schmidwolf.ch
 test-schweiz.ch
@@ -15724,7 +15785,6 @@ test6-dmarc-workspace-test.ch
 test6k.ch
 test7.ch
 test777.ch
-test85.ch
 test91.ch
 testa-alta.ch
 testa-bodenbelaege.ch
@@ -15743,8 +15803,6 @@ testabo-billing.ch
 testabo.ch
 testabo2-blling.ch
 testaboangebot.ch
-testaboseb4.ch
-testabosseb3.ch
 testabzeichen.ch
 testac-schmidtchen.ch
 testaccount.ch
@@ -15766,9 +15824,7 @@ testai.ch
 testair.ch
 testaishtt3.ch
 testaiyyo.ch
-testajout.ch
 testalabeche.ch
-testalacon20260925.ch
 testalavista.ch
 testali.ch
 testalias.ch
@@ -15840,7 +15896,6 @@ testandtraining.ch
 testandvote.ch
 testanmelden.ch
 testantifeu.ch
-testantivir.ch
 testanum.ch
 testapo-fnerwigrwughjwrbghjrwek.ch
 testapp.ch
@@ -15921,9 +15976,7 @@ testbioresonance.ch
 testbit.ch
 testbjan31.ch
 testblabla.ch
-testblablabla.ch
 testblablo.ch
-testblo.ch
 testblog.ch
 testbpco.ch
 testbroserver3000.ch
@@ -15931,7 +15984,6 @@ testbuddy.ch
 testbugntldnexdomregistration.ch
 testbuho.ch
 testbukddomainow.ch
-testbulk20260925.ch
 testbus.ch
 testcamper.ch
 testcampuswst.ch
@@ -15965,8 +16017,6 @@ testcenter-corona.ch
 testcenter-schwyz.ch
 testcenter.ch
 testcenterzrh.ch
-testcertif.ch
-testcertif2.ch
 testcertifdoc.ch
 testcheck.ch
 testchen.ch
@@ -15974,15 +16024,9 @@ testchest.ch
 testckscks123.ch
 testclaude.ch
 testcms.ch
-testco2de.ch
-testco2it.ch
 testcoach.ch
 testcommaerp.ch
 testcommande3333333.ch
-testcommandeapi.ch
-testcommandedoc.ch
-testcommandefraudscore.ch
-testcommandeseb20250422.ch
 testcompetencecentre.ch
 testcoremcredit.ch
 testcortez.ch
@@ -16020,7 +16064,6 @@ testdiyasamsung.ch
 testdiyavivekk.ch
 testdnns-dogado.ch
 testdoc2.ch
-testdoc20260925.ch
 testdocnode.ch
 testdocnode2.ch
 testdomain-20261103a.ch
@@ -16060,7 +16103,6 @@ testdrives.ch
 testdudoc.ch
 testdufoie.ch
 testdummy.ch
-testdzemat.ch
 teste-bewertungsprofi.ch
 teste-dein-wasser.ch
 teste-dich.ch
@@ -16173,14 +16215,10 @@ testgroupemutuel.ch
 testgtvivek86.ch
 testguide.ch
 testgurus.ch
-testh2complete.ch
-testh3neuf.ch
 testhallenstadion123.ch
 testhans.ch
 testhaushalt.ch
 testhcv.ch
-testhdjfhjgallal.ch
-testhebegementvide.ch
 testhelden.ch
 testheo.ch
 testhex16.ch
@@ -16266,11 +16304,7 @@ testingzone2.ch
 testinity.ch
 testinsel.ch
 testinstallation.ch
-testinstallsc.ch
 testintern-maechlermacht.ch
-testip2.ch
-testip3.ch
-testip5.ch
 testipage.ch
 testipower001.ch
 testiq.ch
@@ -16290,7 +16324,6 @@ testivia.ch
 testix-gipa.ch
 testjacky.ch
 testjan23.ch
-testjksdfjk.ch
 testjourney.ch
 testjue.ch
 testjue2.ch
@@ -16302,13 +16335,11 @@ testkanyakumari.ch
 testkasse.ch
 testkauf.ch
 testkitchen.ch
-testkjkvjdkbj.ch
 testklar.ch
 testkmu.ch
 testkompakt.ch
 testkonto.ch
 testkopie.ch
-testks.ch
 testksuiteinfmnk.ch
 testktag365.ch
 testktbechintra.ch
@@ -16325,10 +16356,8 @@ testland.ch
 testlauf.ch
 testlaun.ch
 testlauralaurettiorthodontics.ch
-testlbpart.ch
 testlesen.ch
 testless.ch
-testlhaire20260925.ch
 testli.ch
 testlimitsbo.ch
 testlink.ch
@@ -16368,6 +16397,7 @@ testmetasilnaddomainundhost.ch
 testmi.ch
 testmich.ch
 testmigros.ch
+testmike.ch
 testmind.ch
 testminmai.ch
 testmonsasso.ch
@@ -16376,7 +16406,6 @@ testmonthey.ch
 testmoospintli1.ch
 testmt-qualitest.ch
 testmule.ch
-testmvcvbcbail.ch
 testmwagency.ch
 testmwwagency2.ch
 testmy-amag.ch
@@ -16398,7 +16427,6 @@ testnote.ch
 testnoten.ch
 testnow.ch
 testnperf.ch
-testnuagique.ch
 testnuit.ch
 testo-funghi.ch
 testo-industrial-services.ch
@@ -16467,7 +16495,6 @@ testpage.ch
 testpageqm.ch
 testpanamera.ch
 testpanel.ch
-testpartner.ch
 testpassport.ch
 testpatient.ch
 testpatienten.ch
@@ -16501,7 +16528,6 @@ testprod.ch
 testprofil.ch
 testprojekte.ch
 testpsy.ch
-testqa20260925.ch
 testqi.ch
 testr.ch
 testra.ch
@@ -16529,7 +16555,6 @@ tests-personnalite.ch
 tests-prenatals.ch
 tests-prenataux.ch
 tests.ch
-testsabosseb.ch
 testsaetze.ch
 testsam.ch
 testscandeal.ch
@@ -16541,20 +16566,7 @@ testscreening.ch
 testscript.ch
 testsear.ch
 testseb-ksuite-particulier.ch
-testseb.ch
-testseb20260925.ch
-testsebabo5.ch
-testsebassociation.ch
 testsebassos.ch
-testsebblaabo.ch
-testsebco2en3.ch
-testsebco2it.ch
-testsebcustom.ch
-testsebentreprise.ch
-testsebhostingco2en.ch
-testsebhostingco2en2.ch
-testsebssl.ch
-testsebssl2.ch
 testseite-buehlmannmarketing.ch
 testseite-emmenegger.ch
 testseite-fh-ht.ch
@@ -16575,7 +16587,6 @@ testshop.ch
 testshopagain.ch
 testshopboys.ch
 testshopeuh.ch
-testshopfraud2.ch
 testsibo.ch
 testsides.ch
 testsieger-ffp2-masken.ch
@@ -16661,7 +16672,6 @@ testsite221.ch
 testsite269.ch
 testsite273.ch
 testsite275.ch
-testsite3006839.ch
 testsitecreator-de.ch
 testsitecreator-en.ch
 testsitecreator-es.ch
@@ -16679,7 +16689,6 @@ testsomedomainweneed1.ch
 testspeed.ch
 testspiel.ch
 testspiele.ch
-testssl3.ch
 teststadlerrail.ch
 teststadtzug.ch
 teststation-uster-volketswil.ch
@@ -16701,14 +16710,12 @@ testteam.ch
 testtelephonique.ch
 testtest.ch
 testtest123.ch
-testtest20260925.ch
 testtesttest.ch
 testtetstesttets.ch
 testthatgear.ch
 testthings.ch
 testtiger.ch
 testtipis.ch
-testttsttstzswdtxaezdxtg.ch
 testtttttt.ch
 testtulip31.ch
 testtutor.ch
@@ -16782,7 +16789,6 @@ testzertifikat.ch
 testzone.ch
 testzugang-zuerich.ch
 testzuhause.ch
-testzukjukr.ch
 testzuuibnbnbn.ch
 tesu-umzug.ch
 tesu.ch
@@ -16799,6 +16805,7 @@ tesweb.ch
 tesy.ch
 tesycharging.ch
 tesyger.ch
+tesyma.ch
 tesyr.ch
 tesz.ch
 tet.ch
@@ -16816,6 +16823,7 @@ tetanos.ch
 tetanus.ch
 tetard.ch
 tetardco.ch
+tetarium.ch
 tetas.ch
 tetatet.ch
 tetatete.ch
@@ -16980,7 +16988,6 @@ tetrisumzug.ch
 tetrix.ch
 tetrobol.ch
 tetrodo.ch
-tetsaboseb2.ch
 tetschonwieder.ch
 tetsubit.ch
 tetsuhikoasai.ch
@@ -17209,11 +17216,13 @@ tevenon.ch
 tevenon24.ch
 teveo-pferdeerleben.ch
 teveo.ch
+teverun-official.ch
 teverun.ch
 teves.ch
 teveten.ch
 teveum.ch
 tevi.ch
+tevia.ch
 tevilux.ch
 tevimbra.ch
 tevintschanz.ch
@@ -17238,6 +17247,7 @@ tevs-trading.ch
 tevs.ch
 tevtec.ch
 tevthun.ch
+tevu.ch
 tevy-fotos.ch
 tevy.ch
 tevye.ch
@@ -17640,7 +17650,6 @@ textbox.ch
 textbrauerei.ch
 textbreak.ch
 textbroker.ch
-textbrunnen.ch
 textbuch.ch
 textbuddy.ch
 textbuehne.ch
@@ -17653,6 +17662,7 @@ textbureau.ch
 textbutike.ch
 textcellence.ch
 textcetera.ch
+textcheck.ch
 textcluster-analyse.ch
 textclusteranalyse.ch
 textcoa.ch
@@ -17733,7 +17743,6 @@ texterinnen.ch
 texterinrotkreuz.ch
 texterinzuerich.ch
 texterkennung.ch
-texterly.ch
 textermusik.ch
 texterous.ch
 textersulser.ch
@@ -17788,7 +17797,6 @@ textgedichte.ch
 textgen.ch
 textgenau.ch
 textgenerator.ch
-textgenie.ch
 textgestaltung.ch
 textgold-staehelin.ch
 textgut.ch
@@ -18056,7 +18064,6 @@ textility.ch
 textilkabel-shop.ch
 textilkabel.ch
 textilkabelshop.ch
-textilkleber.ch
 textilkompetenz.ch
 textilkonservierung-obrecht.ch
 textilkonservierung-textilrestaurierung.ch
@@ -18074,6 +18081,7 @@ textilmacher.ch
 textilmalerei.ch
 textilmalkurse.ch
 textilmanagement.ch
+textilmanufaktur.ch
 textilmark.ch
 textilmarkt.ch
 textilmaschinen.ch
@@ -18088,6 +18096,7 @@ textilosaurus.ch
 textiloutlet.ch
 textilparadies.ch
 textilpartner.ch
+textilpflanzen.ch
 textilpflege-fuellinsdorf.ch
 textilpflege-grenchen-solothurn.ch
 textilpflege-grenchen.ch

@@ -20,6 +20,7 @@ vo-ip.ch
 vo-it.ch
 vo-ku.ch
 vo-link.ch
+vo-ma.ch
 vo-max.ch
 vo-miaer.ch
 vo-mo.ch
@@ -110,6 +111,7 @@ voc-arm-drucken.ch
 voc-e.ch
 voc.ch
 voca-se.ch
+voca-talkie.ch
 voca.ch
 vocab.ch
 vocabella.ch
@@ -233,6 +235,7 @@ vocalsupport.ch
 vocaltaste.ch
 vocalteaching.ch
 vocaltitude.ch
+vocalto.ch
 vocaltotal.ch
 vocaltrack.ch
 vocaltracks.ch
@@ -254,6 +257,7 @@ vocasa.ch
 vocaso.ch
 vocat-o-graph.ch
 vocat.ch
+vocatalkie.ch
 vocate.ch
 vocatia.ch
 vocating.ch
@@ -271,6 +275,7 @@ vocatrainer.ch
 vocats.ch
 vocatus.ch
 vocatvins.ch
+vocavita.ch
 vocavolans.ch
 vocazioni.ch
 vocazone.ch
@@ -403,7 +408,6 @@ vodca.ch
 vodcast-aufnahme.ch
 vodcast.ch
 vodconcept.ch
-vodds.ch
 voddsgames.ch
 vode.ch
 voden.ch
@@ -676,6 +680,7 @@ voeni.ch
 voens.ch
 voeps.ch
 voer.ch
+voera.ch
 voerder-holzhaus.ch
 voerig.ch
 voeroes.ch
@@ -718,7 +723,6 @@ vogby.ch
 vogc.ch
 voge-moto.ch
 voge-motorcycles.ch
-voge-motos.ch
 voge-schweiz.ch
 voge-suisse.ch
 voge-switzerland.ch
@@ -1421,6 +1425,7 @@ vohbat.ch
 vohdin.ch
 voheeze.ch
 voherze.ch
+vohi.ch
 vohie.ch
 vohiemithaerz.ch
 vohra.ch
@@ -1451,6 +1456,7 @@ voice-coaching.ch
 voice-company-luzern.ch
 voice-desk.ch
 voice-digital.ch
+voice-doc.ch
 voice-dreams.ch
 voice-event.ch
 voice-exchange.ch
@@ -1629,6 +1635,7 @@ voiceofequality.ch
 voiceoffice.ch
 voiceoffire.ch
 voiceoffireswitzerland.ch
+voiceofglarus.ch
 voiceofimpact.ch
 voiceofjoy.ch
 voiceofpaws-tierschutz.ch
@@ -1743,6 +1750,7 @@ void-multiverse.ch
 void-singularity.ch
 void.ch
 void0.ch
+void37.ch
 voidacoustics.ch
 voidareth.ch
 voidarius.ch
@@ -1791,6 +1799,7 @@ voie-studio.ch
 voie-verte29.ch
 voie-z.ch
 voie1.ch
+voie3.ch
 voie48.ch
 voie7.ch
 voie9.ch
@@ -1800,6 +1809,7 @@ voieclimatique.ch
 voiedeguerison.ch
 voiedeleveil.ch
 voiedemetamorphose.ch
+voiedesortie.ch
 voieducoeur.ch
 voiedumilieu.ch
 voief.ch
@@ -2225,6 +2235,7 @@ voixdepalmyre.ch
 voixdesalpes.ch
 voixdesames.ch
 voixdesanimaux.ch
+voixdessouvenirs.ch
 voixdevie.ch
 voixdexils.ch
 voixduchacal.ch
@@ -2252,6 +2263,7 @@ voixpourtoi.ch
 voixprotestantes.ch
 voixvives.ch
 voiz.ch
+voize.ch
 voizeflow.ch
 voizilla.ch
 voizy.ch
@@ -2265,7 +2277,6 @@ vojas.ch
 vojasshop.ch
 vojav.ch
 voje.ch
-vojgb.ch
 vojo.ch
 vojomag.ch
 vojood.ch
@@ -2297,6 +2308,7 @@ vokadi.ch
 vokado.ch
 vokaeasy.ch
 vokal-lokal.ch
+vokal.ch
 vokalensemble-cantemus.ch
 vokalensemble-concino.ch
 vokalensemble-kor.ch
@@ -2458,8 +2470,8 @@ volaris.ch
 volarisgroup.ch
 volarix.ch
 volaro.ch
+volarozh.ch
 volasertib.ch
-volasys.ch
 volatamarket.ch
 volati.ch
 volatilab.ch
@@ -2700,6 +2712,7 @@ volkanique-office.ch
 volkanique.ch
 volkannaturstein.ch
 volkanoezdemir.ch
+volkardt.ch
 volkart-accounting.ch
 volkart-ag.ch
 volkart-baustoffhandel.ch
@@ -2872,6 +2885,7 @@ volkshandwerker.ch
 volkshaus-aarau.ch
 volkshaus-basel.ch
 volkshaus-bern.ch
+volkshaus-biel.ch
 volkshaus-pp.ch
 volkshaus-wiesn.ch
 volkshaus.ch
@@ -3055,7 +3069,6 @@ volksvertretung-kreis12.ch
 volksvertretung-kreis3.ch
 volksvertretung-kreis6.ch
 volksvertretung-kreis9.ch
-volksvital.ch
 volksvitamind3.ch
 volksvorschlag.ch
 volkswachtbodensee.ch
@@ -3107,7 +3120,6 @@ volkswerk.ch
 volkswerker.ch
 volkswerkstatt.ch
 volkswille-bl.ch
-volkswille.ch
 volkswirt.ch
 volkswirtschaft-stiftung.ch
 volkswirtschaftbeo.ch
@@ -3188,6 +3200,7 @@ vollbau.ch
 vollbeat.ch
 vollbelegt.ch
 vollbesetzt.ch
+vollbidir.ch
 vollbier.ch
 vollbild-film.ch
 vollbild.ch
@@ -3911,6 +3924,7 @@ volprod.ch
 volqo.ch
 volreg.ch
 volro.ch
+vols.ch
 vols24.ch
 volsa.ch
 volscope.ch
@@ -3986,10 +4000,10 @@ voltaboxing.ch
 voltabraeu.ch
 voltabrau.ch
 voltabreau.ch
-voltacenter.ch
 voltaclub.ch
 voltacore.ch
 voltacycles.ch
+voltadmin.ch
 voltaenergy.ch
 voltaenergy360.ch
 voltafilm.ch
@@ -4065,15 +4079,14 @@ voltari-solar.ch
 voltari.ch
 voltariagames.ch
 voltarienergy.ch
-voltarion-ai.ch
 voltarion-switzerland.ch
-voltarion.ch
 voltarionai.ch
 voltarionki.ch
 voltaris.ch
 voltarisgmbh.ch
 voltark.ch
 voltaro.ch
+voltarox.ch
 voltarys.ch
 voltas.ch
 voltasa.ch
@@ -4099,6 +4112,7 @@ voltbau.ch
 voltbike.ch
 voltboost.ch
 voltbox.ch
+voltbuild.ch
 voltcafe.ch
 voltcare.ch
 voltcenter.ch
@@ -4157,6 +4171,7 @@ voltes.ch
 voltex.ch
 voltexag.ch
 voltexsa.ch
+voltey.ch
 volteyr.ch
 voltfarm.ch
 voltfast.ch
@@ -4449,6 +4464,7 @@ volv-global.ch
 volv.ch
 volva-rituals.ch
 volva.ch
+volvair.ch
 volvaruna.ch
 volvasie.ch
 volve.ch
@@ -4880,7 +4896,6 @@ vomfass-aarau.ch
 vomfass-baden.ch
 vomfass-basel.ch
 vomfass-bern.ch
-vomfass-biel.ch
 vomfass-chur.ch
 vomfass-luzern.ch
 vomfass-nyon.ch
@@ -5029,6 +5044,7 @@ vomtrueebbach.ch
 vomunterenland.ch
 vomvater.ch
 vomwaechterturm.ch
+vomwaldenblick.ch
 vomwaldhof.ch
 vomwaldlicht.ch
 vomweb.ch
@@ -5416,6 +5432,7 @@ vonaxisoffice.ch
 vonayas.ch
 vonbabo.ch
 vonbach.ch
+vonbaer.ch
 vonbaerenherzkatzen.ch
 vonballmoos-architektur.ch
 vonballmoos-service.ch
@@ -5584,6 +5601,7 @@ vonderlocht.ch
 vonderlueg.ch
 vondermartinaburg.ch
 vondermarwitz.ch
+vondermiehle.ch
 vondermuehll.ch
 vondermuehllconsulting.ch
 vondernevine.ch
@@ -5799,7 +5817,6 @@ vonheuteaufmorgen.ch
 vonhewen.ch
 vonheydebrand.ch
 vonheyking.ch
-vonheyl.ch
 vonhier.ch
 vonhieraus.ch
 vonhierundmir.ch
@@ -6098,7 +6115,6 @@ vonprohaska.ch
 vonrabenberg.ch
 vonrakeni.ch
 vonrappard.ch
-vonre.ch
 vonrechenberg.ch
 vonrechenbergconsulting.ch
 vonrechtswegen.ch
@@ -6282,6 +6298,7 @@ vontheelen.ch
 vonthuemmler-immobilien.ch
 vonti.ch
 vontiago.ch
+vontiq-shop.ch
 vontiq.ch
 vonto.ch
 vontobei.ch
@@ -6355,6 +6372,7 @@ vonvirag.ch
 vonvlad.ch
 vonvorteil.ch
 vonwahlde.ch
+vonwaldadvisory.ch
 vonwaldburg.ch
 vonwaldenburg.ch
 vonwaldow.ch
@@ -6366,6 +6384,7 @@ vonwartburgd.ch
 vonwartburghomes.ch
 vonwartburgv.ch
 vonwassen.ch
+vonwatt.ch
 vonwattenwyl-partner.ch
 vonwattenwyl.ch
 vonwattenwylhaus.ch
@@ -6563,11 +6582,13 @@ voralpen-charme.ch
 voralpen-express.ch
 voralpen-tiroler.ch
 voralpen.ch
+voralpenbelegschaft.ch
 voralpenbiken.ch
 voralpenchoerli.ch
 voralpeneagles.ch
 voralpenexpress.ch
 voralpenmassiv.ch
+voralpenteams.ch
 voralpentheater.ch
 voralphuette.ch
 voramedia.ch
@@ -6612,6 +6633,7 @@ vorbaurolladen.ch
 vorbeck.ch
 vorbefragung.ch
 vorbei.ch
+vorbeigelaufen.ch
 vorben.ch
 vorbereiten.ch
 vorbereitet.ch
@@ -6741,6 +6763,7 @@ vorfeld.ch
 vorfi-lm.ch
 vorfilm.ch
 vorfinanzierung.ch
+vorfino.ch
 vorfreude-manufaktur.ch
 vorfreude.ch
 vorfront.ch
@@ -6812,7 +6835,6 @@ vorhang-kaufen.ch
 vorhang-kissen.ch
 vorhang-koeppel.ch
 vorhang-konfektionsatelier.ch
-vorhang-konfigurator.ch
 vorhang-luzern.ch
 vorhang-manufaktur.ch
 vorhang-meister.ch
@@ -6906,6 +6928,7 @@ vorhangloesungen.ch
 vorhanglux.ch
 vorhangmacher.ch
 vorhangmarkt.ch
+vorhangmass.ch
 vorhangmaxx.ch
 vorhangmeister.ch
 vorhangmieten.ch
@@ -7038,6 +7061,7 @@ vorlage-muster.ch
 vorlage.ch
 vorlagen-center.ch
 vorlagen-gestalten.ch
+vorlagen-schweiz.ch
 vorlagen.ch
 vorlagenbauer.ch
 vorlagenloesung.ch
@@ -7155,6 +7179,7 @@ vorratsdosen.ch
 vorratsgesellschaft.ch
 vorratsgesellschaften.ch
 vorratshaltung.ch
+vorratsheld.ch
 vorratslager.ch
 vorratsprofi.ch
 vorratsshop.ch
@@ -7211,6 +7236,7 @@ vorsichtigai.ch
 vorsichtigki.ch
 vorsichtkinder.ch
 vorsichtkunst.ch
+vorsivio.ch
 vorso.ch
 vorsoge-tip.ch
 vorsonline.ch
@@ -7334,7 +7360,6 @@ vorsorge-zu-ende-denken.ch
 vorsorge.ch
 vorsorge1e.ch
 vorsorge1x1.ch
-vorsorge24.ch
 vorsorge360.ch
 vorsorge365.ch
 vorsorge3a-check.ch
@@ -7398,6 +7423,7 @@ vorsorgeblick.ch
 vorsorgebox.ch
 vorsorgebroker.ch
 vorsorgecheck.ch
+vorsorgecheck24.ch
 vorsorgecheck360.ch
 vorsorgechecker.ch
 vorsorgecheckup.ch
@@ -7425,6 +7451,7 @@ vorsorgefit.ch
 vorsorgefonds.ch
 vorsorgeformular-info.ch
 vorsorgeforum.ch
+vorsorgefuchs.ch
 vorsorgegeld-finden-leichtgemacht.ch
 vorsorgegeld.ch
 vorsorgegelder-suchauftrag.ch
@@ -7837,7 +7864,6 @@ vorwandpro.ch
 vorwandsysteme.ch
 vorwandtec.ch
 vorwerk-bimby-friend.ch
-vorwerk-flooring.ch
 vorwerk-id.ch
 vorwerk-international.ch
 vorwerk-kobold.ch
@@ -7861,6 +7887,7 @@ voryaenergy.ch
 voryport.ch
 voryu.ch
 vorzeig.ch
+vorzeigbar.ch
 vorzeigehund.ch
 vorzeiger.ch
 vorzeitige-ejakulation.ch
@@ -7878,6 +7905,7 @@ vorzelt-teppich.ch
 vorzelt-vw-bus.ch
 vorzelt-wohnmobil.ch
 vorzelt-wohnwagen.ch
+vorzelt.ch
 vorzeltbefestigung.ch
 vorzelte-wohnwagen.ch
 vorzelte.ch
@@ -7955,6 +7983,7 @@ vosdocuments.ch
 vosdons.ch
 vosdracapriasca.ch
 vosdroitssociaux.ch
+vose.ch
 voselectros.ch
 vosenergies.ch
 vosenviesdecoupees.ch
@@ -8007,6 +8036,7 @@ voskhod.ch
 voskra.ch
 vosl.ch
 voslogos.ch
+vosloo.ch
 voslu.ch
 vosneakers.ch
 voso.ch
@@ -8225,7 +8255,6 @@ votivo.ch
 votly.ch
 votnet.ch
 votographie.ch
-voton-arbon.ch
 voton.ch
 votons-oui.ch
 votons-plr.ch
@@ -8315,6 +8344,7 @@ votre-projet.ch
 votre-propre-domaine.ch
 votre-restaurant.ch
 votre-resto.ch
+votre-retraite.ch
 votre-sante-mentale.ch
 votre-securite-nous-tient-a-coeur.ch
 votre-serenite.ch
@@ -8815,6 +8845,7 @@ voxinstitut.ch
 voxinthebox.ch
 voxio.ch
 voxip.ch
+voxiq.ch
 voxium.ch
 voxivision.ch
 voxiweb.ch
@@ -8869,6 +8900,7 @@ voxs.ch
 voxsa.ch
 voxserv.ch
 voxsignature.ch
+voxsit.ch
 voxster.ch
 voxsun.ch
 voxta.ch
@@ -9194,7 +9226,6 @@ voyance-authentic.ch
 voyance-avenir.ch
 voyance-cartomancie-connexion-quantique-spirituelles.ch
 voyance-cartomancie.ch
-voyance-dardo.ch
 voyance-du-bonheur.ch
 voyance-gratuite.ch
 voyance-hector.ch
@@ -9203,6 +9234,7 @@ voyance-ideale.ch
 voyance-immediate.ch
 voyance-italienne.ch
 voyance-leonard.ch
+voyance-lyam.ch
 voyance-madani.ch
 voyance-marc-antoine.ch
 voyance-medium-belline.ch

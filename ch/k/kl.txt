@@ -2,6 +2,7 @@ kl-architekten.ch
 kl-architektur.ch
 kl-bauelemente.ch
 kl-bien-etre.ch
+kl-connected.ch
 kl-consulting.ch
 kl-design.ch
 kl-dogaccessories.ch
@@ -18,16 +19,12 @@ kl-management.ch
 kl-matterhorn.ch
 kl-mobility.ch
 kl-montagen.ch
-kl-motorcycle.ch
-kl-motorrad.ch
 kl-motors.ch
-kl-motos.ch
 kl-multiservizi.ch
 kl-photography.ch
 kl-pneu.ch
 kl-rechtsanwalt-luzern.ch
 kl-renovation.ch
-kl-schweiz.ch
 kl-solutions.ch
 kl-speisewerk.ch
 kl-systems.ch
@@ -38,6 +35,7 @@ kl-werkzeugtechnik.ch
 kl1.ch
 kl10.ch
 kl4y.ch
+kl64.ch
 kl8.ch
 kla-4.ch
 kla-klangtherapie.ch
@@ -539,7 +537,6 @@ klangfarbe.ch
 klangfarben-engineering.ch
 klangfarben.ch
 klangfarbenengineering.ch
-klangfarbezofingen.ch
 klangfarbix.ch
 klangfarbwerk.ch
 klangfaszination.ch
@@ -658,6 +655,7 @@ klangliegen.ch
 klangliegetherapie.ch
 klanglobby.ch
 klanglounge.ch
+klangluutvision.ch
 klangmag.ch
 klangmagie.ch
 klangmaler.ch
@@ -1265,6 +1263,7 @@ klarastudio.ch
 klarauftritt.ch
 klaraungefiltert.ch
 klarautoglas.ch
+klaravex.ch
 klaravik.ch
 klaravisitenkarte.ch
 klaravitalis.ch
@@ -1508,15 +1507,16 @@ klarjobs.ch
 klark-beton.ch
 klark-klimabeton.ch
 klark.ch
+klarkanal.ch
 klarkante.ch
 klarkasse.ch
 klarkauf.ch
 klarki.ch
-klarkit.ch
 klarklima.ch
 klarkom.ch
 klarkomm.ch
 klarkommen.ch
+klarkontakt.ch
 klarkonto.ch
 klarkopf.ch
 klarkrypto.ch
@@ -1647,6 +1647,7 @@ klarsicht4u.ch
 klarsichtapp.ch
 klarsichtbar.ch
 klarsichtcoaching.ch
+klarsichtmedia.ch
 klarsichtoptik.ch
 klarsichtpraxis.ch
 klarsignal.ch
@@ -1659,7 +1660,6 @@ klarsolution.ch
 klarsoweit.ch
 klarspur-beratung.ch
 klarstand.ch
-klarstark.ch
 klarstart.ch
 klarstatt.ch
 klarstein.ch
@@ -1697,6 +1697,7 @@ klartext.ch
 klartext24.ch
 klartext50plus.ch
 klartextberatung.ch
+klartextbudget.ch
 klartexten.ch
 klartexter.ch
 klartexterin.ch
@@ -1793,6 +1794,7 @@ klary.ch
 klaryo.ch
 klarys.ch
 klarzahlen.ch
+klarzeile.ch
 klarzeit.ch
 klarzi.ch
 klarzins.ch
@@ -1858,6 +1860,7 @@ klasse2go.ch
 klasse4.ch
 klasse4c.ch
 klasse56-55.ch
+klasse59-62walkringen.ch
 klasse5b.ch
 klassea.ch
 klassealder.ch
@@ -1923,6 +1926,7 @@ klassenfussballtrophy.ch
 klassengeld.ch
 klassengezwitscher.ch
 klassenhass.ch
+klassenheft.ch
 klassenhelfer.ch
 klassenhilfe.ch
 klassenhittnau.ch
@@ -1940,6 +1944,7 @@ klassenkiste.ch
 klassenklima.ch
 klassenkompass.ch
 klassenkonto.ch
+klassenkosmos.ch
 klassenkunst.ch
 klassenlager-bauernhof.ch
 klassenlager-schweiz.ch
@@ -1978,6 +1983,7 @@ klassentreff-niederurnen-1958.ch
 klassentreff-rofr.ch
 klassentreff.ch
 klassentreffen-burgdorf-1971.ch
+klassentreffen-eschi.ch
 klassentreffen-kilchberg.ch
 klassentreffen-landquart.ch
 klassentreffen-saanenland-2007.ch
@@ -2657,6 +2663,7 @@ klbarrier.ch
 klbau.ch
 klbb.ch
 klbikes.ch
+klbr.ch
 klbs.ch
 klbu.ch
 klc-cleanwater.ch
@@ -2670,6 +2677,7 @@ klcb-conseils.ch
 klch.ch
 klcimmobilien.ch
 klcloud.ch
+klconnected.ch
 klconsult.ch
 klconsulting.ch
 klcreation.ch
@@ -2696,7 +2704,6 @@ klea-media.ch
 klea.ch
 kleamaria.ch
 klean-kanteen.ch
-klean.ch
 kleanapp.ch
 kleanax.ch
 kleandrop.ch
@@ -2720,7 +2727,6 @@ klearelle.ch
 klearly.ch
 kleas.ch
 kleb-ag.ch
-kleb-harburger.ch
 kleb-mich.ch
 kleba.ch
 klebafol.ch
@@ -2770,7 +2776,6 @@ klebefolieinnenausbau.ch
 klebefolien.ch
 klebefolienmatten.ch
 klebekerlchen.ch
-klebekraftderdemokratie.ch
 klebemann.ch
 klebematte.ch
 kleben-dichten.ch
@@ -2923,7 +2928,6 @@ kleemans.ch
 kleematthof.ch
 kleemed.ch
 kleemi.ch
-kleemo.ch
 kleemuseum.ch
 kleen-purgatis.ch
 kleen-tex.ch
@@ -2977,6 +2981,7 @@ klei-gmbh.ch
 klei.ch
 kleiannzeigen.ch
 kleianzeigen.ch
+kleiba.ch
 kleibair.ch
 kleibenzettl-reisen.ch
 kleiber-schmid.ch
@@ -3038,6 +3043,7 @@ kleideratelierherisau.ch
 kleiderbandit.ch
 kleiderbar.ch
 kleiderberatung.ch
+kleiderberg.ch
 kleiderbestellen.ch
 kleiderblick.ch
 kleiderboerse-amriswil.ch
@@ -3078,6 +3084,7 @@ kleiderhaken.ch
 kleiderhilfe.ch
 kleiderhochklassik.ch
 kleiderkaffee.ch
+kleiderkarma.ch
 kleiderkarton.ch
 kleiderkartons.ch
 kleiderkarussell.ch
@@ -3232,6 +3239,7 @@ klein-rigi.ch
 klein-serie.ch
 klein-serrurerie.ch
 klein-skigebiete.ch
+klein-solutions.ch
 klein-stein.ch
 klein-tiere.ch
 klein-tierheilpraxis.ch
@@ -3386,6 +3394,7 @@ kleine-grosse-welt.ch
 kleine-gruene-kreise.ch
 kleine-helden.ch
 kleine-helfer.ch
+kleine-herzenswerke.ch
 kleine-hexe.ch
 kleine-kinder-logopaedie.ch
 kleine-klassiker.ch
@@ -3418,6 +3427,7 @@ kleine-schritte.ch
 kleine-schweiz.ch
 kleine-schwimmer.ch
 kleine-sonnenscheinchen.ch
+kleine-sterne.ch
 kleine-traeumerle.ch
 kleine-unternehmen.ch
 kleine-welt.ch
@@ -3595,6 +3605,7 @@ kleinerpfau.ch
 kleinerpreis.ch
 kleiners.ch
 kleinerschmutz.ch
+kleinerschmutzcontent.ch
 kleinerschweizer.ch
 kleinersegen.ch
 kleinersonnenschein.ch
@@ -3699,6 +3710,7 @@ kleinfahrzeug.ch
 kleinfahrzeuge.ch
 kleinfamilienhaus.ch
 kleinfamilientransformation.ch
+kleinfein.ch
 kleinfeindein.ch
 kleinfeindeko.ch
 kleinfeinhotel.ch
@@ -3806,7 +3818,6 @@ kleinkinokran.ch
 kleinklaeranlage.ch
 kleinklaeranlagen.ch
 kleinklaeranlagenservice.ch
-kleinkonzerte.ch
 kleinkraftwerk-ag.ch
 kleinkraftwerk-ottenbach.ch
 kleinkraftwerk.ch
@@ -3873,6 +3884,7 @@ kleinmittelgross.ch
 kleinmoebel-bau.ch
 kleinmoebel.ch
 kleinmond.ch
+kleinmotoren.ch
 kleinmotorfahrzeug.ch
 kleinn-risk.ch
 kleinn-rm.ch
@@ -3951,7 +3963,6 @@ kleinstadt-luzern.ch
 kleinstadt-openair.ch
 kleinstadt.ch
 kleinstadtagentur.ch
-kleinstadtantifa.ch
 kleinstadtbrise.ch
 kleinstadtfreund-innen.ch
 kleinstadtgarten.ch
@@ -4081,6 +4092,7 @@ kleintierklinikamdamm.ch
 kleintierkliniken.ch
 kleintierkliniks.ch
 kleintierkliniksense.ch
+kleintierkliniksimba.ch
 kleintierklinikzuerich.ch
 kleintierkohle.ch
 kleintierkrankheiten-flims.ch
@@ -4288,6 +4300,7 @@ kleintiertherapie.ch
 kleintiertransport.ch
 kleintiertransporte.ch
 kleintiertraum.ch
+kleintierurnen.ch
 kleintiervet.ch
 kleintierzentrum-huttwil.ch
 kleintierzentrum-langenthal.ch
@@ -4325,6 +4338,7 @@ kleintwann.ch
 kleinundbissig.ch
 kleinundclever.ch
 kleinundfein.ch
+kleinundfeinkreation.ch
 kleinundfeinweb.ch
 kleinundgross.ch
 kleinundgrossartig.ch
@@ -4366,6 +4380,7 @@ kleinwild.ch
 kleinwind.ch
 kleinwindkraft.ch
 kleinwitz.ch
+kleinwohnanlage-velturriet.ch
 kleinwohnform.ch
 kleinwohnformen.ch
 kleinwohnhaus.ch
@@ -4462,7 +4477,6 @@ klempner-service.ch
 klempner-service24.ch
 klempner-zuerich.ch
 klempner.ch
-klempner24.ch
 klempnerarbeiten.ch
 klempnerdienst24h.ch
 klempnerei-basel.ch
@@ -4477,9 +4491,11 @@ klenico.ch
 klenk-collection.ch
 klenk.ch
 klenky.ch
+klenot-ag.ch
 klenot-cosmetic.ch
 klenot.ch
 klenota.ch
+klenotag.ch
 klenovi.ch
 klens.ch
 klenta.ch
@@ -4492,6 +4508,7 @@ kleo.ch
 kleoelmer.ch
 kleofas.ch
 kleon.ch
+kleopass.ch
 kleopatra-beauty.ch
 kleopatra-olten.ch
 kleopatra.ch
@@ -4517,7 +4534,6 @@ kleppi.ch
 klepps.ch
 klepsoo.ch
 kleptokratie.ch
-klera.ch
 klerart.ch
 klercrafts.ch
 klered.ch
@@ -4538,6 +4554,7 @@ kleshtrimania.ch
 kless.ch
 klett-akademie.ch
 klett-balmer.ch
+klett-consulting.ch
 klett-langenscheidt.ch
 klett-mex.ch
 klett-online.ch
@@ -4766,7 +4783,6 @@ kleuenberger.ch
 kleusberg-wohnungsbau.ch
 kleusberg.ch
 kleva.ch
-klever-bikes.ch
 klever-consulting.ch
 klever-it.ch
 klever.ch
@@ -4992,6 +5008,7 @@ klickplatz.ch
 klickplus.ch
 klickpreis.ch
 klickpro.ch
+klickpult.ch
 klickpunkt.ch
 klickreinigung.ch
 klickrocket.ch
@@ -5002,6 +5019,7 @@ klickschmiede.ch
 klickschule.ch
 klickschweiz.ch
 klicksicher.ch
+klicksmart.ch
 klicksoft.ch
 klickspass.ch
 klickspende.ch
@@ -5076,6 +5094,7 @@ kliin.ch
 kliitch-maquette.ch
 kliitch.ch
 klik-info.ch
+klik-taxivtc.ch
 klik-tech.ch
 klik.ch
 klikart.ch
@@ -5106,6 +5125,7 @@ klima-art.ch
 klima-audit.ch
 klima-award-bs.ch
 klima-award.ch
+klima-baer.ch
 klima-baetterkinden.ch
 klima-bauen.ch
 klima-baum.ch
@@ -5133,6 +5153,7 @@ klima-demo.ch
 klima-diesel.ch
 klima-direkt.ch
 klima-discount.ch
+klima-dossier.ch
 klima-easyfix.ch
 klima-eco-cool.ch
 klima-einkommen.ch
@@ -5172,11 +5193,8 @@ klima-initiative-luzern.ch
 klima-initiative.ch
 klima-initiativen-luzern.ch
 klima-initiativen.ch
-klima-inspektor.ch
-klima-inspektorat.ch
 klima-jetzt.ch
 klima-jobs.ch
-klima-jugend.ch
 klima-jungallianz.ch
 klima-kabbani.ch
 klima-kaelte.ch
@@ -5261,7 +5279,6 @@ klima-transitionsplan.ch
 klima-tueren.ch
 klima-uni.ch
 klima-verantwortlich.ch
-klima-wahl.ch
 klima-wahn-nein.ch
 klima-wahn.ch
 klima-wand-art.ch
@@ -5433,15 +5450,17 @@ klimadeckensysteme.ch
 klimademo.ch
 klimadesign.ch
 klimadialog.ch
+klimadienst.ch
 klimadienstleistungen.ch
 klimadiesel.ch
 klimadirekt.ch
+klimadoktor.ch
+klimadossier.ch
 klimadreh.ch
 klimadurchbruch.ch
 klimaeinbau.ch
 klimaeingeber.ch
 klimaeltern.ch
-klimaerhitzung.ch
 klimaerlebnisweg-toggenburg.ch
 klimaerlebnisweg.ch
 klimaerwaermung.ch
@@ -5471,7 +5490,6 @@ klimafittelandwirtschaft.ch
 klimafittest.ch
 klimafix.ch
 klimafondinitiative.ch
-klimafonds-initiative.ch
 klimafonds-ja.ch
 klimafonds.ch
 klimafondsinitiative.ch
@@ -5556,6 +5574,7 @@ klimaheld.ch
 klimahelfer.ch
 klimahero.ch
 klimahilfe-schweiz.ch
+klimahilfe.ch
 klimahoefe.ch
 klimahof-gr.ch
 klimahof.ch
@@ -5579,8 +5598,6 @@ klimainitiativenein.ch
 klimainitiativenluzern.ch
 klimainsel.ch
 klimainseln.ch
-klimainspektor.ch
-klimainspektorat.ch
 klimajob.ch
 klimajobs.ch
 klimajournal.ch
@@ -5591,6 +5608,7 @@ klimakaelte.ch
 klimakammer.ch
 klimakampagne.ch
 klimakatastrophe.ch
+klimakauf.ch
 klimakids.ch
 klimakiller.ch
 klimaking.ch
@@ -5975,6 +5993,7 @@ klimawelten.ch
 klimawende.ch
 klimawerk.ch
 klimawerkstatt.ch
+klimawertkompass.ch
 klimawiki.ch
 klimawild-basel.ch
 klimawirkstatt.ch
@@ -6336,6 +6355,7 @@ klinikbeausite.ch
 klinikbedarf.ch
 klinikbegleiter.ch
 klinikbelair.ch
+klinikbesetzung.ch
 klinikbethanien.ch
 klinikbewertungen.ch
 klinikbirshof.ch
@@ -6386,6 +6406,7 @@ klinikjobdress.ch
 klinikjobs.ch
 klinikkennzahlen.ch
 klinikkern.ch
+klinikkleidung.ch
 klinikkommunikation.ch
 klinikleitlinien.ch
 kliniklengg.ch
@@ -6416,6 +6437,7 @@ klinikpsychiatrische.ch
 klinikpyramide.ch
 klinikpyramidezuerich.ch
 klinikradar.ch
+klinikrekrutierung.ch
 kliniksalina.ch
 kliniksamedan.ch
 kliniksanktmoritz.ch
@@ -6713,7 +6735,6 @@ klk.ch
 klki.ch
 klksolar.ch
 klkt.ch
-klktiv.ch
 klkvision.ch
 kll.ch
 kllighting.ch
@@ -6772,6 +6793,7 @@ klode.ch
 klodel.ch
 klodia.ch
 klodian.ch
+klodiiifr.ch
 kloeber.ch
 kloeckl-art.ch
 kloeckl.ch
@@ -6795,6 +6817,7 @@ kloentaltriennale.ch
 kloepauline.ch
 kloepec.ch
 kloepfen.ch
+kloepfer.ch
 kloeppel.ch
 kloeppelchistli.ch
 kloeppelgruppe-zurzach.ch
@@ -6828,6 +6851,7 @@ kloetzli.ch
 kloetzlikeller.ch
 kloetzlis.ch
 kloevekorn.ch
+klofixschweiz.ch
 kloft.ch
 klog.ch
 klogs.ch
@@ -7226,6 +7250,7 @@ kloten-flyers.ch
 kloten-gaengdaeng.ch
 kloten-gestalten.ch
 kloten-helps-ukraine.ch
+kloten-kulturnacht.ch
 kloten-milano.ch
 kloten-mobil.ch
 kloten-muldenservice.ch
@@ -7238,6 +7263,7 @@ kloten2030.ch
 kloten24.ch
 klotendent.ch
 klotener-anzeiger.ch
+klotener-kulturnacht.ch
 klotener-weihnachtsmarkt.ch
 kloteneranzeiger.ch
 klotenerstadtfest.ch
@@ -7352,7 +7378,6 @@ klt-transports.ch
 klt.ch
 kltc.ch
 kltconsult.ch
-klte.ch
 kltech.ch
 kltechnologies.ch
 kltg.ch
@@ -7429,6 +7454,7 @@ klubmathe.ch
 klubmitenand.ch
 klubnacht.ch
 klubo.ch
+klubone.ch
 klubpolski.ch
 klubraum.ch
 klubreisen.ch
@@ -7509,6 +7535,7 @@ kluggroup.ch
 klughauswartung.ch
 klugi.ch
 kluginfotech.ch
+klugio.ch
 klugle.ch
 klugnet.ch
 klugo.ch
@@ -7677,12 +7704,14 @@ klynt.ch
 klyo.ch
 klyosoft.ch
 klyp.ch
+klyps.ch
 klyr-line.ch
 klyr.ch
 klyra.ch
 klyrenta.ch
 klyrmois.ch
 klyro.ch
+klyron.ch
 klys.ch
 klystone.ch
 klyu.ch

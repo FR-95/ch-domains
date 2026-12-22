@@ -628,7 +628,9 @@ tcgate.ch
 tcgbase.ch
 tcgc.ch
 tcgcalendar.ch
+tcgcard.ch
 tcgcards.ch
+tcgcardx.ch
 tcgcollectorscorner.ch
 tcgcorner.ch
 tcgdeals.ch
@@ -649,6 +651,7 @@ tcghero.ch
 tcghighquality.ch
 tcghouse.ch
 tcghq.ch
+tcghunter.ch
 tcghunters.ch
 tcginfinity.ch
 tcginventory.ch
@@ -683,7 +686,6 @@ tcgpoint.ch
 tcgpro.ch
 tcgprocess.ch
 tcgquackson.ch
-tcgquest.ch
 tcgrail.ch
 tcgrandson.ch
 tcgranges.ch
@@ -735,6 +737,7 @@ tchad-avenir.ch
 tchado-suisses.ch
 tchae.ch
 tchaf.ch
+tchaffe.ch
 tchaikovsky.ch
 tchak.ch
 tchakalova-tech.ch
@@ -798,6 +801,7 @@ tcheucestbon.ch
 tcheuctepanthere.ch
 tcheuctequipe.ch
 tcheustequippe.ch
+tcheuwatt.ch
 tchibi.ch
 tchibo-angeboot.ch
 tchibo-direct.ch
@@ -998,7 +1002,6 @@ tclocarno.ch
 tclonay.ch
 tclosone.ch
 tcloud.ch
-tclrs.ch
 tcls.ch
 tclsx.ch
 tclub.ch
@@ -1216,6 +1219,7 @@ tcm-hypno.ch
 tcm-iczes.ch
 tcm-ilanz.ch
 tcm-im-horizont.ch
+tcm-imfluss-basel.ch
 tcm-in-winterthur.ch
 tcm-in-winti.ch
 tcm-in-zuerich.ch
@@ -1819,7 +1823,6 @@ tcmpraxis-fax.ch
 tcmpraxis-gossau.ch
 tcmpraxis-hardegger.ch
 tcmpraxis-horgen.ch
-tcmpraxis-ie.ch
 tcmpraxis-kleinbasel.ch
 tcmpraxis-lutz.ch
 tcmpraxis-luzern.ch
@@ -1865,6 +1868,7 @@ tcmrogen.ch
 tcmroulet.ch
 tcmruikang.ch
 tcmrychen.ch
+tcms.ch
 tcmsa.ch
 tcmsalvisberg.ch
 tcmsamsara.ch
@@ -1937,6 +1941,7 @@ tcmwipkingen.ch
 tcmwohlen.ch
 tcmworkshops.ch
 tcmwu.ch
+tcmx.ch
 tcmxaho.ch
 tcmxi.ch
 tcmxiang.ch
@@ -1955,6 +1960,7 @@ tcmzhang.ch
 tcmzhao.ch
 tcmzhen.ch
 tcmzhunterland.ch
+tcmzofingen.ch
 tcmzone.ch
 tcmzu.ch
 tcmzueri.ch

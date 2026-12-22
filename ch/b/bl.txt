@@ -87,6 +87,7 @@ bl1ck.ch
 bl1ngbl1ng.ch
 bl200.ch
 bl2027.ch
+bl24.ch
 bl26.ch
 bl3.ch
 bl3nd.ch
@@ -102,7 +103,6 @@ bla-bla-bla.ch
 bla-bla.ch
 bla-lab.ch
 bla.ch
-bla2030303.ch
 bla5t.ch
 blaa.ch
 blaaablaaa.ch
@@ -131,7 +131,6 @@ blabla-talk.ch
 blabla.ch
 blablabar.ch
 blablabla.ch
-blablablabla.ch
 blablablah.ch
 blablablas.ch
 blablablatestmachin.ch
@@ -149,6 +148,7 @@ blablahelp.ch
 blablahome.ch
 blablajob.ch
 blablakis.ch
+blablalevel.ch
 blablalines.ch
 blablamama.ch
 blablamamma.ch
@@ -391,6 +391,7 @@ black-music.ch
 black-net.ch
 black-north.ch
 black-nose-sheep.ch
+black-notes.ch
 black-november.ch
 black-oak.ch
 black-office.ch
@@ -507,6 +508,7 @@ blackandwhite-haute-coiffure.ch
 blackandwhite-kosmetik.ch
 blackandwhite.ch
 blackandwhitebern.ch
+blackandwhiteespacebeaute.ch
 blackandwhitejazzband.ch
 blackandwhitepearl.ch
 blackandwhites.ch
@@ -582,7 +584,6 @@ blackbeautybox.ch
 blackbeautycar.ch
 blackbee.ch
 blackbeef.ch
-blackbeerg.ch
 blackbelt.ch
 blackbeltalliance.ch
 blackbeltbusiness.ch
@@ -719,13 +720,13 @@ blackcat-international.ch
 blackcat.ch
 blackcatbricks.ch
 blackcatdetailing.ch
-blackcatenergy.ch
 blackcatmusic.ch
 blackcatproductions.ch
 blackcats-art.ch
 blackcats.ch
 blackcatstudio.ch
 blackcatswiss.ch
+blackcattattoo.ch
 blackcatwheels.ch
 blackcaviar.ch
 blackcell.ch
@@ -841,6 +842,7 @@ blackeye.ch
 blackeyes.ch
 blackface-farm.ch
 blackface.ch
+blackfake.ch
 blackfashion.ch
 blackfell.ch
 blackfender.ch
@@ -1209,6 +1211,7 @@ blacknose.ch
 blacknosebeer.ch
 blacknoseraclette.ch
 blacknosesheep.ch
+blacknotes.ch
 blacknovember.ch
 blacknwhite.ch
 blacknwhiteentertainment.ch
@@ -1228,7 +1231,6 @@ blackopal.ch
 blackopium.ch
 blackops.ch
 blackora.ch
-blackorange.ch
 blackoriontattoo.ch
 blackornothing.ch
 blackorwhite.ch
@@ -1248,7 +1250,6 @@ blackout-stopp.ch
 blackout-stoppen.ch
 blackout-store.ch
 blackout-vorsorge.ch
-blackout-zertifikat.ch
 blackout-zuerich-airport.ch
 blackout.ch
 blackout72.ch
@@ -1276,6 +1277,7 @@ blackowlphotography.ch
 blackoxyjen.ch
 blackpad.ch
 blackpage.ch
+blackpain.ch
 blackpampers.ch
 blackpanther-immobilien.ch
 blackpanther.ch
@@ -1302,6 +1304,7 @@ blackpearl-limousine.ch
 blackpearl-modellbau.ch
 blackpearl.ch
 blackpearlag.ch
+blackpearlband.ch
 blackpearlchihuahuas.ch
 blackpearlfooddavosgmbh.ch
 blackpearlholding.ch
@@ -1416,6 +1419,7 @@ blackrootventures.ch
 blackrose-ink.ch
 blackrose-residences.ch
 blackrose.ch
+blackrose4.ch
 blackrosebikes.ch
 blackrosegva.ch
 blackrosemanagement.ch
@@ -1433,6 +1437,7 @@ blackrussian.ch
 blacks.ch
 blacksail.ch
 blacksails.ch
+blacksailsinteractive.ch
 blacksale.ch
 blacksalt.ch
 blacksaltwhitepepper.ch
@@ -1446,6 +1451,7 @@ blacksburg.ch
 blackscorpions.ch
 blackscreen.ch
 blacksea.ch
+blackseagull-advisory.ch
 blacksec.ch
 blacksecur.ch
 blackseed.ch
@@ -1486,6 +1492,7 @@ blackshop.ch
 blackshopblack.ch
 blackshore.ch
 blacksilver.ch
+blacksite.ch
 blackskull.ch
 blacksky.ch
 blackskyler.ch
@@ -1591,6 +1598,7 @@ blacktech.ch
 blackteeth.ch
 blacktesla.ch
 blackthorne-bros.ch
+blackthorne.ch
 blackthornebros.ch
 blackthunder.ch
 blacktie.ch
@@ -1626,6 +1634,7 @@ blackunicorn-racing.ch
 blackunicorn.ch
 blackunicorns.ch
 blackurban.ch
+blackvailcollective.ch
 blackvalley.ch
 blackvanlimousine.ch
 blackvault.ch
@@ -1708,6 +1717,7 @@ blackys-bar.ch
 blackys-werkstatt-treff.ch
 blackys.ch
 blackzone.ch
+blackzonegym.ch
 blackzrh.ch
 blaco.ch
 blacon.ch
@@ -2601,6 +2611,7 @@ blasinstrumentenbau.ch
 blasio.ch
 blasius.ch
 blasiusclaudia.ch
+blask.ch
 blaskapelle-albatros.ch
 blaskapelle-beckenried.ch
 blaskapelle-goldkueste.ch
@@ -2721,6 +2732,7 @@ blastrac.ch
 blastregas.ch
 blastria.ch
 blaststudio.ch
+blastup.ch
 blasty.ch
 blastzone.ch
 blasucci-art.ch
@@ -2836,6 +2848,7 @@ blatters-appartements.ch
 blatters-hotel-arosa.ch
 blatters-hotel.ch
 blatters.ch
+blattersamuel.ch
 blattershutter.ch
 blatterstiftung.ch
 blattert.ch
@@ -2968,6 +2981,7 @@ blattyservices.ch
 blattyshop.ch
 blattyusa.ch
 blattzauber.ch
+blattzeit.ch
 blatwo.ch
 blau-architektur.ch
 blau-au.ch
@@ -3031,6 +3045,7 @@ blaueblume.ch
 blauebuechse.ch
 blauebuehne.ch
 blaueente.ch
+blauefeder.ch
 blaueflotte.ch
 blaueierschwimmen.ch
 blauekuh.ch
@@ -3055,6 +3070,7 @@ blaueoekologie.ch
 blaueorange.ch
 blauepferde.ch
 blauepolitik.ch
+blauequelle.ch
 blauer-aff.ch
 blauer-affe.ch
 blauer-drache.ch
@@ -3453,8 +3469,6 @@ blaus-huus.ch
 blaus.ch
 blausbaehnli.ch
 blausch.ch
-blauschaeferei.ch
-blauschaf.ch
 blauschild.ch
 blauschimmelkaese.ch
 blauschwarz.ch
@@ -3615,11 +3629,13 @@ blck.ch
 blck5.ch
 blckbass.ch
 blckbn.ch
+blckcode.ch
 blckfshn.ch
 blckmrkt.ch
 blcknd.ch
 blckpnt.ch
 blckstr.ch
+blckwrk.ch
 blclab.ch
 blclub.ch
 blcmoto.ch
@@ -3798,6 +3814,7 @@ blechfabrik.ch
 blechfink.ch
 blechfisch.ch
 blechfix.ch
+blechform-spenglerei.ch
 blechform.ch
 blechformen.ch
 blechformteile.ch
@@ -4082,6 +4099,7 @@ bleier.ch
 bleif.ch
 bleifrei-architekten.ch
 bleifrei-bar.ch
+bleifrei-bier.ch
 bleifrei-event.ch
 bleifrei-grafik.ch
 bleifrei-live.ch
@@ -4329,7 +4347,6 @@ bleon.ch
 bleonbeqiri.ch
 bleoni-reno-paysage.ch
 bleoni-reno-paysagistes.ch
-bleonireno-paysage.ch
 bleosbarber-shop.ch
 blepharoplastie-swissmed-esthetics.ch
 blepharoplastie-swissmed.ch
@@ -4403,6 +4420,7 @@ blessed-resurrection.ch
 blessed.ch
 blessedbeauty.ch
 blessedbyana.ch
+blessedenough.ch
 blessedheart.ch
 blessedhouse.ch
 blessedmother.ch
@@ -4410,6 +4428,7 @@ blessedpeople.ch
 blessedsinners.ch
 blessedstudios.ch
 blessedtobeablessing.ch
+blessemaille.ch
 blessemmental.ch
 blessfamily.ch
 blessfriday.ch
@@ -4581,6 +4600,7 @@ bleulershomeservice.ch
 bleulersoftware.ch
 bleulezard-resto.ch
 bleulibellule.ch
+bleumaniak.ch
 bleumarine.ch
 bleumattstrasse.ch
 bleumedia.ch
@@ -4599,7 +4619,6 @@ bleuroimusic.ch
 bleuruban.ch
 bleus.ch
 bleusafran.ch
-bleusoleil.ch
 bleusy-capital.ch
 bleutoro.ch
 bleutravail.ch
@@ -4619,6 +4638,7 @@ blewin.ch
 blex.ch
 blexat.ch
 blexdose.ch
+blexo.ch
 blexon.ch
 bley.ch
 bleyaert-minger.ch
@@ -4693,7 +4713,6 @@ blibfitundmobil.ch
 blibl.ch
 bliblablo-solutions.ch
 bliblablo.ch
-bliblablu.ch
 bliblablub.ch
 bliblablubb.ch
 bliblidressing.ch
@@ -5164,6 +5183,7 @@ blindsavefloorball.ch
 blindsaveshop.ch
 blindschirm.ch
 blindschleiche.ch
+blindscore.ch
 blindshome.ch
 blindshot.ch
 blindside.ch
@@ -5180,6 +5200,7 @@ blindstich.ch
 blindstrom.ch
 blindstromkompensation.ch
 blindsuisse.ch
+blindtables.ch
 blindtest.ch
 blindtests.ch
 blindtext.ch
@@ -5442,6 +5463,7 @@ blitz-clean-box.ch
 blitz-clean.ch
 blitz-delivery.ch
 blitz-diagnostics.ch
+blitz-doku.ch
 blitz-ebike.ch
 blitz-electronics.ch
 blitz-elektriker.ch
@@ -5465,6 +5487,7 @@ blitz-maler.ch
 blitz-massage.ch
 blitz-masseur.ch
 blitz-photography.ch
+blitz-plan.ch
 blitz-poker.ch
 blitz-putz.ch
 blitz-raeumung.ch
@@ -5545,11 +5568,13 @@ blitzclean.ch
 blitzcoaching.ch
 blitzcoin.ch
 blitzcontact.ch
+blitzdachplan.ch
 blitzdeal.ch
 blitzdeals.ch
 blitzdefence.ch
 blitzdings.ch
 blitzdoc.ch
+blitzdoku.ch
 blitzdonner.ch
 blitzdurchblick.ch
 blitze.ch
@@ -5614,6 +5639,7 @@ blitzkunst.ch
 blitzkurier.ch
 blitzkurierschweiz.ch
 blitzlampe.ch
+blitzleer.ch
 blitzleuchte.ch
 blitzleuchten.ch
 blitzli.ch
@@ -5635,6 +5661,8 @@ blitzomat.ch
 blitzortung.ch
 blitzping.ch
 blitzpizza.ch
+blitzplan.ch
+blitzplaner.ch
 blitzplay.ch
 blitzpoker.ch
 blitzpool.ch
@@ -5654,22 +5682,46 @@ blitzschnellschneiderei.ch
 blitzschutz-anlage.ch
 blitzschutz-coste.ch
 blitzschutz-fachperson-vkf.ch
+blitzschutz-kataster.ch
 blitzschutz-kontrolle.ch
 blitzschutz-murten.ch
+blitzschutz-schweiz.ch
+blitzschutz-system.ch
 blitzschutz-systeme.ch
 blitzschutz-zuerich.ch
 blitzschutz.ch
+blitzschutz24.ch
 blitzschutzabnahme.ch
 blitzschutzanlage.ch
 blitzschutzanlagen.ch
+blitzschutzcloud.ch
+blitzschutzdaten.ch
+blitzschutzdigital.ch
+blitzschutzdoku.ch
+blitzschutzdokumentation.ch
 blitzschutzexperte.ch
+blitzschutzkataster.ch
 blitzschutzkontrolle.ch
 blitzschutzkontrollen.ch
+blitzschutzkonzept.ch
 blitzschutzluzern.ch
+blitzschutzmanager.ch
+blitzschutzonline.ch
+blitzschutzplan.ch
+blitzschutzplaner.ch
+blitzschutzplanung.ch
+blitzschutzplattform.ch
+blitzschutzportal.ch
+blitzschutzprotokoll.ch
+blitzschutzprotoktoll.ch
+blitzschutzregister.ch
+blitzschutzschweiz.ch
+blitzschutzsoftware.ch
 blitzschutzsystem.ch
 blitzschutzsysteme.ch
+blitzschutzsystemschweiz.ch
+blitzschutztool.ch
 blitzsheet.ch
-blitzshop.ch
 blitzsport.ch
 blitzstarcasino.ch
 blitzstart.ch
@@ -5886,6 +5938,8 @@ bloccellier.ch
 blocco.ch
 bloccs.ch
 blocform.ch
+blocfortconstruction.ch
+blocfortmetal.ch
 bloch-ag.ch
 bloch-autotechnik.ch
 bloch-beratung.ch
@@ -5908,14 +5962,12 @@ blochavocats.ch
 blochburbach.ch
 blochdesign.ch
 blocher-prinzip.ch
-blocher-stiftung.ch
 blocher-tv.ch
 blocher.ch
 blocherfilm.ch
 blocherlanger.ch
 blocherprinzip.ch
 blochersilvia.ch
-blocherstiftung.ch
 blochfamily.ch
 blochfilm.ch
 blochgastro.ch
@@ -5943,6 +5995,7 @@ block-b-unter-arrest.ch
 block-b.ch
 block-box.ch
 block-dodge.ch
+block-explorer.ch
 block-finance.ch
 block-games.ch
 block-haus.ch
@@ -5988,7 +6041,6 @@ blockb.ch
 blockbarchitectes.ch
 blockbau-zimmerei.ch
 blockbau.ch
-blockbaukurs.ch
 blockbauzimmerei.ch
 blockbit.ch
 blockbite.ch
@@ -6077,7 +6129,6 @@ blockchainanwalt.ch
 blockchainart.ch
 blockchainasset.ch
 blockchainaudit.ch
-blockchainawards.ch
 blockchainbea.ch
 blockchainbeef.ch
 blockchainbusiness.ch
@@ -6090,6 +6141,7 @@ blockchaincompetition.ch
 blockchainconsortium.ch
 blockchainconsulting.ch
 blockchaincourses.ch
+blockchaincryptoexpert.ch
 blockchaindeveloper.ch
 blockchaindiamonds.ch
 blockchaindomain.ch
@@ -6406,6 +6458,7 @@ bloechlingers.ch
 bloecke.ch
 bloedars.ch
 bloedbars.ch
+bloedesiech.ch
 bloediviecher.ch
 bloedsinn.ch
 bloeffsack.ch
@@ -6859,7 +6912,6 @@ bloodstory.ch
 bloodsweattears.ch
 bloodtest.ch
 bloody-case.ch
-bloody-machine.ch
 bloody-mary.ch
 bloody.ch
 bloodybone.ch
@@ -6954,7 +7006,6 @@ bloomafleur.ch
 bloomagency.ch
 bloomalp.ch
 bloomandbalance.ch
-bloomandbir.ch
 bloomandbold.ch
 bloomandbolt.ch
 bloomandcapture.ch
@@ -7149,6 +7200,7 @@ bloomrevival.ch
 bloomrobbins.ch
 bloomrocket.ch
 bloomroom.ch
+blooms-agency.ch
 blooms.ch
 bloomsandbliss.ch
 bloomsandbubbles.ch
@@ -7274,6 +7326,7 @@ blossomyou.ch
 blossy.ch
 blot.ch
 blota.ch
+blotato.ch
 blotphysio.ch
 blott-piano.ch
 blott-pianos.ch
@@ -7460,6 +7513,7 @@ bls-montage.ch
 bls-netz.ch
 bls-notfall-training.ch
 bls-online.ch
+bls-pilatesbern.ch
 bls-refresher.ch
 bls-schiff.ch
 bls-schiffahrt.ch
@@ -7686,7 +7740,6 @@ blubbinsel.ch
 blubbinseln.ch
 blubeard.ch
 blubee.ch
-blubeem.ch
 blubelle.ch
 bluberler.ch
 bluberry.ch
@@ -7878,7 +7931,6 @@ blue-lake.ch
 blue-lakes.ch
 blue-lamp.ch
 blue-league.ch
-blue-life.ch
 blue-line-club.ch
 blue-line.ch
 blue-liner.ch
@@ -7925,6 +7977,7 @@ blue-nova.ch
 blue-o.ch
 blue-oak.ch
 blue-oasis.ch
+blue-ocean-group.ch
 blue-ocean-leadership.ch
 blue-ocean.ch
 blue-oceans.ch
@@ -7944,6 +7997,7 @@ blue-paradise.ch
 blue-pearl.ch
 blue-people.ch
 blue-physio.ch
+blue-plan.ch
 blue-planet.ch
 blue-play.ch
 blue-player.ch
@@ -7993,6 +8047,7 @@ blue-sky-eleven.ch
 blue-sky-walkers.ch
 blue-sky.ch
 blue-skylight.ch
+blue-skyline-foundation.ch
 blue-smarttv.ch
 blue-society-foundation.ch
 blue-solutions.ch
@@ -8051,7 +8106,6 @@ blue-win.ch
 blue-window.ch
 blue-wirtschaftsmediation.ch
 blue-wolf.ch
-blue-wonder.ch
 blue-works.ch
 blue-world.ch
 blue-x.ch
@@ -8450,7 +8504,6 @@ bluediamondclub.ch
 bluediamondfoundation.ch
 bluediamondranch.ch
 bluediamonds.ch
-bluedigital.ch
 bluedimension.ch
 bluedingo.ch
 bluedisc-swiss.ch
@@ -8500,6 +8553,7 @@ blueelephantyoga.ch
 blueelephantyogastudio.ch
 blueemlisalp.ch
 blueen.ch
+blueena.ch
 blueenergie.ch
 blueenergy-group.ch
 blueenergy.ch
@@ -8534,6 +8588,7 @@ blueff.ch
 bluefield-bluegrass.ch
 bluefieldresearch.ch
 bluefields.ch
+bluefiller.ch
 bluefilm.ch
 bluefin-pharma.ch
 bluefin.ch
@@ -8718,6 +8773,7 @@ bluehousegroup.ch
 bluehousestables.ch
 bluehpatenschaften-uster.ch
 bluehpatin.ch
+bluehraum.ch
 bluehub.ch
 bluehug.ch
 bluehwerk.ch
@@ -8783,6 +8839,7 @@ bluelacky.ch
 bluelagoon.ch
 bluelake.ch
 bluelakecapital.ch
+bluelakelegal.ch
 bluelakesfiduciary.ch
 bluelakeshop.ch
 bluelakeventures.ch
@@ -8877,6 +8934,7 @@ bluemaechaeller.ch
 bluemaechind.ch
 bluemagic.ch
 bluemagiclinic.ch
+bluemagictattoo.ch
 bluemaia.ch
 bluemail.ch
 bluemailer.ch
@@ -9268,7 +9326,6 @@ blueparrott.ch
 bluepath.ch
 bluepaw.ch
 bluepaws.ch
-bluepay.ch
 bluepc.ch
 bluepeace-centralasia.ch
 bluepeacock.ch
@@ -9292,6 +9349,7 @@ bluepillar.ch
 bluepillow.ch
 bluepin.ch
 bluepine.ch
+bluepines.ch
 bluepix.ch
 bluepixel.ch
 bluepizzatacos.ch
@@ -9331,6 +9389,7 @@ bluepremium.ch
 bluepress.ch
 blueprint-assessment.ch
 blueprint-connect.ch
+blueprint-constructions.ch
 blueprint-engine.ch
 blueprint-group.ch
 blueprint-quantum.ch
@@ -9338,6 +9397,7 @@ blueprint-software.ch
 blueprint.ch
 blueprintadvisory.ch
 blueprintar.ch
+blueprintconstructions.ch
 blueprintconsulting.ch
 blueprintdesigns.ch
 blueprinteyewear.ch
@@ -9351,7 +9411,6 @@ blueprod.ch
 blueprofit.ch
 blueprotek.ch
 blueprt.ch
-bluepulse.ch
 blueq.ch
 blueqt.ch
 bluequant.ch
@@ -9504,7 +9563,6 @@ blueser.ch
 blueserial.ch
 blueserie.ch
 blueseries.ch
-blueservice-b2b.ch
 blueservice.ch
 bluesette.ch
 blueseventy.ch
@@ -9884,6 +9942,7 @@ bluetenwunder.ch
 bluetenwunderkaisten.ch
 bluetenzauber.ch
 bluetenzauberei.ch
+bluetenzaubershop.ch
 bluetenzeit.ch
 bluetest.ch
 bluetetraum.ch
@@ -9996,6 +10055,7 @@ blueventure.ch
 blueventures.ch
 bluevera.ch
 blueverso.ch
+blueville.ch
 bluevin.ch
 bluevincent.ch
 blueviolet.ch
@@ -10346,7 +10406,6 @@ blumen-campanula.ch
 blumen-candinas.ch
 blumen-capitol.ch
 blumen-casaverde.ch
-blumen-cheyenne.ch
 blumen-chopard.ch
 blumen-christen.ch
 blumen-coaching.ch
@@ -10432,6 +10491,7 @@ blumen-laube.ch
 blumen-laufen.ch
 blumen-laurent.ch
 blumen-lenk.ch
+blumen-lewisia.ch
 blumen-liebe.ch
 blumen-liefern-lassen.ch
 blumen-lieferung.ch
@@ -10554,6 +10614,7 @@ blumen-zuerich.ch
 blumen-zuerichsee.ch
 blumen-zur-hochzeit.ch
 blumen-zuswil.ch
+blumen-zweerus.ch
 blumen.ch
 blumen24.ch
 blumen4u.ch
@@ -10715,7 +10776,6 @@ blumenfabienne.ch
 blumenfachgeschaeft.ch
 blumenfaes.ch
 blumenfarm.ch
-blumenfee-patricia.ch
 blumenfee.ch
 blumenfeld-altstaetten.ch
 blumenfeld-sulgen.ch
@@ -10723,7 +10783,6 @@ blumenfeld-sursee.ch
 blumenfeld-widnau.ch
 blumenfeld-zuchwil.ch
 blumenfeld.ch
-blumenfeld14.ch
 blumenfelder-seiler.ch
 blumenfeldseebachtal.ch
 blumenfeldshoes.ch
@@ -11184,7 +11243,6 @@ blumenwerkstatt-vera.ch
 blumenwerkstatt.ch
 blumenwiese-dornach.ch
 blumenwiesenpatenschaft.ch
-blumenwinkel-bundy.ch
 blumenwinterthur.ch
 blumenwismer.ch
 blumenworb.ch
@@ -11256,7 +11314,6 @@ blumeric.ch
 blumerie.ch
 blumerimmo.ch
 blumerlehmann.ch
-blumero.ch
 blumerpartner.ch
 blumerreinigungen.ch
 blumers.ch
@@ -11425,7 +11482,6 @@ bluphoria.ch
 blupi.ch
 blupill.ch
 bluplanet.ch
-blupoint.ch
 bluprint.ch
 bluprintai.ch
 bluprintceo.ch
@@ -11773,6 +11829,7 @@ bluuju.ch
 bluum.ch
 bluumd.ch
 bluumi.ch
+bluun.ch
 bluusales.ch
 bluusbuebe-maitli.ch
 bluusclub.ch
@@ -11824,7 +11881,6 @@ blvckart-tatoo.ch
 blvckart-tattoo.ch
 blvckart.ch
 blvckboxcybersec.ch
-blvcknoir.ch
 blvckpoint.ch
 blvd-club.ch
 blvd-group.ch

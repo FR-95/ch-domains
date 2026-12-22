@@ -333,6 +333,7 @@ mb3d.ch
 mb4.ch
 mb6.ch
 mb7.ch
+mb73.ch
 mb77.ch
 mb8.ch
 mb88.ch
@@ -500,6 +501,7 @@ mbauto.ch
 mbautocenter.ch
 mbautocenterglarus.ch
 mbautocenterzug.ch
+mbautodesign.ch
 mbautomobile.ch
 mbautoreinigungen.ch
 mbautosa.ch
@@ -903,6 +905,7 @@ mbjt.ch
 mbk-cosmetics.ch
 mbk-fahrzeugbau.ch
 mbk-group.ch
+mbk-industries.ch
 mbk-kuesnacht.ch
 mbk-planung.ch
 mbk-tech.ch
@@ -927,6 +930,7 @@ mbkuessnacht.ch
 mbkuessnachtamrigi.ch
 mbl-ag.ch
 mbl-audio.ch
+mbl-construction.ch
 mbl-consulting.ch
 mbl-lenzburg.ch
 mbl-store.ch
@@ -978,7 +982,6 @@ mblue.ch
 mblum.ch
 mbluxurydrivers.ch
 mblwebapp.ch
-mbm-ag.ch
 mbm-agro-forest.ch
 mbm-automobile.ch
 mbm-baghdassarian.ch
@@ -1045,6 +1048,7 @@ mbms.ch
 mbmt.ch
 mbmusic.ch
 mbmusicschool.ch
+mbmx.ch
 mbn-maschinenbau.ch
 mbn.ch
 mbna.ch
@@ -1072,7 +1076,6 @@ mbo-shop.ch
 mbo.ch
 mbo22auto.ch
 mbody.ch
-mbodypt.ch
 mboegli.ch
 mboesch.ch
 mbofinance.ch
@@ -1297,6 +1300,7 @@ mbsi.ch
 mbsicherheitstechnik.ch
 mbsigns.ch
 mbsistemi.ch
+mbskicoaching.ch
 mbskreativbissegger.ch
 mbslogistics.ch
 mbsm.ch
@@ -1392,6 +1396,7 @@ mbt-automation.ch
 mbt-baumann-treuhand.ch
 mbt-bautechnik.ch
 mbt-climate.ch
+mbt-cloud.ch
 mbt-coaching.ch
 mbt-consulting.ch
 mbt-contassistant.ch
@@ -1446,6 +1451,7 @@ mbtraduzioni.ch
 mbtraining.ch
 mbtrans.ch
 mbtransporte.ch
+mbts.ch
 mbtsanitairechauffage.ch
 mbtschaerer.ch
 mbtshop-basel.ch
@@ -1493,7 +1499,6 @@ mbuehlmann.ch
 mbuehner-as.ch
 mbuehner-automation-solutions.ch
 mbuehner.ch
-mbuer.ch
 mbuergi.ch
 mbuerki.ch
 mbuetikofer.ch
@@ -1598,3 +1603,4 @@ mbzr-pharmacie.ch
 mbzr-pharmacies.ch
 mbzr.ch
 mbzug.ch
+mbzurbuchen.ch

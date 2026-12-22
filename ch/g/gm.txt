@@ -14,7 +14,6 @@ gm-autoteile.ch
 gm-av.ch
 gm-balance.ch
 gm-bau.ch
-gm-bracket.ch
 gm-cabinet.ch
 gm-camper.ch
 gm-cc.ch
@@ -82,6 +81,7 @@ gm-platten.ch
 gm-press.ch
 gm-pro.ch
 gm-productions.ch
+gm-racing.ch
 gm-railing.ch
 gm-realestate.ch
 gm-reinigung.ch
@@ -313,7 +313,6 @@ gmbos.ch
 gmboutique.ch
 gmbpanther-ag.ch
 gmbpanther.ch
-gmbracket.ch
 gmbs-test.ch
 gmbs.ch
 gmbtechnik.ch
@@ -461,6 +460,7 @@ gmeneghelli.ch
 gmenerestate.ch
 gmenergie.ch
 gmerker.ch
+gmerkt.ch
 gmetal.ch
 gmeuroservices.ch
 gmeyer.ch
@@ -487,7 +487,6 @@ gmfotografie.ch
 gmg-bern.ch
 gmg-gartenbau.ch
 gmg-group.ch
-gmg-ingenieurs.ch
 gmg-modelgate.ch
 gmg-projekt.ch
 gmg-rp.ch
@@ -550,6 +549,7 @@ gminvest.ch
 gmio.ch
 gmisa.ch
 gmischtechor-bipp.ch
+gmischtware-lade.ch
 gmittet.ch
 gmj.ch
 gmjardin.ch
@@ -578,7 +578,6 @@ gmlaser.ch
 gmlasercosmetics.ch
 gmlaw.ch
 gmlg.ch
-gmlife.ch
 gmlimousine.ch
 gmlkreuzlingen.ch
 gmlocs.ch

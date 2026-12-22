@@ -69,6 +69,7 @@ lg-training.ch
 lg-unterwalden.ch
 lg-videoproduction.ch
 lg-z.ch
+lg-zaehlerstadt.ch
 lg-zentralschweiz.ch
 lg-zufikon.ch
 lg-zug.ch
@@ -189,6 +190,7 @@ lgedental.ch
 lgeg.ch
 lgek.ch
 lgelectronics.ch
+lgennaro.ch
 lgeo.ch
 lgesa.ch
 lgev.ch
@@ -204,6 +206,7 @@ lgh-immobilier.ch
 lgh-informatic.ch
 lgh.ch
 lgha.ch
+lghcampus.ch
 lghfinancialstrategy.ch
 lghimacs.ch
 lghimmobilier.ch
@@ -218,7 +221,6 @@ lgi.ch
 lgidfoundation.ch
 lgigroupe.ch
 lgim.ch
-lgimmo.ch
 lginfo.ch
 lginnovation.ch
 lginventron.ch
@@ -373,6 +375,7 @@ lgtech.ch
 lgtechnik.ch
 lgtechnique.ch
 lgtel.ch
+lgtf.ch
 lgtgeolab.ch
 lgtm.ch
 lgtravel.ch
@@ -388,6 +391,7 @@ lgv-bonaduz.ch
 lgv-info.ch
 lgv-kueng.ch
 lgv.ch
+lgvbrain.ch
 lgvbt.ch
 lgvity.ch
 lgvs.ch

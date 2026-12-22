@@ -41,6 +41,7 @@ ck-lighting.ch
 ck-limousinen.ch
 ck-m.ch
 ck-management.ch
+ck-massagepraxis.ch
 ck-medien.ch
 ck-mi.ch
 ck-multiconsult.ch
@@ -104,6 +105,7 @@ ckcoaching.ch
 ckcompany.ch
 ckconsulting.ch
 ckcs.ch
+ckcustoms.ch
 ckd-ap.ch
 ckd-con.ch
 ckd-management.ch

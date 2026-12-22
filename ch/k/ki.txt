@@ -42,6 +42,7 @@ ki-akademie.ch
 ki-akademie24.ch
 ki-aktiv.ch
 ki-aktuell.ch
+ki-alliance.ch
 ki-allservices.ch
 ki-allsolution.ch
 ki-alltag-tips.ch
@@ -111,6 +112,7 @@ ki-automations.ch
 ki-automatisation.ch
 ki-automatisierung-schweiz.ch
 ki-automatisierung.ch
+ki-automatisierungen.ch
 ki-avatar.ch
 ki-avatare.ch
 ki-ba.ch
@@ -122,6 +124,7 @@ ki-base.ch
 ki-basel.ch
 ki-basics.ch
 ki-bau.ch
+ki-bauberater.ch
 ki-baukalkulation.ch
 ki-bauprojektmanagement.ch
 ki-baustellenmanagement.ch
@@ -245,6 +248,7 @@ ki-cours-de-langues.ch
 ki-crashkurs.ch
 ki-creations.ch
 ki-creativity.ch
+ki-crm.ch
 ki-daktik.ch
 ki-date.ch
 ki-datenbank.ch
@@ -284,10 +288,12 @@ ki-druck.ch
 ki-druckerei.ch
 ki-ds.ch
 ki-durchblick.ch
+ki-echo.ch
 ki-ecke.ch
 ki-ecommerce.ch
 ki-einfuehrung.ch
 ki-einstein.ch
+ki-einstieg.ch
 ki-el-gmbh.ch
 ki-email.ch
 ki-emailsoftware.ch
@@ -308,6 +314,7 @@ ki-ethik.ch
 ki-events.ch
 ki-experimente.ch
 ki-expert.ch
+ki-expertatlas.ch
 ki-experte.ch
 ki-experten-portal.ch
 ki-experten-schweiz.ch
@@ -347,6 +354,7 @@ ki-firmendaten.ch
 ki-firmenindex.ch
 ki-firmenmonitor.ch
 ki-firmenprofil.ch
+ki-firmenradar.ch
 ki-firmenverzeichnis.ch
 ki-first.ch
 ki-fit.ch
@@ -670,6 +678,7 @@ ki-marketingleiter.ch
 ki-marketingstrategie.ch
 ki-marketintelligence.ch
 ki-markt.ch
+ki-marktforschung.ch
 ki-marktplatz.ch
 ki-maro-ki.ch
 ki-maro.ch
@@ -732,7 +741,6 @@ ki-nachweis.ch
 ki-navi.ch
 ki-navigator.ch
 ki-nderleicht.ch
-ki-netic.ch
 ki-netics.ch
 ki-netzwerk.ch
 ki-news-schweiz.ch
@@ -752,6 +760,7 @@ ki-officer.ch
 ki-ohne-diskriminierung.ch
 ki-ok.ch
 ki-ombudsstelle.ch
+ki-onair.ch
 ki-online-kurs.ch
 ki-online-kurse.ch
 ki-online.ch
@@ -888,6 +897,7 @@ ki-relevant.ch
 ki-relevanz.ch
 ki-renovation.ch
 ki-report.ch
+ki-reporting.ch
 ki-reservation.ch
 ki-restaurant.ch
 ki-revolution-schweiz.ch
@@ -926,6 +936,7 @@ ki-score.ch
 ki-scout.ch
 ki-scout24.ch
 ki-sec.ch
+ki-secure.ch
 ki-security.ch
 ki-seite.ch
 ki-seiten.ch
@@ -948,6 +959,7 @@ ki-server.ch
 ki-service-public.ch
 ki-service.ch
 ki-services-fuer-unternehmen.ch
+ki-services.ch
 ki-sh.ch
 ki-shani.ch
 ki-sheriff.ch
@@ -1004,6 +1016,7 @@ ki-steuernsparen.ch
 ki-steuerrecht.ch
 ki-steuersparen.ch
 ki-stgb.ch
+ki-stifti.ch
 ki-stimme.ch
 ki-stoppen.ch
 ki-store.ch
@@ -1039,6 +1052,7 @@ ki-switzerland.ch
 ki-system.ch
 ki-systeme.ch
 ki-systems.ch
+ki-t.ch
 ki-talente.ch
 ki-talk.ch
 ki-tax.ch
@@ -1047,6 +1061,7 @@ ki-teacher.ch
 ki-team.ch
 ki-tec.ch
 ki-tech-radar.ch
+ki-tech.ch
 ki-telefon.ch
 ki-telefonagent.ch
 ki-telefonassistent.ch
@@ -1096,6 +1111,7 @@ ki-treffpunkt.ch
 ki-trends.ch
 ki-tresor.ch
 ki-treuhaender.ch
+ki-treuhand-schweiz.ch
 ki-treuhand.ch
 ki-treuhander.ch
 ki-tuning.ch
@@ -1115,10 +1131,12 @@ ki-universum.ch
 ki-unternehmen.ch
 ki-unternehmensdaten.ch
 ki-unternehmensprofil.ch
+ki-unternehmensradar.ch
 ki-unternehmensverzeichnis.ch
 ki-unterricht.ch
 ki-unterstuetzung.ch
 ki-update.ch
+ki-usecase.ch
 ki-verband.ch
 ki-verbindet.ch
 ki-verein.ch
@@ -1190,6 +1208,7 @@ ki-werkzeugkiste.ch
 ki-wettbewerb.ch
 ki-whatsapp.ch
 ki-wi.ch
+ki-wirkt.ch
 ki-wissen.ch
 ki-work.ch
 ki-worker.ch
@@ -1358,7 +1377,6 @@ kiaflex.ch
 kiag-intranet.ch
 kiag.ch
 kiagarage.ch
-kiagc.ch
 kiagency.ch
 kiagent-swiss.ch
 kiagent.ch
@@ -1366,6 +1384,7 @@ kiagenten.ch
 kiagentenservice.ch
 kiagentin.ch
 kiagents.ch
+kiagents365.ch
 kiagentswiss.ch
 kiagentur-zuerich.ch
 kiagentur.ch
@@ -1393,6 +1412,7 @@ kiaktuell.ch
 kial.ch
 kiala.ch
 kiallba.ch
+kialliance.ch
 kialo-pro.ch
 kialo.ch
 kialoa.ch
@@ -1424,9 +1444,11 @@ kiana-daniel.ch
 kiana-krippen.ch
 kiana-spa.ch
 kiana-spirit.ch
+kiana.ch
 kianabus.ch
 kianakrippen.ch
 kianalyse.ch
+kianalysen.ch
 kianama.ch
 kianamusic.ch
 kianao.ch
@@ -1457,6 +1479,7 @@ kianpur.ch
 kians-abenteuerland.ch
 kiantwort.ch
 kianwalt.ch
+kianza.ch
 kianzeigen.ch
 kiaoptima.ch
 kiaora-immobilien.ch
@@ -1582,6 +1605,7 @@ kibasel.ch
 kibata.ch
 kibatsch.ch
 kibau.ch
+kibauberater.ch
 kibauetikonamsee.ch
 kibaum.ch
 kibawebart.ch
@@ -1590,6 +1614,7 @@ kibbeh.ch
 kibbeling.ch
 kibbo.ch
 kibbutzurich.ch
+kibby.ch
 kibe-angenstein.ch
 kibe-bb.ch
 kibe-bergdietikon.ch
@@ -1599,7 +1624,6 @@ kibe-duedingen.ch
 kibe-herisau.ch
 kibe-koeniz.ch
 kibe-kunterbunt.ch
-kibe-luzern.ch
 kibe-malters.ch
 kibe-management.ch
 kibe-ost.ch
@@ -1649,6 +1673,7 @@ kiberatungkmu.ch
 kiberatungsvergleich.ch
 kiberegionhuttwil.ch
 kiberia.ch
+kibern.ch
 kibernai.ch
 kibernetik.ch
 kiberone.ch
@@ -1746,6 +1771,7 @@ kibu.ch
 kibuca.ch
 kibuchhaltung.ch
 kibuddy.ch
+kibude.ch
 kibue.ch
 kibuero.ch
 kibuerogummi.ch
@@ -1785,6 +1811,7 @@ kicgmbh.ch
 kich.ch
 kichama.ch
 kichange.ch
+kichat.ch
 kichban.ch
 kichcamer.ch
 kicheck.ch
@@ -1921,7 +1948,6 @@ kickers-basel.ch
 kickers-frauenfeld.ch
 kickers.ch
 kickersunited.ch
-kickertickets.ch
 kickertip.ch
 kickertisch.ch
 kickerz.ch
@@ -1975,6 +2001,7 @@ kickoffpromo.ch
 kickopedia.ch
 kickpower-event.ch
 kickpower.ch
+kickr.ch
 kickreel.ch
 kicks-ass.ch
 kicks-network.ch
@@ -2051,6 +2078,7 @@ kicomiart.ch
 kicomm.ch
 kicommerce.ch
 kicompany.ch
+kicompass.ch
 kicompliance.ch
 kicon.ch
 kicons.ch
@@ -2063,6 +2091,7 @@ kiconsultingzug.ch
 kicontor.ch
 kicontrol.ch
 kicontrolling.ch
+kicook.ch
 kicosmetic.ch
 kicosmetics.ch
 kicrashkurs.ch
@@ -2122,12 +2151,12 @@ kidcheftour.ch
 kidchocolat.ch
 kidcity.ch
 kidcom.ch
+kidd.ch
 kiddclub.ch
 kidde.ch
 kiddel.ch
 kidder.ch
 kiddi-deals.ch
-kiddi.ch
 kiddicake.ch
 kiddicare.ch
 kiddiclub.ch
@@ -2150,7 +2179,6 @@ kiddiz.ch
 kiddle.ch
 kiddly.ch
 kiddoc.ch
-kiddoevent.ch
 kiddog.ch
 kiddoktor.ch
 kiddoland.ch
@@ -2927,7 +2955,6 @@ kidstempo.ch
 kidstennis.ch
 kidstenniscamp.ch
 kidstennisevent.ch
-kidster.ch
 kidsthemeparties.ch
 kidstickers.ch
 kidstimeclub.ch
@@ -2967,7 +2994,6 @@ kidsundteensbiberist.ch
 kidsunited.ch
 kidsunlimited.ch
 kidsup.ch
-kidsvaud.ch
 kidsvd.ch
 kidsventure.ch
 kidsvillage.ch
@@ -3008,6 +3034,7 @@ kidultmania.ch
 kidults.ch
 kidup.ch
 kidurchblick.ch
+kidus.ch
 kidventure.ch
 kidvivo.ch
 kidwitnessnews.ch
@@ -3027,6 +3054,7 @@ kidz-breakingwaves.ch
 kidz-camp.ch
 kidz-camps.ch
 kidz-club.ch
+kidz-derendingen.ch
 kidz-house.ch
 kidz-ponyclub.ch
 kidz-take.ch
@@ -3108,6 +3136,7 @@ kiechli-gumsle.ch
 kiecks.ch
 kieduca.ch
 kieed.ch
+kief-sarl.ch
 kief.ch
 kiefel.ch
 kiefer-chirurgie.ch
@@ -3421,7 +3450,6 @@ kieferwerk.ch
 kieferzentrum.ch
 kieffer.ch
 kieffi.ch
-kiefir.ch
 kiefner.ch
 kiegler.ch
 kiehl.ch
@@ -3462,6 +3490,7 @@ kielundklang.ch
 kielwasser.ch
 kiely.ch
 kiem.ch
+kiempfang.ch
 kiempfiehlt.ch
 kiemy.ch
 kien-gmbh.ch
@@ -3751,6 +3780,7 @@ kiewiet.ch
 kiex.ch
 kiexcellence.ch
 kiexpert.ch
+kiexpertatlas.ch
 kiexperte.ch
 kiexperten.ch
 kiexperts.ch
@@ -3871,6 +3901,7 @@ kifueralle.ch
 kifuerarchitekten.ch
 kifuerarchitektur.ch
 kifuerbetriebe.ch
+kifuerjeden.ch
 kifuerkmu.ch
 kifuseon.ch
 kifuwelt.ch
@@ -3996,6 +4027,7 @@ kiids.ch
 kiiframes.ch
 kiik.ch
 kiikoo.ch
+kiikxflex.ch
 kiimassi.ch
 kiimmarketing.ch
 kiimmo.ch
@@ -4142,6 +4174,7 @@ kikball.ch
 kikcom.ch
 kike.ch
 kikels.ch
+kikeou.ch
 kikeproductions.ch
 kiker.ch
 kikey.ch
@@ -4188,6 +4221,7 @@ kikio-schafft-das.ch
 kikiosk.ch
 kikipaganini.ch
 kikipe.ch
+kikiprojekt.ch
 kikiqi.ch
 kikiriki.ch
 kikis-medicalbeauty.ch
@@ -4223,6 +4257,7 @@ kikleboe.ch
 kiklic.ch
 kikmu.ch
 kiknet-alzheimer.ch
+kiknet-energieeffizienz.ch
 kiknet-fifamuseum.ch
 kiknet-financemission.ch
 kiknet-flughafenzuerich.ch
@@ -4388,6 +4423,7 @@ kilch-med.ch
 kilchberg-aestate.ch
 kilchberg-bl.ch
 kilchberg-bl24.ch
+kilchberg-cap.ch
 kilchberg-collection.ch
 kilchberg-lebt.ch
 kilchberg-memories.ch
@@ -4621,7 +4657,6 @@ killchain.ch
 killen.ch
 killenberger.ch
 killer-co.ch
-killer-coaching.ch
 killer-h.ch
 killer-mellingen.ch
 killer-reinigt.ch
@@ -4640,7 +4675,6 @@ killerberatung.ch
 killerblatt.ch
 killerbowle.ch
 killerclean.ch
-killercoaching.ch
 killerdesign.ch
 killerdisco.ch
 killerentchen.ch
@@ -4777,6 +4811,7 @@ kiloutchnomade.ch
 kiloutou.ch
 kilovolt.ch
 kiloware-ankauf.ch
+kilowatch.ch
 kilowatt.ch
 kilowatt24-rental.ch
 kilowatt24-service.ch
@@ -4903,6 +4938,7 @@ kimama-oase.ch
 kimama-rebi.ch
 kimama-varinia.ch
 kimama.ch
+kimamafreiheit.ch
 kimamavarinia.ch
 kimami.ch
 kimana-coaching.ch
@@ -4948,6 +4984,7 @@ kimata.ch
 kimatch.ch
 kimatic.ch
 kimatik.ch
+kimatiker.ch
 kimauto.ch
 kimax.ch
 kimaxag.ch
@@ -5120,6 +5157,7 @@ kimimboden.ch
 kimimedia.ch
 kimimoser.ch
 kimindiro.ch
+kiminds.ch
 kimindset.ch
 kiminik.ch
 kiminou.ch
@@ -5248,6 +5286,8 @@ kimori.ch
 kimosabi.ch
 kimoservices.ch
 kimothe.ch
+kimothelittleninja.ch
+kimothelittleninjawithabigheart.ch
 kimotion.ch
 kimoto.ch
 kimoun.ch
@@ -5308,6 +5348,7 @@ kimsnexus.ch
 kimspetsitting.ch
 kimspiering.ch
 kimsseelenfunken.ch
+kimsta.ch
 kimstraehler.ch
 kimstrebel.ch
 kimstyle.ch
@@ -5407,6 +5448,7 @@ kinaesthetik-atelier.ch
 kinaesthetik-bern.ch
 kinaesthetik.ch
 kinagency.ch
+kinah.ch
 kinai.ch
 kinails.ch
 kinaissance.ch
@@ -5477,6 +5519,7 @@ kinbrain.ch
 kincare.ch
 kinchara.ch
 kincho.ch
+kincident.ch
 kinco-robot.ch
 kinco-robotics.ch
 kinconsulting.ch
@@ -5486,6 +5529,7 @@ kincraft.ch
 kincses-deak.ch
 kincy.ch
 kind-ag.ch
+kind-allergie.ch
 kind-autismus.ch
 kind-co.ch
 kind-der-stadt.ch
@@ -6324,6 +6368,7 @@ kinderautos.ch
 kinderautoshop.ch
 kinderautositz.ch
 kinderautositze.ch
+kinderbacken.ch
 kinderbackstube.ch
 kinderbadis.ch
 kinderbags.ch
@@ -6836,6 +6881,7 @@ kindergps.ch
 kindergpt.ch
 kindergruppe.ch
 kindergruppen.ch
+kindergruss.ch
 kindergschichtli.ch
 kinderguertel.ch
 kindergymi-davos.ch
@@ -6927,7 +6973,6 @@ kinderherzen.ch
 kinderherzenhoeren.ch
 kinderherzforschung.ch
 kinderherzkraftwerk.ch
-kinderherzmusik.ch
 kinderherznannies.ch
 kinderherznannys.ch
 kinderherzpraxis.ch
@@ -7451,7 +7496,6 @@ kindermann.ch
 kindermanualmedizin.ch
 kindermarketing.ch
 kindermarkt.ch
-kindermaskenball.ch
 kindermassagen.ch
 kindermatratze.ch
 kindermatratzen.ch
@@ -7468,6 +7512,7 @@ kindermedizin-zentrum.ch
 kindermedizin-zollikofen.ch
 kindermedizin-zuerich.ch
 kindermedizin.ch
+kindermedizinbelp.ch
 kindermedizinische-praxis-basel.ch
 kindermedizinschweiz.ch
 kindermedizinzollikofen.ch
@@ -8087,7 +8132,6 @@ kinderspitex-region-bern.ch
 kinderspitex-regionbasel.ch
 kinderspitex-schweiz.ch
 kinderspitex-sg.ch
-kinderspitex-spenden.ch
 kinderspitex-thurgau.ch
 kinderspitex-zuerich.ch
 kinderspitex.ch
@@ -8145,10 +8189,7 @@ kinderstoffe.ch
 kinderstore.ch
 kinderstrahlen.ch
 kinderstrumpfhosen.ch
-kinderstube-8050.ch
-kinderstube-8162.ch
 kinderstube-8165.ch
-kinderstube-8166.ch
 kinderstube-9548.ch
 kinderstube-matzingen.ch
 kinderstube-niederweningen.ch
@@ -8398,6 +8439,7 @@ kinderweltzuerich.ch
 kinderwerk-lima.ch
 kinderwerk-lissabon.ch
 kinderwerk-shop.ch
+kinderwerk.ch
 kinderwerklissabon.ch
 kinderwerkstatt-basel.ch
 kinderwerkstatt-holzwurm.ch
@@ -8653,6 +8695,7 @@ kinderzeckenschutz.ch
 kinderzeit-bei-kathrin.ch
 kinderzeit-schuebelbach.ch
 kinderzeit.ch
+kinderzeithuttwil.ch
 kinderzeitmaschine.ch
 kinderzeitschriften.ch
 kinderzeitung.ch
@@ -8667,7 +8710,6 @@ kinderzentrum-ja.ch
 kinderzentrum-lindenpark.ch
 kinderzentrum.ch
 kinderzentrumromanshorn.ch
-kinderzeug.ch
 kinderzeugs.ch
 kinderzimmer-maler.ch
 kinderzimmer-shop.ch
@@ -8826,6 +8868,7 @@ kindofamate.ch
 kindofbasic.ch
 kindofblue.ch
 kindofcolors.ch
+kindofcoolmusikschule.ch
 kindofcoolproductions.ch
 kindoffurniture.ch
 kindofwunder.ch
@@ -8893,6 +8936,7 @@ kindtglassico.ch
 kindthaitakeaway.ch
 kindthings.ch
 kindtseminare.ch
+kindundallergie.ch
 kindundbewegung.ch
 kindundbildung.ch
 kindunddepression.ch
@@ -8926,7 +8970,6 @@ kindzentrierte-beratung.ch
 kine-aare.ch
 kine-aloha.ch
 kine-balance.ch
-kine-belle.ch
 kine-belp.ch
 kine-bern.ch
 kine-biel.ch
@@ -9161,6 +9204,7 @@ kineoase.ch
 kineocentre.ch
 kineon.ch
 kineos-energetics-gmbh.ch
+kineos-physio.ch
 kineos.ch
 kineost.ch
 kineplus.ch
@@ -9445,6 +9489,7 @@ kinesiologie-im-zentrum.ch
 kinesiologie-impuls.ch
 kinesiologie-in-basel.ch
 kinesiologie-in-bern.ch
+kinesiologie-in-bewegung.ch
 kinesiologie-in-olten.ch
 kinesiologie-in-zuerich.ch
 kinesiologie-inarmonia.ch
@@ -9607,6 +9652,7 @@ kinesiologie-ruch.ch
 kinesiologie-rudig.ch
 kinesiologie-rueegg.ch
 kinesiologie-ruetter.ch
+kinesiologie-rupp.ch
 kinesiologie-rutschi.ch
 kinesiologie-sabine-bianchi.ch
 kinesiologie-sakura.ch
@@ -9616,7 +9662,6 @@ kinesiologie-schaefer.ch
 kinesiologie-schaerer.ch
 kinesiologie-scheda.ch
 kinesiologie-schenk.ch
-kinesiologie-schenkel.ch
 kinesiologie-schiegg.ch
 kinesiologie-schmidm.ch
 kinesiologie-schmutz.ch
@@ -10010,6 +10055,7 @@ kinetixx.ch
 kineto.ch
 kinetoile.ch
 kinetoiles.ch
+kinetoscale.ch
 kinetoscope.ch
 kinetouch.ch
 kinetpsy.ch
@@ -10072,6 +10118,7 @@ king-and-queen.ch
 king-angel.ch
 king-auto.ch
 king-automobile.ch
+king-autos.ch
 king-avenue.ch
 king-avis.ch
 king-bar-et-restaurant.ch
@@ -10188,7 +10235,6 @@ kingbright-europe.ch
 kingbright.ch
 kingbrocante.ch
 kingbuffet.ch
-kingburgerhouse.ch
 kingc.ch
 kingcafe.ch
 kingcamp.ch
@@ -10317,6 +10363,8 @@ kingia-casino.ch
 kingia.ch
 kingia1.ch
 kingiacasino.ch
+kingiach.ch
+kingiach1.ch
 kingice.ch
 kingii.ch
 kingimmo.ch
@@ -10396,7 +10444,6 @@ kingmakercigars.ch
 kingmakergames.ch
 kingmakerkasino.ch
 kingmakerofdestiny.ch
-kingmakeronline.ch
 kingmakeronlinecasino.ch
 kingmakers.ch
 kingmakerscigars.ch
@@ -10451,7 +10498,6 @@ kingpact.ch
 kingpalm.ch
 kingpanda.ch
 kingparking.ch
-kingpepe.ch
 kingpepemusik.ch
 kingpet.ch
 kingphen.ch
@@ -10513,6 +10559,7 @@ kingsapotheke.ch
 kingsavenue.ch
 kingsbar.ch
 kingsbarbers.ch
+kingsbarbershop.ch
 kingsbeer.ch
 kingsbet.ch
 kingsburyclub.ch
@@ -10605,7 +10652,6 @@ kingsmirror.ch
 kingsmith.ch
 kingsmood.ch
 kingsmusic.ch
-kingsnacks.ch
 kingsnqueens.ch
 kingsoffashion.ch
 kingsofheels.ch
@@ -10783,6 +10829,7 @@ kinkmatch.ch
 kinkonism.ch
 kinkowa.ch
 kinkoz.ch
+kinkpositiv.ch
 kinkqueer.ch
 kinkradar.ch
 kinkreis.ch
@@ -10793,6 +10840,7 @@ kinkstart.ch
 kinkster.ch
 kinksters.ch
 kinkswiss.ch
+kinktest.ch
 kinktronic.ch
 kinku.ch
 kinkup.ch
@@ -10836,7 +10884,6 @@ kinkypartycrew.ch
 kinkypassion.ch
 kinkyquest.ch
 kinkyrandomstuff.ch
-kinkyscene.ch
 kinkyscout.ch
 kinkysecret.ch
 kinkysex.ch
@@ -10845,6 +10892,7 @@ kinkyspace.ch
 kinkystars.ch
 kinkystuff.ch
 kinkyswiss.ch
+kinkyvyce.ch
 kinkywines.ch
 kinkyxxx.ch
 kinkyzuerich.ch
@@ -10893,7 +10941,6 @@ kinnunen.ch
 kinny.ch
 kino-aarau.ch
 kino-aarberg.ch
-kino-agency.ch
 kino-am-rhy.ch
 kino-am-see.ch
 kino-am-weiher.ch
@@ -10991,7 +11038,6 @@ kinoa.ch
 kinoaarau.ch
 kinoaarenau.ch
 kinoabc.ch
-kinoagency.ch
 kinoamberg.ch
 kinoampool.ch
 kinoamsee.ch
@@ -11150,6 +11196,7 @@ kinoposters.ch
 kinoprogramm.ch
 kinoprogramme.ch
 kinoptikum.ch
+kinoq.ch
 kinoquartier.ch
 kinor.ch
 kinora.ch
@@ -11277,6 +11324,7 @@ kinstories.ch
 kinstudio.ch
 kinsu.ch
 kinsult.ch
+kinsum.ch
 kinswiss.ch
 kint.ch
 kinta.ch
@@ -11354,6 +11402,7 @@ kinvest.ch
 kinvestment.ch
 kinweg.ch
 kinwin.ch
+kinwish.ch
 kinworld.ch
 kinws.ch
 kinx.ch
@@ -11399,6 +11448,7 @@ kion-fs.ch
 kion-music.ch
 kion.ch
 kiona.ch
+kionair.ch
 kiondo.ch
 kione.ch
 kionetech.ch
@@ -11635,6 +11685,7 @@ kipfergmbh.ch
 kipferhof.ch
 kipferhuber.ch
 kipferinformatik.ch
+kipferlicht.ch
 kipferlogistik.ch
 kipferparkett-zuerich.ch
 kipferparkett-zug.ch
@@ -11642,7 +11693,6 @@ kipferparkett.ch
 kipfertherapie.ch
 kipfertronic.ch
 kipfervelos.ch
-kipfgossauzh2026.ch
 kipfmueller.ch
 kiphone.ch
 kiphysio.ch
@@ -11701,7 +11751,6 @@ kippel.ch
 kippel24.ch
 kippelag.ch
 kippelbau.ch
-kippelkultur.ch
 kippelsport.ch
 kippen.ch
 kippenbox.ch
@@ -11749,6 +11798,7 @@ kipro.ch
 kiprof.ch
 kiprofi.ch
 kiprofis.ch
+kiprojects.ch
 kiprojekt.ch
 kiprompt.ch
 kipromptmarkt.ch
@@ -12032,7 +12082,6 @@ kirche-kreativ.ch
 kirche-kunterbunt.ch
 kirche-laax-falera.ch
 kirche-langenbruck-waldenburg-stpeter.ch
-kirche-langenbruck-waldenburg.ch
 kirche-langenthal.ch
 kirche-laru.ch
 kirche-lauenen.ch
@@ -12330,11 +12379,11 @@ kirchen-fuers-klima.ch
 kirchen-heizung.ch
 kirchen-helfen.ch
 kirchen-hilfe.ch
-kirchen-hub.ch
 kirchen-im-sihltal.ch
 kirchen-in-zuerich.ch
 kirchen-it.ch
 kirchen-jobs.ch
+kirchen-kafi.ch
 kirchen-kalender.ch
 kirchen-kanton-luzern.ch
 kirchen-kerzen.ch
@@ -12583,8 +12632,10 @@ kirchenimsihltal.ch
 kircheninformatik.ch
 kircheninfos.ch
 kircheninstitut.ch
+kircheninvestor.ch
 kirchenjahr.ch
 kirchenjobs.ch
+kirchenkaffee.ch
 kirchenkalender.ch
 kirchenkantonluzern.ch
 kirchenkerzen.ch
@@ -12976,6 +13027,7 @@ kirei.ch
 kireifegrad.ch
 kireina.ch
 kireisen.ch
+kirela.ch
 kirelevant.ch
 kirelevanz.ch
 kirella.ch
@@ -13182,7 +13234,6 @@ kirschke-therapy.ch
 kirschke.ch
 kirschkern-kissen.ch
 kirschkernkissen.ch
-kirschkernzeit.ch
 kirschkuhn.ch
 kirschlachs.ch
 kirschler.ch
@@ -13336,6 +13387,7 @@ kiselev.ch
 kiselevcare.ch
 kiseminar.ch
 kiseminare.ch
+kisense.ch
 kisensor.ch
 kisensoren.ch
 kisensorik.ch
@@ -13420,6 +13472,7 @@ kisling.ch
 kislip.ch
 kisman-consulting.ch
 kisman.ch
+kismasystems.ch
 kismet-solutions.ch
 kismet.ch
 kismetbymilka.ch
@@ -13433,7 +13486,6 @@ kisoft.ch
 kisoftware.ch
 kisokos.ch
 kisol.ch
-kisolix.ch
 kisolution.ch
 kisolutions.ch
 kisonghitparade.ch
@@ -13699,10 +13751,12 @@ kissmij.ch
 kissmodellbahnen.ch
 kissmusic.ch
 kissmy.ch
+kissmyacai.ch
 kissmyass.ch
 kissmyglass.ch
 kissmykey.ch
 kissmyputt.ch
+kissmywheel.ch
 kissmywheels.ch
 kissnavy.ch
 kissner.ch
@@ -13800,6 +13854,7 @@ kisteuerberater.ch
 kisteuerrecht.ch
 kistevongraffenried.ch
 kistier.ch
+kistifti.ch
 kistl.ch
 kistle.ch
 kistler-ag.ch
@@ -13865,6 +13920,7 @@ kistlerweb.ch
 kistlerzelte.ch
 kistli.ch
 kistlin.ch
+kistly.ch
 kisto.ch
 kistool.ch
 kistore.ch
@@ -14048,6 +14104,7 @@ kita-chnopftruckli.ch
 kita-chroenli.ch
 kita-chroetli.ch
 kita-chruesimuesi.ch
+kita-chutz.ch
 kita-citybay.ch
 kita-coaching.ch
 kita-connect.ch
@@ -14158,7 +14215,6 @@ kita-hebelstrasse.ch
 kita-himmelchen.ch
 kita-hinwil.ch
 kita-hittnau.ch
-kita-hochdorf.ch
 kita-hofmaettli.ch
 kita-hoggli.ch
 kita-hohmadpark.ch
@@ -14206,7 +14262,6 @@ kita-kleine-helden.ch
 kita-kleinematrosen.ch
 kita-klosters.ch
 kita-koenigskind.ch
-kita-kolibri.ch
 kita-kompass-sg.ch
 kita-kompass.ch
 kita-konfetti.ch
@@ -14317,9 +14372,7 @@ kita-obersimmental.ch
 kita-oberuzwil.ch
 kita-oberwil.ch
 kita-oerlikon.ch
-kita-oftringen.ch
 kita-ohana.ch
-kita-olten.ch
 kita-online.ch
 kita-onlinekongress.ch
 kita-ostermundigen-zentrum.ch
@@ -14350,6 +14403,7 @@ kita-qualitat.ch
 kita-raegeboge.ch
 kita-rasselbandi.ch
 kita-rating.ch
+kita-rb.ch
 kita-regenbogen.ch
 kita-regensdorf.ch
 kita-rehkids.ch
@@ -14372,7 +14426,6 @@ kita-rondolino.ch
 kita-rosenfeld.ch
 kita-rotchaeppli.ch
 kita-rumpelkiste.ch
-kita-saanen.ch
 kita-saeriswil.ch
 kita-salzh.ch
 kita-samstagern.ch
@@ -14448,7 +14501,6 @@ kita-stettlen.ch
 kita-stgeorgen.ch
 kita-storchennest.ch
 kita-strengelbach.ch
-kita-suhr.ch
 kita-suisse.ch
 kita-sumis.ch
 kita-summervogel.ch
@@ -14572,7 +14624,6 @@ kita-zauberstern.ch
 kita-zauberwald.ch
 kita-zipfelwitz.ch
 kita-zizers.ch
-kita-zofingen.ch
 kita-zueri.ch
 kita-zuerich.ch
 kita-zug.ch
@@ -14581,7 +14632,6 @@ kita-zuzli.ch
 kita-zwaergeland.ch
 kita-zwaergenaescht.ch
 kita-zwaerglihuus.ch
-kita-zweisimmen.ch
 kita-zwergehuus.ch
 kita-zwergenburg.ch
 kita-zwergenschiff.ch
@@ -14641,7 +14691,6 @@ kitabutzus.ch
 kitacalimero.ch
 kitacaracol.ch
 kitacare.ch
-kitacares.ch
 kitacat.ch
 kitacatering.ch
 kitacharivari.ch
@@ -14657,13 +14706,14 @@ kitacloud.ch
 kitaclub.ch
 kitacolorin.ch
 kitacompass.ch
-kitaconnect.ch
 kitacoxinelle.ch
 kitacreche.ch
 kitadata.ch
 kitadialog.ch
 kitadigitalisieren.ch
+kitadirect.ch
 kitadmin.ch
+kitado.ch
 kitadoku.ch
 kitadomino.ch
 kitadvisor.ch
@@ -14731,6 +14781,7 @@ kitajobs.ch
 kitajour.ch
 kitajoya.ch
 kitajuno.ch
+kitakarriere.ch
 kitakarussell.ch
 kitakassiopeia.ch
 kitakaze.ch
@@ -14755,7 +14806,6 @@ kitaklostergarten.ch
 kitaknirps.ch
 kitako.ch
 kitakoenigskind.ch
-kitakolibri.ch
 kitakompass.ch
 kitakonfetti.ch
 kitakonzepte.ch
@@ -14784,7 +14834,6 @@ kitalink.ch
 kitalino.ch
 kitalittleangels.ch
 kitalittlefoot.ch
-kitaloewenzahn.ch
 kitaloki.ch
 kitalommiswil.ch
 kitalu.ch
@@ -14795,6 +14844,7 @@ kitalunastetten.ch
 kitalundy.ch
 kitaluzern.ch
 kitamandala.ch
+kitamap.ch
 kitamaps.ch
 kitamariposa.ch
 kitamatch.ch
@@ -14929,6 +14979,7 @@ kitaseuzi.ch
 kitashop.ch
 kitasia.ch
 kitasjobs.ch
+kitask.ch
 kitasmart.ch
 kitasmurifeld.ch
 kitaso.ch
@@ -15032,6 +15083,7 @@ kitay.ch
 kitayara.ch
 kitayeladim.ch
 kitaylaa.ch
+kitaz.ch
 kitazaniglas.ch
 kitazauberfloete.ch
 kitazauberloki.ch
@@ -15092,6 +15144,7 @@ kitchen-demontage.ch
 kitchen-essentials.ch
 kitchen-expert.ch
 kitchen-gallery.ch
+kitchen-gastrotime.ch
 kitchen-hacks.ch
 kitchen-logic.ch
 kitchen-more.ch
@@ -15170,7 +15223,6 @@ kitchenfirst.ch
 kitchenforge.ch
 kitchenfresh.ch
 kitchenfunk.ch
-kitchenfy.ch
 kitchengallery.ch
 kitchengirl.ch
 kitchengold.ch
@@ -15181,6 +15233,7 @@ kitchenhealth.ch
 kitchenhelper.ch
 kitchenhelperpro.ch
 kitchenhero.ch
+kitchenindustry.ch
 kitchenista.ch
 kitchenjoy.ch
 kitchenkitclub-luzern.ch
@@ -15242,6 +15295,7 @@ kitchenworld.ch
 kitchenyard.ch
 kitchery.ch
 kitcheye.ch
+kitchidoo.ch
 kitchin.ch
 kitchique.ch
 kitchn.ch
@@ -15493,6 +15547,7 @@ kitkitkit.ch
 kitko.ch
 kitkut.ch
 kitl.ch
+kitlab.ch
 kitlabs.ch
 kitloyer.ch
 kitly.ch
@@ -15511,10 +15566,10 @@ kitocolor.ch
 kitocrosby.ch
 kitoday.ch
 kitodigital.ch
+kitoffer.ch
 kitoko-media.ch
 kitoko-people.ch
 kitoko.ch
-kitokodeko.ch
 kitokos.ch
 kitokoweb.ch
 kitomi.ch
@@ -15532,6 +15587,7 @@ kitpergola.ch
 kitpes.ch
 kitpizza.ch
 kitpizzas.ch
+kitplus.ch
 kitpowell.ch
 kitpower.ch
 kitpro.ch
@@ -15627,6 +15683,7 @@ kitsunesage.ch
 kitsunesushi.ch
 kitsunetrading.ch
 kitsunezen.ch
+kitsurmesure.ch
 kitsweb.ch
 kitswebd.ch
 kitswebi.ch
@@ -15683,6 +15740,7 @@ kittler-sunne.ch
 kittler.ch
 kittokatsu.ch
 kittool.ch
+kittotravel.ch
 kittpistole.ch
 kittpistolen.ch
 kittreplica.ch
@@ -15727,6 +15785,7 @@ kituning.ch
 kitupass.ch
 kitwag.ch
 kitwin.ch
+kitwins.ch
 kityp.ch
 kitz-suche.ch
 kitz-uster.ch
@@ -15765,6 +15824,8 @@ kiundachtsamkeit.ch
 kiunderp.ch
 kiundjetzt.ch
 kiundkirche.ch
+kiundmittelstand.ch
+kiundvertrieb.ch
 kiungo.ch
 kiuni.ch
 kiuno.ch
@@ -15794,6 +15855,8 @@ kivaro-digital.ch
 kivaro.ch
 kivavera.ch
 kivel.ch
+kivela.ch
+kivemia.ch
 kivento.ch
 kiverband.ch
 kiverkauft.ch
@@ -15838,6 +15901,7 @@ kivoro.ch
 kivorsprung.ch
 kivorteil.ch
 kivos.ch
+kivouvoi.ch
 kivra.ch
 kivu.ch
 kivuinvest.ch
@@ -15866,6 +15930,7 @@ kiwani.ch
 kiwanis-aarau.ch
 kiwanis-aigle-alpes-vaudoises.ch
 kiwanis-andelfingen.ch
+kiwanis-arenenberg.ch
 kiwanis-arosa.ch
 kiwanis-art.ch
 kiwanis-baden.ch
@@ -15882,6 +15947,7 @@ kiwanis-bs.ch
 kiwanis-bsp.ch
 kiwanis-buelach.ch
 kiwanis-burgdorf.ch
+kiwanis-charity-drive.ch
 kiwanis-club.ch
 kiwanis-convention.ch
 kiwanis-cossonay.ch
@@ -16131,6 +16197,7 @@ kiwimatic.ch
 kiwimusic.ch
 kiwinetwork.ch
 kiwinews.ch
+kiwionsaw.ch
 kiwipedia.ch
 kiwipool.ch
 kiwipools.ch
@@ -16139,6 +16206,7 @@ kiwipraxis.ch
 kiwiq.ch
 kiwira.ch
 kiwirent.ch
+kiwirkt.ch
 kiwis-geschenkladen.ch
 kiwis-hundetraining.ch
 kiwis-limousine.ch
@@ -16152,7 +16220,6 @@ kiwisdr.ch
 kiwisecurity.ch
 kiwishop.ch
 kiwision-photography.ch
-kiwisketchh.ch
 kiwislimousine.ch
 kiwislimousinen.ch
 kiwisports.ch
@@ -16169,6 +16236,7 @@ kiwitv.ch
 kiwivan.ch
 kiwivapor.ch
 kiwiweb.ch
+kiwiwerk.ch
 kiwiwi.ch
 kiwix.ch
 kiwiz.ch
@@ -16180,6 +16248,7 @@ kiwo-fuhr.ch
 kiwo-gundeli.ch
 kiwo-hottingen.ch
 kiwo-langnau.ch
+kiwo-naters-brig.ch
 kiwo-neuenegg.ch
 kiwo-riehen.ch
 kiwo-schoenenwerd.ch
@@ -16216,6 +16285,7 @@ kixits.ch
 kixkmu.ch
 kixkox.ch
 kixmi.ch
+kixpert.ch
 kixstart.ch
 kixtr.ch
 kixx.ch
@@ -16238,6 +16308,7 @@ kiyomi-skin.ch
 kiyomi.ch
 kiyomiskin.ch
 kiyomistudio.ch
+kiyora.ch
 kiyoshi-trading.ch
 kiyotao.ch
 kiyovu.ch

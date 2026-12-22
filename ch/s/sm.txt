@@ -1,3 +1,4 @@
+sm-3d.ch
 sm-a.ch
 sm-academy.ch
 sm-aerobic.ch
@@ -30,6 +31,7 @@ sm-chargers.ch
 sm-ci.ch
 sm-communications.ch
 sm-consulting.ch
+sm-content.ch
 sm-cosmetics.ch
 sm-creations.ch
 sm-dachbau.ch
@@ -147,6 +149,7 @@ sm2023.ch
 sm2026wollerau.ch
 sm25.ch
 sm26.ch
+sm2builds.ch
 sm2ielec.ch
 sm365.ch
 sm3772.ch
@@ -665,6 +668,7 @@ smart-1.ch
 smart-365.ch
 smart-3d-concept.ch
 smart-4-cities.ch
+smart-4you.ch
 smart-99.ch
 smart-aarau.ch
 smart-aargau.ch
@@ -1335,6 +1339,7 @@ smart-report.ch
 smart-reporting.ch
 smart-res.ch
 smart-research.ch
+smart-resolutions.ch
 smart-ressources.ch
 smart-retail.ch
 smart-rh.ch
@@ -1522,6 +1527,7 @@ smart-wa.ch
 smart-wardrobe.ch
 smart-warm-up.ch
 smart-waschen.ch
+smart-wash.ch
 smart-waste.ch
 smart-wat.ch
 smart-watch.ch
@@ -1703,6 +1709,7 @@ smartassurance.ch
 smartastic.ch
 smartasty.ch
 smartatelier.ch
+smartatlas.ch
 smartatphone.ch
 smartaudio.ch
 smartaudit.ch
@@ -1905,6 +1912,7 @@ smartcampingsolutions.ch
 smartcamps.ch
 smartcampus.ch
 smartcams.ch
+smartcandidate.ch
 smartcanton.ch
 smartcap.ch
 smartcapacity.ch
@@ -2284,7 +2292,6 @@ smartdrops.ch
 smartdrug.ch
 smartdrugs.ch
 smartdry.ch
-smartdryeyes.ch
 smartdsg.ch
 smartduengen.ch
 smartdust.ch
@@ -2360,6 +2367,7 @@ smartelectrocontrol.ch
 smartelektro.ch
 smartelektroag.ch
 smartelia.ch
+smartell.ch
 smartella.ch
 smartelle.ch
 smartelly.ch
@@ -2600,6 +2608,7 @@ smartflexx.ch
 smartfliegengitter.ch
 smartfloor.ch
 smartflow-ai.ch
+smartflow-digital.ch
 smartflow.ch
 smartflowagency.ch
 smartflowai.ch
@@ -2621,6 +2630,7 @@ smartfmtool.ch
 smartfoam.ch
 smartfocus.ch
 smartfold.ch
+smartfolio.ch
 smartfood.ch
 smartfoodcoach.ch
 smartfoodforfuture.ch
@@ -2652,6 +2662,7 @@ smartfox.ch
 smartfrank.ch
 smartfree.ch
 smartfresh.ch
+smartfridge.ch
 smartfriend.ch
 smartfriends.ch
 smartfrigo.ch
@@ -2940,7 +2951,6 @@ smarthotels-helvetia.ch
 smarthotels.ch
 smarthouse-mobility.ch
 smarthouse-office.ch
-smarthouse-uitikon.ch
 smarthouse.ch
 smarthousesystems.ch
 smarthousing.ch
@@ -3160,8 +3170,6 @@ smartkredit.ch
 smartkriens.ch
 smartkuendigen.ch
 smartkurier.ch
-smartkvp-openshift.ch
-smartkvp.ch
 smartlab-ar.ch
 smartlabecosystem.ch
 smartlabel.ch
@@ -3840,6 +3848,7 @@ smartregulation.ch
 smartreha.ch
 smartrehab.ch
 smartrehau.ch
+smartreinigung.ch
 smartrelocation.ch
 smartremitt.ch
 smartremote.ch
@@ -4147,6 +4156,7 @@ smartsync.ch
 smartsynctool.ch
 smartsynctools.ch
 smartsys.ch
+smartsystem.ch
 smartsystemguild.ch
 smartsystems.ch
 smartsystemsgroup.ch
@@ -4200,6 +4210,7 @@ smarttheworld.ch
 smartthing.ch
 smartthings.ch
 smartthinking.ch
+smarttick.ch
 smarttickets.ch
 smarttime.ch
 smarttogo.ch
@@ -4354,6 +4365,7 @@ smartwatchcheck.ch
 smartwatches.ch
 smartwater24.ch
 smartwatt.ch
+smartwave.ch
 smartway-energy.ch
 smartway-office.ch
 smartway.ch
@@ -4381,6 +4393,7 @@ smartwebsite-designer.ch
 smartwebsite.ch
 smartwebsitebuilders.ch
 smartwebsites.ch
+smartwebsolution.ch
 smartweddingplanning.ch
 smartwein.ch
 smartweinhandel.ch
@@ -4564,9 +4577,11 @@ smashlab-davos.ch
 smashlab-laax.ch
 smashlab.ch
 smashline.ch
+smashlux.ch
 smashmagazin.ch
 smashme.ch
 smashmuensingen.ch
+smashnbuns.ch
 smashnchick.ch
 smashnshake.ch
 smashpadel.ch
@@ -4663,7 +4678,6 @@ smazphoto.ch
 smb-ag.ch
 smb-art.ch
 smb-bigband.ch
-smb-capital.ch
 smb-cgb.ch
 smb-cloud.ch
 smb-consulting.ch
@@ -4678,6 +4692,7 @@ smb-pool.ch
 smb-production.ch
 smb-ps.ch
 smb-swiss.ch
+smb-treuhand.ch
 smb-uplifting-beauty.ch
 smb.ch
 smb365.ch
@@ -4749,12 +4764,14 @@ smc-consult.ch
 smc-consulting.ch
 smc-contact.ch
 smc-contract.ch
+smc-engadin.ch
 smc-global.ch
 smc-gmbh.ch
 smc-goldach.ch
 smc-gpae-schulung.ch
 smc-handel.ch
 smc-immobilien.ch
+smc-industrie.ch
 smc-info.ch
 smc-laboratories.ch
 smc-lengnau.ch
@@ -4813,7 +4830,6 @@ smco.ch
 smconsulting-shop.ch
 smconsulting.ch
 smcooling.ch
-smcp.ch
 smcportal.ch
 smcr.ch
 smcreations.ch
@@ -4853,6 +4869,7 @@ smdgroup.ch
 smdh.ch
 smdi.ch
 smdiagnosi.ch
+smdigital.ch
 smdinternational.ch
 smdk.ch
 smdl.ch
@@ -4875,7 +4892,6 @@ sme-academy.ch
 sme-admin.ch
 sme-ads.ch
 sme-advertising.ch
-sme-ag.ch
 sme-analytics.ch
 sme-audit-ag.ch
 sme-audit.ch
@@ -4890,7 +4906,6 @@ sme-businessworld.ch
 sme-cembra.ch
 sme-compliance.ch
 sme-consult.ch
-sme-dialogue.ch
 sme-ep.ch
 sme-finance.ch
 sme-forum.ch
@@ -5022,7 +5037,6 @@ smell-maxxing.ch
 smell-of-happiness.ch
 smell.ch
 smella.ch
-smellandfeel.ch
 smellandtaste.ch
 smellarat.ch
 smelldiscettes.ch
@@ -5048,7 +5062,6 @@ smellsvintage.ch
 smelltoimpress.ch
 smellwell.ch
 smelly.ch
-smellybitch.ch
 smellyboy.ch
 smellyourlife.ch
 smellyslips.ch
@@ -5187,6 +5200,7 @@ smg-services.ch
 smg-ssm.ch
 smg-wohlenbe.ch
 smg.ch
+smg2027.ch
 smgag.ch
 smgagency.ch
 smgame.ch
@@ -5209,6 +5223,7 @@ smgoffice.ch
 smgold.ch
 smgp-sspm.ch
 smgp.ch
+smgr-media.ch
 smgr.ch
 smgraphic.ch
 smgraphicdesign.ch
@@ -5295,6 +5310,7 @@ smi-manager.ch
 smi-one.ch
 smi-plus.ch
 smi-sa.ch
+smi-service-mit-innovation-sabrina-michelizza.ch
 smi-support.ch
 smi-tech.ch
 smi-weiterbildung.ch
@@ -5316,10 +5332,12 @@ smic.ch
 smicag.ch
 smicc.ch
 smice.ch
+smichaudgigon.ch
 smichel.ch
 smiclub.ch
 smict.ch
 smicut.ch
+smid-equity.ch
 smid.ch
 smidcap.ch
 smidconsult.ch
@@ -5869,6 +5887,7 @@ smilewithlove.ch
 smilewithme.ch
 smilewithstyle.ch
 smilewohndesign.ch
+smilework.ch
 smileworks.ch
 smileworld.ch
 smilex.ch
@@ -6130,7 +6149,6 @@ smk-partners.ch
 smk-technik.ch
 smk-treuhand.ch
 smk.ch
-smk4less.ch
 smkb.ch
 smkberatung.ch
 smkdc.ch
@@ -6142,6 +6160,7 @@ smkk-stiftung.ch
 smkom.ch
 smkontakt.ch
 smkontakte.ch
+smkp.ch
 smks.ch
 smkservices.ch
 smkswiss.ch
@@ -6157,6 +6176,7 @@ sml-holding.ch
 sml-layoutportal.ch
 sml-neujahresversand.ch
 sml-neujahrsversand.ch
+sml-schweiz.ch
 sml-tz.ch
 sml-werbeartikel.ch
 sml.ch
@@ -6242,6 +6262,7 @@ smnh.ch
 smnhgr.ch
 smnit.ch
 smnk.ch
+smnlabo.ch
 smnls.ch
 smnn.ch
 smno.ch
@@ -6302,7 +6323,6 @@ smok-enjoy.ch
 smok.ch
 smoka.ch
 smokace.ch
-smokahswiss.ch
 smokay.ch
 smokd.ch
 smoke-24.ch
@@ -6384,7 +6404,6 @@ smokefree-coaching.ch
 smokefree.ch
 smokefreebuddy.ch
 smokefreeswitzerland.ch
-smokefromthebong.ch
 smokehead.ch
 smokehouse.ch
 smokehouseshop.ch
@@ -6574,11 +6593,11 @@ smolproducts.ch
 smolsys.ch
 smolu.ch
 smolux.ch
+smolvoc.ch
 smoly.ch
 smolzimmer.ch
 smom.ch
 smoma.ch
-smomag.ch
 smome.ch
 smommuseum.ch
 smoms.ch
@@ -6622,6 +6641,7 @@ smoony.ch
 smooo.ch
 smooon.ch
 smoooo.ch
+smooooo.ch
 smoooth.ch
 smooothshopping.ch
 smooothy.ch
@@ -6869,6 +6889,7 @@ smr-cam.ch
 smr-carrosserie.ch
 smr-docu.ch
 smr-geoengineering.ch
+smr-hausheld.ch
 smr-ism.ch
 smr-leaderboard.ch
 smr-technik.ch
@@ -6899,6 +6920,7 @@ smrnv.ch
 smrp-odnb.ch
 smrp.ch
 smrparticipations.ch
+smrs.ch
 smrsr.ch
 smrstik.ch
 smrswiss.ch
@@ -6979,6 +7001,7 @@ sms-tan.ch
 sms-technology.ch
 sms-thermoformage.ch
 sms-to-mail.ch
+sms-transport.ch
 sms-treffen.ch
 sms-tv.ch
 sms-up.ch
@@ -7138,7 +7161,6 @@ smsplay.ch
 smspoint.ch
 smsportal.ch
 smsportphysio.ch
-smspower.ch
 smspringen.ch
 smsprio.ch
 smspro.ch

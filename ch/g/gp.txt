@@ -122,6 +122,7 @@ gp-wheels.ch
 gp-willisau.ch
 gp-winkel-rueti.ch
 gp-winterthur.ch
+gp-z.ch
 gp-zueriring.ch
 gp1.ch
 gp11.ch
@@ -323,6 +324,7 @@ gpinho.ch
 gpintaric.ch
 gpintern.ch
 gpinvestigation.ch
+gpio.ch
 gpis-protection-incendie.ch
 gpis.ch
 gpisa.ch
@@ -696,7 +698,6 @@ gptready.ch
 gptresear.ch
 gptreuhand.ch
 gptrivaro.ch
-gpts.ch
 gptsicht.ch
 gptsignal.ch
 gptsignal24.ch
@@ -718,6 +719,7 @@ gpuaas.ch
 gpucci.ch
 gpuccipeinture.ch
 gpucloud.ch
+gpuindex.ch
 gpunkt.ch
 gpuntis.ch
 gpuresear.ch

@@ -64,7 +64,6 @@ pi-r2kt.ch
 pi-realestate.ch
 pi-ru.ch
 pi-sa.ch
-pi-serv.ch
 pi-shop.ch
 pi-soft.ch
 pi-solutions.ch
@@ -74,6 +73,7 @@ pi-store.ch
 pi-switzerland.ch
 pi-system.ch
 pi-systems.ch
+pi-t.ch
 pi-tec.ch
 pi-tech.ch
 pi-top.ch
@@ -320,7 +320,6 @@ piamedical.ch
 piameo.ch
 piamkun.ch
 piamo.ch
-piamor.ch
 piamosaik.ch
 piampiano.ch
 piams.ch
@@ -413,6 +412,7 @@ piano-discount.ch
 piano-droit.ch
 piano-duo.ch
 piano-eckenstein.ch
+piano-entertainment.ch
 piano-etude.ch
 piano-event.ch
 piano-express.ch
@@ -436,6 +436,8 @@ piano-house.ch
 piano-im-pool.ch
 piano-improvisation.ch
 piano-it.ch
+piano-jazz-auf-zwei-fluegeln.ch
+piano-jazz-basel.ch
 piano-jazz.ch
 piano-lahme.ch
 piano-lights.ch
@@ -581,7 +583,6 @@ pianoit.ch
 pianojazz.ch
 pianokids.ch
 pianokillers.ch
-pianoklang.ch
 pianola.ch
 pianolay.ch
 pianolehrer.ch
@@ -654,7 +655,6 @@ pianosamsee.ch
 pianoschmide.ch
 pianoschmidt.ch
 pianoschmiede.ch
-pianoschool.ch
 pianoschoolrener.ch
 pianoschule-natalia-karrer.ch
 pianoschule.ch
@@ -879,6 +879,7 @@ piatti.ch
 piattibalance.ch
 piattifm.ch
 piattigroup.ch
+piattilabs.ch
 piattini.ch
 piattiniarchitect.ch
 piattiniarchitetto.ch
@@ -900,6 +901,7 @@ piaundpeterglanzmann.ch
 piavalaer.ch
 piavalve.ch
 piavera.ch
+piavino.ch
 piavisio.ch
 piavital.ch
 piavoi.ch
@@ -963,7 +965,6 @@ piazzabauleitung.ch
 piazzabauleitunggmbh.ch
 piazzabern.ch
 piazzablues.ch
-piazzabueren.ch
 piazzacaffe.ch
 piazzacirculaire.ch
 piazzaclinic.ch
@@ -999,6 +1000,7 @@ piazzariformalugano.ch
 piazzasaleggi.ch
 piazzasubito.ch
 piazzasurbtal.ch
+piazzaswiss.ch
 piazzaticino.ch
 piazzaunternehmensberatung.ch
 piazzavalley.ch
@@ -1031,6 +1033,7 @@ pibaf-bau.ch
 pibamaso.ch
 pibar.ch
 pibau.ch
+pibbolo.ch
 pibella.ch
 pibep.ch
 piberauer.ch
@@ -1164,6 +1167,7 @@ picariello.ch
 picaro-collectibles.ch
 picaro.ch
 picarobasel.ch
+picaroinvestments.ch
 picaroon.ch
 picartus.ch
 picas.ch
@@ -1452,6 +1456,7 @@ pichardracing.ch
 pichardwenger.ch
 pichartdesign.ch
 pichecks.ch
+pichelmann.ch
 pichert-genetik.ch
 pichert.ch
 pichertgenetik.ch
@@ -1529,6 +1534,7 @@ pick-to-light.ch
 pick-und-puck.ch
 pick-up-and-go.ch
 pick-up-food.ch
+pick-up-point.ch
 pick-up-station.ch
 pick-up.ch
 pick-ups.ch
@@ -1557,6 +1563,7 @@ pickanddrop.ch
 pickandmix.ch
 pickando.ch
 pickandpack.ch
+pickandpaw.ch
 pickandplaybox.ch
 pickandtuft.ch
 pickanto.ch
@@ -1601,6 +1608,7 @@ pickett.ch
 pickfein.ch
 pickfeines.ch
 pickfly.ch
+pickfood.ch
 pickfords.ch
 pickforu.ch
 pickforyou.ch
@@ -1608,6 +1616,7 @@ pickfrog.ch
 pickheads.ch
 pickhub.ch
 picki.ch
+pickify.ch
 pickin.ch
 pickinfo.ch
 picking.ch
@@ -1757,6 +1766,7 @@ pickledaddy.ch
 picklefloor.ch
 picklehall.ch
 picklehub.ch
+picklelovers.ch
 picklepadelshop.ch
 picklepoint.ch
 pickles-academy.ch
@@ -1779,6 +1789,7 @@ pickndine.ch
 pickndrive.ch
 picknfly.ch
 pickngo.ch
+picknick-basel.ch
 picknick-blanc.ch
 picknick-mit-esel.ch
 picknick.ch
@@ -1859,6 +1870,7 @@ pickupme.ch
 pickupmycar.ch
 pickupmyline.ch
 pickuppizza.ch
+pickuppoint.ch
 pickups.ch
 pickupschwader.ch
 pickupservice.ch
@@ -2291,6 +2303,7 @@ picturepro-ag.ch
 pictureqrcode.ch
 picturering.ch
 pictures-art.ch
+pictures-of-us.ch
 pictures-of-you.ch
 pictures-swizerland.ch
 pictures.ch
@@ -2419,6 +2432,7 @@ pie-genuss.ch
 pie-marketing.ch
 pie-network.ch
 pie-rouge.ch
+pie-space.ch
 pie-synergies.ch
 pie.ch
 piea.ch
@@ -2690,6 +2704,7 @@ pieramueller.ch
 pieran.ch
 pierangeli.ch
 pierangeloresenterra.ch
+pieranicola.ch
 pierard.ch
 pierasys.ch
 pierawaibel.ch
@@ -2888,6 +2903,7 @@ pierrafortscha24.ch
 pierraille.ch
 pierrailles.ch
 pierrard.ch
+pierre-a-voir.ch
 pierre-aebischer.ch
 pierre-alain-schmdit.ch
 pierre-alain-schmidt.ch
@@ -2988,7 +3004,6 @@ pierre-rigaux.ch
 pierre-sanitaer-design.ch
 pierre-schwarzenbach-art.ch
 pierre-seche.ch
-pierre-secretan.ch
 pierre-serigraphie.ch
 pierre-sudan-gruppe.ch
 pierre-tanzwelt.ch
@@ -3033,7 +3048,6 @@ pierreboegli.ch
 pierrebois.ch
 pierrebonard.ch
 pierrebonetti.ch
-pierreboskovitz.ch
 pierrebosson.ch
 pierrebouffioux.ch
 pierrebouvier.ch
@@ -3157,6 +3171,7 @@ pierreloria.ch
 pierrelouisbotanicals.ch
 pierrelouismascia.ch
 pierrelovis.ch
+pierrelumiere.ch
 pierrely.ch
 pierremann.ch
 pierremarchand.ch
@@ -3324,11 +3339,13 @@ pieshop.ch
 pieske.ch
 piesker.ch
 piesold.ch
+piespace.ch
 piesports.ch
 piesseti.ch
 piesswitzerland.ch
 piestyle.ch
 piet-blanken.ch
+piet-holding.ch
 piet-veranstaltungstechnik.ch
 piet.ch
 pietaet.ch
@@ -3609,6 +3626,7 @@ pigmentfleckenbehandlung.ch
 pigmenti.ch
 pigmentierung.ch
 pigmentlaser.ch
+pigmento-maler.ch
 pigmento.ch
 pigmento36.ch
 pigmentolab.ch
@@ -3813,6 +3831,7 @@ pikapp.ch
 pikappa.ch
 pikappamedical.ch
 pikapuz.ch
+pikaq.ch
 pikar.ch
 pikarch.ch
 pikas.ch
@@ -3917,6 +3936,7 @@ piko.ch
 pikobello.ch
 pikocar.ch
 pikogan.ch
+pikoh.ch
 pikolinos.ch
 pikolo.ch
 pikom.ch
@@ -3949,7 +3969,6 @@ piktoshop.ch
 piktu.ch
 piktura.ch
 piktus.ch
-piku.ch
 pikula.ch
 pikumno.ch
 pikun.ch
@@ -3963,6 +3982,7 @@ pil-art.ch
 pil-poil.ch
 pil.ch
 pila-automotive.ch
+pila-studio.ch
 pila-tech.ch
 pila-technology.ch
 pila.ch
@@ -4155,6 +4175,7 @@ pilates-massages.ch
 pilates-mat-class.ch
 pilates-methode.ch
 pilates-meyer.ch
+pilates-micheleannabelle.ch
 pilates-mit-denise.ch
 pilates-morges.ch
 pilates-mosaique.ch
@@ -4356,7 +4377,6 @@ pilatesflows-belp.ch
 pilatesflows-deby.ch
 pilatesflows-elfriede.ch
 pilatesflows-instructors.ch
-pilatesflows-leazoe.ch
 pilatesflows-ruppen.ch
 pilatesflows-silverager.ch
 pilatesflows.ch
@@ -4644,6 +4664,7 @@ pilatusdragons.ch
 pilatusdrone.ch
 pilatuserlebnis.ch
 pilatusexport.ch
+pilatusfeld.ch
 pilatusfenster.ch
 pilatusfinance.ch
 pilatusfinanz.ch
@@ -4702,6 +4723,7 @@ pilatusshop.ch
 pilatussport.ch
 pilatussquash.ch
 pilatusstrasse.ch
+pilatusstrom.ch
 pilatusswiss.ch
 pilatusswissdental.ch
 pilatustax.ch
@@ -4993,6 +5015,7 @@ pillefuerdanach.ch
 pillen-rezeptfrei.ch
 pillen.ch
 pillendose.ch
+pillenfa.ch
 pillenmuede.ch
 pillenpacker.ch
 pillenpopper.ch
@@ -5109,6 +5132,7 @@ pilonidalfistel.ch
 pilonidalsinus.ch
 pilopro.ch
 piloq.ch
+pilora.ch
 pilori.ch
 pilorisuisse.ch
 pilorum.ch
@@ -5238,6 +5262,7 @@ pilotly.ch
 pilotmedia.ch
 pilotmedical.ch
 pilotnet.ch
+pilotnetz.ch
 piloto.ch
 pilotop.ch
 pilotorium.ch
@@ -5458,7 +5483,6 @@ pilzlandkarte.ch
 pilzlandschaften.ch
 pilzleder.ch
 pilzlehrschule.ch
-pilzlexikon.ch
 pilzli.ch
 pilzlicht.ch
 pilzliebe.ch
@@ -5486,7 +5510,9 @@ pilzpresso.ch
 pilzproduktion.ch
 pilzpulver.ch
 pilzradar.ch
+pilzraum.ch
 pilzrausch.ch
+pilzreservat.ch
 pilzrezepte.ch
 pilzsammler.ch
 pilzsanierung.ch
@@ -5884,6 +5910,7 @@ pin-pals.ch
 pin-pharm.ch
 pin-pin.ch
 pin-point.ch
+pin-points.ch
 pin-pon.ch
 pin-roll.ch
 pin-sammlung-aus.ch
@@ -6077,6 +6104,7 @@ pindu.ch
 pinduoduo.ch
 pindur.ch
 pine-altdorf.ch
+pine-restaurant-pizzeria.ch
 pine-restaurant.ch
 pine-tree.ch
 pine.ch
@@ -6400,7 +6428,6 @@ pinherz.ch
 pinhigh.ch
 pinho.ch
 pinhole.ch
-pinhoservices.ch
 pinhunter.ch
 pini-it.ch
 pini-sa.ch
@@ -6560,7 +6587,6 @@ pinkbrain.ch
 pinkbreak.ch
 pinkbridge.ch
 pinkbroccoli.ch
-pinkbubble.ch
 pinkbullvodka.ch
 pinkbunny.ch
 pinkbus.ch
@@ -6601,10 +6627,8 @@ pinkdreams.ch
 pinkdrink.ch
 pinkdrop.ch
 pinkduke.ch
-pinke-finke.ch
 pinke.ch
 pinkeerbse.ch
-pinkefinke.ch
 pinkelefant.ch
 pinkelephant.ch
 pinkelephantcare.ch
@@ -6639,6 +6663,7 @@ pinkfoxventures.ch
 pinkfreudvantravel.ch
 pinkfriday.ch
 pinkfruit.ch
+pinkgarden.ch
 pinkgarlic.ch
 pinkgecko.ch
 pinkgiliskills.ch
@@ -6886,6 +6911,7 @@ pinnex.ch
 pinnfluid.ch
 pinnokioagent.ch
 pinnow.ch
+pinnpoint.ch
 pinntext.ch
 pinnula.ch
 pinnwand.ch
@@ -7061,6 +7087,7 @@ pinsamobil.ch
 pinsandmore.ch
 pinsapartyservice.ch
 pinsapastadacarlo.ch
+pinsapo.ch
 pinsaqueen.ch
 pinsarella.ch
 pinsariosa.ch
@@ -7121,7 +7148,6 @@ pinselstrich-kinderatelier.ch
 pinselstrich.ch
 pinselstriche.ch
 pinselstrichundschnitzerei.ch
-pinselsurferin.ch
 pinseltanz.ch
 pinselwelt.ch
 pinselwerk.ch
@@ -7228,6 +7254,7 @@ pinticat.ch
 pintine.ch
 pintipatrik.ch
 pintitechnologie.ch
+pintli-hittnau.ch
 pintli-ifenthal.ch
 pintli-neufalkenstein.ch
 pintli-schwarzenegg.ch
@@ -7430,7 +7457,6 @@ pionex-data.ch
 pionex.ch
 pionier-catering.ch
 pionier-emmen.ch
-pionier-fleisch.ch
 pionier-nest.ch
 pionier.ch
 pioniera.ch
@@ -7439,7 +7465,6 @@ pioniercoaching.ch
 pionierdienst.ch
 pioniere-sh.ch
 pioniere.ch
-pionierfleisch.ch
 pioniergeist.ch
 pioniergeschichten.ch
 pionieri-del-clima.ch
@@ -7465,7 +7490,6 @@ pionniersduclimat.ch
 pionniersdusolaire.ch
 pionova.ch
 pionryser.ch
-piontec.ch
 piontek-brandschutz.ch
 piontek.ch
 piopex.ch
@@ -7529,6 +7553,7 @@ piouvi.ch
 piova.ch
 piovesan.ch
 piowald.ch
+pioworks.ch
 piox.ch
 pioyu.ch
 pip-impro.ch
@@ -7653,12 +7678,9 @@ pipersandler.ch
 pipersclub.ch
 pipersgate.ch
 pipersheaven.ch
-piperspin-casino.ch
-piperspin-ch.ch
 piperspin-online.ch
 piperspin.ch
 piperspin1.ch
-piperspins.ch
 piperspinscasino.ch
 piperush.ch
 pipes-online.ch
@@ -7824,6 +7846,7 @@ pipra.ch
 piproduction.ch
 pips.ch
 pipsark.ch
+pipsheft.ch
 pipsqueak.ch
 pipster.ch
 pipstronic.ch
@@ -8117,6 +8140,7 @@ pireddas-betreuungsdienst.ch
 pireel.ch
 pireiros.ch
 pireka.ch
+pirellamotorsport.ch
 pirelli-insight.ch
 pirelli-promotion.ch
 pirelli-speedboats.ch
@@ -8131,6 +8155,7 @@ pirellinight.ch
 pirelliposarte.ch
 pirellishop.ch
 pirellityre.ch
+pirenne.ch
 pirens.ch
 pires-immobilier.ch
 pires.ch
@@ -8427,7 +8452,6 @@ piscinas.ch
 piscine-aboral.ch
 piscine-accessori-ticino.ch
 piscine-aigle.ch
-piscine-aminona.ch
 piscine-art-inox.ch
 piscine-buhler.ch
 piscine-camping-restaurant.ch
@@ -8597,7 +8621,6 @@ pise.ch
 piseni4health.ch
 piserchia.ch
 piserchiasport.ch
-piserv.ch
 piservices.ch
 pisheng.ch
 pishi.ch
@@ -8645,6 +8668,7 @@ pisseandlove.ch
 pissen.ch
 pissenlit.ch
 pisser.ch
+pissevache.ch
 pissgrind.ch
 pisshamster.ch
 pissieu4fest.ch
@@ -8760,7 +8784,6 @@ pistenski.ch
 pistenspass.ch
 pistenstuhl.ch
 pistentech.ch
-pistentour.ch
 pistenverlaengerungen-ja.ch
 pistenverlaengerungen-nein.ch
 pistenverlaengerungen.ch
@@ -8879,7 +8902,6 @@ pistolocasino.ch
 pistolocasinos.ch
 pistoloch.ch
 pistoloch1.ch
-pistoloofficial.ch
 pistolospin.ch
 pistolreinigung.ch
 pistolsolar.ch
@@ -8927,6 +8949,7 @@ pit-line.ch
 pit-maler.ch
 pit-offices.ch
 pit-s-music-project.ch
+pit-schweiger.ch
 pit-solution.ch
 pit-solutions.ch
 pit-stop-garage.ch
@@ -9047,9 +9070,7 @@ pitchin.ch
 pitching.ch
 pitchino.ch
 pitchisson.ch
-pitchit.ch
 pitchlab.ch
-pitchloveart.ch
 pitchmaker.ch
 pitchmanager.ch
 pitchmark.ch
@@ -9136,6 +9157,7 @@ pitlane-autoecole.ch
 pitlane-creative.ch
 pitlane-trottecole.ch
 pitlane.ch
+pitlaneglobe.ch
 pitlife.ch
 pitm.ch
 pitmaster.ch
@@ -9216,6 +9238,7 @@ pitschsa.ch
 pitschsgarage.ch
 pitschsport.ch
 pitschumworks.ch
+pitschweiger.ch
 pitsel.ch
 pitservice.ch
 pitshop.ch
@@ -9341,6 +9364,7 @@ pitturars.ch
 pitturaticino.ch
 pitturatolotti.ch
 pitturazambetti.ch
+pittureluganopulizie.ch
 pitturgess.ch
 pittwebs.ch
 pittypanda.ch
@@ -9520,7 +9544,6 @@ piusschwizer.ch
 piussieber.ch
 piusstuder.ch
 piussuter.ch
-piustest.ch
 piusvollenweider.ch
 piuswalser.ch
 piuswyss.ch
@@ -9913,6 +9936,7 @@ pixelclash.ch
 pixelcloud.ch
 pixelcockpit.ch
 pixelcocktails.ch
+pixelcollector.ch
 pixelcombo.ch
 pixelcomputer.ch
 pixelconcept.ch
@@ -9939,7 +9963,6 @@ pixeldesigner.ch
 pixeldesigns.ch
 pixeldesignstudio.ch
 pixeldev.ch
-pixeldigitalmarketing.ch
 pixeldigitalmedia.ch
 pixeldill.ch
 pixeldisco.ch
@@ -10257,7 +10280,6 @@ pixelraum.ch
 pixelrausch.ch
 pixelraush.ch
 pixelreach.ch
-pixelreactor.ch
 pixelrechner.ch
 pixelregen.ch
 pixelrei.ch
@@ -10335,7 +10357,6 @@ pixelstorm.ch
 pixelstory.ch
 pixelstrade.ch
 pixelstrich.ch
-pixelstrol.ch
 pixelstube.ch
 pixelstudio.ch
 pixelstudios.ch
@@ -10344,6 +10365,7 @@ pixelstyle.ch
 pixelstylez.ch
 pixelsuite.ch
 pixelsupport.ch
+pixelsurvey.ch
 pixelswirl.ch
 pixelswiss.ch
 pixelsymphony.ch
@@ -10362,6 +10384,7 @@ pixeltech.ch
 pixeltek.ch
 pixelthings.ch
 pixeltogether.ch
+pixeltools.ch
 pixeltorch.ch
 pixeltown.ch
 pixeltron.ch
@@ -10642,6 +10665,8 @@ pixster.ch
 pixsto.ch
 pixstudio.ch
 pixstudios.ch
+pixstyl.ch
+pixstyle.ch
 pixswiss.ch
 pixsys.ch
 pixteam.ch
@@ -10820,6 +10845,7 @@ pizio-bau.ch
 pizio.ch
 pizka.ch
 pizkesch.ch
+pizlab.ch
 pizlad-inspiraziun.ch
 pizlagalb.ch
 pizlinard.ch
@@ -10875,6 +10901,7 @@ pizolina.ch
 pizolmitherz.ch
 pizolol.ch
 pizolopen.ch
+pizoloptik.ch
 pizolpark.ch
 pizolrace.ch
 pizolschneit.ch
@@ -10959,6 +10986,7 @@ pizza-baden.ch
 pizza-baguette.ch
 pizza-bahar-guntershausen.ch
 pizza-band.ch
+pizza-bar-hasle.ch
 pizza-bar.ch
 pizza-bargen.ch
 pizza-basel.ch
@@ -11232,10 +11260,13 @@ pizza-napoletana-kurse.ch
 pizza-napoletana.ch
 pizza-napoli-basel.ch
 pizza-napoli-gamprin.ch
+pizza-napoli-interlaken.ch
 pizza-napoli-kurtal.ch
 pizza-napoli.ch
 pizza-nemo.ch
 pizza-nesti.ch
+pizza-oberdiessbach.ch
+pizza-oerlikon.ch
 pizza-ofen-kaufen.ch
 pizza-ofen.ch
 pizza-online-shop.ch
@@ -11273,6 +11304,7 @@ pizza-pizzeria-ristorante.ch
 pizza-planet.ch
 pizza-plus.ch
 pizza-podcast.ch
+pizza-point.ch
 pizza-poldo.ch
 pizza-popeye-italia.ch
 pizza-portafoglio.ch
@@ -11407,6 +11439,7 @@ pizzaacademy-sursee.ch
 pizzaacademy.ch
 pizzaadler.ch
 pizzaadomicile.ch
+pizzaafterdark.ch
 pizzaalvolo.ch
 pizzaamano.ch
 pizzaamore.ch
@@ -11440,7 +11473,6 @@ pizzaband.ch
 pizzabar.ch
 pizzabargen.ch
 pizzabasilea.ch
-pizzabasta.ch
 pizzabeck.ch
 pizzabella.ch
 pizzabellavita.ch
@@ -11496,6 +11528,7 @@ pizzacar.ch
 pizzacardinal.ch
 pizzacarerra.ch
 pizzacarrera.ch
+pizzacarrino.ch
 pizzacasa.ch
 pizzacasareccio.ch
 pizzacasarecciogastronomie-frick.ch
@@ -11531,7 +11564,6 @@ pizzacrispy.ch
 pizzacrunch.ch
 pizzacup.ch
 pizzadabella.ch
-pizzadademo.ch
 pizzadaig.ch
 pizzadamamma.ch
 pizzadamico.ch
@@ -11590,7 +11622,6 @@ pizzaelmundo.ch
 pizzaepinsa.ch
 pizzaepiu.ch
 pizzaesgomma.ch
-pizzaetbasta.ch
 pizzaevent.ch
 pizzaevents.ch
 pizzaexpo.ch
@@ -11626,6 +11657,7 @@ pizzaflizzaberingen.ch
 pizzafly.ch
 pizzaflyer.ch
 pizzafood.ch
+pizzafoodcorner.ch
 pizzafoodmobil.ch
 pizzaforme.ch
 pizzaforni.ch
@@ -11827,7 +11859,7 @@ pizzakurier-sportivo.ch
 pizzakurier-stadt-zuerich.ch
 pizzakurier-stgallen.ch
 pizzakurier-suhr.ch
-pizzakurier-tricolore.ch
+pizzakurier-toni.ch
 pizzakurier-ulisse.ch
 pizzakurier-venezia.ch
 pizzakurier-volante-dallikon.ch
@@ -12025,6 +12057,7 @@ pizzanostra.ch
 pizzanova.ch
 pizzaoberi.ch
 pizzaoefen.ch
+pizzaoerlikon.ch
 pizzaofen.ch
 pizzaofenbau.ch
 pizzaofenhaus.ch
@@ -12147,6 +12180,8 @@ pizzaro-pizza.ch
 pizzaro.ch
 pizzaroberto.ch
 pizzarobertostgallen.ch
+pizzarolle.ch
+pizzarollen.ch
 pizzaroma-baeretswil.ch
 pizzaroma.ch
 pizzaromawikon.ch
@@ -12277,6 +12312,7 @@ pizzavictoria-dietikon.ch
 pizzavino.ch
 pizzavip-oberwil.ch
 pizzavip.ch
+pizzavipkumru.ch
 pizzavisp.ch
 pizzavolante.ch
 pizzavolantefoodtruck.ch
@@ -12453,7 +12489,6 @@ pizzeria-gemelli.ch
 pizzeria-geneve.ch
 pizzeria-gianni-stans.ch
 pizzeria-gianni.ch
-pizzeria-giardino-berg.ch
 pizzeria-giardino.ch
 pizzeria-gioero.ch
 pizzeria-glarus.ch
@@ -12477,7 +12512,6 @@ pizzeria-il-vento-berneck.ch
 pizzeria-illeone.ch
 pizzeria-incrocio.ch
 pizzeria-ins.ch
-pizzeria-insel.ch
 pizzeria-intermezzo-opfikon.ch
 pizzeria-italiana-chur.ch
 pizzeria-itrulli-kurier.ch
@@ -12494,7 +12528,6 @@ pizzeria-kreuzstrasse.ch
 pizzeria-krone.ch
 pizzeria-kuesnacht.ch
 pizzeria-la-bella-napoli.ch
-pizzeria-la-famiglia-klingnau.ch
 pizzeria-la-famiglia-suhr.ch
 pizzeria-la-luna.ch
 pizzeria-la-mamma.ch
@@ -12658,6 +12691,7 @@ pizzeria-seeland.ch
 pizzeria-seengen.ch
 pizzeria-shisha-99.ch
 pizzeria-siena.ch
+pizzeria-sierre.ch
 pizzeria-slice.ch
 pizzeria-solemio.ch
 pizzeria-sonne.ch
@@ -12796,7 +12830,6 @@ pizzeriadantonio.ch
 pizzeriadapiano.ch
 pizzeriadapippo.ch
 pizzeriadapone-zurich.ch
-pizzeriadapone.ch
 pizzeriadarocco.ch
 pizzeriadasalvatore.ch
 pizzeriadasusanna.ch
@@ -12859,7 +12892,6 @@ pizzeriagustav.ch
 pizzeriahallo.ch
 pizzeriahggli.ch
 pizzeriahorn.ch
-pizzeriaifiglidinapoli.ch
 pizzeriailcastello.ch
 pizzeriailcortile.ch
 pizzeriailpanzo.ch
@@ -12999,6 +13031,7 @@ pizzeriaschutzengarten.ch
 pizzeriaschwert.ch
 pizzeriaschwerzenbach.ch
 pizzeriasedosch.ch
+pizzeriasiciliana.ch
 pizzeriasoleluna.ch
 pizzeriasolenapule.ch
 pizzeriasonne.ch

@@ -30,6 +30,7 @@ or-link.ch
 or-mana.ch
 or-mi.ch
 or-noir.ch
+or-or.ch
 or-parfums.ch
 or-peinture.ch
 or-photo.ch
@@ -902,7 +903,6 @@ orbit-solutions.ch
 orbit-studio.ch
 orbit-tycoon.ch
 orbit.ch
-orbit12.ch
 orbit3.ch
 orbit36.ch
 orbit4life.ch
@@ -950,6 +950,7 @@ orbitasupport.ch
 orbitbaby.ch
 orbitcapital.ch
 orbitcleaner.ch
+orbitcoaching.ch
 orbitcode.ch
 orbitcom.ch
 orbitcomdex.ch
@@ -978,6 +979,7 @@ orbitgum.ch
 orbithandels.ch
 orbithealthcare.ch
 orbithome.ch
+orbitjournal.ch
 orbitkey.ch
 orbitlab.ch
 orbitlabs.ch
@@ -989,6 +991,7 @@ orbitloop.ch
 orbitmarket.ch
 orbitmarketplace.ch
 orbitmedia.ch
+orbitmethode.ch
 orbitmind.ch
 orbitmoney.ch
 orbitnet.ch
@@ -1112,6 +1115,7 @@ orcaps.ch
 orcare.ch
 orcartms.ch
 orcas.ch
+orcasapiens.ch
 orcaseat.ch
 orcaserver.ch
 orcash.ch
@@ -1456,6 +1460,7 @@ ordas.ch
 ordasio.ch
 ordat.ch
 ordavexa.ch
+ordavia.ch
 ordavis.ch
 ordavo.ch
 ordavum.ch
@@ -1544,7 +1549,6 @@ ordercigar.ch
 ordercigars.ch
 orderclean.ch
 ordercockpit.ch
-ordercockpit21.ch
 ordercube.ch
 orderdays.ch
 orderdelish.ch
@@ -1553,6 +1557,7 @@ orderdomainthroughapicall.ch
 ordereat.ch
 orderentry.ch
 orderfile.ch
+orderfilled.ch
 orderflow-it.ch
 orderflow-its.ch
 orderflow.ch
@@ -1584,7 +1589,6 @@ orderlinksdemo.ch
 orderlion.ch
 orderlive.ch
 orderloop.ch
-orderly.ch
 orderlylife.ch
 orderlyo.ch
 ordermail.ch
@@ -1622,6 +1626,7 @@ orderpizza24.ch
 orderpoint.ch
 orderportal.ch
 orderpro.ch
+orderright.ch
 orders.ch
 orders2post.ch
 ordersclick.ch
@@ -1857,6 +1862,7 @@ ordnungsloesungen.ch
 ordnungslust.ch
 ordnungsmacherei.ch
 ordnungsmacherin.ch
+ordnungsmann.ch
 ordnungsmappe.ch
 ordnungsmappen.ch
 ordnungsmaus.ch
@@ -1931,6 +1937,7 @@ ordonnanzrad.ch
 ordonnanzrad05.ch
 ordonnanzwaffe.ch
 ordonnanzwaffen.ch
+ordonnerie-toepffer.ch
 ordono.ch
 ordoo.ch
 ordopark.ch
@@ -2030,7 +2037,6 @@ oredo.ch
 oredoo.ch
 oredu.ch
 oree-berlens.ch
-oree-de-nuit.ch
 oree-des-bois.ch
 oree-des-champs.ch
 oree-des-sons.ch
@@ -2046,6 +2052,7 @@ oreedesvergers.ch
 oreelscasino.ch
 orees-solaires.ch
 oreessolaires.ch
+oreestudio.ch
 oreex-treuhand.ch
 oreex.ch
 oreexag.ch
@@ -2142,6 +2149,7 @@ orellthimm.ch
 orellux.ch
 orellweber.ch
 orelly.ch
+orellzeigmirdinifuessli.ch
 orelo.ch
 oreloxana.ch
 oreluna.ch
@@ -2368,6 +2376,7 @@ orgalibra.ch
 orgalife.ch
 orgalis.ch
 orgalog.ch
+orgamail.ch
 orgamama.ch
 orgamat.ch
 orgamax.ch
@@ -2650,6 +2659,7 @@ organisationsexperte.ch
 organisationsfluesterer.ch
 organisationsgaertner.ch
 organisationsgestaltung.ch
+organisationsintelligenz.ch
 organisationskompass.ch
 organisationskultur.ch
 organisationskunst.ch
@@ -2693,6 +2703,7 @@ organisez.ch
 organisezmoi.ch
 organisia.ch
 organisierbar.ch
+organisierd.ch
 organisierdi.ch
 organisieren.ch
 organisiermir.ch
@@ -2888,6 +2899,7 @@ orgavision.ch
 orgavisit.ch
 orgavita.ch
 orgawatch.ch
+orgawave.ch
 orgawell.ch
 orgazmik.ch
 orgazom.ch
@@ -3071,6 +3083,7 @@ orgonwerkstatt.ch
 orgooschweiz.ch
 orgosound.ch
 orgovyx.ch
+orgpoint.ch
 orgpsy.ch
 orgqk.ch
 orgroup.ch
@@ -3135,6 +3148,7 @@ oria-lpp.ch
 oria-vs.ch
 oria.ch
 oriacollective.ch
+oriadental.ch
 oriah.ch
 oriain.ch
 orial.ch
@@ -3167,6 +3181,7 @@ oriantis.ch
 oriarevive.ch
 oriaspirit.ch
 oriasun.ch
+oriat.ch
 orib.ch
 oriba.ch
 oriback.ch
@@ -3194,6 +3209,7 @@ oridea.ch
 oridis.ch
 orieca.ch
 oriechste.ch
+oriel-ag.ch
 oriel.ch
 orielcapital.ch
 oriella-hair.ch
@@ -3251,6 +3267,7 @@ oriental-moon.ch
 oriental-palace.ch
 oriental-tea.ch
 oriental-tobacco-leaf.ch
+oriental-trade.ch
 oriental.ch
 orientalboucherie.ch
 orientalbreak.ch
@@ -3304,7 +3321,6 @@ orientalshop.ch
 orientalsoaps.ch
 orientalspices.ch
 orientalspirit.ch
-orientalsugaring.ch
 orientaltaxibern.ch
 orientaltobaccoleaf.ch
 orientaltouch.ch
@@ -3366,6 +3382,7 @@ orientexpressmarkt.ch
 orientexpresstrains.ch
 orientez-moi.ch
 orientgmbh.ch
+orientgrandbazaar.ch
 orientgrillsg.ch
 orienthai.ch
 orienthaus.ch
@@ -3877,6 +3894,7 @@ origo-festival.ch
 origo-home.ch
 origo-legal.ch
 origo-oro.ch
+origo-physiotherapie.ch
 origo-praxis.ch
 origo-psy.ch
 origo-studio.ch
@@ -4065,6 +4083,7 @@ orionclique.ch
 orioncoaching.ch
 orionconsulting.ch
 orioncrypto.ch
+orioncycling.ch
 oriondev.ch
 oriondirect.ch
 oriondrive.ch
@@ -4109,6 +4128,7 @@ orionpospro.ch
 orionprivateoffice.ch
 orionquick.ch
 orionrechtsschutz.ch
+orionrepaint.ch
 orionreptiles.ch
 orions.ch
 orionservices.ch
@@ -4202,7 +4222,6 @@ oritmo-kapverden.ch
 oritmo.ch
 orito.ch
 orium-conseil-select.ch
-orium.ch
 oriumcs.ch
 oriund.ch
 orius.ch
@@ -4235,6 +4254,7 @@ oriya.ch
 oriyah.ch
 orizen.ch
 orizent.ch
+orizera.ch
 orizin.ch
 orizo.ch
 orizon-agence.ch
@@ -4284,6 +4304,7 @@ orkanet.ch
 orkania.ch
 orkans.ch
 orkas.ch
+orkasapiens.ch
 orkastore.ch
 orkave.ch
 orkel.ch
@@ -4566,6 +4587,7 @@ orlovi.ch
 orlovska.ch
 orlovsky.ch
 orlow.ch
+orlowebdesign.ch
 orlowski.ch
 orlpiotet.ch
 orlplanung.ch
@@ -4745,6 +4767,7 @@ ornibird.ch
 ornic.ch
 ornicron.ch
 ornifoto.ch
+ornig-studio.ch
 ornikar.ch
 orninews.ch
 orninst.ch
@@ -4789,6 +4812,7 @@ ornya.ch
 ornycapital.ch
 ornyholding.ch
 oro-advertising.ch
+oro-beauty.ch
 oro-beratung.ch
 oro-bs.ch
 oro-de-cafe.ch
@@ -4862,7 +4886,6 @@ orok-immo.ch
 orol-gold.ch
 orolgold.ch
 orolog.ch
-orologeria-audrino.ch
 orologi-armilla.ch
 orologi-herschmann.ch
 orologi-tesla.ch
@@ -5049,6 +5072,7 @@ orpington.ch
 orpingtonklub.ch
 orpiproperty.ch
 orpiste.ch
+orpit.ch
 orplid.ch
 orpn-elearning.ch
 orpn.ch
@@ -5189,6 +5213,7 @@ orsocalini.ch
 orsodettling.ch
 orsodiberna.ch
 orsofiorito.ch
+orsofoods.ch
 orsogarage.ch
 orsogrigio.ch
 orsol.ch
@@ -5272,6 +5297,7 @@ ortas.ch
 ortasee.ch
 ortasinternationalgroup.ch
 ortaufwertung.ch
+ortava.ch
 ortavio.ch
 ortavis.ch
 ortaya.ch
@@ -5352,6 +5378,7 @@ orteverlag.ch
 ortevia.ch
 ortevo.ch
 ortezumleben.ch
+ortform.ch
 ortfuermacher.ch
 ortfuersport.ch
 ortg.ch
@@ -5699,6 +5726,7 @@ orthobionomy-frutigen.ch
 orthobiotech.ch
 orthobissegger.ch
 orthobit.ch
+orthoboldt.ch
 orthobonert.ch
 orthoboss.ch
 orthobotta.ch
@@ -6007,6 +6035,7 @@ orthohealth.ch
 orthoheld.ch
 orthohib.ch
 orthoholistic.ch
+orthohub.ch
 orthoillustrated.ch
 orthoimexport.ch
 orthoimpark.ch
@@ -6665,6 +6694,7 @@ ortoascuola.ch
 ortobjekt.ch
 ortobjektdesign.ch
 ortobom.ch
+ortocassina.ch
 ortocell.ch
 ortocentro.ch
 ortocheratologia.ch
@@ -6718,6 +6748,7 @@ ortopet.ch
 ortoprime.ch
 ortoramani.ch
 ortorampante.ch
+ortore.ch
 ortorex.ch
 ortorganicoayni.ch
 ortorustico.ch
@@ -6845,7 +6876,6 @@ ortsgemeinde-kleinberg.ch
 ortsgemeinde-marbach.ch
 ortsgemeinde-mels.ch
 ortsgemeinde-quinten.ch
-ortsgemeinde-rebstein.ch
 ortsgemeinde-rheineck.ch
 ortsgemeinde-sargans.ch
 ortsgemeinde-schmerikon.ch
@@ -6889,6 +6919,7 @@ ortskundlichesammlung.ch
 ortsmarketing-neuhausen.ch
 ortsmarketing-nh.ch
 ortsmarketing.ch
+ortsmini.ch
 ortsmitte.ch
 ortsmuseendavos.ch
 ortsmuseum-albisrieden.ch
@@ -6986,6 +7017,7 @@ ortspolizist.ch
 ortspolizisten.ch
 ortspolizistin.ch
 ortsportal.ch
+ortsprofil.ch
 ortsrevitalisierung.ch
 ortssache.ch
 ortsspezialitaeten.ch
@@ -7087,7 +7119,9 @@ orveamedia.ch
 orveas.ch
 orveaswiss.ch
 orved-vakuummaschine.ch
+orvedre.ch
 orvegetal.ch
+orvel.ch
 orvela.ch
 orvelance.ch
 orvelis.ch
@@ -7220,6 +7254,7 @@ oryza.ch
 oryzom.ch
 oryzon.ch
 orz.ch
+orza.ch
 orzak.ch
 orzata.ch
 orzbuzz.ch

@@ -54,7 +54,6 @@ jc-projets.ch
 jc-renting.ch
 jc-retail.ch
 jc-rusti.ch
-jc-santeholistique.ch
 jc-sarl.ch
 jc-sassine.ch
 jc-satigny.ch
@@ -123,7 +122,6 @@ jcbn.ch
 jcbodyexpert.ch
 jcbois.ch
 jcbopp.ch
-jcboppag.ch
 jcbsa.ch
 jcbw.ch
 jcbz.ch
@@ -359,6 +357,7 @@ jclavater-briefwechsel.ch
 jclavater.ch
 jcldg.ch
 jclement-santeholistique.ch
+jclement-santeintegrative.ch
 jclement.ch
 jclever.ch
 jcliebeskind.ch
@@ -412,7 +411,6 @@ jconstantin.ch
 jconsulting.ch
 jconus.ch
 jcosmetic.ch
-jcouchant.ch
 jcovden.ch
 jcox.ch
 jcp-marketing-event.ch

@@ -130,7 +130,6 @@ rdconseil.ch
 rdconsult.ch
 rdconsulting.ch
 rdcostruzioni.ch
-rdcreadesign.ch
 rdcstudio.ch
 rdcv.ch
 rdd.ch
@@ -278,6 +277,7 @@ rdmc.ch
 rdmd.ch
 rdme.ch
 rdmetal.ch
+rdmh.ch
 rdmi.ch
 rdmphotos.ch
 rdmprevoyance.ch
@@ -352,9 +352,11 @@ rdsa.ch
 rdsag.ch
 rdsanitaire.ch
 rdsarl.ch
+rdsc.ch
 rdscarrelage.ch
 rdscc.ch
 rdscom.ch
+rdsconstructions.ch
 rdseespital.ch
 rdseetal.ch
 rdservice.ch
@@ -411,6 +413,7 @@ rdv-consulting.ch
 rdv-dentiste.ch
 rdv-des-amis.ch
 rdv-des-parents.ch
+rdv-echographie.ch
 rdv-facile.ch
 rdv-gennifer-coiffure.ch
 rdv-horns.ch
@@ -466,6 +469,7 @@ rdw.ch
 rdwhausart.ch
 rdwjn.ch
 rdws.ch
+rdwsd.ch
 rdwsportcars.ch
 rdx-racedesign.ch
 rdx.ch

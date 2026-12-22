@@ -1,6 +1,7 @@
 fc-2.ch
 fc-aarau-frauen.ch
 fc-aarau.ch
+fc-aarauwest.ch
 fc-aarburg.ch
 fc-ajoie-monterri.ch
 fc-algro.ch
@@ -89,6 +90,7 @@ fc-fluelen.ch
 fc-foto.ch
 fc-fotografie.ch
 fc-freienbach.ch
+fc-froideville.ch
 fc-fully.ch
 fc-gams.ch
 fc-gastronomie.ch
@@ -242,10 +244,12 @@ fcaag.ch
 fcaarau-db.ch
 fcaarau-fanpodcast.ch
 fcaarau-forum.ch
+fcaarau-west.ch
 fcaarau.ch
 fcaarauag.ch
 fcaaraufrauen.ch
 fcaaraupro1902.ch
+fcaarauwest.ch
 fcaarberg.ch
 fcaarburg.ch
 fcaargau.ch
@@ -394,6 +398,7 @@ fcbcard.ch
 fcbd.ch
 fcbeauregard1934.ch
 fcbeinwilamsee.ch
+fcbeiz-mario.ch
 fcbell.ch
 fcbellach.ch
 fcbellevie.ch
@@ -498,7 +503,6 @@ fcbuetzberg.ch
 fcbulle.ch
 fcbundesfinanz.ch
 fcbure.ch
-fcburgelon.ch
 fcburger.ch
 fcbursinsrolleperroy.ch
 fcbussigny.ch
@@ -678,6 +682,7 @@ fcerlinsbach.ch
 fceschenbach.ch
 fceschlikon.ch
 fcespagnol-ne.ch
+fcespagnol.ch
 fcestavayer-le-lac.ch
 fcestavayer.ch
 fcetoilebienne.ch
@@ -756,6 +761,7 @@ fcg.ch
 fcgaarau.ch
 fcgag.ch
 fcgalatasaray.ch
+fcgalatasarayzh.ch
 fcgalaxy.ch
 fcgalicia.ch
 fcgambarogno.ch
@@ -807,6 +813,7 @@ fcgrandson.ch
 fcgranges.ch
 fcgreifensee.ch
 fcgrimisuat.ch
+fcgrolley.ch
 fcgrone.ch
 fcgrosswangen.ch
 fcgrotkreuz.ch
@@ -953,7 +960,6 @@ fckuessnacht.ch
 fckuettigen.ch
 fckulm.ch
 fckuma.ch
-fckurde.ch
 fckw.ch
 fckwknss.ch
 fcl-archiv.ch
@@ -977,6 +983,7 @@ fcl-txt.ch
 fcl-verein.ch
 fcl.ch
 fcl125.ch
+fcl1895.ch
 fcla.ch
 fclacombe.ch
 fclacombert.ch
@@ -1225,6 +1232,7 @@ fcoz.ch
 fcp.ch
 fcpa.ch
 fcparadiso.ch
+fcpaysages-app.ch
 fcpaysages.ch
 fcpb.ch
 fcpbk.ch
@@ -1261,6 +1269,7 @@ fcpost.ch
 fcprangins-sport.ch
 fcprangins.ch
 fcpratteln.ch
+fcpreonzo.ch
 fcprilly-sports.ch
 fcprilly.ch
 fcprillysports.ch
@@ -1287,6 +1296,7 @@ fcrbironico.ch
 fcrebstein.ch
 fcrechthalten-stursen.ch
 fcrechthaltenstursen.ch
+fcreconvilier.ch
 fcred-star.ch
 fcregensdorf.ch
 fcregiongoms.ch
@@ -1392,6 +1402,7 @@ fcschuepfen.ch
 fcschuepfheim.ch
 fcschwamendingen.ch
 fcschwanden.ch
+fcschwanden1b.ch
 fcschwarzenburg.ch
 fcschwarzweissbasel.ch
 fcscls.ch
@@ -1588,7 +1599,6 @@ fcuster.ch
 fcuster1909.ch
 fcutzenstorf.ch
 fcuznach.ch
-fcuzwil-junioren.ch
 fcuzwil.ch
 fcv-vwg.ch
 fcv.ch

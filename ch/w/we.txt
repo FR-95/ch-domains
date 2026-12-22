@@ -61,7 +61,6 @@ we-assist.ch
 we-baumanagement.ch
 we-baumgartner.ch
 we-bee.ch
-we-bet.ch
 we-bike.ch
 we-biz-partners.ch
 we-biz.ch
@@ -122,6 +121,7 @@ we-engage.ch
 we-engineering.ch
 we-er.ch
 we-escape.ch
+we-essentiel.ch
 we-eve.ch
 we-event-you.ch
 we-exist.ch
@@ -211,7 +211,6 @@ we-make.ch
 we-mark.ch
 we-me.ch
 we-med.ch
-we-media.ch
 we-mediation.ch
 we-meet.ch
 we-mi.ch
@@ -377,6 +376,7 @@ wealinks.ch
 wealins.ch
 weall.ch
 wealllth.ch
+weallmiss.ch
 wealp.ch
 wealpha.ch
 wealth-3.ch
@@ -538,6 +538,7 @@ wealthplatform.ch
 wealthplus.ch
 wealthpoint.ch
 wealthportal.ch
+wealthpower.ch
 wealthpresso.ch
 wealthprotection.ch
 wealthq.ch
@@ -719,6 +720,7 @@ wearefrench.ch
 wearefutureearners.ch
 wearegaia.ch
 wearegarcia.ch
+wearegentius.ch
 wearegolden.ch
 wearegolfswitzerland.ch
 wearegood.ch
@@ -753,10 +755,10 @@ wearelausanne.ch
 weareleonard.ch
 wearelhi.ch
 wearelistening.ch
+wearelive.ch
 wearelouis.ch
 wearelse.ch
 wearelucid.ch
-wearemad.ch
 wearemakers.ch
 wearemakingmoney.ch
 wearemalou.ch
@@ -787,6 +789,7 @@ wearenextup.ch
 wearenicer.ch
 wearenoob.ch
 wearenotai.ch
+wearenotitle.ch
 wearenova.ch
 weareoctopus.ch
 weareoffgrid.ch
@@ -1286,6 +1289,7 @@ web-entwicklung.ch
 web-er.ch
 web-erei.ch
 web-erfolg.ch
+web-erlebnis.ch
 web-erp.ch
 web-ersteller.ch
 web-espace.ch
@@ -1359,7 +1363,6 @@ web-gernot-zh.ch
 web-gestalter.ch
 web-gestaltung.ch
 web-gfx.ch
-web-gipfel.ch
 web-gis.ch
 web-gleis.ch
 web-global.ch
@@ -1389,6 +1392,7 @@ web-hotels.ch
 web-hug.ch
 web-hypothek.ch
 web-i.ch
+web-ia.ch
 web-id-server.ch
 web-id.ch
 web-ideen.ch
@@ -1435,6 +1439,7 @@ web-kolbenacker.ch
 web-kompass.ch
 web-konig.ch
 web-kontakte.ch
+web-konzept.ch
 web-kredit-24.ch
 web-kredit.ch
 web-kredite.ch
@@ -1514,6 +1519,7 @@ web-net-design.ch
 web-net.ch
 web-night.ch
 web-nomad.ch
+web-nomaden.ch
 web-nomads.ch
 web-notar.ch
 web-notariat.ch
@@ -1542,7 +1548,6 @@ web-pakete.ch
 web-panorama-schweiz.ch
 web-paper.ch
 web-partner.ch
-web-pate.ch
 web-pay.ch
 web-people.ch
 web-perfect.ch
@@ -1641,7 +1646,6 @@ web-security.ch
 web-sein.ch
 web-seite-ch.ch
 web-seite.ch
-web-seiten.ch
 web-seminar.ch
 web-send.ch
 web-serv.ch
@@ -1884,7 +1888,6 @@ web314.ch
 web360.ch
 web365pro.ch
 web3advisor.ch
-web3awards.ch
 web3connect.ch
 web3d.ch
 web3domain.ch
@@ -2020,6 +2023,7 @@ webagencygeneva.ch
 webagencylugano.ch
 webagenda.ch
 webagent.ch
+webagentic.ch
 webagents.ch
 webagentur-aarau.ch
 webagentur-aargau.ch
@@ -2194,6 +2198,7 @@ webanet.ch
 webangebote.ch
 webangel.ch
 webangelis.ch
+webanimation.ch
 webanizer.ch
 webank.ch
 webanker.ch
@@ -2273,6 +2278,7 @@ webase.ch
 webassembly.ch
 webassessment.ch
 webassist.ch
+webassistant.ch
 webassiste.ch
 webassistent.ch
 webasso.ch
@@ -2365,7 +2371,6 @@ webbeck.ch
 webbeds.ch
 webbeeren.ch
 webbeispiel.ch
-webbenefice.ch
 webbenefits.ch
 webbenz.ch
 webber-works.ch
@@ -2374,6 +2379,7 @@ webberater.ch
 webbereit.ch
 webbernaturals.ch
 webberry.ch
+webbers.ch
 webberworks.ch
 webberz.ch
 webbest.ch
@@ -2471,6 +2477,7 @@ webcafetiere.ch
 webcake.ch
 webcalc.ch
 webcall.ch
+webcallagent.ch
 webcallback.ch
 webcallcenter.ch
 webcam-4insiders.ch
@@ -2696,6 +2703,7 @@ webcomp.ch
 webcompact.ch
 webcompany.ch
 webcompare.ch
+webcompass.ch
 webcomputer.ch
 webcon.ch
 webconcept.ch
@@ -2753,6 +2761,7 @@ webcrasher.ch
 webcrasherchaosimnetz.ch
 webcrawler.ch
 webcrea.ch
+webcreate.ch
 webcreatif.ch
 webcreating.ch
 webcreation.ch
@@ -3121,6 +3130,7 @@ webdesignerbasel.ch
 webdesignerbern.ch
 webdesignerei.ch
 webdesignerexperten.ch
+webdesignerin.ch
 webdesignerinterlaken.ch
 webdesigneronline.ch
 webdesigners-workspace.ch
@@ -3270,7 +3280,6 @@ webdoe.ch
 webdog.ch
 webdok.ch
 webdoktor.ch
-webdoktors.ch
 webdoku.ch
 webdokumente.ch
 webdolphin.ch
@@ -3357,6 +3366,7 @@ webelite.ch
 webella-design.ch
 webella.ch
 webelle.ch
+webello.ch
 webelong.ch
 webels.ch
 webelyne.ch
@@ -3473,7 +3483,6 @@ weber-fs.ch
 weber-gaertnerei-oberglatt.ch
 weber-garage.ch
 weber-gartenbau.ch
-weber-gasgrill.ch
 weber-gebaeudehuellen.ch
 weber-gipsen.ch
 weber-greentec.ch
@@ -3814,6 +3823,7 @@ weberlanguageschool.ch
 weberlaser.ch
 weberlaw.ch
 weberle.ch
+weberlebnis.ch
 weberlegal.ch
 weberli.ch
 weberlife.ch
@@ -3895,7 +3905,6 @@ webershochzeit.ch
 webershof.ch
 webershop.ch
 webersinputs.ch
-webersmokefire.ch
 webersolution.ch
 webersolutions.ch
 webersonline.ch
@@ -3992,7 +4001,6 @@ webevo.ch
 webevoke.ch
 webevolution.ch
 webevolutions.ch
-webevolve-design.ch
 webevolve.ch
 webew.ch
 webex-online.ch
@@ -4217,6 +4225,7 @@ webgeek.ch
 webgeist.ch
 webgem.ch
 webgen.ch
+webgenau.ch
 webgeneration.ch
 webgenerator.ch
 webgenery.ch
@@ -4238,6 +4247,7 @@ webgestaltung.ch
 webgestion.ch
 webgfx.ch
 webgigant.ch
+webgiganta.ch
 webgirl.ch
 webgirls.ch
 webgis-rkbm.ch
@@ -4434,6 +4444,7 @@ webidoo.ch
 webie.ch
 webienne.ch
 webif.ch
+webifly.ch
 webify.ch
 webig.ch
 webigo.ch
@@ -4629,6 +4640,7 @@ webkeeper-demo.ch
 webkeeper.ch
 webkeller.ch
 webkeper.ch
+webkern.ch
 webkey.ch
 webkeys.ch
 webki.ch
@@ -4705,7 +4717,6 @@ webl.ch
 webla.ch
 weblab.ch
 weblabagency.ch
-weblabdesign.ch
 weblabel.ch
 weblabor.ch
 weblabs.ch
@@ -5038,6 +5049,7 @@ webmint.ch
 webmira.ch
 webmiro.ch
 webmistress.ch
+webmitapp.ch
 webmitherz.ch
 webmittelland.ch
 webmix.ch
@@ -5112,6 +5124,7 @@ webneu.ch
 webneuch.ch
 webneustart.ch
 webnews-industry.ch
+webnews.ch
 webnex.ch
 webnext.ch
 webnight.ch
@@ -5126,6 +5139,7 @@ webno.ch
 webnode.ch
 webnology.ch
 webnomad.ch
+webnomaden.ch
 webnomads.ch
 webnorm.ch
 webnose64.ch
@@ -5289,6 +5303,7 @@ webpassar.ch
 webpassion.ch
 webpat.ch
 webpate.ch
+webpauschal.ch
 webpay.ch
 webpbs.ch
 webpc.ch
@@ -5549,6 +5564,7 @@ webrise.ch
 webrisestudio.ch
 webritter.ch
 webrivas.ch
+webrive.ch
 webriviera.ch
 webrivo.ch
 webrmg.ch
@@ -5808,6 +5824,7 @@ webseitenkurs.ch
 webseitenkurse.ch
 webseitenmacher.ch
 webseitenmanagement.ch
+webseitenmanufaktur-mail.ch
 webseitenmanufaktur.ch
 webseitenmanufakturmail.ch
 webseitenmanufakturtest.ch
@@ -6467,6 +6484,7 @@ webstarshop.ch
 webstart.ch
 webstarter.ch
 webstarter24.ch
+webstartklar.ch
 webstartr.ch
 webstartup.ch
 webstartups.ch
@@ -6535,19 +6553,39 @@ webstreet.ch
 webstreifen.ch
 webstrix.ch
 webstube-atelier.ch
+webstube-auftritt.ch
 webstube-berg-am-irchel.ch
 webstube-berg.ch
+webstube-buero.ch
 webstube-design.ch
+webstube-digital.ch
 webstube-entwurf.ch
+webstube-gewerbe.ch
 webstube-homepage.ch
+webstube-ideen.ch
 webstube-klosters.ch
+webstube-kmu.ch
+webstube-kontakt.ch
+webstube-modern.ch
+webstube-online.ch
+webstube-ostschweiz.ch
 webstube-pina.ch
+webstube-projekt.ch
+webstube-rundum.ch
 webstube-sarganserland.ch
 webstube-schwarzenburg.ch
 webstube-schweiz.ch
+webstube-seiten.ch
+webstube-service.ch
 webstube-studio.ch
+webstube-team.ch
+webstube-thurgau.ch
 webstube-vorschau.ch
+webstube-web.ch
+webstube-webdesign.ch
+webstube-webseiten.ch
 webstube-websites.ch
+webstube-werkstatt.ch
 webstube-wil.ch
 webstube-zizers.ch
 webstube.ch
@@ -6659,6 +6697,7 @@ webteque.ch
 webtermin.ch
 webterminal.ch
 webterminals.ch
+webtermine.ch
 webtest.ch
 webtestapp.ch
 webtesten.ch
@@ -6778,6 +6817,9 @@ webtransform.ch
 webtranslation.ch
 webtrash.ch
 webtravel.ch
+webtree-agentur.ch
+webtree-team.ch
+webtree-web.ch
 webtree.ch
 webtreff.ch
 webtrek.ch
@@ -6808,7 +6850,6 @@ webtuesday.ch
 webtumbler.ch
 webtune.ch
 webtunes.ch
-webtuning.ch
 webturk.ch
 webturn.ch
 webturtle.ch
@@ -6873,6 +6914,7 @@ webunity.ch
 webunitysystems.ch
 webuniverse.ch
 webunlimited.ch
+webuno.ch
 webunox.ch
 webuntis.ch
 webup.ch
@@ -6905,6 +6947,7 @@ webuyallhouses.ch
 webuyanybike.ch
 webuyanyfleet.ch
 webuyanyphone.ch
+webuyauto.ch
 webuycars.ch
 webuyforyou.ch
 webuyourwatch.ch
@@ -6937,6 +6980,7 @@ webverwaltung.ch
 webverzeichnis.ch
 webverzeichnisse.ch
 webvia.ch
+webviax.ch
 webvice.ch
 webvideo-hosting.ch
 webvideo.ch
@@ -6959,6 +7003,7 @@ webvisioned.ch
 webvisionen.ch
 webvisionticino.ch
 webvisit.ch
+webvital.ch
 webvitals.ch
 webvitrine.ch
 webvity.ch
@@ -7023,6 +7068,7 @@ webwerk-hardy.ch
 webwerk-luzern.ch
 webwerk-schmidt.ch
 webwerk-studio.ch
+webwerk-webdesign.ch
 webwerk.ch
 webwerkbasel.ch
 webwerke.ch
@@ -7031,6 +7077,8 @@ webwerkerei.ch
 webwerkhaus.ch
 webwerkstatt-stocker.ch
 webwerkstatt.ch
+webwerkweiss.ch
+webwerkwyland.ch
 webwerkzeug.ch
 webwg.ch
 webwhale.ch
@@ -7074,7 +7122,6 @@ webworks.ch
 webworkswiss.ch
 webworld.ch
 webworx.ch
-webworxs.ch
 webwren.ch
 webwriting.ch
 webwunsch.ch
@@ -7162,6 +7209,7 @@ wecancomply.ch
 wecanconnect.ch
 wecandanceit.ch
 wecando.ch
+wecandoit.ch
 wecandoo.ch
 wecanfoil.ch
 wecangroup.ch
@@ -7401,7 +7449,6 @@ weckwerth.ch
 weckx.ch
 weclaim.ch
 weclapp.ch
-weclean.ch
 weclean4u.ch
 wecleancars.ch
 wecleanyourspace.ch
@@ -7600,7 +7647,6 @@ wedding-gifts.ch
 wedding-giveaway.ch
 wedding-guitar.ch
 wedding-harp.ch
-wedding-ink.ch
 wedding-insurance.ch
 wedding-joana-emmanuel.ch
 wedding-jukebox.ch
@@ -7941,6 +7987,8 @@ wedenig.ch
 wedeo.ch
 wedeol.ch
 wedeon.ch
+wedeploi.ch
+wedeploy.ch
 wedeprint.ch
 weder-ai-systems.ch
 weder-ai.ch
@@ -7952,6 +8000,7 @@ weder-fashion.ch
 weder-homoeopathie.ch
 weder-immo.ch
 weder-immobilien.ch
+weder-ja-noch-nein.ch
 weder-mail.ch
 weder-medical.ch
 weder-meier.ch
@@ -7988,6 +8037,7 @@ wedevelop.ch
 wedeveloptechnology.ch
 wedevix.ch
 wedevy.ch
+wedform.ch
 wedfr.ch
 wedge.ch
 wedgwood.ch
@@ -8023,7 +8073,6 @@ wedlag.ch
 wedler.ch
 wedli.ch
 wedlich.ch
-wedly.ch
 wedme.ch
 wedmer.ch
 wedmin.ch
@@ -8123,6 +8172,7 @@ weducon.ch
 wedvi.ch
 wedvisr.ch
 wedwin.ch
+wedx.ch
 wedya.ch
 wedys.ch
 wedysen.ch
@@ -8400,6 +8450,7 @@ weekendance.ch
 weekendauborddeleau.ch
 weekendbee.ch
 weekendcamper.ch
+weekendclub.ch
 weekenddeals.ch
 weekenddesartisans.ch
 weekenddesveterans.ch
@@ -8438,6 +8489,7 @@ weekends.ch
 weekendsfamille.ch
 weekendsfortwo.ch
 weekendskateboards.ch
+weekendspa.ch
 weekendspass.ch
 weekendsport-kriens.ch
 weekendstories.ch
@@ -8593,6 +8645,7 @@ wef-limousine-service.ch
 wef-limousinenservice.ch
 wef-line.ch
 wef-rentals.ch
+wef-transfer.ch
 wef-wetter.ch
 wef.ch
 wef2022.ch
@@ -8685,6 +8738,7 @@ wefranchise.ch
 wefrema.ch
 wefseehof.ch
 weft.ch
+weftransfer.ch
 wefu-gerueste.ch
 wefuckyouwat.ch
 wefuweb.ch
@@ -8725,6 +8779,7 @@ weg-und-wandel.ch
 weg-verlag.ch
 weg-vexaria.ch
 weg-vision.ch
+weg-vom-oel.ch
 weg-von-der-cou.ch
 weg-von-hin-zu.ch
 weg-von-windows.ch
@@ -8967,6 +9022,7 @@ weggis24.ch
 weggisbistro.ch
 weggiser-rosen.ch
 weggiser-wychaeller.ch
+weggiser.ch
 weggisersc.ch
 weggisgass.ch
 weggishof-praxis.ch
@@ -9192,6 +9248,7 @@ wegroof.ch
 wegrose.ch
 wegroup.ch
 wegroupe.ch
+wegrow-kirifarm.ch
 wegrow.ch
 wegrowag.ch
 wegrowagro.ch
@@ -9294,6 +9351,7 @@ wegzeiger.ch
 wegzeit.ch
 wegzeiten.ch
 wegzudir.ch
+wegzugkompass.ch
 wegzumdialog.ch
 wegzumeinklang.ch
 wegzumerfolg.ch
@@ -9325,7 +9383,6 @@ wehadeck.ch
 wehag-ag.ch
 wehag.ch
 wehama.ch
-wehandle.ch
 wehap.ch
 wehateironing.ch
 wehavesnow.ch
@@ -9345,6 +9402,7 @@ wehen.ch
 wehike.ch
 wehinger-weine.ch
 wehinger.ch
+wehire.ch
 wehlau.ch
 wehlauer.ch
 wehle.ch
@@ -9747,6 +9805,7 @@ weicons.ch
 weiconshop.ch
 weid-am-berg.ch
 weid-belpberg.ch
+weid-garage.ch
 weid-hof.ch
 weid-up.ch
 weid-zaun.ch
@@ -10139,6 +10198,7 @@ weigold.ch
 weigt.ch
 weigz.ch
 weihachtskugel.ch
+weihele-holz.ch
 weihenstephaner.ch
 weiher-hauptwil.ch
 weiher-hof.ch
@@ -10344,7 +10404,6 @@ weihnachtsfeier-ostschweiz.ch
 weihnachtsfeier.ch
 weihnachtsfenster-humlikon.ch
 weihnachtsfenster.ch
-weihnachtsfenstergeschichten.ch
 weihnachtsferien.ch
 weihnachtsfest.ch
 weihnachtsfestival.ch
@@ -10404,6 +10463,7 @@ weihnachtskartenzauber.ch
 weihnachtskarteshop.ch
 weihnachtskatalog.ch
 weihnachtskerzen.ch
+weihnachtskinder.ch
 weihnachtskollekte.ch
 weihnachtskollektion.ch
 weihnachtskonzept.ch
@@ -10415,11 +10475,9 @@ weihnachtskonzerteklosters.ch
 weihnachtskranz.ch
 weihnachtskrippe-vorderthal.ch
 weihnachtskrippen.ch
-weihnachtskugel-shop.ch
 weihnachtskugel.ch
 weihnachtskugeln-glas.ch
 weihnachtskugeln.ch
-weihnachtskugelshop.ch
 weihnachtskurier.ch
 weihnachtskutsche.ch
 weihnachtslachs.ch
@@ -10511,6 +10569,7 @@ weihnachtsmarktdersinne.ch
 weihnachtsmarkteuropaallee.ch
 weihnachtsmarktfranziskanerplatz-luzern.ch
 weihnachtsmarktguide.ch
+weihnachtsmarktkarte.ch
 weihnachtsmarktluzern.ch
 weihnachtsmarktmusik.ch
 weihnachtsmarktoberhelfenschwil.ch
@@ -10593,7 +10652,6 @@ weihnachtszauber.ch
 weihnachtszauberviamala.ch
 weihnachtszeit.ch
 weihnachtszeitung.ch
-weihnachtszirkus-baden.ch
 weihnachtszirkus-gallissimo.ch
 weihnachtszirkus-schweiz.ch
 weihnachtszirkus.ch
@@ -10629,6 +10687,7 @@ weikamp.ch
 weikart.ch
 weikartshop.ch
 weike.ch
+weikert.ch
 weikl.ch
 weiko-wobag-ag.ch
 weikom.ch
@@ -11163,6 +11222,7 @@ weinbergers.ch
 weinberggarage.ch
 weinbergglarus.ch
 weinberghealth.ch
+weinbergmedical.ch
 weinbergmeyrin.ch
 weinbergrealestate.ch
 weinbergschnecke.ch
@@ -11773,7 +11833,6 @@ weinkeller-felsenburg.ch
 weinkeller-hoeri.ch
 weinkeller-mieten.ch
 weinkeller-nauer.ch
-weinkeller-oensingen.ch
 weinkeller-profis.ch
 weinkeller-raritaeten.ch
 weinkeller-rauch.ch
@@ -12010,7 +12069,6 @@ weinmachen.ch
 weinmachtstark.ch
 weinmaert.ch
 weinmagazin.ch
-weinmahlig.ch
 weinmaker.ch
 weinmakler.ch
 weinmaleins.ch
@@ -12353,6 +12411,7 @@ weinverstehen.ch
 weinversteigerung.ch
 weinversuchung.ch
 weinvertrieb.ch
+weinvest-ag.ch
 weinvest.ch
 weinvielfalt.ch
 weinviertel.ch
@@ -12460,6 +12519,7 @@ weisbrod.ch
 weisch-no.ch
 weisch-was.ch
 weisch.ch
+weischbescheid.ch
 weischer-adeins.ch
 weischer-cinema.ch
 weischer-kinowerbung.ch
@@ -12539,7 +12599,6 @@ weisheitdesherzens.ch
 weisheitdeslebens.ch
 weisheiten.ch
 weisheits-zahn.ch
-weisheitsbibel.ch
 weisheitsbissen.ch
 weisheitslehren.ch
 weisheitszaehne-biel.ch
@@ -12644,6 +12703,7 @@ weiss-raum.ch
 weiss-rein.ch
 weiss-reinigung-umzug.ch
 weiss-reinigung.ch
+weiss-reitsport.ch
 weiss-rot.ch
 weiss-roth-weiss.ch
 weiss-schmuckmanufaktur.ch
@@ -13189,6 +13249,7 @@ weitech.ch
 weitegasse.ch
 weitegroup.ch
 weitel.ch
+weiten.ch
 weitenau.ch
 weitensfelder.ch
 weiteq.ch
@@ -13316,7 +13377,6 @@ weiterbildung-personal.ch
 weiterbildung-personalentwicklung.ch
 weiterbildung-personalwesen.ch
 weiterbildung-pflege.ch
-weiterbildung-pflegeberufe.ch
 weiterbildung-pflegedienstleitung.ch
 weiterbildung-politiker.ch
 weiterbildung-psy.ch
@@ -13457,6 +13517,7 @@ weiterimtext.ch
 weiterkommen-mit-angst.ch
 weiterkommen.ch
 weiterleiten.ch
+weiterleitung.ch
 weiterlernen.ch
 weiterlesen.ch
 weiterli.ch
@@ -13565,6 +13626,7 @@ weitzerparkett-partner.ch
 weitzerparkettpartner.ch
 weiwa.ch
 weiwaskis.ch
+weiwei.ch
 weiwo.ch
 weixelbaumer-kuerner.ch
 weixelbaumer-partner.ch
@@ -13753,6 +13815,7 @@ welcher-job-passt-zu-mir.ch
 welcher-wein.ch
 welchereifen.ch
 welchererp.ch
+welcherhundpasstzumir.ch
 welcheristdeinnaechster.ch
 welcherlaptop.ch
 welchershop.ch
@@ -13788,7 +13851,6 @@ welcome-at-bedag.ch
 welcome-at-work.ch
 welcome-back.ch
 welcome-bern.ch
-welcome-bizcovery.ch
 welcome-board.ch
 welcome-brasil.ch
 welcome-flughafen-zuerich.ch
@@ -13854,7 +13916,6 @@ welcomeback.ch
 welcomebb.ch
 welcomebeauty.ch
 welcomebern.ch
-welcomebizcovery.ch
 welcomeboard.ch
 welcomebonus.ch
 welcomebox.ch
@@ -14539,16 +14600,13 @@ wellingservices.ch
 wellington-management.ch
 wellington-partners.ch
 wellington.ch
-wellingtonbello.ch
 wellingtonfadebarbershop.ch
 wellingtonia.ch
 wellingtonpartners.ch
-wellingvale.ch
 wellinno.ch
 wellino.ch
 wellinstalled.ch
 wellinvest.ch
-wellio.ch
 wellion.ch
 wellis-schweiz.ch
 wellis-suisse.ch
@@ -14605,6 +14663,7 @@ wellna.ch
 wellnat.ch
 wellnatura.ch
 wellnau.ch
+wellnego.ch
 wellner.ch
 wellnes-center.ch
 wellnes-massage.ch
@@ -14707,7 +14766,6 @@ wellness-frauen.ch
 wellness-freizeit.ch
 wellness-fuer-die-psyche.ch
 wellness-fusspflege.ch
-wellness-geneve.ch
 wellness-genuss-oase.ch
 wellness-geroldswil.ch
 wellness-geschenke.ch
@@ -14717,6 +14775,7 @@ wellness-gstaad.ch
 wellness-guide.ch
 wellness-gutschein.ch
 wellness-gutscheine.ch
+wellness-harmony.ch
 wellness-haus.ch
 wellness-hit.ch
 wellness-hof.ch
@@ -14845,7 +14904,6 @@ wellness-switzerland.ch
 wellness-tag.ch
 wellness-tage.ch
 wellness-tempel.ch
-wellness-tessin.ch
 wellness-tg.ch
 wellness-therapie.ch
 wellness-therme.ch
@@ -14938,7 +14996,6 @@ wellnessbodyfeeling.ch
 wellnessbrille.ch
 wellnessbronschhofen.ch
 wellnessbuddy.ch
-wellnessbuddyzurich.ch
 wellnessbuerste.ch
 wellnesscar.ch
 wellnesscard.ch
@@ -14946,6 +15003,7 @@ wellnesscenter.ch
 wellnesscentreinterlaken.ch
 wellnesschoice.ch
 wellnesschweiz.ch
+wellnesscircle.ch
 wellnessclinic.ch
 wellnessclub.ch
 wellnesscoach.ch
@@ -14953,7 +15011,6 @@ wellnesscoachbasel.ch
 wellnesscoaching.ch
 wellnesscompany.ch
 wellnessconcept.ch
-wellnessconseil.ch
 wellnesscore.ch
 wellnesscorner.ch
 wellnesscorporate.ch
@@ -14991,6 +15048,7 @@ wellnessfuchs.ch
 wellnessfuerdraussen.ch
 wellnessgalerie.ch
 wellnessgarden.ch
+wellnessgarten.ch
 wellnessgeneve.ch
 wellnessgeroldswil.ch
 wellnessguide.ch
@@ -15174,7 +15232,6 @@ wellnesstage.ch
 wellnesstavannes.ch
 wellnesstea.ch
 wellnesstechnik.ch
-wellnesstessin.ch
 wellnesstherapeutin.ch
 wellnesstip.ch
 wellnesstipp.ch
@@ -15245,7 +15302,6 @@ wello.ch
 wellobe.ch
 wellobeauty.ch
 welloneapp.ch
-wellora.ch
 wellorganized.ch
 wellosite.ch
 wellot.ch
@@ -15265,6 +15321,7 @@ wellpeak.ch
 wellpetai.ch
 wellpharma.ch
 wellplace.ch
+wellplaced.ch
 wellplan.ch
 wellplayed.ch
 wellpoint.ch
@@ -15357,7 +15414,6 @@ wellthstrategy.ch
 wellthydynamics.ch
 welltica.ch
 welltime.ch
-welltone.ch
 welltouch.ch
 welltrade.ch
 welltravel.ch
@@ -15476,6 +15532,7 @@ welovecambodia.ch
 welovecamping.ch
 welovecards.ch
 welovecare.ch
+welovecars.ch
 welovechocolate.ch
 welovecomedy.ch
 welovecoopers.ch
@@ -15757,6 +15814,7 @@ welson-group.ch
 welson.ch
 welssy.ch
 welst.ch
+welsti.ch
 welsumer-klub.ch
 welsumer.ch
 welsumerklub.ch
@@ -15802,7 +15860,6 @@ welt-meisterschaft.ch
 welt-ohne-minen.ch
 welt-online.ch
 welt-pflanz-tag.ch
-welt-schule.ch
 welt-sport.ch
 welt-statt-baden.ch
 welt-tattoo-tag.ch
@@ -15973,6 +16030,7 @@ weltenwahrheit.ch
 weltenwanderer.ch
 weltenwandern.ch
 weltenwandler.ch
+weltenwandlerin.ch
 weltenweben.ch
 weltenweberinnen.ch
 weltenwelten.ch
@@ -16043,6 +16101,7 @@ welth.ch
 welthanse.ch
 welthar.ch
 welthaupt.ch
+welthaupttrade.ch
 welthee.ch
 weltherrschaft.ch
 welthilfestiftung.ch
@@ -16242,6 +16301,7 @@ weltraumtouristik.ch
 weltraumwetter.ch
 weltrecords.ch
 weltregal.ch
+weltrei.ch
 weltreis.ch
 weltreise-blog.ch
 weltreise-frei.ch
@@ -16284,7 +16344,6 @@ weltschatz.ch
 weltschenktag.ch
 weltschmerz.ch
 weltschoko.ch
-weltschule.ch
 weltschweiz.ch
 weltseele.ch
 weltseite.ch
@@ -16346,6 +16405,7 @@ weltweit-verbunden.ch
 weltweit.ch
 weltweitabhof.ch
 weltweitblick.ch
+weltweite.ch
 weltweitessen.ch
 weltweitewochenschau.ch
 weltweitlaufen.ch
@@ -16438,6 +16498,7 @@ wemake.ch
 wemakeads.ch
 wemakeagency.ch
 wemakebrands.ch
+wemakecorp.ch
 wemakeevents.ch
 wemakegames.ch
 wemakegraphic.ch
@@ -16852,7 +16913,6 @@ wenger-haustechnik.ch
 wenger-holzbau.ch
 wenger-hw.ch
 wenger-immobilien.ch
-wenger-immofinanzen.ch
 wenger-informatik.ch
 wenger-innovation.ch
 wenger-it.ch
@@ -17048,6 +17108,7 @@ weniger.ch
 wenigeralkohol.ch
 wenigerausgeben.ch
 wenigerblockaden.ch
+wenigerchrampf.ch
 wenigerco2.ch
 wenigeregli.ch
 wenigerfleisch.ch
@@ -17421,7 +17482,6 @@ weq-train.ch
 weq.ch
 weqag.ch
 weqan.ch
-weqec.ch
 weqs.ch
 wequake.ch
 wequalify.ch
@@ -17467,7 +17527,6 @@ wer-wars.ch
 wer-weiss.ch
 wer-will.ch
 wer-willst-du-sein.ch
-wer-wir-wirklich-sind.ch
 wer-wir.ch
 wer-wo-was.ch
 wer-zu-wem.ch
@@ -17482,7 +17541,9 @@ wera-swiss.ch
 wera-tools.ch
 wera-world.ch
 wera.ch
+weraconix.ch
 weradesign.ch
+werag-ag.ch
 werag.ch
 weram.ch
 werana.ch
@@ -17695,7 +17756,6 @@ werbeartikel-bestellen24.ch
 werbeartikel-discount.ch
 werbeartikel-fullfilment.ch
 werbeartikel-fullservice.ch
-werbeartikel-guru.ch
 werbeartikel-idee.ch
 werbeartikel-ideen-shop.ch
 werbeartikel-info.ch
@@ -17813,6 +17873,7 @@ werbeclips.ch
 werbecloud.ch
 werbeclub-ost.ch
 werbeclub.ch
+werbecoach.ch
 werbecoaching.ch
 werbecockpit.ch
 werbeconnection.ch
@@ -17900,6 +17961,7 @@ werbefreunde.ch
 werbefritz.ch
 werbefritze.ch
 werbefuchs.ch
+werbefunkebuntgedacht.ch
 werbefuzzi.ch
 werbegames.ch
 werbegarage.ch
@@ -18278,7 +18340,6 @@ werbetrailer.ch
 werbetrends.ch
 werbetrommel.ch
 werbetrommler.ch
-werbetube.ch
 werbetuben.ch
 werbetuecher.ch
 werbetuerme-spezialist.ch
@@ -18554,6 +18615,7 @@ werdelehrling.ch
 werdelicht.ch
 werdelis.ch
 werdemann.ch
+werdemieter.ch
 werdemitglied.ch
 werdemodel.ch
 werden-sie-spendionaer.ch
@@ -18763,6 +18825,7 @@ werhilft.ch
 werhilftdir.ch
 werhilftmir.ch
 werhilftweiter.ch
+werholtdiekinderab.ch
 werhonig.ch
 werhuetetmia.ch
 werhun.ch
@@ -18772,6 +18835,7 @@ weride.ch
 werideacademy.ch
 weridebikes.ch
 weridec.ch
+weridemtb.ch
 werin.ch
 werinox.ch
 weris-gmbh.ch
@@ -18916,6 +18980,7 @@ werk89ag.ch
 werk9.ch
 werk90.ch
 werk91.ch
+werk92.ch
 werk94.ch
 werk9430.ch
 werk98.ch
@@ -19056,6 +19121,7 @@ werkewb.ch
 werkeweb.ch
 werkexpert.ch
 werkexpress.ch
+werkezuerichsee-karriere.ch
 werkezuerichsee.ch
 werkfabrik.ch
 werkfafo.ch
@@ -19086,6 +19152,7 @@ werkfunke.ch
 werkgalerie-k.ch
 werkgalerie.ch
 werkgalerie15.ch
+werkgang.ch
 werkgarantie.ch
 werkgasse.ch
 werkgenossenschaft.ch
@@ -19174,6 +19241,7 @@ werklabor.ch
 werkladen.ch
 werkland.ch
 werklaune.ch
+werkle.ch
 werklead.ch
 werklein.ch
 werkleitung.ch
@@ -19226,6 +19294,7 @@ werkmobil.ch
 werkmond.ch
 werkmontage.ch
 werkna.ch
+werknatur.ch
 werknavi.ch
 werknetz.ch
 werknetzklybeck.ch
@@ -19275,7 +19344,6 @@ werkpoint.ch
 werkpol.ch
 werkpool.ch
 werkportal.ch
-werkpraxis.ch
 werkpreis.ch
 werkpro.ch
 werkprofi.ch
@@ -19472,6 +19540,7 @@ werkstatt-ritz.ch
 werkstatt-rorguet.ch
 werkstatt-rotondo.ch
 werkstatt-saladin.ch
+werkstatt-schenkenberg.ch
 werkstatt-schenkenbergertal.ch
 werkstatt-schuler.ch
 werkstatt-shop.ch
@@ -19549,6 +19618,7 @@ werkstattcheck.ch
 werkstattchecker.ch
 werkstattchur.ch
 werkstattcloud.ch
+werkstattcockpit.ch
 werkstattdergenuesse.ch
 werkstattderzukunft.ch
 werkstattdesignerlebnis.ch
@@ -19578,6 +19648,7 @@ werkstattguru.ch
 werkstatthaus.ch
 werkstatthilfen.ch
 werkstatthotel.ch
+werkstattjobs.ch
 werkstattjobshop.ch
 werkstattkath.ch
 werkstattkind.ch
@@ -19726,6 +19797,7 @@ werkvorschriften-schweiz.ch
 werkvorschriften-zentralschweiz.ch
 werkvorschriften.ch
 werkvotum.ch
+werkwacht.ch
 werkwahl.ch
 werkware.ch
 werkwatt.ch
@@ -19746,6 +19818,8 @@ werky.ch
 werkzahn.ch
 werkzauber.ch
 werkzeichnerei.ch
+werkzeile.ch
+werkzeit-albrecht.ch
 werkzeit-zeitschrift.ch
 werkzeit.ch
 werkzeitraum.ch
@@ -19881,6 +19955,7 @@ werkzeugwand.ch
 werkzeugwart.ch
 werkzeugweber.ch
 werkzeugwebshop.ch
+werkzeugwelt.ch
 werkzeugzimmi.ch
 werkzeus.ch
 werkzeux.ch
@@ -20117,6 +20192,7 @@ wernerhaug.ch
 wernerhaugphotography.ch
 wernerhausmann.ch
 wernerheim.ch
+wernerhelfenstein.ch
 wernerhinden.ch
 wernerhohler.ch
 wernerholzbau.ch
@@ -20255,6 +20331,7 @@ wernetshausen.ch
 werneyer.ch
 wernhard.ch
 wernhart.ch
+wernhold.ch
 werni-j.ch
 werni.ch
 werni2rad.ch
@@ -20350,6 +20427,7 @@ weroshop.ch
 werosoft.ch
 weroswiss.ch
 weroswissprotect.ch
+werosys.ch
 werotape.ch
 werotex.ch
 werowallet.ch
@@ -20357,6 +20435,7 @@ werowe.ch
 werox.ch
 weroz-take-away-winterthur.ch
 weroz.ch
+werpacktan.ch
 werpasst.ch
 werpflegtwen.ch
 werpflegtwie.ch
@@ -20396,6 +20475,7 @@ werrikon.ch
 werro-garten.ch
 werro-gartenpflege.ch
 werro-heizoel.ch
+werro-parpan.ch
 werro.ch
 werroengadin.ch
 werrol.ch
@@ -20848,6 +20928,7 @@ wertwaerts.ch
 wertwandel.ch
 wertwandler.ch
 wertweiser.ch
+wertweiter.ch
 wertwelt.ch
 wertwerk-atelier.ch
 wertwerk-group.ch
@@ -20882,7 +20963,6 @@ werwebnet.ch
 werwein.ch
 werweiss.ch
 werweissdas.ch
-werwennnichtwir.ch
 werwie.ch
 werwievielwofuer.ch
 werwigo.ch
@@ -20930,6 +21010,7 @@ wesa.ch
 wesabahn.ch
 wesabi.ch
 wesacar.ch
+wesafe.ch
 wesag.ch
 wesago.ch
 wesahome.ch
@@ -21053,6 +21134,7 @@ wesfire.ch
 wesford.ch
 wesh.ch
 weshalb.ch
+weshape.ch
 weshapetech.ch
 weshapethefuture.ch
 weshare.ch
@@ -21118,6 +21200,7 @@ wesolution.ch
 wesolve.ch
 wesolved.ch
 wesolveit.ch
+wesort.ch
 wesoservices.ch
 wesound.ch
 wesource.ch
@@ -21719,6 +21802,7 @@ westiebeatbasel.ch
 westiefreunde.ch
 westienomads.ch
 westierebels.ch
+westieri.ch
 westies.ch
 westieschweiz.ch
 westievillage.ch
@@ -21744,6 +21828,7 @@ westiocasino.ch
 westipfote.ch
 westiti.ch
 westival.ch
+westivok.ch
 westizucht.ch
 westjob.ch
 westkanadareisen.ch
@@ -21753,7 +21838,6 @@ westkids.ch
 westkontakt.ch
 westkreis.ch
 westkreis6.ch
-westkuchen-ag.ch
 westkurve.ch
 westkurvebern.ch
 westlab.ch
@@ -21796,7 +21880,6 @@ westnic.ch
 westo.ch
 westoffice-stgallen.ch
 weston.ch
-westone.ch
 westonecapital.ch
 westonewil.ch
 westonfamily.ch
@@ -22154,6 +22237,7 @@ wett.ch
 wett3000.ch
 wetta.ch
 wettacherhof.ch
+wettan-bieterschweiz-ch.ch
 wettanbieter-bonus.ch
 wettanbieter-check.ch
 wettanbieter-guide.ch
@@ -22164,6 +22248,7 @@ wettanbieter-test.ch
 wettanbieter-top10.ch
 wettanbieter-vergleich.ch
 wettanbieter.ch
+wettanbieterschweiz-ch.ch
 wettanbieterschweiz.ch
 wettbarometer.ch
 wettbasel.ch
@@ -22447,6 +22532,7 @@ wetterradio.ch
 wetterrechtsberatung.ch
 wetterredaktion.ch
 wetterreinach.ch
+wetterrekord.ch
 wetterring.ch
 wetters-shop.ch
 wetters.ch
@@ -22551,7 +22637,6 @@ wettigocasinoschweiz.ch
 wettigocazino.ch
 wettigoch.ch
 wettigokasino.ch
-wettigoofficial.ch
 wettigoonline.ch
 wettigoschweiz.ch
 wettigoschweizcasino.ch
@@ -22765,6 +22850,7 @@ wetzikontaxi.ch
 wetzikontempo30.ch
 wetzikontv.ch
 wetzikonumzugsfirma.ch
+wetzikonwebstudio.ch
 wetzikonzh.ch
 wetzimmo.ch
 wetzimulden.ch
@@ -22902,7 +22988,6 @@ wework-youchill.ch
 wework.ch
 weworkgo.ch
 weworkhardforthemoney.ch
-weworksarl.ch
 weworkyouchill.ch
 weworld.ch
 wewostudio.ch
@@ -22915,6 +23000,7 @@ wexcamera.ch
 wexecutive.ch
 wexim.ch
 wexio.ch
+wexis.ch
 wexivo.ch
 wexlo.ch
 wexny.ch
@@ -23025,6 +23111,7 @@ weymalen.ch
 weyman.ch
 weymann.ch
 weymeirs.ch
+weymuth-photo.ch
 weymuth.ch
 weynand.ch
 weyo.ch

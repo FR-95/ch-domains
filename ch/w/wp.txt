@@ -157,7 +157,6 @@ wp-systems.ch
 wp-t.ch
 wp-tech.ch
 wp-test.ch
-wp-testen.ch
 wp-tool.ch
 wp-toolbox.ch
 wp-training.ch
@@ -286,7 +285,6 @@ wpdoctor.ch
 wpdoktor.ch
 wpdrivo.ch
 wpe.ch
-wpelementor.ch
 wpenergy.ch
 wpenergysystemsag.ch
 wpeng.ch
@@ -315,6 +313,7 @@ wpg-gmbh.ch
 wpg-handelsgmbh.ch
 wpg.ch
 wpglan.ch
+wpglobal.ch
 wpgroup.ch
 wpgtest.ch
 wpguru.ch

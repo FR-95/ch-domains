@@ -95,6 +95,7 @@ ai-automation-agency.ch
 ai-automation-bern.ch
 ai-automation-hub.ch
 ai-automation-manager.ch
+ai-automation.ch
 ai-automationagency.ch
 ai-automations.ch
 ai-automatisierung.ch
@@ -142,6 +143,7 @@ ai-briefkastenschild.ch
 ai-brillen.ch
 ai-brokers.ch
 ai-buchhaltung.ch
+ai-buddy.ch
 ai-buero.ch
 ai-builder.ch
 ai-business-automation-experte.ch
@@ -203,6 +205,7 @@ ai-citizen-summit.ch
 ai-cleanup.ch
 ai-clinic.ch
 ai-clips.ch
+ai-clock.ch
 ai-cloud.ch
 ai-club.ch
 ai-cluster-zug.ch
@@ -256,9 +259,11 @@ ai-control.ch
 ai-controlling.ch
 ai-copilot.ch
 ai-core.ch
+ai-counsil.ch
 ai-counting.ch
 ai-cours.ch
 ai-cowboys.ch
+ai-creation.ch
 ai-creative.ch
 ai-creativity.ch
 ai-creator-day.ch
@@ -301,6 +306,8 @@ ai-developer.ch
 ai-devgroup.ch
 ai-diagnostic.ch
 ai-diagnostics.ch
+ai-dialog.ch
+ai-dialogue.ch
 ai-diplom.ch
 ai-diplomacy.ch
 ai-diplomat.ch
@@ -319,6 +326,8 @@ ai-drian.ch
 ai-drive.ch
 ai-driven-company.ch
 ai-driven-leadership.ch
+ai-driven-publishing.ch
+ai-driven-reporting.ch
 ai-driven.ch
 ai-drone.ch
 ai-dvlpt.ch
@@ -354,6 +363,7 @@ ai-executive.ch
 ai-exit.ch
 ai-experiments.ch
 ai-expert.ch
+ai-expertatlas.ch
 ai-experte.ch
 ai-experten-portal.ch
 ai-experten.ch
@@ -513,6 +523,7 @@ ai-in-corpcom.ch
 ai-in-examples.ch
 ai-in-industry.ch
 ai-in-marketing.ch
+ai-in-pratica.ch
 ai-in-real-estate.ch
 ai-in-research.ch
 ai-in-sales.ch
@@ -685,6 +696,7 @@ ai-musicworld.ch
 ai-nachhilfe.ch
 ai-nanny.ch
 ai-native.ch
+ai-natives.ch
 ai-navigator.ch
 ai-ne.ch
 ai-network.ch
@@ -719,6 +731,8 @@ ai-ops.ch
 ai-opsy.ch
 ai-optimierung.ch
 ai-optimization.ch
+ai-optimized-publishing.ch
+ai-optimized-reporting.ch
 ai-optimizer.ch
 ai-orchestrate.ch
 ai-orchestration.ch
@@ -728,7 +742,6 @@ ai-ostschweiz.ch
 ai-outsourcing.ch
 ai-overviews.ch
 ai-papa.ch
-ai-partner.ch
 ai-partners.ch
 ai-party.ch
 ai-pedia.ch
@@ -849,6 +862,7 @@ ai-scribes.ch
 ai-se.ch
 ai-sear.ch
 ai-search-optimization.ch
+ai-searchengine.ch
 ai-sec.ch
 ai-secure.ch
 ai-security-consultant.ch
@@ -918,12 +932,14 @@ ai-studio.ch
 ai-studios.ch
 ai-stuff.ch
 ai-suche.ch
+ai-suchmaschine.ch
 ai-suisse.ch
 ai-suite.ch
 ai-summit.ch
 ai-supervision.ch
 ai-support.ch
 ai-supporter.ch
+ai-sw.ch
 ai-swiss-institute.ch
 ai-swiss.ch
 ai-swisscompta.ch
@@ -975,6 +991,7 @@ ai-toys.ch
 ai-trade.ch
 ai-trading.ch
 ai-trainer.ch
+ai-training-suisse.ch
 ai-training.ch
 ai-trainingcenter.ch
 ai-trainings.ch
@@ -992,7 +1009,6 @@ ai-trusted.ch
 ai-trustpartner.ch
 ai-tu-bautech.ch
 ai-tuning.ch
-ai-tutor-hub.ch
 ai-tutor.ch
 ai-tutoring.ch
 ai-tv.ch
@@ -1033,12 +1049,15 @@ ai-voice.ch
 ai-voiceagnets.ch
 ai-vs.ch
 ai-wear.ch
+ai-web-factory.ch
 ai-web.ch
 ai-webdesign.ch
 ai-webinar.ch
 ai-webseite.ch
+ai-website-builder.ch
 ai-website.ch
 ai-websites.ch
+ai-weekly.ch
 ai-weeks.ch
 ai-weiterbildung.ch
 ai-wellbeing.ch
@@ -1144,7 +1163,6 @@ ai4leaders.ch
 ai4lf.ch
 ai4management.ch
 ai4marketing.ch
-ai4me.ch
 ai4press.ch
 ai4privacy.ch
 ai4realestate.ch
@@ -1223,6 +1241,7 @@ aiagentjobs.ch
 aiagentpro.ch
 aiagents.ch
 aiagentsear.ch
+aiagentsfactory.ch
 aiagentstore.ch
 aiagentsunlimited.ch
 aiagentur.ch
@@ -1269,6 +1288,7 @@ aiano.ch
 aianwalt.ch
 aiap-ticino.ch
 aiapi.ch
+aiapinsa.ch
 aiapp.ch
 aiapplied.ch
 aiapply.ch
@@ -1436,6 +1456,7 @@ aibslab.ch
 aibssa.ch
 aibtc.ch
 aibuchhalter.ch
+aibuchhaltung.ch
 aibuddy.ch
 aibuero.ch
 aibuilder.ch
@@ -1571,6 +1592,7 @@ aiclassroom.ch
 aiclinic.ch
 aiclinics.ch
 aiclip.ch
+aiclock.ch
 aiclone.ch
 aicloud.ch
 aicloud4u.ch
@@ -1590,6 +1612,7 @@ aicoachzug.ch
 aicockpit.ch
 aicodex.ch
 aicodexch.ch
+aicoding.ch
 aicoffeehouse.ch
 aicoflash.ch
 aicoin.ch
@@ -1612,6 +1635,7 @@ aicompass.ch
 aicompetence.ch
 aicompetencecenter.ch
 aicompetencecentre.ch
+aicompetences.ch
 aicompliance.ch
 aicomplianceofficer.ch
 aicompliant.ch
@@ -1645,9 +1669,11 @@ aiconsultingagent.ch
 aiconsultinggroup.ch
 aiconsultingschweiz.ch
 aiconsultingzug.ch
+aicontainment.ch
 aicontent.ch
 aicontrol.ch
 aicontrolling.ch
+aicook.ch
 aicopilot.ch
 aicore.ch
 aicoresolution.ch
@@ -2011,6 +2037,7 @@ aideassurance.ch
 aideasswiss.ch
 aideasswissplus.ch
 aideastudio.ch
+aideation.ch
 aideaudeuil.ch
 aideauditive.ch
 aideausport.ch
@@ -2044,6 +2071,7 @@ aideinfo.ch
 aideinformatique.ch
 aideiuris.ch
 aidejuridiquegratuit.ch
+aidelia.ch
 aidematernelle.ch
 aidemo.ch
 aidemoi.ch
@@ -2078,12 +2106,18 @@ aides-assurance.ch
 aides-assurances-geneve.ch
 aides-assurances-subside.ch
 aides-assurances-subsides.ch
+aides-bale-ville.ch
+aides-berne.ch
 aides-chauffage-geneve.ch
 aides-energetiques.ch
 aides-et-soins-a-domicile.ch
+aides-fribourg.ch
+aides-geneve.ch
 aides-pac.ch
 aides-panneaux-solaires.ch
+aides-soleure.ch
 aides-subsides.ch
+aides-valais.ch
 aides.ch
 aidesadomicile.ch
 aidesassurances.ch
@@ -2143,6 +2177,7 @@ aidgenosse.ch
 aidgenossenschaft.ch
 aidgi.ch
 aidh.ch
+aidh2027.ch
 aidhere.ch
 aidi.ch
 aidia-adherencesystem.ch
@@ -2179,6 +2214,7 @@ aidjolat.ch
 aidk.ch
 aidks.ch
 aidler-advisory.ch
+aidlivo.ch
 aidloc.ch
 aidlock.ch
 aidlok.ch
@@ -2292,6 +2328,7 @@ aiedge.ch
 aieducation.ch
 aiedv.ch
 aiee.ch
+aieffects.ch
 aiefq.ch
 aieg.ch
 aiehj.ch
@@ -2345,6 +2382,7 @@ aiexperience.ch
 aiexperiment.ch
 aiexperiments.ch
 aiexpert.ch
+aiexpertatlas.ch
 aiexperte.ch
 aiexperts.ch
 aiexpo.ch
@@ -2437,6 +2475,7 @@ aiforhai.ch
 aiforhcai.ch
 aiforhealth.ch
 aiforhr.ch
+aiforkmu.ch
 aiforreallife.ch
 aifortherealworld.ch
 aiforum.ch
@@ -2578,7 +2617,7 @@ aigirl.ch
 aigirlfriend.ch
 aigirlfriends.ch
 aigis.ch
-aiglasses.ch
+aigle-audacieux.ch
 aigle-basket.ch
 aigle-cite.ch
 aigle-immo.ch
@@ -2702,6 +2741,7 @@ aigur.ch
 aiguru.ch
 aiguy.ch
 aigw.ch
+aigym.ch
 aigys.ch
 aih.ch
 aihardware.ch
@@ -2803,6 +2843,7 @@ aiio.ch
 aiion.ch
 aiioon.ch
 aiiot.ch
+aiiq.ch
 aiismybit.ch
 aiisourpartnernotourweapon.ch
 aiit.ch
@@ -2920,7 +2961,6 @@ aikido-gryon.ch
 aikido-hauterive.ch
 aikido-ikeda.ch
 aikido-jugend.ch
-aikido-kids.ch
 aikido-kleinbasel.ch
 aikido-kuettigen.ch
 aikido-kyutai.ch
@@ -2989,7 +3029,6 @@ aikidokangei.ch
 aikidola.ch
 aikidolausanne.ch
 aikidolehrer.ch
-aikidolink.ch
 aikidolisle.ch
 aikidolyss.ch
 aikidomeyrin.ch
@@ -3063,6 +3102,7 @@ aikoni.ch
 aikonto.ch
 aikoo.ch
 aikoori.ch
+aikora.ch
 aikos.ch
 aikoscheu.ch
 aikostudios.ch
@@ -3241,10 +3281,13 @@ ailiteracy.ch
 ailith.ch
 aility.ch
 ailivetranslator.ch
+ailivia.ch
 ailizenz.ch
 aillaud.ch
 ailleron.ch
 ailleurs-et-autrement.ch
+ailleurs-switzerland.ch
+ailleurs-zurich.ch
 ailleurs.ch
 ailleursde.ch
 ailleursland.ch
@@ -3371,7 +3414,6 @@ aimar.ch
 aimara.ch
 aimari.ch
 aimarketing.ch
-aimarketingagency.ch
 aimarketingagentur.ch
 aimarketingblog.ch
 aimarketingbrain.ch
@@ -3397,6 +3439,7 @@ aimate.ch
 aimatech.ch
 aimates.ch
 aimatic.ch
+aimatik.ch
 aimation.ch
 aimatratze.ch
 aimatrix.ch
@@ -3556,6 +3599,7 @@ aimockups.ch
 aimodel.ch
 aimodels.ch
 aimodelsagency.ch
+aimoga.ch
 aimogmbh.ch
 aimoltitesori.ch
 aimon-thai-massage.ch
@@ -3654,6 +3698,7 @@ ainative-leadership-forum.ch
 ainative.ch
 ainativeaccountants.ch
 ainativecompany.ch
+ainatives.ch
 ainauen.ch
 ainavigator.ch
 ainavisions.ch
@@ -3738,6 +3783,7 @@ ainonymizer.ch
 ainonymus.ch
 ainora.ch
 ainori.ch
+ainos.ch
 ainospiess.ch
 ainotes.ch
 ainova-data.ch
@@ -3834,6 +3880,7 @@ aioc-live.ch
 aioc-rental.ch
 aioc.ch
 aiocc.ch
+aioebikon.ch
 aiof.ch
 aioff.ch
 aioffice.ch
@@ -3874,6 +3921,7 @@ aiomissions.ch
 aiomy.ch
 aion-a-therapie.ch
 aion-a.ch
+aion-advisory.ch
 aion-auto.ch
 aion-car.ch
 aion-ems.ch
@@ -3893,6 +3941,7 @@ aion-visual.ch
 aion.ch
 aion2cell.ch
 aiona.ch
+aionadvisory.ch
 aionaetherion.ch
 aionara.ch
 aionas21.ch
@@ -4084,7 +4133,6 @@ aipokernight.ch
 aipolice.ch
 aipolicy.ch
 aipolicysummit.ch
-aipoly.ch
 aipom.ch
 aipoma.ch
 aipool.ch
@@ -4128,6 +4176,7 @@ aiprofessionals.ch
 aiprofi.ch
 aiprogram.ch
 aiproject.ch
+aiprojects.ch
 aiprojektentwicklung.ch
 aiprolink.ch
 aiprompt.ch
@@ -4421,7 +4470,6 @@ air4rent.ch
 air4u.ch
 air4water.ch
 air8.ch
-air9baticontrole.ch
 aira-alta.ch
 aira-med.ch
 aira.ch
@@ -4441,7 +4489,6 @@ airadar.ch
 airadathaimassage.ch
 airadesign.ch
 airadio.ch
-airadon.ch
 airadventure.ch
 airadventures.ch
 airadvisor.ch
@@ -4532,6 +4579,7 @@ airbedxl.ch
 airbee.ch
 airbeeandbee.ch
 airben.ch
+airberlin.ch
 airberth.ch
 airbi.ch
 airbie.ch
@@ -5161,6 +5209,8 @@ airisbakery.ch
 airisdiagnosis.ch
 airisdiagnostics.ch
 airisevents.ch
+airisk.ch
+airiskletter.ch
 airistoteles.ch
 airiswedding.ch
 airit.ch
@@ -5409,9 +5459,11 @@ airnova.ch
 airnox.ch
 airnutrition.ch
 airo-farulla.ch
+airo-oira.ch
 airo.ch
 airoadmap.ch
 airoagent.ch
+airobo.ch
 airobot.ch
 airobotics.ch
 airoboticslab.ch
@@ -5448,7 +5500,6 @@ airomat.ch
 airome.ch
 airomex.ch
 airon.ch
-airona.ch
 aironaut.ch
 airone.ch
 aironeargento.ch
@@ -5693,6 +5744,7 @@ airporthotel-zuerich.ch
 airporthotel.ch
 airporthotelbasel.ch
 airporthotels.ch
+airporthoteltransfer.ch
 airportjobs.ch
 airportkurier.ch
 airportlimo.ch
@@ -5771,12 +5823,15 @@ airporttaxizururich.ch
 airporttours.ch
 airporttparking.ch
 airporttransfer-lucerne.ch
+airporttransfer-schweiz.ch
 airporttransfer-switzerland.ch
 airporttransfer-zurich.ch
 airporttransfer.ch
 airporttransfer24.ch
 airporttransferalder.ch
 airporttransfers.ch
+airporttransfers360.ch
+airporttransferswiss.ch
 airporttransfert.ch
 airporttransfertaxi.ch
 airporttransferzuerich.ch
@@ -5828,6 +5883,7 @@ airprotec.ch
 airprox.ch
 airpublicity.ch
 airpulse.ch
+airpult.ch
 airpunkt.ch
 airpur-heaven.ch
 airpur.ch
@@ -6026,6 +6082,7 @@ airstage.ch
 airstamp.ch
 airstar.ch
 airstars.ch
+airstation.ch
 airstays.ch
 airstella.ch
 airstep-shop.ch
@@ -6143,6 +6200,7 @@ airtisticswiss.ch
 airtisticvideo.ch
 airtistik.ch
 airtistique.ch
+airtix.ch
 airtoach-zuerich.ch
 airtoka.ch
 airtool.ch
@@ -6258,6 +6316,7 @@ airway-stgallen.ch
 airway.ch
 airwayandaligner.ch
 airwayandaligners.ch
+airwaykids.ch
 airwaymanagement.ch
 airwayorthodontics.ch
 airways.ch
@@ -6489,6 +6548,7 @@ aiso.ch
 aisoft.ch
 aisoftware.ch
 aisol.ch
+aisolfin.ch
 aisolia.ch
 aisolution.ch
 aisolutions.ch
@@ -6580,6 +6640,7 @@ aisupremeuniversity.ch
 aisure.ch
 aisuru.ch
 aisurvey.ch
+aisw.ch
 aiswd.ch
 aiswds.ch
 aiswebdev.ch
@@ -6797,6 +6858,7 @@ aitutoring.ch
 aitv.ch
 aitva.ch
 aitvocat.ch
+aitvprime.ch
 aitwin.ch
 aitworldwide.ch
 aity.ch
@@ -6807,7 +6869,6 @@ aiulogic.ch
 aiumsetzer.ch
 aiun-thaimassage.ch
 aiuniverse.ch
-aiuniversity.ch
 aiuno.ch
 aiuris.ch
 aiurveda.ch
@@ -7024,6 +7085,7 @@ aiwebdesign.ch
 aiwebsite.ch
 aiwebsitebuilder.ch
 aiwebsites.ch
+aiweekly.ch
 aiweiterbildung.ch
 aiweno.ch
 aiwerbung.ch
@@ -7035,6 +7097,7 @@ aiwiki.ch
 aiwilldo.ch
 aiwise.ch
 aiwizard.ch
+aiwkl.ch
 aiwm.ch
 aiwo.ch
 aiwood.ch

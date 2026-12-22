@@ -29,6 +29,7 @@ cyan-group.ch
 cyan-trading.ch
 cyan.ch
 cyanalpha.ch
+cyanandreatta.ch
 cyancloud.ch
 cyando.ch
 cyane-cosmetics.ch
@@ -52,7 +53,6 @@ cyasoon.ch
 cyatlas.ch
 cyaware.ch
 cyax.ch
-cyb-int.ch
 cyb-lab.ch
 cyb-sec.ch
 cyb.ch
@@ -128,6 +128,7 @@ cyber-cash.ch
 cyber-check.ch
 cyber-cockpit.ch
 cyber-cocoon.ch
+cyber-concept.ch
 cyber-conseil.ch
 cyber-consulting.ch
 cyber-crime.ch
@@ -175,6 +176,7 @@ cyber-igiene.ch
 cyber-incident-hub.ch
 cyber-info.ch
 cyber-informatique.ch
+cyber-initiative.ch
 cyber-insight-day.ch
 cyber-insight.ch
 cyber-insurance.ch
@@ -231,6 +233,7 @@ cyber-prevention.ch
 cyber-protect.ch
 cyber-protection.ch
 cyber-psychologie.ch
+cyber-radar.ch
 cyber-range.ch
 cyber-rating.ch
 cyber-raum.ch
@@ -252,6 +255,7 @@ cyber-safari.ch
 cyber-safe-label.ch
 cyber-safe.ch
 cyber-sage.ch
+cyber-schutz.ch
 cyber-score.ch
 cyber-scout.ch
 cyber-scouting.ch
@@ -297,7 +301,9 @@ cyber-system.ch
 cyber-systems.ch
 cyber-taskforce.ch
 cyber-taxi.ch
+cyber-te.ch
 cyber-technik.ch
+cyber-test.ch
 cyber-threat-intelligence.ch
 cyber-ticino.ch
 cyber-titan.ch
@@ -315,6 +321,7 @@ cyber-vision.ch
 cyber-vitality-benchmark.ch
 cyber-wachdienst.ch
 cyber-ware.ch
+cyber-warning.ch
 cyber-watch.ch
 cyber-web.ch
 cyber-week.ch
@@ -338,6 +345,7 @@ cyber26.ch
 cyber2go.ch
 cyber3-hfzug.ch
 cyber360.ch
+cyber365.ch
 cyber4-hfzug.ch
 cyber4.ch
 cyber41.ch
@@ -566,6 +574,7 @@ cyberderm.ch
 cyberdesk.ch
 cyberdetective.ch
 cyberdex.ch
+cyberdiag.ch
 cyberdigital.ch
 cyberdigitalagency.ch
 cyberdigitalswitzerland.ch
@@ -577,7 +586,6 @@ cyberdise-awareness.ch
 cyberdise-palyground.ch
 cyberdise.ch
 cyberdiseawareness.ch
-cyberdispat.ch
 cyberdispatch.ch
 cyberdives.ch
 cyberdivision.ch
@@ -745,11 +753,13 @@ cyberimpact.ch
 cyberincident.ch
 cyberinfo.ch
 cyberinformatique.ch
+cyberinitiative.ch
 cyberinno.ch
 cyberinnovationhub.ch
 cyberinside.ch
 cyberinstitut.ch
 cyberinsurance.ch
+cyberinsure.ch
 cyberinsurer.ch
 cyberint.ch
 cyberintel.ch
@@ -1062,6 +1072,7 @@ cyberresiliencescore.ch
 cyberresilienceshield.ch
 cyberresilient.ch
 cyberresilienz.ch
+cyberresponse.ch
 cyberresponseservice.ch
 cyberrex.ch
 cyberrider.ch
@@ -1144,6 +1155,7 @@ cybersecurity-im-finanzplatz.ch
 cybersecurity-kmu.ch
 cybersecurity-liability.ch
 cybersecurity-roundtable.ch
+cybersecurity-schweiz.ch
 cybersecurity-services.ch
 cybersecurity-solothurn.ch
 cybersecurity-specialist-avec-brevet-federal.ch
@@ -1168,7 +1180,6 @@ cybersecuritycheck.ch
 cybersecurityclinic.ch
 cybersecuritycompass.ch
 cybersecuritycompetencegroup.ch
-cybersecurityconsulting.ch
 cybersecuritycorporate.ch
 cybersecuritydays.ch
 cybersecuritydefense.ch
@@ -1177,6 +1188,7 @@ cybersecurityforyou.ch
 cybersecurityhub.ch
 cybersecurityinstitute.ch
 cybersecurityinsurance.ch
+cybersecurityjobs.ch
 cybersecurityonline.ch
 cybersecuritypartners.ch
 cybersecurityplus.ch
@@ -1200,6 +1212,7 @@ cybersecuritytechnologymap.ch
 cybersecurityticino.ch
 cybersei.ch
 cyberseich.ch
+cybersemaphore.ch
 cybersen.ch
 cybersence.ch
 cybersend.ch
@@ -1305,6 +1318,8 @@ cybersurvivalgame.ch
 cybersuter.ch
 cyberswipe.ch
 cyberswiss.ch
+cyberswissguard.ch
+cyberswissguards.ch
 cyberswitzerland.ch
 cybersys.ch
 cybersystem.ch
@@ -1385,8 +1400,10 @@ cybervd.ch
 cybervehicle.ch
 cyberveille.ch
 cyberventures.ch
+cyberversichern.ch
 cyberversichert.ch
 cyberversicherung-kmu.ch
+cyberversicherung-schweiz.ch
 cyberversicherung-vergleich-schweiz.ch
 cyberversicherung-vergleich.ch
 cyberversicherung.ch
@@ -1494,6 +1511,7 @@ cybon.ch
 cybor.ch
 cybora.ch
 cyborg-ai.ch
+cyborg-intelligence.ch
 cyborg-season.ch
 cyborgai.ch
 cyborgfrictions.ch
@@ -1931,6 +1949,7 @@ cyclopost.ch
 cyclopostale.ch
 cycloposte.ch
 cyclopotes.ch
+cyclopow.ch
 cyclops.ch
 cycloptim.ch
 cycloputer.ch
@@ -2085,6 +2104,7 @@ cygnia.ch
 cygnicon.ch
 cygnis.ch
 cygnlaw.ch
+cygno.ch
 cygnum.ch
 cygnus-gerolfingen.ch
 cygnus.ch
@@ -2108,6 +2128,7 @@ cyint.ch
 cyj.ch
 cyja.ch
 cyk.ch
+cykada.ch
 cykd.ch
 cyklar.ch
 cyknife.ch
@@ -2402,6 +2423,7 @@ cypherock.ch
 cypherpunkassassin.ch
 cyphertank.ch
 cypherte.ch
+cyphertech.ch
 cyphertrace.ch
 cypherware.ch
 cypherwit.ch
@@ -2443,7 +2465,7 @@ cypteo.ch
 cypulse.ch
 cypurge.ch
 cyq.ch
-cyqmm.ch
+cyqlaro.ch
 cyqrd.ch
 cyquest.ch
 cyr-clothing.ch
@@ -2613,7 +2635,6 @@ cyrillmoser.ch
 cyrillo.ch
 cyrillopapillo.ch
 cyrillpape.ch
-cyrillportmann.ch
 cyrillrusch.ch
 cyrills.ch
 cyrillschaub.ch
@@ -2636,6 +2657,7 @@ cyrillus.ch
 cyrillvonplanta.ch
 cyrillweibel.ch
 cyrillweiss.ch
+cyrillwyss.ch
 cyrillzemp.ch
 cyrillzuber.ch
 cyrilm.ch
@@ -2671,6 +2693,7 @@ cyrilvellas.ch
 cyrilwelschen.ch
 cyrilwillimann.ch
 cyrine.ch
+cyrion-technologies.ch
 cyrion.ch
 cyrionapp.ch
 cyris.ch
@@ -2750,8 +2773,10 @@ cysticfibrosis-switzerland.ch
 cysticfibrosisswitzerland.ch
 cystiches.ch
 cystinol.ch
+cystinorm-kapseln.ch
 cystinorm.ch
 cystinormcaps.ch
+cystinormkapseln.ch
 cystinose.ch
 cystinosis-cdsp.ch
 cystinosiscdsp.ch
@@ -2829,7 +2854,6 @@ cytosorb.ch
 cytosurge.ch
 cytote.ch
 cytovardis.ch
-cytovardispharma.ch
 cytovera.ch
 cytoxlab.ch
 cytr.ch
@@ -2852,6 +2876,7 @@ cyv.ch
 cyvalia.ch
 cyvantis.ch
 cyve.ch
+cyvera.ch
 cyveriq.ch
 cyverse.ch
 cyvido.ch
@@ -2870,7 +2895,6 @@ cyworks.ch
 cyworld.ch
 cyx.ch
 cyxts.ch
-cyy.ch
 cyz-schmid.ch
 cyz.ch
 cyza.ch

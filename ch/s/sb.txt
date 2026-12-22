@@ -52,6 +52,7 @@ sb-elternkindberatung.ch
 sb-engineering.ch
 sb-entervo.ch
 sb-ernaehrung.ch
+sb-fanclub.ch
 sb-fid.ch
 sb-g.ch
 sb-global.ch
@@ -184,6 +185,7 @@ sb2560.ch
 sb29.ch
 sb3-consulenze.ch
 sb3.ch
+sb30.ch
 sb365.ch
 sb3i.ch
 sb4e.ch
@@ -641,7 +643,6 @@ sbdeveloppement.ch
 sbdf.ch
 sbdg.ch
 sbdigital.ch
-sbdjh.ch
 sbdmailer.ch
 sbdne.ch
 sbdnewsletter.ch
@@ -731,6 +732,7 @@ sbfc.ch
 sbfff.ch
 sbfg.ch
 sbfi-heta.ch
+sbfilms.ch
 sbfinancialconsulting.ch
 sbfmix.ch
 sbformations.ch
@@ -870,6 +872,7 @@ sbirrer.ch
 sbirsfelden.ch
 sbis-int.ch
 sbis-securitas.ch
+sbis-sicherheit.ch
 sbis.ch
 sbisa.ch
 sbisc.ch
@@ -1019,7 +1022,6 @@ sbms.ch
 sbmswissbarge.ch
 sbmu.ch
 sbmurtishibau.ch
-sbmusic.ch
 sbmusicproduction.ch
 sbmv.ch
 sbn-design.ch
@@ -1088,6 +1090,7 @@ sborra.ch
 sbos.ch
 sbosg.ch
 sbossart.ch
+sbotiq.ch
 sbott.ch
 sbottoniamoci.ch
 sbouarf.ch
@@ -1101,13 +1104,11 @@ sboxwcms.ch
 sboxx.ch
 sbp-banque.ch
 sbp-beratung.ch
-sbp-hardstyle.ch
 sbp-immo.ch
 sbp-ing.ch
 sbp-legal.ch
 sbp-service.ch
 sbp-sg.ch
-sbp-testlink.ch
 sbp.ch
 sbpa.ch
 sbpag.ch
@@ -1337,6 +1338,7 @@ sbt-befestigung.ch
 sbt-cosmetics.ch
 sbt-digital.ch
 sbt-elearning.ch
+sbt-garage.ch
 sbt-gmbh.ch
 sbt-sb.ch
 sbt-suisse.ch
@@ -1360,6 +1362,7 @@ sbtechnique.ch
 sbtechno.ch
 sbtg-asdem.ch
 sbtg.ch
+sbtgarage.ch
 sbti.ch
 sbtl-app.ch
 sbtl.ch
@@ -1403,6 +1406,7 @@ sbuii.ch
 sbuilds.ch
 sbuono.ch
 sbur.ch
+sburc.ch
 sburealestate.ch
 sburi.ch
 sburkhalter.ch
@@ -1502,6 +1506,7 @@ sbx-swiss.ch
 sbx-titanium.ch
 sbx.ch
 sbxcars.ch
+sbxx.ch
 sby-salanitro.ch
 sby.ch
 sbyk.ch

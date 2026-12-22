@@ -97,6 +97,7 @@ p-cotting.ch
 p-d-g.ch
 p-d-s.ch
 p-d-v.ch
+p-d.ch
 p-das.ch
 p-dat.ch
 p-deda.ch
@@ -160,6 +161,7 @@ p-h-r.ch
 p-h.ch
 p-hanhart.ch
 p-hauser.ch
+p-hausundservice.ch
 p-help.ch
 p-hive.ch
 p-hp.ch
@@ -280,7 +282,6 @@ p-p-photoart.ch
 p-p-s.ch
 p-p.ch
 p-partners.ch
-p-peinture.ch
 p-per.ch
 p-performance.ch
 p-pgroup.ch
@@ -296,6 +297,7 @@ p-profil.ch
 p-properties.ch
 p-propre-nettoyages.ch
 p-publishing.ch
+p-q-h.ch
 p-qm.ch
 p-qmb.ch
 p-qr.ch

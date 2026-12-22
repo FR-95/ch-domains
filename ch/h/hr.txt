@@ -235,6 +235,7 @@ hr-leadership.ch
 hr-legal.ch
 hr-leiter.ch
 hr-leiterin.ch
+hr-lernakademie.ch
 hr-lex.ch
 hr-lexikon.ch
 hr-life.ch
@@ -258,6 +259,7 @@ hr-meier.ch
 hr-mentoring.ch
 hr-michel.ch
 hr-mit-wirkung.ch
+hr-mitteilung.ch
 hr-mobil.ch
 hr-modellbau.ch
 hr-monitor.ch
@@ -443,7 +445,6 @@ hr2me.ch
 hr2next.ch
 hr2o.ch
 hr3.ch
-hr365.ch
 hr44.ch
 hr4all.ch
 hr4free.ch
@@ -648,6 +649,7 @@ hrconscience.ch
 hrconseil.ch
 hrconseils.ch
 hrconsult.ch
+hrconsultancy.ch
 hrconsultant.ch
 hrconsulting-stefangerber.ch
 hrconsulting.ch
@@ -950,6 +952,7 @@ hrm-swiss.ch
 hrm-systeme.ch
 hrm-systems.ch
 hrm-temp.ch
+hrm-tools.ch
 hrm-venosta.ch
 hrm-vorsorge.ch
 hrm-zertifizierung.ch
@@ -1203,6 +1206,7 @@ hrservices.ch
 hrsgroup.ch
 hrsh.ch
 hrsieber.ch
+hrsimple.ch
 hrsintra.ch
 hrsite.ch
 hrskeystone.ch
@@ -1210,9 +1214,9 @@ hrslogistique-he.ch
 hrsm.ch
 hrsmartcontract.ch
 hrsmartstudy.ch
-hrsmileline.ch
 hrsn.ch
 hrsoftware.ch
+hrsolo.ch
 hrsolution.ch
 hrsolutions.ch
 hrsourcing.ch
@@ -1285,6 +1289,7 @@ hrtransitionmanagement.ch
 hrtrendstudie.ch
 hrtrust.ch
 hrtvs.ch
+hrtw.ch
 hru.ch
 hruby.ch
 hruegg.ch
@@ -1335,7 +1340,6 @@ hrw-handwerk.ch
 hrw.ch
 hrwatchcollector.ch
 hrwattinger.ch
-hrwe.ch
 hrweb-consulting.ch
 hrweb.ch
 hrwebconsulting.ch
@@ -1343,6 +1347,7 @@ hrwehrle.ch
 hrweiterbildung.ch
 hrweiterbildungen.ch
 hrwerkbank.ch
+hrwgora.ch
 hrwidmer.ch
 hrwilli.ch
 hrwirkstatt.ch

@@ -2,7 +2,6 @@ vt-2027.ch
 vt-aarau.ch
 vt-ag.ch
 vt-atelier.ch
-vt-beratung.ch
 vt-broker.ch
 vt-clients.ch
 vt-collections.ch
@@ -59,7 +58,6 @@ vtama.ch
 vtamarx.ch
 vtankstorage.ch
 vtanner.ch
-vtape-vision.ch
 vtas.ch
 vtasset.ch
 vtattoo.ch
@@ -71,12 +69,10 @@ vtb-treuhand.ch
 vtb.ch
 vtb24.ch
 vtba.ch
-vtbag.ch
 vtbasel.ch
 vtbau.ch
 vtbcapital.ch
 vtbd.ch
-vtberatung.ch
 vtbf.ch
 vtbg.ch
 vtbj.ch
@@ -305,6 +301,7 @@ vtsoi.ch
 vtsolutions.ch
 vtspace.ch
 vtss.ch
+vtstg.ch
 vtstudio.ch
 vtsvoyages.ch
 vtswiss.ch

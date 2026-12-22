@@ -49,6 +49,7 @@ ch-arts.ch
 ch-atelier.ch
 ch-athome.ch
 ch-aufstellungen.ch
+ch-aujourdhui.ch
 ch-ausflug.ch
 ch-auto-vignette.ch
 ch-auto.ch
@@ -59,6 +60,7 @@ ch-autoport.ch
 ch-aviation.ch
 ch-avocats.ch
 ch-b.ch
+ch-b2r.ch
 ch-balluff.ch
 ch-bau.ch
 ch-bauberater.ch
@@ -179,6 +181,7 @@ ch-es-reicht.ch
 ch-es.ch
 ch-estate.ch
 ch-eu-chat.ch
+ch-eu.ch
 ch-events.ch
 ch-evote.ch
 ch-evoting.ch
@@ -252,6 +255,7 @@ ch-helfer.ch
 ch-heli.ch
 ch-help.ch
 ch-herzog.ch
+ch-heute.ch
 ch-highflybet.ch
 ch-hilfsgemeinschaft.ch
 ch-historia.ch
@@ -419,11 +423,13 @@ ch-offerte.ch
 ch-offerten.ch
 ch-office-essentials.ch
 ch-office.ch
+ch-oggi.ch
 ch-oil.ch
 ch-onkologie.ch
 ch-online.ch
 ch-open.ch
 ch-optics.ch
+ch-original.ch
 ch-ortho.ch
 ch-os.ch
 ch-osteo.ch
@@ -694,6 +700,7 @@ ch20ag.ch
 ch2100.ch
 ch22703.ch
 ch2291.ch
+ch24.ch
 ch26.ch
 ch2cr.ch
 ch2ge.ch
@@ -727,7 +734,6 @@ ch8004.ch
 ch8400-swisslife.ch
 ch8802.ch
 ch9.ch
-ch96.ch
 cha-cha-cha-tanzkurs.ch
 cha-cha-cha.ch
 cha-cha-peinture.ch
@@ -905,6 +911,7 @@ chablimmo.ch
 chablis.ch
 chablis365.ch
 chablog.ch
+chablonapp.ch
 chabloz-cheminee.ch
 chabloz-clavecins.ch
 chabloz-deco.ch
@@ -1186,6 +1193,7 @@ chaeschalet.ch
 chaeschessi.ch
 chaeschtli.ch
 chaeschuechli.ch
+chaesegge-fischingen.ch
 chaeseggebaden.ch
 chaeser-stuebli.ch
 chaeser.ch
@@ -1319,6 +1327,7 @@ chafernaschdli.ch
 chafers.ch
 chaff.ch
 chaffin.ch
+chafik.ch
 chafing-dish.ch
 chafingdish.ch
 chafire-gaming.ch
@@ -1457,7 +1466,6 @@ chainex.ch
 chainfinder.ch
 chainflow.ch
 chainforge.ch
-chainfund.ch
 chaingang.ch
 chainge.ch
 chaingeneva.ch
@@ -1541,6 +1549,7 @@ chairandchairs.ch
 chairbase.ch
 chairbert.ch
 chairbybudu.ch
+chairclinic.ch
 chaircompany.ch
 chairforceone.ch
 chairiff.ch
@@ -1624,6 +1633,7 @@ chakipka.ch
 chakira.ch
 chakka-manufacture.ch
 chakki-bar.ch
+chakla.ch
 chaklaperrin.ch
 chakma.ch
 chako-lab.ch
@@ -1801,7 +1811,6 @@ chalet-amarone.ch
 chalet-amethyst.ch
 chalet-amonn.ch
 chalet-anderegg.ch
-chalet-andermatt.ch
 chalet-andra.ch
 chalet-anemone.ch
 chalet-angelika.ch
@@ -1882,6 +1891,7 @@ chalet-blatti.ch
 chalet-bodenwald.ch
 chalet-bolligen.ch
 chalet-bouquetin.ch
+chalet-boussens.ch
 chalet-bram.ch
 chalet-braun.ch
 chalet-bruenig.ch
@@ -1967,7 +1977,6 @@ chalet-elisabeth.ch
 chalet-elm-waldboden.ch
 chalet-emmit.ch
 chalet-en-valais.ch
-chalet-engadin.ch
 chalet-engelberg.ch
 chalet-enni.ch
 chalet-entlebuch.ch
@@ -2085,6 +2094,7 @@ chalet-huesli.ch
 chalet-ideal-leukerbad.ch
 chalet-ideal.ch
 chalet-idylka.ch
+chalet-idylle-villars.ch
 chalet-igeli.ch
 chalet-im-ahorn.ch
 chalet-im-gaessli.ch
@@ -2122,10 +2132,11 @@ chalet-la-chotte.ch
 chalet-la-licorne.ch
 chalet-la-lumiere.ch
 chalet-la-marmotte.ch
+chalet-la-renardiere.ch
 chalet-la-tzoumaz.ch
 chalet-ladaille.ch
 chalet-laerche.ch
-chalet-laerchenhalte.ch
+chalet-laluette.ch
 chalet-lamarmotte-bruson.ch
 chalet-lapantheredesneiges.ch
 chalet-lapinou.ch
@@ -2199,6 +2210,7 @@ chalet-mieten-riederalp.ch
 chalet-mieten.ch
 chalet-mignon.ch
 chalet-mila.ch
+chalet-mira-signina.ch
 chalet-mirabelle.ch
 chalet-miranda.ch
 chalet-mirella.ch
@@ -2263,6 +2275,7 @@ chalet-raegeboge.ch
 chalet-rappetau.ch
 chalet-raschnal.ch
 chalet-raufthubel.ch
+chalet-rayondesoleil.ch
 chalet-regenbogen.ch
 chalet-reichen.ch
 chalet-resort.ch
@@ -2290,7 +2303,6 @@ chalet-rueschegg.ch
 chalet-rustica.ch
 chalet-rutsch.ch
 chalet-saalhoehe.ch
-chalet-saasfee.ch
 chalet-saint-simon.ch
 chalet-sanetsch.ch
 chalet-saviese.ch
@@ -2395,6 +2407,7 @@ chalet-valaisia.ch
 chalet-valeria.ch
 chalet-vaudoise.ch
 chalet-venti3.ch
+chalet-vera.ch
 chalet-vercorin.ch
 chalet-verkaufen.ch
 chalet-veronika.ch
@@ -2467,7 +2480,6 @@ chaletalbinen.ch
 chaletaliana.ch
 chaletalice.ch
 chaletalma.ch
-chaletalouer.ch
 chaletalp.ch
 chaletalpengruss.ch
 chaletalpenlotus.ch
@@ -2640,6 +2652,7 @@ chaletdesgrandsmonts.ch
 chaletdesgrenouilles.ch
 chaletdesk.ch
 chaletdeslutins.ch
+chaletdessports.ch
 chaletdiana.ch
 chaletdiele.ch
 chaletdihai.ch
@@ -2707,6 +2720,7 @@ chaletforsale.ch
 chaletfotobox.ch
 chaletfouquetsgstaad.ch
 chaletfrancois.ch
+chaletfranz.ch
 chaletfriedheim.ch
 chaletfsgcourrouxcourcelon.ch
 chaletfurkapass.ch
@@ -2879,6 +2893,7 @@ chaletmapleleaf.ch
 chaletmarecottes.ch
 chaletmarina.ch
 chaletmarjo.ch
+chaletmarmotte.ch
 chaletmata.ch
 chaletmathier.ch
 chaletmattengraechen.ch
@@ -2976,7 +2991,6 @@ chaletrosaly.ch
 chaletrosat.ch
 chaletrosemarie.ch
 chaletrosenberg.ch
-chaletrossiniere.ch
 chaletroten.ch
 chaletrouge.ch
 chaletrougecoeur.ch
@@ -2984,6 +2998,7 @@ chaletrougemeont.ch
 chaletroyal-magrappe.ch
 chaletroyal.ch
 chaletruedi.ch
+chaletrusticawirzweli.ch
 chaletruth.ch
 chalets-anzere.ch
 chalets-bayrou.ch
@@ -3026,8 +3041,10 @@ chaletsamson.ch
 chaletsangiorgio.ch
 chaletsatverbier.ch
 chaletsbayrou.ch
+chaletsberneroberland.ch
 chaletsbettmeralp.ch
 chaletschatzchischta.ch
+chaletschild.ch
 chaletschiltwald.ch
 chaletschkummer.ch
 chaletschoenblick.ch
@@ -3138,6 +3155,7 @@ chaletvac.ch
 chaletvalais.ch
 chaletvalbella.ch
 chaletvaleria.ch
+chaletvalerie.ch
 chaletvalferret.ch
 chaletvalpetra.ch
 chaletvals.ch
@@ -3366,7 +3384,6 @@ chaltbod.ch
 chalte-kafi.ch
 chaltebrunne.ch
 chaltekafi.ch
-chalten.ch
 chaltenboden.ch
 chaltenstein.ch
 chaltet-am-see.ch
@@ -3532,10 +3549,8 @@ chambre-fusacq.ch
 chambre-hotel.ch
 chambre-hotes.ch
 chambre-valaisanne-tourisme.ch
-chambre-zen.ch
 chambre.ch
 chambre216.ch
-chambre434.ch
 chambrealouer.ch
 chambreavecvue.ch
 chambredebonne.ch
@@ -3820,7 +3835,6 @@ champel.ch
 champelsante.ch
 champelseveille.ch
 champendal.ch
-champenja.ch
 champenois.ch
 champerdrix.ch
 champerenligne.ch
@@ -3935,7 +3949,6 @@ championstore.ch
 championsystem.ch
 championsystems.ch
 championweb.ch
-champipet.ch
 champis-gourmands.ch
 champis.ch
 champiswiss.ch
@@ -4100,7 +4113,6 @@ chancekwi.ch
 chancel.ch
 chancelier.ch
 chanceliere.ch
-chancellemom.ch
 chancellerie-federale.ch
 chancellerie.ch
 chancellor.ch
@@ -4110,7 +4122,6 @@ chancemiliz.ch
 chancemobile.ch
 chancemobilfunk.ch
 chancen-check.ch
-chancen-denker.ch
 chancen-entdecken.ch
 chancen-geben.ch
 chancen-gleichheit.ch
@@ -4120,6 +4131,7 @@ chancen-kompass.ch
 chancen-management.ch
 chancen-monitor.ch
 chancen-nutzen.ch
+chancen-radar.ch
 chancen-schaffen.ch
 chancen-verteiler.ch
 chancen-werk.ch
@@ -4141,6 +4153,7 @@ chanceninitiativeschweiz.ch
 chancenjahr.ch
 chancenmonitor.ch
 chancenpaket.ch
+chancenradar.ch
 chancenreich-reitinger.ch
 chancenschaffer.ch
 chancensurfen.ch
@@ -4191,6 +4204,7 @@ chandame.ch
 chandan.ch
 chandelier.ch
 chandeliers.ch
+chanderklang.ch
 chandertaler.ch
 chandi.ch
 chandieu.ch
@@ -4271,7 +4285,6 @@ chang-thai-street-food-kitchen.ch
 chang-thai.ch
 chang-thaimassage.ch
 chang-tong.ch
-chang.ch
 chang3d.ch
 changa.ch
 changabang.ch
@@ -4478,7 +4491,6 @@ changeleader.ch
 changelecode.ch
 changeline.ch
 changelingerie.ch
-changelives.ch
 changelog.ch
 changeloop.ch
 changels.ch
@@ -4698,6 +4710,7 @@ channelr.ch
 channels.ch
 channelsex.ch
 channelsix.ch
+channelswiss.ch
 channeltransmission.ch
 channeltransmissions.ch
 channelwood.ch
@@ -4705,9 +4718,11 @@ channer.ch
 channerpharmaconsulting.ch
 channing.ch
 channl21.ch
+channly.ch
 channoine.ch
 chanoja.ch
 chanon.ch
+chanonym.ch
 chanoyou.ch
 chanoyu-tea.ch
 chanoyu.ch
@@ -4841,7 +4856,6 @@ chantalflach-coaching.ch
 chantalflorence.ch
 chantalfrei.ch
 chantalfreiweber.ch
-chantalgaemperle.ch
 chantalgallade.ch
 chantalgattone.ch
 chantalgioia.ch
@@ -5098,6 +5112,7 @@ chantun.ch
 chantun27.ch
 chantunsalpins.ch
 chanty.ch
+chantyapp.ch
 chanut.ch
 chanutea.ch
 chanv.ch
@@ -5169,6 +5184,7 @@ chaosa.ch
 chaosaffen.ch
 chaosamt.ch
 chaosandcoffee.ch
+chaosartelier.ch
 chaosbern.ch
 chaosbuero.ch
 chaoscaptain.ch
@@ -5197,7 +5213,6 @@ chaosmedia.ch
 chaosmitliebe.ch
 chaosmonger.ch
 chaosmos.ch
-chaosmusic.ch
 chaosnet.ch
 chaosnoemi.ch
 chaosnon.ch
@@ -5715,7 +5730,6 @@ chargecare.ch
 chargecloud.ch
 chargecontrol.ch
 charged.ch
-chargedemission.ch
 chargedrive.ch
 chargeeasy.ch
 chargeee.ch
@@ -5850,6 +5864,7 @@ charisma-stiftung.ch
 charisma-swiss.ch
 charisma-training.ch
 charisma-verlag.ch
+charisma-vp.ch
 charisma-wallis.ch
 charisma-youngstyle.ch
 charisma.ch
@@ -5869,6 +5884,7 @@ charismastiftung.ch
 charismaticbranding.ch
 charismatique.ch
 charismattitude.ch
+charismavp.ch
 charismawallis.ch
 charismawerdenberg.ch
 charisme.ch
@@ -5883,13 +5899,13 @@ charistrust.ch
 charitable-foundations.ch
 charitable.ch
 charitas.ch
-charite-maritime.ch
 charite.ch
 charitea.ch
 chariteam.ch
 chariten.ch
 charites.ch
 chariti.ch
+charities.ch
 chariton.ch
 charitree.ch
 charity-basel.ch
@@ -6166,6 +6182,7 @@ charlie-club.ch
 charlie-ganache.ch
 charlie-good.ch
 charlie-graf.ch
+charlie-henry.ch
 charlie-mike.ch
 charlie-mobil.ch
 charlie-oscar.ch
@@ -6286,6 +6303,7 @@ charlottebabycouture.ch
 charlottebaeurle.ch
 charlottebaez.ch
 charlottebio.ch
+charlottebistrot.ch
 charlotteboettner.ch
 charlottebroccard.ch
 charlottebroennimannpittrice.ch
@@ -6306,6 +6324,7 @@ charlotteglannaz.ch
 charlottegomes.ch
 charlottegrace.ch
 charlottegrafik.ch
+charlottegrimm.ch
 charlotteheinimann.ch
 charlotteheld.ch
 charlottehug.ch
@@ -6401,6 +6420,7 @@ charly-veya.ch
 charly-werder.ch
 charly-zenger.ch
 charly.ch
+charly65.ch
 charlyandstelle.ch
 charlybaron.ch
 charlybauevent.ch
@@ -6656,6 +6676,7 @@ charongmbh.ch
 charops.ch
 charotel.ch
 charox.ch
+charp.ch
 charpa.ch
 charpali.ch
 charpente-artisan.ch
@@ -6778,6 +6799,7 @@ charte-climat.ch
 charte-des-jardins.ch
 charte-diversite.ch
 charte-excellence.ch
+charte-gis.ch
 charte-ia.ch
 charte-prevention.ch
 charte-securite.ch
@@ -6987,6 +7009,7 @@ chasa-tulai-f83-scuol.ch
 chasa-tusa.ch
 chasa-val-duina.ch
 chasa-val735-scuol.ch
+chasa-veglia.ch
 chasa-vi-35-scuol.ch
 chasa-vi-scuol.ch
 chasa-vi-studio.ch
@@ -6999,6 +7022,7 @@ chasa89.ch
 chasaallegria.ch
 chasabelvair.ch
 chasaberggold.ch
+chasabonavia.ch
 chasacapricorn.ch
 chasacastello.ch
 chasachalavaina.ch
@@ -7030,12 +7054,14 @@ chasanani.ch
 chasanoth.ch
 chasanova.ch
 chasapaoletta.ch
+chasapitsch.ch
 chasapitschna.ch
 chasaplatz.ch
 chasaplaz.ch
 chasaporta.ch
 chasapradatsch.ch
 chasarandulina.ch
+chasari.ch
 chasasalnuun.ch
 chasasiringia.ch
 chasaspadla.ch
@@ -7088,7 +7114,9 @@ chaseren-menziken.ch
 chaseren.ch
 chasesmartterminal.ch
 chasetta.ch
+chasewithchazr.ch
 chash.ch
+chashclever.ch
 chashgate.ch
 chasin.ch
 chasina-rosa-scuol.ch
@@ -7413,6 +7441,7 @@ chatbot-audit.ch
 chatbot-auditor.ch
 chatbot-check.ch
 chatbot-checker.ch
+chatbot-entreprise.ch
 chatbot-schweiz.ch
 chatbot-studie.ch
 chatbot-studio.ch
@@ -7476,7 +7505,6 @@ chateau-amsterdam.ch
 chateau-attisholz.ch
 chateau-au-lac.ch
 chateau-auvernier.ch
-chateau-banquet.ch
 chateau-beri.ch
 chateau-berthoud.ch
 chateau-bieri.ch
@@ -7815,8 +7843,6 @@ chatellenart.ch
 chatellenie-de-thielle.ch
 chatelmeca.ch
 chatelmotorshow.ch
-chatelstdenis.ch
-chatelstdenishome.ch
 chatelvision.ch
 chaten.ch
 chatenay.ch
@@ -7940,6 +7966,7 @@ chatkonzept.ch
 chatlamal.ch
 chatlani.ch
 chatlaw.ch
+chatless.ch
 chatlheureux.ch
 chatli-media.ch
 chatlibre.ch
@@ -7949,7 +7976,6 @@ chatlove.ch
 chatluder.ch
 chatly-mail.ch
 chatly.ch
-chatmade.ch
 chatmagbingo.ch
 chatmage.ch
 chatmail.ch
@@ -7981,6 +8007,7 @@ chatomania.ch
 chaton-feroce.ch
 chaton-leman.ch
 chaton.ch
+chatonandme.ch
 chatonhills.ch
 chatonline.ch
 chatonnaye.ch
@@ -8110,6 +8137,7 @@ chatterton.ch
 chatterzone.ch
 chattestdu.ch
 chatthinking.ch
+chattie.ch
 chatting.ch
 chattle.ch
 chatto.ch
@@ -8215,6 +8243,7 @@ chaudhary.ch
 chaudhri.ch
 chaudhry.ch
 chaudiere-direct.ch
+chaudiere-mobile-valais.ch
 chaudiere.ch
 chaudieres-gaz.ch
 chaudieres.ch
@@ -8250,6 +8279,7 @@ chauffage-geneve.ch
 chauffage-harmonie.ch
 chauffage-jura-suisse.ch
 chauffage-mazout.ch
+chauffage-mobile-valais.ch
 chauffage-nendaz.ch
 chauffage-online.ch
 chauffage-pellet.ch
@@ -8304,6 +8334,7 @@ chauffagiste-romandie.ch
 chauffagistegeneve.ch
 chauffagistelausanne.ch
 chauffagistes.ch
+chauffagistevalais.ch
 chauffarex.ch
 chauffatecsa.ch
 chauffe-and-go.ch
@@ -8402,6 +8433,7 @@ chaufour.ch
 chaufs.ch
 chaugenklinik-dielsdorf.ch
 chauhan.ch
+chaujourdhui.ch
 chauliac.ch
 chaumao-photos.ch
 chaumes.ch
@@ -8865,6 +8897,7 @@ che-bello.ch
 che-chemicals.ch
 che-cosa-facciamo.ch
 che-cose-l-amore.ch
+che-group.ch
 che-kunststiftung.ch
 che-lieblingsnaht.ch
 che-pizza.ch
@@ -9148,12 +9181,14 @@ checkap.ch
 checkathome.ch
 checkauto.ch
 checkawebsite.ch
+checkback.ch
 checkbase.ch
 checkbestmed.ch
 checkbit.ch
 checkboard.ch
 checkbob.ch
 checkbon.ch
+checkbot.ch
 checkbox-cfsl.ch
 checkbox-cfst.ch
 checkbox.ch
@@ -9317,6 +9352,7 @@ checkmat.ch
 checkmate.ch
 checkmates-nachhilfe.ch
 checkmatesoft.ch
+checkmatura.ch
 checkme.ch
 checkmedic.ch
 checkmee.ch
@@ -9339,6 +9375,7 @@ checkmyparcel.ch
 checkmyplace.ch
 checkmyride.ch
 checkmyshares.ch
+checkmysite.ch
 checkmyspeech.ch
 checkmytax.ch
 checkname.ch
@@ -9369,6 +9406,7 @@ checkoutswitzerland.ch
 checkoutwithvisa.ch
 checkpat.ch
 checkpedia.ch
+checkpensione.ch
 checkpetshops.ch
 checkpharma.ch
 checkpilot.ch
@@ -9469,6 +9507,7 @@ checkvault.ch
 checkvergleich.ch
 checkversicherung.ch
 checkversicherung24.ch
+checkvibe.ch
 checkwave.ch
 checkweed.ch
 checkweg.ch
@@ -9516,6 +9555,7 @@ cheddar.ch
 cheddars.ch
 cheddarsscratchkitchen.ch
 cheddite.ch
+cheddzar.ch
 chedel-ch.ch
 chedel.ch
 cheder.ch
@@ -9701,7 +9741,9 @@ cheesefoot-music.ch
 cheesefoot.ch
 cheesefootmusic.ch
 cheesefromswitzerland.ch
+cheeseguide.ch
 cheesehouse.ch
+cheesehut.ch
 cheeseinsound.ch
 cheeseit.ch
 cheeseland.ch
@@ -9805,6 +9847,7 @@ chef-group.ch
 chef-li.ch
 chef-louis.ch
 chef-magazin.ch
+chef-mise.ch
 chef-prive.ch
 chef-professional.ch
 chef-sache.ch
@@ -10048,6 +10091,7 @@ cheggsch.ch
 chegler.ch
 chegol.ch
 chegrill.ch
+chegroup.ch
 cheguerilla.ch
 cheguevara.ch
 chehab.ch
@@ -10085,6 +10129,7 @@ chekcpoint.ch
 chekd.ch
 chekes-mexican-food.ch
 chekesmexicanfood.ch
+chekhelevalyonnet.ch
 chekich.ch
 chekker.ch
 chekkerz.ch
@@ -10217,6 +10262,7 @@ chemconcrete.ch
 chemconsult.ch
 chemcontrans.ch
 chemcontrol.ch
+chemcore.ch
 chemdis.ch
 chemdmf.ch
 chemdorfvertrieb.ch
@@ -10313,6 +10359,7 @@ chemieindustrie.ch
 chemiekasten.ch
 chemiekontor.ch
 chemiekurse.ch
+chemielab.ch
 chemielabor.ch
 chemielaborant.ch
 chemielager.ch
@@ -10361,6 +10408,7 @@ chemikalienverordnung.ch
 chemikant.ch
 chemiker-jobs.ch
 chemiker.ch
+chemilia.ch
 chemilytics.ch
 chemin-d-ame.ch
 chemin-d-histoires.ch
@@ -10678,7 +10726,6 @@ chemspec.ch
 chemspeed-technologies.ch
 chemspeed.ch
 chemspeedtechnologies.ch
-chemsphere.ch
 chemsquare.ch
 chemstat.ch
 chemstore.ch
@@ -10815,6 +10862,7 @@ chengyouchen.ch
 chenhan.ch
 cheni.ch
 chenibrol.ch
+cheniclub.ch
 chenil-des-evouettes.ch
 chenil-pension.ch
 chenil-vieuxmoulin.ch
@@ -11315,6 +11363,7 @@ chesa-valetta.ch
 chesa-veglia-mayavilla.ch
 chesa-veglia.ch
 chesa.ch
+chesa7516.ch
 chesaanita.ch
 chesabarbara.ch
 chesabealto.ch
@@ -11343,6 +11392,7 @@ chesai.ch
 chesaimmez.ch
 chesainox.ch
 chesalafuria.ch
+chesalagrev.ch
 chesalain.ch
 chesaleoni.ch
 chesalles-sur-moudon.ch
@@ -11888,6 +11938,8 @@ chey.ch
 cheya.ch
 cheyan.ch
 cheye.ch
+cheyene.ch
+cheyenn.ch
 cheyenne-art.ch
 cheyenne-avalon.ch
 cheyenne-kinetri.ch
@@ -11920,7 +11972,6 @@ cheyshiredesign.ch
 cheyy.ch
 chez-aladdin.ch
 chez-alain.ch
-chez-alex.ch
 chez-alice-coiffure.ch
 chez-ana-onglerie.ch
 chez-andre.ch
@@ -11931,7 +11982,6 @@ chez-armoise.ch
 chez-atma.ch
 chez-aude.ch
 chez-bagu.ch
-chez-baptiste.ch
 chez-be.ch
 chez-beni.ch
 chez-bepa.ch
@@ -11977,6 +12027,7 @@ chez-gaby.ch
 chez-gamine.ch
 chez-georgette.ch
 chez-gigi.ch
+chez-gipsy.ch
 chez-girardet.ch
 chez-graber.ch
 chez-grand-maman.ch
@@ -12112,6 +12163,7 @@ chezalexandre.ch
 chezalexcosmetics.ch
 chezalice.ch
 chezaline.ch
+chezallabordage.ch
 chezallemann.ch
 chezamelie.ch
 chezana.ch
@@ -12535,6 +12587,7 @@ chezroman.ch
 chezrosa.ch
 chezrosalie.ch
 chezroseline.ch
+chezrosita.ch
 chezross.ch
 chezruby.ch
 chezruefi.ch
@@ -12641,6 +12694,7 @@ chfa.ch
 chfaf.ch
 chfair.ch
 chfakt.ch
+chfamily.ch
 chfans.ch
 chfarmer.ch
 chfashiondays.ch
@@ -12763,6 +12817,7 @@ chhe.ch
 chheilpraxis.ch
 chherr.ch
 chheusser.ch
+chheute.ch
 chhfarbgestaltungundkunst.ch
 chhilpert.ch
 chhit.ch
@@ -12954,6 +13009,7 @@ chiaracarlino.ch
 chiaracastellan.ch
 chiarachristen.ch
 chiaraconsulting.ch
+chiaracooks.ch
 chiaracounseling.ch
 chiaracuffarokinesiologie.ch
 chiaradecolab.ch
@@ -12991,7 +13047,6 @@ chiaralaurianti.ch
 chiaralehmann.ch
 chiaraleone.ch
 chiaraloetscher.ch
-chiaraluce.ch
 chiaramania.ch
 chiaramarti.ch
 chiaramarticonsulting.ch
@@ -13009,6 +13064,7 @@ chiararimoldi.ch
 chiararimoldiart.ch
 chiararocks.ch
 chiararocskai.ch
+chiararohner.ch
 chiararossi.ch
 chiaras.ch
 chiarasarah.ch
@@ -13100,7 +13156,6 @@ chiba.ch
 chibabou-uster.ch
 chibabou.ch
 chibalance.ch
-chibaldino.ch
 chiban.ch
 chibi-con.ch
 chibi.ch
@@ -13157,6 +13212,7 @@ chicablitz.ch
 chicaccent.ch
 chicachic.ch
 chicago-1930.ch
+chicago-catering-group.ch
 chicago-luzern.ch
 chicago-pneumatic.ch
 chicago-seven.ch
@@ -13275,8 +13331,10 @@ chickadees.ch
 chickalicious.ch
 chickandgo.ch
 chickbumin.ch
+chicken-bed.ch
 chicken-coin.ch
 chicken-coop.ch
+chicken-cult.ch
 chicken-express-delivery.ch
 chicken-factory.ch
 chicken-farm.ch
@@ -13286,7 +13344,6 @@ chicken-gg.ch
 chicken-hill.ch
 chicken-home.ch
 chicken-house.ch
-chicken-ideas.ch
 chicken-jack.ch
 chicken-mfc.ch
 chicken-night.ch
@@ -13328,7 +13385,6 @@ chicken-roads-slot.ch
 chicken-roads.ch
 chicken-run.ch
 chicken-subway-game.ch
-chicken-subway.ch
 chicken-tiffany.ch
 chicken.ch
 chicken65.ch
@@ -13346,6 +13402,8 @@ chickenclaypot.ch
 chickenclub.ch
 chickencoin-holdandwin.ch
 chickencottage.ch
+chickencult.ch
+chickenculture.ch
 chickencurry.ch
 chickendealer.ch
 chickendinner.ch
@@ -13406,7 +13464,6 @@ chickenroad-crash.ch
 chickenroad-demo.ch
 chickenroad-game.ch
 chickenroad-jeu.ch
-chickenroad-official.ch
 chickenroad-offiziell.ch
 chickenroad-online.ch
 chickenroad-play.ch
@@ -13429,7 +13486,6 @@ chickenroadch-play.ch
 chickenroadch.ch
 chickenroadgame.ch
 chickenroadgames.ch
-chickenroadofficial.ch
 chickenroadonline.ch
 chickenroadplay.ch
 chickenroads.ch
@@ -13763,6 +13819,7 @@ chiesavivalugano.ch
 chiesavivamendrisio.ch
 chiesavivaticino.ch
 chiese.ch
+chiesecristianeticinesi.ch
 chieselalge.ch
 chiesepermultinazionaliresponsabili.ch
 chiesgrueb.ch
@@ -13797,6 +13854,7 @@ chiffr.ch
 chiffra.ch
 chiffrage.ch
 chiffre.ch
+chiffreclair.ch
 chiffrement.ch
 chiffrenzz.ch
 chiffreo.ch
@@ -14003,7 +14061,6 @@ childhome.ch
 childhood-cancer-foundation.ch
 childhood-cancer.ch
 childhood-music-art-school.ch
-childhood.ch
 childhoodcancer.ch
 childhoodcancerregistry.ch
 childhub.ch
@@ -14024,7 +14081,6 @@ childpsychiatry.ch
 childpsychologist.ch
 children-4.ch
 children-help-network.ch
-children-in-road-traffic.ch
 children-of-the-future.ch
 children-on-the-road.ch
 children-professional-quality-top.ch
@@ -14089,6 +14145,7 @@ childwood.ch
 childyouthpolicy.ch
 chile-feld.ch
 chile-gwunderbar.ch
+chile-kafi.ch
 chile-lindo.ch
 chile-sport.ch
 chile.ch
@@ -14112,6 +14169,7 @@ chilegrueze.ch
 chilegwunderbar.ch
 chilehof.ch
 chilehuegel.ch
+chilekafi.ch
 chilekultur.ch
 chilelink.ch
 chilelli.ch
@@ -14134,6 +14192,7 @@ chilepark.ch
 chileplatz.ch
 chileraebhuegel.ch
 chilerai17.ch
+chilespile.ch
 chilesport.ch
 chilestaegli.ch
 chiletours.ch
@@ -14664,6 +14723,7 @@ chimpmail.ch
 chimpnutrition.ch
 chimprent.ch
 chimpro.ch
+chimpy-chargers.ch
 chimpy.ch
 chimpz-balanceboard.ch
 chimtrace.ch
@@ -14765,6 +14825,7 @@ china-yinyang.ch
 china-zentrum.ch
 china.ch
 china2025.ch
+china2az.ch
 china4u.ch
 china99tcm.ch
 chinaairlines.ch
@@ -14914,6 +14975,7 @@ chinaservice.ch
 chinashop.ch
 chinaspeaking.ch
 chinaspecialist.ch
+chinaspeed.ch
 chinasportschule.ch
 chinasprache.ch
 chinastar.ch
@@ -14971,6 +15033,7 @@ chinchonchin.ch
 chind-sii.ch
 chind-sy.ch
 chind-und-chegel.ch
+chinda.ch
 chindaktiv.ch
 chindamo.ch
 chindavide.ch
@@ -15133,7 +15196,6 @@ chinderlieder.ch
 chinderliederland.ch
 chinderliederwelt.ch
 chinderliedli.ch
-chindermaerli.ch
 chindermobile.ch
 chindernest.ch
 chindernetz-ai.ch
@@ -15145,6 +15207,7 @@ chinderopenair.ch
 chinderpalast.ch
 chinderparadies.ch
 chinderphysio.ch
+chinderplus.ch
 chinderposcht.ch
 chinderpost.ch
 chinderpraxis-gams.ch
@@ -15582,7 +15645,6 @@ chiptuning-motorpower.ch
 chiptuning.ch
 chiptuning24.ch
 chiptuning4you.ch
-chiptuningamsee.ch
 chiptuningbox.ch
 chiptuningfiles-switzerland.ch
 chiptuningfiles.ch
@@ -15638,6 +15700,7 @@ chirel.ch
 chirelysee.ch
 chiren.ch
 chiresa.ch
+chirguel.ch
 chirhosec.ch
 chiri.ch
 chiriatti-ag.ch
@@ -15771,7 +15834,6 @@ chiromove.ch
 chiromuri.ch
 chiromurten.ch
 chiron-app.ch
-chiron-capital.ch
 chiron-novartis.ch
 chiron-pwa.ch
 chiron-services.ch
@@ -15780,7 +15842,6 @@ chiron-vet.ch
 chiron.ch
 chironas.ch
 chironations.ch
-chironcapital.ch
 chironconsulting.ch
 chironet.ch
 chironfinance.ch
@@ -15814,6 +15875,7 @@ chiropraktik-albisrieden.ch
 chiropraktik-altstetten.ch
 chiropraktik-am-bahnhof.ch
 chiropraktik-am-loewenplatz.ch
+chiropraktik-baden.ch
 chiropraktik-basel.ch
 chiropraktik-biel-bienne.ch
 chiropraktik-brugg.ch
@@ -15912,6 +15974,7 @@ chiropraticaticino.ch
 chiropratici.ch
 chiropraticien-neuchatel.ch
 chiropraticien.ch
+chiropraticiens-gland.ch
 chiropraticiens.ch
 chiropratico.ch
 chiropraticobetge.ch
@@ -16216,6 +16279,7 @@ chirurgie-veineuse.ch
 chirurgie-veterinaire.ch
 chirurgie-visage.ch
 chirurgie-viscerale-francis.ch
+chirurgie-viscerale-lausanne.ch
 chirurgie-wettingen.ch
 chirurgie-winterthur.ch
 chirurgie-wuerbel.ch
@@ -16309,7 +16373,6 @@ chirurgienyon.ch
 chirurgieobesite.ch
 chirurgieoculaire.ch
 chirurgieorale-geneve.ch
-chirurgieorale.ch
 chirurgieorthopedique.ch
 chirurgiepied.ch
 chirurgiepiedbulle.ch
@@ -16349,6 +16412,7 @@ chirurgiezentrum-oberaargau.ch
 chirurgiezentrum-thun.ch
 chirurgiezentrum.ch
 chirurgiezentrum24.ch
+chirurgiezentrumluzern.ch
 chirurgiezentrumsolothurn.ch
 chirurgiezentrumstanna.ch
 chirurgiezentrumthun.ch
@@ -16397,6 +16461,7 @@ chisly.ch
 chisoft.ch
 chison.ch
 chisound.ch
+chisp.ch
 chispa-firedance.ch
 chispa.ch
 chispasupport.ch
@@ -16606,7 +16671,7 @@ chlampe.ch
 chlamydia.ch
 chlamydien.ch
 chlanter.ch
-chlapf-restaurant.ch
+chlapf-marketing.ch
 chlapf.ch
 chlapfgas.ch
 chlapfgassfaeger.ch
@@ -16865,6 +16930,7 @@ chliniknoepf.ch
 chlinimoccs.ch
 chlinimuus.ch
 chliniwaelt.ch
+chliniwelt.ch
 chlinizuegli.ch
 chlink.ch
 chlinnfochsli.ch
@@ -16937,6 +17003,7 @@ chloejeanne.ch
 chloejenny.ch
 chloelambert.ch
 chloemaitre.ch
+chloemargotcoaching.ch
 chloemarketing.ch
 chloemonet.ch
 chloemorel.ch
@@ -17203,6 +17270,7 @@ chmu.ch
 chmuck.ch
 chmue.ch
 chmueller.ch
+chmura.ch
 chmurka.ch
 chmurkisvr.ch
 chmusica.ch
@@ -17491,6 +17559,7 @@ chocoflow.ch
 chocofoil.ch
 chocoform.ch
 chocoformer.ch
+chocogeek.ch
 chocogipfel.ch
 chocogramm.ch
 chocogramme.ch
@@ -17664,7 +17733,6 @@ chocolateria.ch
 chocolaterie-alexandre.ch
 chocolaterie-ammann.ch
 chocolaterie-arn.ch
-chocolaterie-banchet.ch
 chocolaterie-david-banchet.ch
 chocolaterie-du-bugnon.ch
 chocolaterie-fienarola.ch
@@ -17672,7 +17740,6 @@ chocolaterie-geneve.ch
 chocolaterie-koelbener.ch
 chocolaterie-langel.ch
 chocolaterie-maier.ch
-chocolaterie-merigonde.ch
 chocolaterie-micheli.ch
 chocolaterie-neuchatel.ch
 chocolaterie-stettler.ch
@@ -17840,6 +17907,7 @@ chocoswiss.ch
 chocoswiss24.ch
 chocosy.ch
 chocotext.ch
+chocoti.ch
 chocotrail.ch
 chocotrain.ch
 chocotreck.ch
@@ -18084,6 +18152,7 @@ choganshop.ch
 choge.ch
 chogee.ch
 chogeli.ch
+choggi.ch
 choglegiesser.ch
 chogo.ch
 chogongjin.ch
@@ -18342,6 +18411,7 @@ chomer-zhilf.ch
 chomerbaer.ch
 chomerbaere.ch
 chomerbier.ch
+chomet.ch
 chomette.ch
 chomeur.ch
 chomeurs.ch
@@ -18395,6 +18465,7 @@ chonufinger-basar.ch
 chonulight.ch
 chonvagrischoni.ch
 choo.ch
+choo6.ch
 choobs.ch
 choochoo.ch
 choochootech.ch
@@ -19030,6 +19101,7 @@ choung.ch
 choupette.ch
 choupettes.ch
 choupi-guppy.ch
+choupi-morilles.ch
 choupi.ch
 choupinous.ch
 choupisson.ch
@@ -19070,6 +19142,7 @@ chpartner.ch
 chpartners.ch
 chparts.ch
 chparty.ch
+chpasqui.ch
 chpass.ch
 chpat.ch
 chpay.ch
@@ -19093,7 +19166,6 @@ chpimmo.ch
 chpinz.ch
 chpisvicre.ch
 chpiug.ch
-chpixel.ch
 chpki.ch
 chplanner.ch
 chplanung.ch
@@ -19180,6 +19252,7 @@ chraft-ruemli.ch
 chraft-ruum.ch
 chraft.ch
 chraftbaum.ch
+chraftbode.ch
 chraftbox.ch
 chraftdach.ch
 chrafteggae.ch
@@ -19416,6 +19489,7 @@ chriesigarte-arth.ch
 chriesiglocke.ch
 chriesigloggae.ch
 chriesiglogge.ch
+chriesihain.ch
 chriesihof-weggis.ch
 chriesihof.ch
 chriesihofmeier.ch
@@ -19971,6 +20045,7 @@ chrisperez.ch
 chrispers.ch
 chrispeter.ch
 chrisphotoart.ch
+chrisphotography.ch
 chrispi.ch
 chrispibar.ch
 chrispics.ch
@@ -20318,7 +20393,6 @@ christelvoeffray.ch
 christembassy-schweiz.ch
 christembassy.ch
 christembassygeneva.ch
-christembassywinterthur.ch
 christen-ag.ch
 christen-archi.ch
 christen-architectes.ch
@@ -20993,6 +21067,7 @@ christianfrick.ch
 christianfries.ch
 christianfrischknecht.ch
 christianfritsche.ch
+christianfross.ch
 christianfuchs.ch
 christianfuerholz.ch
 christianfuerst.ch
@@ -21176,6 +21251,7 @@ christianliest.ch
 christianliniger.ch
 christianlippuner.ch
 christianloehle.ch
+christianlombardi.ch
 christianlorenz.ch
 christianlouboutin.ch
 christianlouboutinbeaute.ch
@@ -21357,7 +21433,6 @@ christianschueler.ch
 christianschuermann.ch
 christianschuetz.ch
 christianschuler.ch
-christianschulz.ch
 christianschumacher.ch
 christianschwager.ch
 christianschwarz.ch
@@ -21511,6 +21586,7 @@ christin-bewegt.ch
 christin-eichenberger.ch
 christin-meng.ch
 christin-nydegger.ch
+christin-schmidt.ch
 christin-zurueckzudir.ch
 christin.ch
 christina-aeschbach.ch
@@ -21684,7 +21760,6 @@ christinapusterla.ch
 christinaquiz.ch
 christinaraeber.ch
 christinaramsauer.ch
-christinarenz.ch
 christinarickenba.ch
 christinaroelli.ch
 christinaroman.ch
@@ -21721,6 +21796,7 @@ christinastuder.ch
 christinasuter.ch
 christinasutter.ch
 christinat-courtine.ch
+christinat-fils.ch
 christinat-motos.ch
 christinat.ch
 christinathalmann.ch
@@ -21761,6 +21837,7 @@ christinazcleaning.ch
 christinazech.ch
 christinazehnder.ch
 christinazhang.ch
+christinazimmermann.ch
 christinazuercher.ch
 christinbaettig.ch
 christine-a-maier.ch
@@ -21782,6 +21859,7 @@ christine-bosshard.ch
 christine-brancato-psychotherapie-und-paartherapie.ch
 christine-brandenberger.ch
 christine-brandt.ch
+christine-bratrich.ch
 christine-brauchli.ch
 christine-brodbeck.ch
 christine-bruesch.ch
@@ -21914,6 +21992,7 @@ christineboje.ch
 christinebolt.ch
 christineborer.ch
 christinebrand.ch
+christinebratrich.ch
 christinebrauchli.ch
 christinebrodbeck.ch
 christinebrogli.ch
@@ -22068,8 +22147,6 @@ christinerimle.ch
 christinerinderknecht.ch
 christinerolli.ch
 christineroth-photoart.ch
-christinerubini-coaching.ch
-christinerubini.ch
 christineruegg.ch
 christineruppimmobilien.ch
 christines-seniorenbetreuung.ch
@@ -22143,6 +22220,8 @@ christirankin.ch
 christischmid.ch
 christium.ch
 christizi.ch
+christjob.ch
+christjobs.ch
 christjuweliere.ch
 christkath-bern.ch
 christkath-bl.ch
@@ -22203,6 +22282,7 @@ christliche-gemeinde-heubach.ch
 christliche-gemeinde-meiringen.ch
 christliche-gemeinde-oberdorf.ch
 christliche-gemeinde-reutigen.ch
+christliche-gemeinde-romanshorn.ch
 christliche-gemeinde-saland.ch
 christliche-gemeinde-ybrig.ch
 christliche-gemeinde.ch
@@ -22256,6 +22336,7 @@ christlichegemeindebethelbern.ch
 christlichegemeinden.ch
 christlichehilfeostwest.ch
 christlichehomeschooler.ch
+christlichejobboerse.ch
 christlichejobs.ch
 christlichelager.ch
 christlichemusik.ch
@@ -22324,7 +22405,6 @@ christmas-ornaments.ch
 christmas-party.ch
 christmas-presents.ch
 christmas-radio.ch
-christmas-riddle.ch
 christmas-sessions.ch
 christmas-shop.ch
 christmas-show.ch
@@ -22351,6 +22431,7 @@ christmasexperience.ch
 christmasfamily.ch
 christmasfestival.ch
 christmasfestivalandermatt.ch
+christmasfilm.ch
 christmasfoodfestival.ch
 christmasfoodpark.ch
 christmasforall.ch
@@ -22358,6 +22439,7 @@ christmasgarden.ch
 christmasgarten.ch
 christmasgift.ch
 christmasgifts.ch
+christmasguide.ch
 christmashampers.ch
 christmashaus.ch
 christmasin.ch
@@ -23199,6 +23281,7 @@ christsuchtchrist.ch
 christswiss.ch
 christundheiri.ch
 christundjob.ch
+christundjobs.ch
 christundreise.ch
 christundreisen.ch
 christus-gottessohn.ch
@@ -23581,6 +23664,7 @@ chroniq.ch
 chronique.ch
 chroniquedestransports.ch
 chroniqueprod.ch
+chroniques-comptables.ch
 chroniques-de-la-quarantaine.ch
 chroniques-photos.ch
 chroniques-pratifori.ch
@@ -23602,6 +23686,7 @@ chronischakut.ch
 chronischbesser.ch
 chronische-beschwerden.ch
 chronische-erkrankungen.ch
+chronische-kopfschmerzen.ch
 chronische-schmerzen-beratung.ch
 chronischehrlich.ch
 chronischekrankheiten.ch
@@ -23692,7 +23777,6 @@ chronodiscret.ch
 chronodiscrete.ch
 chronodiskret.ch
 chronodoctor.ch
-chronodream.ch
 chronoenergie.ch
 chronoenergies.ch
 chronofiable.ch
@@ -23748,7 +23832,6 @@ chronomaster.ch
 chronomat.ch
 chronomate.ch
 chronome.ch
-chronometer-sa.ch
 chronometer.ch
 chronometers.ch
 chronometrage.ch
@@ -23770,6 +23853,7 @@ chronon.ch
 chrononutrition.ch
 chronoo.ch
 chronopack.ch
+chronopad.ch
 chronoparc.ch
 chronopark.ch
 chronopassion.ch
@@ -23863,6 +23947,7 @@ chronowatches.ch
 chronowork.ch
 chronoworld.ch
 chronox.ch
+chronozurich.ch
 chronus.ch
 chronvex.ch
 chronwear.ch
@@ -23935,7 +24020,6 @@ chrueterhaex-bio.ch
 chrueterhaex.ch
 chrueterhaexli.ch
 chrueterhuesli.ch
-chrueterhus.ch
 chrueteroski.ch
 chrueterpower.ch
 chrueterquelle.ch
@@ -23988,6 +24072,7 @@ chruezfeldhof.ch
 chruezhof-pany.ch
 chruezhuette.ch
 chruezi.ch
+chruezli.ch
 chruezlibach.ch
 chruezliberg.ch
 chruezlingerfaescht.ch
@@ -24518,6 +24603,7 @@ chuehandel.ch
 chuehzentrale.ch
 chuejerstuba.ch
 chuel.ch
+chuelebrunne.ch
 chuelee-fanclub.ch
 chuelee.ch
 chueler.ch
@@ -24682,6 +24768,7 @@ chummu.ch
 chummulti.ch
 chummulueg.ch
 chummzueus.ch
+chumpilax.ch
 chumscho.ch
 chumuse.ch
 chumverbi.ch
@@ -24996,6 +25083,7 @@ churrascarasopicanha.ch
 churrascaria-do-sul.ch
 churrascaria-gaucho.ch
 churrascaria-olympico.ch
+churrascariabrasil.ch
 churrascariamondego.ch
 churrasco-do-elias.ch
 churrasco-so-picanha.ch
@@ -25211,6 +25299,7 @@ chwiss.ch
 chwo.ch
 chwolf.ch
 chwolke.ch
+chwort.ch
 chwow.ch
 chwr.ch
 chwu.ch

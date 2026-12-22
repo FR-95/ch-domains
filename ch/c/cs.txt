@@ -28,6 +28,7 @@ cs-beautylounge.ch
 cs-belprahon.ch
 cs-beratung.ch
 cs-bern.ch
+cs-bim.ch
 cs-brandschutz.ch
 cs-c.ch
 cs-cables.ch
@@ -232,6 +233,7 @@ cs2.ch
 cs2024-sprinterclub.ch
 cs2026.ch
 cs2026jura.ch
+cs2027.ch
 cs24.ch
 cs27.ch
 cs2case.ch
@@ -450,6 +452,7 @@ cscaarau.ch
 cscarsolutions.ch
 cscarstyle.ch
 cscart.ch
+cscartech.ch
 cscase.ch
 cscb.ch
 cscbb.ch
@@ -1111,6 +1114,7 @@ csm-formations.ch
 csm-garage.ch
 csm-gmbh.ch
 csm-info.ch
+csm-ki-worx.ch
 csm-ki.ch
 csm-luzern.ch
 csm-minusio.ch
@@ -1123,6 +1127,7 @@ csm-therapie.ch
 csm-trading.ch
 csm-vaudoise-arena.ch
 csm-vaudoisearena.ch
+csm-zuerich.ch
 csmag.ch
 csmai.ch
 csmail.ch
@@ -1148,8 +1153,8 @@ csmge.ch
 csmglobal.ch
 csmgraf.ch
 csmgt.ch
-csminerals.ch
 csmj.ch
+csmkiworx.ch
 csml.ch
 csml2.ch
 csmn.ch
@@ -1175,6 +1180,7 @@ csmtc5.ch
 csmuller.ch
 csmulti-edil.ch
 csmusic.ch
+csmzuerich.ch
 csn-sportnutrition.ch
 csn.ch
 csnc.ch
@@ -1250,7 +1256,6 @@ csp-bin-ip.ch
 csp-bin.ch
 csp-binningen.ch
 csp-binplus.ch
-csp-brainsys.ch
 csp-ddm.ch
 csp-ddps.ch
 csp-dienstleistungen.ch

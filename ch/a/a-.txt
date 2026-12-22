@@ -376,7 +376,6 @@ a-forster.ch
 a-forte.ch
 a-foto.ch
 a-fox.ch
-a-frame.ch
 a-franchini.ch
 a-freeman.ch
 a-frick.ch
@@ -706,6 +705,7 @@ a-montagen.ch
 a-moor.ch
 a-more.ch
 a-morges.ch
+a-mori.ch
 a-mosaik.ch
 a-moser.ch
 a-motors.ch
@@ -726,7 +726,6 @@ a-n-i-t.ch
 a-n-k-e.ch
 a-n-m-l.ch
 a-n-z.ch
-a-n.ch
 a-nach-b.ch
 a-nachb.ch
 a-naeff.ch
@@ -825,7 +824,6 @@ a-phc.ch
 a-phone.ch
 a-photo.ch
 a-photographer.ch
-a-photography.ch
 a-physio.ch
 a-pic.ch
 a-picture.ch
@@ -866,7 +864,6 @@ a-portee-de-vue.ch
 a-poscht.ch
 a-post.ch
 a-poste.ch
-a-potheke.ch
 a-ppearance.ch
 a-pps.ch
 a-primo.ch
@@ -966,7 +963,6 @@ a-s-m.ch
 a-s-s-reinigungen.ch
 a-s-s.ch
 a-s-trategy.ch
-a-s-vischer.ch
 a-s.ch
 a-safe.ch
 a-saggio.ch
@@ -1136,6 +1132,7 @@ a-touch-of-africa.ch
 a-touch-of-switzerland.ch
 a-tout-allure.ch
 a-tout-coeur.ch
+a-toute-raclette.ch
 a-track.ch
 a-traction.ch
 a-trade.ch

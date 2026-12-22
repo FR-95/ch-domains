@@ -28,6 +28,7 @@ eqa.ch
 eqag.ch
 eqal.ch
 eqb.ch
+eqben.ch
 eqbx.ch
 eqc.ch
 eqcel.ch
@@ -36,7 +37,6 @@ eqchur.ch
 eqcoach.ch
 eqconsultants.ch
 eqcrl.ch
-eqd.ch
 eqda.ch
 eqdp.ch
 eqe.ch
@@ -369,6 +369,7 @@ equi-physio.ch
 equi-presence.ch
 equi-pro.ch
 equi-pt.ch
+equi-rebalance-station.ch
 equi-rehab.ch
 equi-relax.ch
 equi-sano.ch
@@ -408,6 +409,7 @@ equiamicus.ch
 equianima.ch
 equiart.ch
 equiartdesign.ch
+equiartsaddlery.ch
 equiauthentic.ch
 equibactin.ch
 equibalance-dogcare-services.ch
@@ -427,8 +429,6 @@ equibonheuremilievenier.ch
 equibonsens.ch
 equibridges.ch
 equibrodage.ch
-equican.ch
-equicanbalance.ch
 equicanifeli.ch
 equicanis.ch
 equicanisvita.ch
@@ -540,7 +540,6 @@ equigenetics.ch
 equigenics.ch
 equigestion.ch
 equigreen.ch
-equigroomer.ch
 equigy.ch
 equihaler.ch
 equihara.ch
@@ -739,7 +738,6 @@ equilodium.ch
 equiloft.ch
 equilogue.ch
 equilongevity.ch
-equiloompro-ai.ch
 equiloompro.ch
 equilora.ch
 equilumpro.ch
@@ -759,7 +757,6 @@ equimedis.ch
 equiment.ch
 equimento.ch
 equimerio.ch
-equimero-schweiz.ch
 equimero.ch
 equimetric.ch
 equimi.ch
@@ -881,7 +878,6 @@ equinoxe-remise-en-forme.ch
 equinoxe-restaurant.ch
 equinoxe-selva.ch
 equinoxe-soins.ch
-equinoxe-spa.ch
 equinoxe.ch
 equinoxeconthey.ch
 equinoxecosystem.ch
@@ -954,6 +950,7 @@ equipe-bern.ch
 equipe-blrdigital.ch
 equipe-blueleaf.ch
 equipe-capital.ch
+equipe-crepes-family.ch
 equipe-digispark.ch
 equipe-dubraquet.ch
 equipe-fm.ch
@@ -962,8 +959,10 @@ equipe-inea.ch
 equipe-invivo.ch
 equipe-lamon-tagne.ch
 equipe-lepeps.ch
+equipe-mw-agency.ch
 equipe-nalios.ch
 equipe-nature.ch
+equipe-netunia.ch
 equipe-noel.ch
 equipe-pep.ch
 equipe-radsport.ch
@@ -974,6 +973,7 @@ equipe-volo.ch
 equipe-wealth.ch
 equipe.ch
 equipe2020.ch
+equipeallabordage.ch
 equipebernoise.ch
 equipedefijoelette.ch
 equipedicure.ch
@@ -1022,6 +1022,7 @@ equiphysio.ch
 equiphysioandrea.ch
 equipi.ch
 equipia.ch
+equipier.ch
 equiplab.ch
 equiplan.ch
 equiplex.ch
@@ -1212,6 +1213,7 @@ equitiesfirst.ch
 equitim.ch
 equitime.ch
 equitinvest.ch
+equitis.ch
 equitisse.ch
 equitizeinvest.ch
 equito.ch

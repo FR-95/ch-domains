@@ -14,7 +14,6 @@ gb-bautrocknung.ch
 gb-bulle.ch
 gb-c.ch
 gb-ccc.ch
-gb-coaching.ch
 gb-construction.ch
 gb-consult.ch
 gb-consulting.ch
@@ -72,7 +71,6 @@ gb-services.ch
 gb-shootings.ch
 gb-shop.ch
 gb-silosystem.ch
-gb-sonnenschutz.ch
 gb-studio.ch
 gb-swiss.ch
 gb-symposium.ch
@@ -615,5 +613,6 @@ gbz.ch
 gbz2.ch
 gbz7.ch
 gbzgmbh.ch
+gbzh.ch
 gbzimmerberg.ch
 gbzr.ch

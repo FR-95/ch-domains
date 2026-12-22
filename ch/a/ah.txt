@@ -233,6 +233,7 @@ aharch.ch
 aharchitektur.ch
 ahardegger.ch
 aharnthai.ch
+aharo.ch
 aharon.ch
 aharte.ch
 ahartmann.ch
@@ -286,7 +287,6 @@ ahbb.ch
 ahbc.ch
 ahbconsulting.ch
 ahbd.ch
-ahbdd.ch
 ahbe.ch
 ahbeck.ch
 ahbelektro.ch
@@ -402,7 +402,6 @@ aheadwithenglish.ch
 ahealth.ch
 ahealthierlifestyle.ch
 ahealthybreak.ch
-ahealthychoice.ch
 aheart43.ch
 aheche.ch
 ahed.ch
@@ -497,7 +496,6 @@ ahirs.ch
 ahirschi.ch
 ahirt-bau.ch
 ahis-ntgs.ch
-ahis.ch
 ahisg.ch
 ahitz.ch
 ahitzig.ch
@@ -531,7 +529,6 @@ ahlanswitzerland.ch
 ahlantherapies.ch
 ahlanwasahlan.ch
 ahlava.ch
-ahlaya.ch
 ahlb.ch
 ahlba.ch
 ahlborn.ch
@@ -631,13 +628,13 @@ ahmp.ch
 ahms.ch
 ahmuhen.ch
 ahn.ch
+ahna.ch
 ahnag.ch
 ahnaturkraefte.ch
 ahnaya.ch
 ahneluege.ch
 ahnen-balance.ch
 ahnen-code.ch
-ahnen-essen.ch
 ahnen-geschichtsforschung.ch
 ahnen-kraft.ch
 ahnen-pool.ch
@@ -648,7 +645,6 @@ ahnenclearing.ch
 ahnencode.ch
 ahnendialog.ch
 ahnenei.ch
-ahnenessen.ch
 ahnenforscher.ch
 ahnenforschung-schweiz.ch
 ahnenforschung.ch
@@ -663,6 +659,7 @@ ahnenkreis.ch
 ahnenpool.ch
 ahnenraum.ch
 ahnenreise.ch
+ahnenspur.ch
 ahnenstolz.ch
 ahnenstube.ch
 ahnensuche.ch
@@ -1038,7 +1035,6 @@ ahvb.ch
 ahvbaumeister.ch
 ahvc.ch
 ahvch.ch
-ahvd.ch
 ahveasy.ch
 ahven.ch
 ahventures.ch
@@ -1047,6 +1043,7 @@ ahvgemeinsam.ch
 ahvgewerbesg.ch
 ahvi.ch
 ahvinitiativenein.ch
+ahvio.ch
 ahviv.ch
 ahviveofonds.ch
 ahvkontrolle.ch

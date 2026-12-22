@@ -7,6 +7,7 @@ da-amici.ch
 da-angela.ch
 da-angelo-getraenkekurier.ch
 da-angelo-kurier.ch
+da-angelo-stgallen.ch
 da-architecture.ch
 da-armierungen.ch
 da-arnaldo.ch
@@ -216,7 +217,6 @@ daamici2.ch
 daams.ch
 daan.ch
 daana.ch
-daanam.ch
 daanbos.ch
 daancuyvers.ch
 daandda.ch
@@ -280,6 +280,7 @@ dab78.ch
 daba-handmade.ch
 daba-med.ch
 daba.ch
+dabadog.ch
 dabaendli.ch
 dabag.ch
 dabagnow.ch
@@ -322,6 +323,7 @@ dabebo.ch
 dabecca.ch
 dabei.ch
 dabeiseinphysio.ch
+dabeka.ch
 dabelwiu.ch
 dabemasi.ch
 dabempfang.ch
@@ -568,6 +570,7 @@ dach-partner.ch
 dach-pflege.ch
 dach-pharma.ch
 dach-pharmaconsulting.ch
+dach-plan.ch
 dach-planer.ch
 dach-plus.ch
 dach-potenzial.ch
@@ -639,11 +642,13 @@ dachasa.ch
 dachatelier.ch
 dachaufbau.ch
 dachaufbauten.ch
+dachaufmass.ch
 dachaufsteller.ch
 dachaufstockung.ch
 dachaufstockungen.ch
 dachaufzeit.ch
 dachausbau.ch
+dachausmass.ch
 dachausstieg.ch
 dachausstiege.ch
 dachbahnen.ch
@@ -652,6 +657,7 @@ dachbau-frei-jobs.ch
 dachbau-frei.ch
 dachbau-huber.ch
 dachbau.ch
+dachbauer.ch
 dachbaugehring.ch
 dachbauland.ch
 dachbaulogistik.ch
@@ -714,6 +720,7 @@ dachclean.ch
 dachcolor.ch
 dachcom-dialog.ch
 dachcom-digital.ch
+dachcom-zuegelt.ch
 dachcom.ch
 dachcomdialog.ch
 dachcomplus.ch
@@ -757,11 +764,15 @@ dachdecker-offertenschweiz.ch
 dachdecker-pratteln.ch
 dachdecker-rebsamen.ch
 dachdecker-region-basel.ch
+dachdecker-region-beo.ch
+dachdecker-region-interlaken.ch
+dachdecker-region-thun.ch
 dachdecker-reinach-bl.ch
 dachdecker-riehen.ch
 dachdecker-schweiz.ch
 dachdecker-sissach.ch
 dachdecker-solothurn.ch
+dachdecker-spiez.ch
 dachdecker-stellen-bern.ch
 dachdecker-verband.ch
 dachdecker-vergleich.ch
@@ -797,6 +808,7 @@ dachdeckerjobs.ch
 dachdeckerlangheinrich.ch
 dachdeckermarkt24.ch
 dachdeckermeister.ch
+dachdeckerofferte.ch
 dachdeckeroffertenschweiz.ch
 dachdeckers.ch
 dachdeckerschweiz.ch
@@ -922,6 +934,7 @@ dachfenstervelux.ch
 dachfensterzentral.ch
 dachfensterzubehoer.ch
 dachfit.ch
+dachflaeche.ch
 dachflaechenfenster.ch
 dachfolie.ch
 dachfonds.ch
@@ -1011,10 +1024,13 @@ dachmann.ch
 dachmarke.ch
 dachmarketentry.ch
 dachmarkise.ch
+dachmass.ch
+dachmassschweiz.ch
 dachmasters.ch
 dachmat.ch
 dachmax.ch
 dachmeister.ch
+dachmessen.ch
 dachmiete.ch
 dachmieten.ch
 dachmieter.ch
@@ -1037,6 +1053,7 @@ dachpfleger.ch
 dachpfuus.ch
 dachplan.ch
 dachplane.ch
+dachplanung.ch
 dachplatte.ch
 dachplatten.ch
 dachplus.ch
@@ -1123,12 +1140,13 @@ dachs-training.ch
 dachs.ch
 dachs28.ch
 dachsanieren.ch
-dachsanierung-devi.ch
+dachsanierung-beo.ch
 dachsanierung-experten.ch
-dachsanierung-kosten.ch
 dachsanierung-offerte.ch
 dachsanierung-osge.ch
+dachsanierung-region-thun.ch
 dachsanierung-schweiz.ch
+dachsanierung-spiez.ch
 dachsanierung-thun.ch
 dachsanierung-zh.ch
 dachsanierung-zuerich.ch
@@ -1137,6 +1155,8 @@ dachsanierung24.ch
 dachsanierungbern.ch
 dachsanierungen-kosten.ch
 dachsanierungen.ch
+dachsanierungthun.ch
+dachsanierungwinterthur.ch
 dachsanierungzentral.ch
 dachsart.ch
 dachsbau-naturerleben.ch
@@ -1296,6 +1316,7 @@ dachweltbau.ch
 dachwerk.ch
 dachwerk360.ch
 dachwerker.ch
+dachwerkiq.ch
 dachwerkpfister.ch
 dachwohnfenster.ch
 dachwohnung.ch
@@ -1315,7 +1336,6 @@ dachzelt95.ch
 dachzelte-hartschale-schweiz.ch
 dachzelte-schweiz.ch
 dachzelte.ch
-dachzelte24.ch
 dachzelten.ch
 dachzelthimmel.ch
 dachzelthund.ch
@@ -1337,7 +1357,6 @@ dachziegel.ch
 dachziegel5.ch
 dachziegelarchiv.ch
 dachzubehoer.ch
-daci-realestate.ch
 daci-transporte.ch
 daci.ch
 dacia-aare-touring.ch
@@ -1480,7 +1499,6 @@ dacosta.ch
 dacostaadvisorypartners.ch
 dacostaclub.ch
 dacostagmbh.ch
-dacostamalerei.ch
 dacostarenovation.ch
 dacostarocha.ch
 dacosystems.ch
@@ -1613,7 +1631,6 @@ daddy-shop.ch
 daddy-skins.ch
 daddy-valley.ch
 daddy.ch
-daddyandfriends.ch
 daddyapps.ch
 daddybaer.ch
 daddybear.ch
@@ -1623,7 +1640,6 @@ daddycoach.ch
 daddydocs.ch
 daddydogcare.ch
 daddyfood.ch
-daddyfriends.ch
 daddyknows.ch
 daddylongleg.ch
 daddymatters.ch
@@ -1707,7 +1723,6 @@ dadotest.ch
 dadou.ch
 dadoura.ch
 dadpreneur.ch
-dadpreneurs.ch
 dadrauf.ch
 dadream.ch
 dadreamrent.ch
@@ -1720,6 +1735,18 @@ dads-garage-beer.ch
 dads.ch
 dadsac.ch
 dadsbistro.ch
+dadsclubbasel.ch
+dadsclubbellinzona.ch
+dadsclubberlin.ch
+dadsclubgeneva.ch
+dadsclubgeneve.ch
+dadsclublausanne.ch
+dadsclubluzern.ch
+dadsclubmunich.ch
+dadsclubstmoritz.ch
+dadsclubticino.ch
+dadsclubzuerich.ch
+dadsclubzurich.ch
 dadsforlife.ch
 dadsgarage.ch
 dadsinprayer.ch
@@ -2065,6 +2092,7 @@ daeve.ch
 daevelomech.ch
 daevu-bauts.ch
 daevu.ch
+daewalliser.ch
 daewonbidet.ch
 daewoo-generator.ch
 daewoo-generatoren.ch
@@ -2161,6 +2189,7 @@ daflusa.ch
 dafm.ch
 dafmit.ch
 dafnegil.ch
+dafnehaus.ch
 dafner-treuhand.ch
 dafner.ch
 dafny.ch
@@ -2294,6 +2323,7 @@ dagino.ch
 dagio.ch
 dagiocoiffure.ch
 dagiopastapizza.ch
+dagiorgio.ch
 dagiovanni.ch
 dagiovannini.ch
 dagisuisse.ch
@@ -2558,7 +2588,6 @@ dahliaprod.ch
 dahliaproduction.ch
 dahliasatelier.ch
 dahliastudio.ch
-dahlibauernhof.ch
 dahlie.ch
 dahlien.ch
 dahlienfest.ch
@@ -2616,6 +2645,7 @@ dahuashop.ch
 dahuastore.ch
 dahuatech.ch
 dahuatechnology.ch
+dahuchallenges.ch
 dahuco.ch
 dahug.ch
 dahugraphics.ch
@@ -2650,7 +2680,6 @@ daia.ch
 daiam.ch
 daian.ch
 daiana.ch
-daianascorner.ch
 daianavassella.ch
 daiba.ch
 daibasel.ch
@@ -2658,7 +2687,6 @@ daibau.ch
 daiber-shop.ch
 daiber.ch
 daic.ch
-daicasinos.ch
 daice.ch
 daichi-sankyo.ch
 daichik.ch
@@ -2679,10 +2707,12 @@ daig.ch
 daigaffe.ch
 daigeb.ch
 daiglas.ch
+daignostify.ch
 daigou.ch
 daigroup-tools.ch
 daigroup.ch
 daigs.ch
+daigurren.ch
 daihatsu-assistance.ch
 daihatsu-luzern.ch
 daihatsu.ch
@@ -2795,6 +2825,7 @@ dailyapron.ch
 dailybasics.ch
 dailybat.ch
 dailybesser.ch
+dailybien.ch
 dailybird.ch
 dailybite.ch
 dailybooth.ch
@@ -2889,6 +2920,7 @@ dailymailarabia.ch
 dailymarlyn.ch
 dailymart.ch
 dailymatcha.ch
+dailymatt.ch
 dailyme.ch
 dailymeal.ch
 dailymed-pro.ch
@@ -2897,6 +2929,7 @@ dailymed24.ch
 dailymeditation.ch
 dailymeditationzurich.ch
 dailymedpro.ch
+dailymodernism.ch
 dailymotion.ch
 dailynails.ch
 dailynatural.ch
@@ -3000,6 +3033,7 @@ daimlertrucks.ch
 daimmoag.ch
 daimo.ch
 daimon.ch
+daimond.ch
 daimondi.ch
 daimondo.ch
 daimondpainting.ch
@@ -3090,7 +3124,6 @@ daisydonuts.ch
 daisydreams.ch
 daisyfashion.ch
 daisyfood.ch
-daisygraze.ch
 daisyinstitut.ch
 daisyjacobs.ch
 daisyjazfurrokh.ch
@@ -3209,7 +3242,6 @@ dakeli.ch
 daken-werkzeugkisten.ch
 daken.ch
 daker.ch
-dakgroup.ch
 daki-dienstleistung.ch
 daki-sa.ch
 daki.ch
@@ -3236,6 +3268,7 @@ dakinis.ch
 dakir.ch
 dakira.ch
 dakisson.ch
+dakk.ch
 dakkar.ch
 dakkord.ch
 dakkus.ch
@@ -3275,6 +3308,7 @@ dakr.ch
 dakridoplanung.ch
 dakroub.ch
 dakrun.ch
+dakry.ch
 daks.ch
 dakson.ch
 dakswissprop.ch
@@ -3472,6 +3506,7 @@ dalemio.ch
 dalen.ch
 dalenades.ch
 dalenica.ch
+dalenogartenpflege.ch
 dalenzia.ch
 dalenzo.ch
 dalenzy.ch
@@ -3481,6 +3516,7 @@ daleone.ch
 daleoni.ch
 dalepeclard.ch
 daler.ch
+dalercasino.ch
 dalero.ch
 dalery.ch
 dales.ch
@@ -3629,7 +3665,6 @@ dalipi-automobile.ch
 dalipi-gmbh.ch
 dalipibau.ch
 dalipigmbh.ch
-dalipo.ch
 daliproperties.ch
 daliqo.ch
 dalis-fashion.ch
@@ -3928,6 +3963,7 @@ daluz.ch
 daluzgonzalez.ch
 daluzi.ch
 dalva.ch
+dalvanza.ch
 dalvaris.ch
 dalves.ch
 dalvex.ch
@@ -3943,7 +3979,6 @@ dalwhinnie.ch
 dalx.ch
 daly-paris.ch
 daly.ch
-dalyakosmeticbeauty.ch
 dalyan.ch
 dalyanfoundation.ch
 dalygo.ch
@@ -4566,7 +4601,6 @@ damienandco.ch
 damienb.ch
 damienbachmann.ch
 damienbenoit.ch
-damienbonfanti.ch
 damienbraillard.ch
 damienbuchs.ch
 damiencarnal.ch
@@ -4626,6 +4660,7 @@ damii-parc.ch
 damiiparc.ch
 damijane.ch
 damimmoexpress.ch
+damin.ch
 damine.ch
 daminelli.ch
 daminoc.ch
@@ -4707,7 +4742,6 @@ dammweg9.ch
 dammwild.ch
 damn-sinners.ch
 damn-sports.ch
-damn.ch
 damnarx.ch
 damnbit.ch
 damndelicious.ch
@@ -4720,6 +4754,7 @@ damo4mf20.ch
 damoa.ch
 damocles-international.ch
 damocles.ch
+damoclesvault.ch
 damodaran.ch
 damodesto.ch
 damofid.ch
@@ -4752,6 +4787,7 @@ damos.ch
 damosaviation.ch
 damota.ch
 damotech.ch
+damoti.ch
 damotus.ch
 damovo-direct.ch
 damovo-direkt.ch
@@ -5028,11 +5064,11 @@ dan-forum-harmonie.ch
 dan-forum-laegern.ch
 dan-forum-lindenberg.ch
 dan-forum-luzern.ch
-dan-forum-meggen.ch
 dan-forum-rigi.ch
 dan-gex.ch
 dan-graf.ch
 dan-hungerbuehler.ch
+dan-iel.ch
 dan-immobilien.ch
 dan-immobilier.ch
 dan-io.ch
@@ -5137,7 +5173,6 @@ danalandau.ch
 danalbers.ch
 danale.ch
 danaleja.ch
-danalieb.ch
 danalivia.ch
 danallens.ch
 danalore.ch
@@ -5223,6 +5258,7 @@ danbueschlen.ch
 danburgener.ch
 danca.ch
 dancabrasil.ch
+dancaofineart.ch
 dancast.ch
 dancattaneo.ch
 dancave.ch
@@ -5404,8 +5440,6 @@ dancecorps.ch
 dancecosmos.ch
 dancecubanhouse.ch
 dancecube.ch
-dancecup.ch
-dancecupswitzerland.ch
 dancedance.ch
 dancedating.ch
 danceday.ch
@@ -5583,6 +5617,8 @@ dancestation.ch
 dancestep.ch
 dancestudio-olten.ch
 dancestudio.ch
+dancestudiobiel.ch
+dancestudiobienne.ch
 dancestudiomaya.ch
 dancestyle.ch
 dancetaria.ch
@@ -5695,6 +5731,7 @@ dancingsoul.ch
 dancingstars.ch
 dancingtheology.ch
 dancingthewaves.ch
+dancingwitharia.ch
 dancingwithmyself.ch
 dancingwiththeclouds.ch
 dancingyoga.ch
@@ -5713,6 +5750,7 @@ dancovershop.ch
 dancro.ch
 dancy.ch
 dand.ch
+danda.ch
 danda2023.ch
 dandah.ch
 dandai.ch
@@ -5765,6 +5803,7 @@ dandy-boites.ch
 dandy-dog-toilettage.ch
 dandy-fighter.ch
 dandy-gear.ch
+dandy.ch
 dandycider.ch
 dandycool.ch
 dandycorporationsa.ch
@@ -5916,8 +5955,10 @@ danho-bp.ch
 danho.ch
 danhorat.ch
 dani-a-sarl.ch
+dani-a.ch
 dani-ammann.ch
 dani-bau.ch
+dani-berger.ch
 dani-boesch.ch
 dani-bosshard.ch
 dani-cleaning.ch
@@ -5953,7 +5994,6 @@ dani-paysage.ch
 dani-pfaeffer.ch
 dani-renovation.ch
 dani-roth.ch
-dani-salon.ch
 dani-schleiss.ch
 dani-st-consulting.ch
 dani-tech.ch
@@ -6030,6 +6070,7 @@ danico-zermatt.ch
 danico.ch
 danicoach.ch
 danicoag.ch
+danicoffrage.ch
 daniconsult.ch
 danicorsa-garage.ch
 danicos.ch
@@ -6966,6 +7007,7 @@ danielaschwegler.ch
 danielaschweiger.ch
 danielasenti.ch
 danielasfameni.ch
+danielashairpower.ch
 danielasieber.ch
 danielasilvia.ch
 danielasimmons.ch
@@ -7055,6 +7097,7 @@ danielbalmer.ch
 danielban.ch
 danielbar.ch
 danielbarber.ch
+danielbarco.ch
 danielbard.ch
 danielbarth.ch
 danielbasler.ch
@@ -7065,6 +7108,7 @@ danielbaumann.ch
 danielbaumgartner.ch
 danielbbilder.ch
 danielbeck.ch
+danielbeckett.ch
 danielbeer.ch
 danielbeguin.ch
 danielbelet.ch
@@ -7110,6 +7154,7 @@ danielboschung.ch
 danielbose.ch
 danielbossert.ch
 danielbosshard.ch
+danielbouzon.ch
 danielbracchi.ch
 danielbrack.ch
 danielbraun.ch
@@ -7241,6 +7286,7 @@ danielebike.ch
 danielebneter.ch
 danieleborghi.ch
 danieleboutique.ch
+danielebuser.ch
 danielebuzzi.ch
 danielecalabrese.ch
 danielecalia.ch
@@ -7273,6 +7319,7 @@ danielehrensperger.ch
 danielehrler.ch
 danielelacchini.ch
 danielelenzo.ch
+danieleliechti.ch
 danielelounge.ch
 danielelupini.ch
 danielemaiolo.ch
@@ -7731,6 +7778,7 @@ danielmartinez-heilen.ch
 danielmartinez.ch
 danielmarty.ch
 danielmarugg.ch
+danielmassage.ch
 danielmathys.ch
 danielmatter.ch
 danielmatyas.ch
@@ -7910,7 +7958,6 @@ danielruprecht.ch
 danielrus.ch
 danielrusch.ch
 danielrust.ch
-daniels-erfolgs-fahrschule.ch
 daniels-fahrschuel.ch
 daniels-fun-rental-interlaken.ch
 daniels-korff.ch
@@ -7921,6 +7968,7 @@ danielsa.ch
 danielsabrinadossantos.ch
 danielsager.ch
 danielsalenstein.ch
+danielsalzmann.ch
 danielsamson.ch
 danielsanchez.ch
 danielsaner.ch
@@ -8031,6 +8079,7 @@ danielstebler.ch
 danielsteger.ch
 danielsteiner.ch
 danielsteinmann.ch
+danielsterchi.ch
 danielstettler.ch
 danielstocker.ch
 danielstolz.ch
@@ -8150,7 +8199,6 @@ danielyoung.ch
 danielyule.ch
 danielz.ch
 danielzahner.ch
-danielzahno.ch
 danielzander.ch
 danielzaugg.ch
 danielzbinden.ch
@@ -8375,9 +8423,11 @@ danis-pneuhaus.ch
 danis-schmucktruckli.ch
 danis-umzuege.ch
 danis-unterhaltsreinigungen.ch
+danis-weg.ch
 danis-wege.ch
 danis-zweitmeinung.ch
 danis.ch
+danisa.ch
 danisan.ch
 danisaner.ch
 danisapp.ch
@@ -8457,12 +8507,12 @@ danistopdogs.ch
 danistore.ch
 danisumi.ch
 danisummermatter.ch
+danisuter.ch
 danisvelolade.ch
 daniswissstoren.ch
 daniswohnwagenbnb.ch
 danisz.ch
 danit.ch
-danita.ch
 danitaiani-photography.ch
 danitalia.ch
 danitm.ch
@@ -8540,6 +8590,7 @@ danke-louis.ch
 danke-mama.ch
 danke-michael.ch
 danke-musik.ch
+danke-pflege.ch
 danke-zug.ch
 danke.ch
 dankeangehoerige.ch
@@ -8566,7 +8617,6 @@ dankepapi.ch
 dankerli.ch
 dankern.ch
 dankeschoen.ch
-dankeschon.ch
 dankeschweiz.ch
 dankeskarte-geburt.ch
 dankeskarte-hochzeit.ch
@@ -8742,6 +8792,7 @@ dannys-bistro.ch
 dannys-tee.ch
 dannys-wandertagebuch.ch
 dannys.ch
+dannysahan.ch
 dannysbars.ch
 dannysboutique.ch
 dannyschneider.ch
@@ -8918,7 +8969,6 @@ danse-univers.ch
 danse.ch
 dansea.ch
 dansea2.ch
-danseatout.ch
 dansebalinaise.ch
 dansebastiangrecu.ch
 dansebook.ch
@@ -9151,7 +9201,6 @@ dantooine.ch
 dantopia.ch
 dantours.ch
 dantoy.ch
-dantribu.ch
 dantronic.ch
 dantuono-heizungsanitaer.ch
 dantuono.ch
@@ -9221,7 +9270,6 @@ dany-pyrogravure.ch
 dany-schaellibaum.ch
 dany-schaer.ch
 dany-sousa.ch
-dany-steel.ch
 dany-wirz.ch
 dany.ch
 danya-stasius.ch
@@ -9247,6 +9295,7 @@ danydc.ch
 danydeco.ch
 danydemuth.ch
 danyeledesigns.ch
+danyelko.ch
 danyeluca.ch
 danygrischott.ch
 danyguimaraes.ch
@@ -9314,6 +9363,7 @@ danz-movimento.ch
 danz.ch
 danza-antica.ch
 danza-es.ch
+danza-movimento.ch
 danza-oriental.ch
 danza-seniori.ch
 danza.ch
@@ -9417,6 +9467,7 @@ daoistischeparteiderschweiz.ch
 daoistischeschweiz.ch
 daoistmedicine.ch
 daoji.ch
+daojing.ch
 daokungfu.ch
 daol.ch
 daolafoes.ch
@@ -9571,7 +9622,6 @@ dapolitoaurora.ch
 dapona.ch
 dapone.ch
 daponefiglidinapoli.ch
-daponeifiglidinapoli.ch
 daponepizza.ch
 daponepizzeria.ch
 daponezurigo.ch
@@ -9894,6 +9944,7 @@ dargebotenepfote.ch
 dargen.ch
 dargg-apps.ch
 dargg.ch
+dargglights.ch
 dargham.ch
 dargmbh.ch
 dargolix.ch
@@ -9969,7 +10020,6 @@ daric.ch
 daricc.ch
 dariccardo.ch
 daricci.ch
-daricnastia.ch
 darido.ch
 darien.ch
 darienzo.ch
@@ -10033,7 +10083,6 @@ dario-raschun.ch
 dario-rechsteiner.ch
 dario-roth.ch
 dario-santoro.ch
-dario-scharegg-bmw-mini.ch
 dario-scherer.ch
 dario-studer.ch
 dario-vicky.ch
@@ -10459,6 +10508,7 @@ darkologie.ch
 darkom-store.ch
 darkom.ch
 darkomary.ch
+darkomontcg.ch
 darkon.ch
 darkonovakovic.ch
 darkopankov.ch
@@ -10475,6 +10525,7 @@ darkovulic.ch
 darkpage.ch
 darkpattern.ch
 darkphoenix.ch
+darkplace.ch
 darkpole.ch
 darkpool.ch
 darkprincess.ch
@@ -10489,7 +10540,6 @@ darkrise.ch
 darkrock.ch
 darkrod.ch
 darkromance.ch
-darkromancemi.ch
 darkroom-basel.ch
 darkroom-zuerich.ch
 darkroom.ch
@@ -10654,7 +10704,6 @@ darmaufbau.ch
 darmausgang.ch
 darmbakterien.ch
 darmbalance.ch
-darmbulanz.ch
 darmcare.ch
 darmcheck.ch
 darmcheckup.ch
@@ -10698,6 +10747,7 @@ darmkrebspraevention.ch
 darmkrebsscreening.ch
 darmkrebsvorsorge-bern.ch
 darmkrebsvorsorge-luzern.ch
+darmkrebsvorsorge-programm.ch
 darmkrebsvorsorge-schweiz.ch
 darmkrebsvorsorge-suisse.ch
 darmkrebsvorsorge.ch
@@ -10776,7 +10826,6 @@ darnuzer-planungen.ch
 darnuzer-pratteln.ch
 darnuzer.ch
 daro-art.ch
-daro-branddesign.ch
 daro-moto.ch
 daro.ch
 daroart.ch
@@ -10893,6 +10942,7 @@ dartagenda.ch
 dartagnan.ch
 dartagnangroup.ch
 dartandmore.ch
+dartanlage.ch
 dartart.ch
 dartautomat.ch
 dartautomaten.ch
@@ -10922,6 +10972,7 @@ dartclubobersee.ch
 dartclubromont.ch
 dartclubzueri.ch
 dartclubzuerich.ch
+dartcoach.ch
 dartcorner.ch
 dartdania.ch
 dartdesign.ch
@@ -10935,7 +10986,10 @@ dartenton.ch
 darter.ch
 dartera.ch
 darters.ch
+dartevent.ch
+dartevents.ch
 dartfabrik.ch
+dartfan.ch
 dartfans.ch
 dartfieber.ch
 dartfish.ch
@@ -10954,6 +11008,8 @@ darthontour.ch
 darthpagani.ch
 darthub.ch
 darthvader.ch
+dartitis.ch
+dartkurs.ch
 dartland.ch
 dartliga-ostschweiz.ch
 dartliga.ch
@@ -10961,8 +11017,10 @@ dartligainnerschweiz.ch
 dartlokal.ch
 dartlokale.ch
 dartmagic.ch
+dartmieten.ch
 dartn.ch
 dartnet.ch
+dartnews.ch
 dartonfire.ch
 dartonline.ch
 dartore.ch
@@ -10997,6 +11055,7 @@ dartsclubticino.ch
 dartscoach.ch
 dartsetted.ch
 dartsfocus.ch
+dartsforum.ch
 dartshop.ch
 dartshop24.ch
 dartshopluzern.ch
@@ -11007,9 +11066,13 @@ dartshopzuerichunited.ch
 dartshopzurich.ch
 dartsland.ch
 dartsleague.ch
+dartsmieten.ch
 dartsnexus.ch
 dartsopen.ch
+dartspiel.ch
+dartspiele.ch
 dartspielen.ch
+dartsport.ch
 dartsradar.ch
 dartssetted.ch
 dartsshop.ch
@@ -11023,6 +11086,7 @@ dartswerbung.ch
 dartszene.ch
 darttechnique.ch
 darttrain.ch
+darttraining.ch
 dartturnier.ch
 dartturniere.ch
 dartus.ch
@@ -11033,6 +11097,7 @@ dartvereine.ch
 dartvereinlichtensteig.ch
 dartvereinplouschdarters.ch
 dartvereinsolothurn.ch
+dartvermietung.ch
 dartwavers.ch
 dartwerk.ch
 dartwinner.ch
@@ -11043,6 +11108,7 @@ dartzeel.ch
 dartzentrumsolothurn.ch
 dartzueri.ch
 dartzuerich.ch
+dartzwerg.ch
 daru-gruppe.ch
 daru-holding.ch
 daru-rail.ch
@@ -11151,6 +11217,7 @@ das-a.ch
 das-abo.ch
 das-advents-los.ch
 das-ag.ch
+das-aktienbuch24.ch
 das-aktienregister.ch
 das-alte-lager.ch
 das-alte-zirkuspferd.ch
@@ -11164,7 +11231,6 @@ das-anwaltsportal.ch
 das-architecte.ch
 das-architektenhaus.ch
 das-atelier-fuer-dich.ch
-das-atelier-hergiswil.ch
 das-atelier.ch
 das-atelierhaus.ch
 das-attitude.ch
@@ -11172,6 +11238,8 @@ das-audio.ch
 das-auge-knipst-mit.ch
 das-augenlaserzentrum.ch
 das-augenzentrum.ch
+das-auktionshaus.ch
+das-auto-abo.ch
 das-auto.ch
 das-auto24.ch
 das-autocenter.ch
@@ -11471,6 +11539,7 @@ das-montagen.ch
 das-monteurzimmer.ch
 das-morgen-vitznau.ch
 das-morgen.ch
+das-muotathal.ch
 das-musch-ha.ch
 das-muss-druecken-im-gesicht.ch
 das-n.ch
@@ -11678,6 +11747,7 @@ das-will-ich-au.ch
 das-will-ich-auch.ch
 das-wimpernstudio.ch
 das-wir.ch
+das-wirkt.ch
 das-wirz.ch
 das-wissenstransferzentrum-basel.ch
 das-wissenstransferzentrum-zuerich.ch
@@ -12262,7 +12332,6 @@ dashcamdriverswitzerland.ch
 dashcams.ch
 dashcamshop.ch
 dashcloud.ch
-dashcom.ch
 dashdashboard.ch
 dashdeal.ch
 dashdot.ch
@@ -12300,6 +12369,7 @@ dashnorth.ch
 dashochbett.ch
 dashoer-vademecum.ch
 dashoergeraeteabo.ch
+dashoerstudio.ch
 dashoeschen.ch
 dashofglace.ch
 dasholding.ch
@@ -12360,7 +12430,6 @@ dasilvandes.ch
 dasilvas.ch
 dasilvaspitexpflege-undbetreuungbeiihnenzuhause.ch
 dasilvatreuhand.ch
-dasilvaweb.ch
 dasilvia.ch
 dasilvio.ch
 dasimm.ch
@@ -12429,7 +12498,7 @@ dask.ch
 daskabel.ch
 daskaffeehaus.ch
 daskaffiabo.ch
-daskaleidoskop.ch
+daskalos.ch
 daskannstdunichtfragen.ch
 daskanntcm.ch
 daskannwas.ch
@@ -12594,6 +12663,7 @@ dasluzern.ch
 dasm.ch
 dasma.ch
 dasmaa.ch
+dasmachtki.ch
 dasmachtsinn.ch
 dasmaerkimir.ch
 dasmag.ch
@@ -13123,6 +13193,7 @@ daswirt.ch
 daswirtschaftsnetz.ch
 daswiss.ch
 daswochenende.ch
+daswoerterlabor.ch
 daswohlfuehlgewicht.ch
 daswohneigentum.ch
 daswohnzimmer.ch
@@ -13132,6 +13203,7 @@ daswortdesherrn.ch
 daswortgottes.ch
 daswotti.ch
 daswyerlaebnis.ch
+dasy.ch
 dasyeahindir.ch
 dasylviahairstylist.ch
 dasyogahaus-dubs.ch
@@ -13162,6 +13234,7 @@ dat-norte.ch
 dat-oeste.ch
 dat-sa.ch
 dat-sur.ch
+dat-transport.ch
 dat-up.ch
 dat.ch
 dat3night.ch
@@ -13243,10 +13316,10 @@ data-exchange.ch
 data-experience.ch
 data-expert-alliance.ch
 data-expert.ch
-data-expertise.ch
 data-experts-alliance.ch
 data-express.ch
 data-fairness.ch
+data-felis.ch
 data-fidelis.ch
 data-first.ch
 data-fit.ch
@@ -13869,6 +13942,7 @@ datafant.ch
 datafanz.ch
 datafarm.ch
 datafeed.ch
+datafelis.ch
 datafestival.ch
 datafiche.ch
 datafield.ch
@@ -14329,7 +14403,6 @@ dataprotection-advice.ch
 dataprotection-attorney.ch
 dataprotection.ch
 dataprotectionadvisor.ch
-dataprotectionguide.ch
 dataprotectionrepresentative.ch
 dataprotectionswiss.ch
 dataprotector.ch
@@ -14388,6 +14461,7 @@ datari.ch
 dataride.ch
 dataright.ch
 datario.ch
+datarion.ch
 datarip.ch
 dataripper.ch
 dataris.ch
@@ -14561,6 +14635,7 @@ datasystem.ch
 datasystems.ch
 datatailors.ch
 datatalents.ch
+datatalk.ch
 datatandem.ch
 datatank.ch
 datatax.ch
@@ -14747,6 +14822,7 @@ date-direktor.ch
 date-et-heure.ch
 date-event.ch
 date-fans.ch
+date-ideen.ch
 date-in-geneve.ch
 date-in-vaud.ch
 date-in-zuerich.ch
@@ -14811,6 +14887,7 @@ datedigits.ch
 datedinner.ch
 datedinners.ch
 datedirektor.ch
+datediskret.ch
 datedoctor.ch
 dateetheure.ch
 datef.ch
@@ -14830,6 +14907,7 @@ datehuufe.ch
 datei-postfach.ch
 datei-s.ch
 datei.ch
+dateibote.ch
 dateibox.ch
 dateideen.ch
 dateien.ch
@@ -15144,6 +15222,7 @@ datenregister.ch
 datenrei.ch
 datenreise.ch
 datenreisen.ch
+datenreisende.ch
 datenreisender.ch
 datenretten.ch
 datenretter-schweiz.ch
@@ -15317,7 +15396,6 @@ datenschutzgesetze.ch
 datenschutzgesundheitswesen.ch
 datenschutzglobus.ch
 datenschutzgrundverordnung.ch
-datenschutzguide.ch
 datenschutzheld.ch
 datenschutzhilfe.ch
 datenschutzhosting.ch
@@ -15623,7 +15701,6 @@ datinginlausanne.ch
 datingjungle.ch
 datinglounge.ch
 datingmagazin.ch
-datingmarkt.ch
 datingme.ch
 datingmitherz.ch
 datingnet.ch
@@ -15847,7 +15924,6 @@ daubenbuechel.ch
 daubermann.ch
 dauberschmidt.ch
 daubigny.ch
-daubner.ch
 dauby.ch
 daucarre.ch
 dauccia.ch
@@ -16020,6 +16096,7 @@ dauphinz.ch
 daur.ch
 daura.ch
 daurelio-gipser.ch
+daurelio-zeit.ch
 dauren.ch
 daurenki.ch
 dauria.ch
@@ -16289,6 +16366,7 @@ davici.ch
 davicini.ch
 davico-ag.ch
 davicouture.ch
+david-a-berther.ch
 david-abderhalden.ch
 david-abgottspon.ch
 david-airofarulla.ch
@@ -16307,6 +16385,7 @@ david-bau.ch
 david-berger.ch
 david-bernet.ch
 david-berther.ch
+david-betschart.ch
 david-bielmann.ch
 david-bitterli.ch
 david-blumer.ch
@@ -16483,6 +16562,7 @@ david-zurueckzudir.ch
 david.ch
 david1983.ch
 david38.ch
+davida-berther.ch
 davida.ch
 davidaberther.ch
 davidabroche.ch
@@ -16531,6 +16611,7 @@ davidbaertsch.ch
 davidbaertschi.ch
 davidbailey.ch
 davidbaldacci.ch
+davidballi.ch
 davidbaltensperger.ch
 davidban.ch
 davidbarbey.ch
@@ -16619,6 +16700,7 @@ davidchristen.ch
 davidchristophe.ch
 davidciana.ch
 davidclaivaz.ch
+davidclarke.ch
 davidclavien.ch
 davidcleaning.ch
 davidclivaz.ch
@@ -16957,6 +17039,7 @@ davidko.ch
 davidkobel.ch
 davidkobelt.ch
 davidkobler.ch
+davidkoch.ch
 davidkocher.ch
 davidkoller.ch
 davidkraehenbuehl.ch
@@ -17343,6 +17426,7 @@ davidweibel.ch
 davidweissenberg.ch
 davidweisser.ch
 davidwenger.ch
+davidwenk.ch
 davidwerlen.ch
 davidwerthmueller.ch
 davidwidmer.ch
@@ -17556,7 +17640,6 @@ davorovic.ch
 davos-academy.ch
 davos-accommodation.ch
 davos-active.ch
-davos-aha.ch
 davos-akupunktur.ch
 davos-alpenstadt.ch
 davos-alpine.ch
@@ -17674,6 +17757,7 @@ davos365.ch
 davos777.ch
 davosa.ch
 davosacademy.ch
+davosaccess.ch
 davosactivations.ch
 davosactive.ch
 davosairbnb.ch
@@ -17688,7 +17772,6 @@ davosbergbahnen.ch
 davosbike.ch
 davosbikepark.ch
 davosbiosciences.ch
-davosblockchainhub.ch
 davosbolgen.ch
 davosbynight.ch
 davoscamping.ch
@@ -17786,7 +17869,6 @@ davoslaret.ch
 davoslimousines.ch
 davoslimousineservice.ch
 davoslive.ch
-davoslokal.ch
 davosluxuryapartments.ch
 davosmediacrew.ch
 davosmountainbike.ch
@@ -17816,6 +17898,7 @@ davosride.ch
 davossail.ch
 davosservice.ch
 davosservices.ch
+davosshabbat.ch
 davosskiinstructor.ch
 davosskischool.ch
 davossme.ch
@@ -17859,6 +17942,7 @@ davuke.ch
 davulcu-bodenbelaege.ch
 davulcu.ch
 davum.ch
+davutkaran.ch
 davv.ch
 davvero.ch
 davy.ch
@@ -18154,6 +18238,7 @@ daybustix.ch
 daybustyx.ch
 daybyday.ch
 daycamp.ch
+daycampswitzerland.ch
 daycape.ch
 daycar.ch
 daycare-basel.ch
@@ -18219,6 +18304,8 @@ dayertransports.ch
 dayes.ch
 dayesfoodretail.ch
 dayexcursions.ch
+dayfill-ksba.ch
+dayfill.ch
 dayfleur.ch
 dayflow.ch
 dayforce.ch
@@ -18267,7 +18354,6 @@ daylightitalia.ch
 daylightlinux.ch
 daylightstudio.ch
 daylightstudio10.ch
-daylikesunday.ch
 daylis.ch
 daylistory-writing.ch
 daylite.ch
@@ -18315,6 +18401,7 @@ dayoconsult.ch
 dayoff-institut.ch
 dayoff-institute.ch
 dayoff.ch
+dayoffgrid.ch
 dayoffstudios.ch
 dayofinspiration.ch
 dayofpharmaindustry.ch
@@ -18379,6 +18466,7 @@ daysub.ch
 dayswithus.ch
 daysy.ch
 daytech.ch
+dayteo.ch
 daytime.ch
 daytimer.ch
 dayting.ch
@@ -18415,7 +18503,9 @@ daytonashop.ch
 daytonaspeed.ch
 daytonaspin.ch
 daytonaspin1.ch
+daytonaspinbet.ch
 daytonaspinch.ch
+daytonaspinch1.ch
 daytonauniverse.ch
 daytonaworkwear.ch
 daytoni.ch

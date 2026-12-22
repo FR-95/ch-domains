@@ -73,6 +73,7 @@ bm-handwerk.ch
 bm-haustechnik.ch
 bm-hauswartung.ch
 bm-health.ch
+bm-holding.ch
 bm-hrconsulting.ch
 bm-i.ch
 bm-immo.ch
@@ -90,6 +91,7 @@ bm-kuechen.ch
 bm-kuenzi.ch
 bm-kunststoff.ch
 bm-legale.ch
+bm-liegenschaften.ch
 bm-link.ch
 bm-locher.ch
 bm-logistik.ch
@@ -304,6 +306,7 @@ bmbg-law.ch
 bmbg.ch
 bmbgroup.ch
 bmbiel.ch
+bmbmassage.ch
 bmbox.ch
 bmbr.ch
 bmbreinigungsgmbh.ch
@@ -327,7 +330,6 @@ bmc-group.ch
 bmc-holding.ch
 bmc-ia.ch
 bmc-immo.ch
-bmc-labs.ch
 bmc-racing-cup.ch
 bmc-sa.ch
 bmc-services.ch
@@ -586,6 +588,7 @@ bmi-auditax.ch
 bmi-check.ch
 bmi-gmi.ch
 bmi-index.ch
+bmi-lab.ch
 bmi-rechner.ch
 bmi-tech.ch
 bmi-test.ch
@@ -652,6 +655,7 @@ bmlcy.ch
 bmlearn.ch
 bmlegal.ch
 bmleistung.ch
+bmlgroupe.ch
 bmlife.ch
 bmliving.ch
 bmlje.ch
@@ -672,7 +676,6 @@ bmmp-be.ch
 bmmp.ch
 bmmpbe.ch
 bmmr.ch
-bmms.ch
 bmn-center.ch
 bmn-medien.ch
 bmn-microcity.ch
@@ -854,6 +857,7 @@ bms-portal.ch
 bms-power.ch
 bms-promoshop.ch
 bms-pruefung.ch
+bms-qr.ch
 bms-sa.ch
 bms-school.ch
 bms-service.ch
@@ -954,6 +958,7 @@ bmt-immobilien.ch
 bmt-services.ch
 bmt-solutions.ch
 bmt-swiss.ch
+bmt.ch
 bmt2016.ch
 bmt2025.ch
 bmtag.ch
@@ -974,6 +979,7 @@ bmtlang.ch
 bmtogo.ch
 bmtr.ch
 bmtractors.ch
+bmtrans.ch
 bmtransport.ch
 bmtraslochi.ch
 bmtreu.ch
@@ -1238,6 +1244,7 @@ bmw-winter.ch
 bmw-xdrive-cup.ch
 bmw-xdrive-guide.ch
 bmw-xdrivecup.ch
+bmw-youngtimer-club.ch
 bmw-z8.ch
 bmw-zbinden.ch
 bmw-zentralschweiz.ch

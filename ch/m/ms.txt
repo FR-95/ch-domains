@@ -108,7 +108,6 @@ ms-direct.ch
 ms-directgroup.ch
 ms-direkthilfe.ch
 ms-dl.ch
-ms-dogtraining.ch
 ms-drohne.ch
 ms-drohnenaufnahmen.ch
 ms-drohnenpilot.ch
@@ -299,6 +298,7 @@ ms-powershot.ch
 ms-praettigau.ch
 ms-prestations.ch
 ms-print.ch
+ms-pro.ch
 ms-prod.ch
 ms-production.ch
 ms-project-management.ch
@@ -317,7 +317,6 @@ ms-refidar.ch
 ms-register.ch
 ms-reinigung.ch
 ms-reinigungen.ch
-ms-reinigungsservice.ch
 ms-repairs.ch
 ms-reporter.ch
 ms-research.ch
@@ -559,7 +558,6 @@ msavary.ch
 msavelieff.ch
 msavocat.ch
 msaweb.ch
-msayurveda.ch
 msaz.ch
 msb-advisory.ch
 msb-ag.ch
@@ -700,6 +698,7 @@ mscarinvest.ch
 mscarrosseriefaoug.ch
 mscars-garage.ch
 mscars.ch
+mscarswiss.ch
 mscatering-ticino.ch
 mscatering.ch
 mscateringticino.ch
@@ -745,6 +744,7 @@ mschaetzle.ch
 mschaeubli.ch
 mschag.ch
 mschaller.ch
+mscharpente.ch
 mschaub.ch
 mschauffageisolation.ch
 mschauffageventilation.ch
@@ -790,9 +790,9 @@ mschuetz.ch
 mschuetze.ch
 mschuler.ch
 mschulerag.ch
+mschulz.ch
 mschumacher.ch
 mschur.ch
-mschurterag.ch
 mschwab-servicehub.ch
 mschwab.ch
 mschwaninger.ch
@@ -827,7 +827,6 @@ mscommerce1.ch
 mscompta.ch
 msconcept.ch
 msconceptmarketing.ch
-msconcepts.ch
 msconnect.ch
 mscons.ch
 msconstruction.ch
@@ -1135,7 +1134,6 @@ msga.ch
 msgag.ch
 msgames-shop.ch
 msgames.ch
-msgarage.ch
 msgarden.ch
 msgartenservice.ch
 msgaruda.ch
@@ -1192,7 +1190,6 @@ msguggisberg.ch
 msgunzgen.ch
 msgvending.ch
 msgx.ch
-msgyk.ch
 msgym.ch
 msh-advisory.ch
 msh-bueren.ch
@@ -1914,6 +1911,7 @@ mstimmobilien.ch
 mstina.ch
 mstit.ch
 mstitan.ch
+mstj.ch
 mstk.ch
 mstl.ch
 mstmail.ch
@@ -1978,6 +1976,7 @@ msufyr.ch
 msug.ch
 msugs.ch
 msuite.ch
+msulc.ch
 msulmoni.ch
 msulser.ch
 msun.ch
@@ -2124,7 +2123,6 @@ mswiss-baugroup.ch
 mswiss-immo.ch
 mswiss.ch
 mswissbauag.ch
-mswissfinancegroup.ch
 mswissinvest.ch
 mswk.ch
 mswm.ch

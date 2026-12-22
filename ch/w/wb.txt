@@ -27,7 +27,6 @@ wb-dozent.ch
 wb-druckerei-willisau.ch
 wb-drumschool.ch
 wb-extra.ch
-wb-flyer.ch
 wb-forum.ch
 wb-garage.ch
 wb-gewerbe-holding.ch
@@ -570,6 +569,7 @@ wbz-cps.ch
 wbz-emmenhof.ch
 wbz-langwiesen.ch
 wbz-lenzburg.ch
+wbz-shop.ch
 wbz-zug.ch
 wbz.ch
 wbzag.ch
@@ -579,3 +579,4 @@ wbzlangwiesen.ch
 wbzlenzburg.ch
 wbzo.ch
 wbzofingen.ch
+wbzshop.ch

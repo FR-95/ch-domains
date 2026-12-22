@@ -3,6 +3,7 @@
 1-0.ch
 1-1.ch
 1-100.ch
+1-11.ch
 1-12-nein.ch
 1-12-no.ch
 1-12.ch
@@ -120,6 +121,7 @@
 1-million.ch
 1-ms.ch
 1-night.ch
+1-no.ch
 1-ok.ch
 1-one.ch
 1-operator.ch

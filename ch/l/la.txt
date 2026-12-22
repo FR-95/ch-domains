@@ -38,6 +38,7 @@ la-banda.ch
 la-bande-mecanique.ch
 la-banque.ch
 la-baracca-erlenbach.ch
+la-baracca.ch
 la-baraque.ch
 la-barbacoa.ch
 la-barberia.ch
@@ -157,6 +158,8 @@ la-bouquinerie.ch
 la-bourse-a-travail.ch
 la-bourse.ch
 la-bouse.ch
+la-boussole-associative.ch
+la-boussole-ge.ch
 la-boussole.ch
 la-boutique-de-la-porte.ch
 la-boutique-des-champs.ch
@@ -174,6 +177,7 @@ la-brenta.ch
 la-bretelle.ch
 la-brev-romontscha.ch
 la-brevine24.ch
+la-brik.ch
 la-brillaz24.ch
 la-brioche-service.ch
 la-brioche.ch
@@ -338,7 +342,6 @@ la-charpie.ch
 la-charriere.ch
 la-charrue.ch
 la-chaumaz-restaurant.ch
-la-chaumaz.ch
 la-chaumiere-geneve.ch
 la-chaumiere-neyruz.ch
 la-chaumiere.ch
@@ -659,7 +662,6 @@ la-fontana.ch
 la-fonte.ch
 la-foppa.ch
 la-forchetta.ch
-la-foret.ch
 la-forette.ch
 la-forge-catholique.ch
 la-forge-d-odal.ch
@@ -715,7 +717,6 @@ la-ghitoune.ch
 la-gioconda.ch
 la-gioia.ch
 la-giraffe.ch
-la-giungla.ch
 la-gl.ch
 la-glaciere-alpine.ch
 la-glaciere.ch
@@ -754,7 +755,6 @@ la-grappe-d-or.ch
 la-grappe.ch
 la-grenette.ch
 la-griffe-ausoni.ch
-la-griffe.ch
 la-grischa.ch
 la-grotta.ch
 la-grotte.ch
@@ -1019,8 +1019,8 @@ la-mia-storia-i-miei-diritti.ch
 la-mia-vita-con-ibd.ch
 la-mia.ch
 la-mica.ch
-la-mie-meyer.ch
 la-mie.ch
+la-mif.ch
 la-migliore-assicurazione.ch
 la-milonga-del-arrabal.ch
 la-mimosa-zuerich.ch
@@ -1591,6 +1591,7 @@ la-studios.ch
 la-suisse-a-bon-gout.ch
 la-suisse-a-du-mordant.ch
 la-suisse-aide.ch
+la-suisse-aujourdhui.ch
 la-suisse-autrement.ch
 la-suisse-de-demain.ch
 la-suisse-distille.ch
@@ -1783,6 +1784,7 @@ la-vie-bonne.ch
 la-vie-cest-maintenant.ch
 la-vie-des-formes.ch
 la-vie-des-seniors.ch
+la-vie-en-bleu.ch
 la-vie-en-photos.ch
 la-vie-en-pourpre.ch
 la-vie-en-rose-f.ch
@@ -1911,7 +1913,6 @@ laaf.ch
 laaf20ans.ch
 laaferi.ch
 laafi.ch
-laaficionada.ch
 laagam.ch
 laager-a.ch
 laager.ch
@@ -2003,7 +2004,6 @@ laaxski.ch
 laaxskischool.ch
 laaxsnowsports.ch
 laaxyoga.ch
-lab-0.ch
 lab-23.ch
 lab-24.ch
 lab-25.ch
@@ -2129,7 +2129,6 @@ lab360.ch
 lab37.ch
 lab3communication.ch
 lab3d.ch
-lab4.ch
 lab404.ch
 lab41.ch
 lab42.ch
@@ -2152,6 +2151,7 @@ lab68.ch
 lab7-coworking-lausanne.ch
 lab7.ch
 lab70.ch
+lab76.ch
 lab77.ch
 lab7x1.ch
 lab8.ch
@@ -2342,6 +2342,7 @@ labbe-bochud.ch
 labbe.ch
 labbel.ch
 labbi.ch
+labbie.ch
 labbirs.ch
 labbis.ch
 labbox.ch
@@ -2502,6 +2503,7 @@ label-pub.ch
 label-s.ch
 label-saucisse.ch
 label-shop.ch
+label-signo.ch
 label-solution.ch
 label-solutions.ch
 label-suisse.ch
@@ -2560,7 +2562,6 @@ labeldigital.ch
 labeldiscount.ch
 labeldiscounter.ch
 labeleau.ch
-labeleco-hydrogen.ch
 labeled.ch
 labeleins.ch
 labelemotion.ch
@@ -2897,7 +2898,6 @@ labforce.ch
 labforge.ch
 labforkids.ch
 labfox.ch
-labfusion.ch
 labg.ch
 labgasche.ch
 labgate.ch
@@ -2935,7 +2935,6 @@ labhbu.ch
 labherzog.ch
 labhnn.ch
 labholding.ch
-labhome.ch
 labhomeo.ch
 labhosting.ch
 labhub.ch
@@ -2950,6 +2949,7 @@ labiart.ch
 labiaschina.ch
 labibamia.ch
 labibbiadelmarketing.ch
+labibi.ch
 labibini.ch
 labible.ch
 labibleenquelquesmots.ch
@@ -2963,7 +2963,6 @@ labiche.ch
 labicheetlehibou.ch
 labici.ch
 labicicicletta.ch
-labicicletta.ch
 labicyclette.ch
 labicycletterie.ch
 labidigalylab.ch
@@ -3119,6 +3118,7 @@ labnova.ch
 labns.ch
 labo-3d.ch
 labo-antostsc.ch
+labo-appui.ch
 labo-archeozoo.ch
 labo-awd-fmp.ch
 labo-burki.ch
@@ -3262,7 +3262,6 @@ laboiteaballons.ch
 laboiteabricot.ch
 laboiteachats.ch
 laboiteadessins.ch
-laboiteafab.ch
 laboiteafromage.ch
 laboiteafromagedenat.ch
 laboiteagloutons.ch
@@ -3278,6 +3277,8 @@ laboiteaoutils.ch
 laboiteapain.ch
 laboiteapetales.ch
 laboiteapizza.ch
+laboiteaprojet.ch
+laboiteaprojets.ch
 laboiteaselfie.ch
 laboiteaskis.ch
 laboiteasucre.ch
@@ -3374,7 +3375,6 @@ labonte-pr.ch
 labonte.ch
 labontesmomo.ch
 labonumerique.ch
-labookinerie.ch
 laboor.ch
 laboora.ch
 labopaysage.ch
@@ -3385,6 +3385,7 @@ labopharm.ch
 labophoto.ch
 labopro.ch
 labopsy.ch
+laboptic.ch
 labopur.ch
 laboquarroz.ch
 laboquita.ch
@@ -3452,6 +3453,7 @@ labor-zh.ch
 labor-zuerich.ch
 labor-zugersee.ch
 labor.ch
+labor04.ch
 labor24.ch
 labor3.ch
 labor365.ch
@@ -3665,7 +3667,6 @@ laborfinn.ch
 laborfleisch.ch
 laborform.ch
 laborfotos.ch
-laborfreunde.ch
 laborfuchs.ch
 laborgemeinschaft.ch
 laborgemeinschaft1.ch
@@ -3822,6 +3823,7 @@ laboshop.ch
 labosim-markierungen.ch
 labosim.ch
 labospa.ch
+labossenaz.ch
 labossette.ch
 labostudio.ch
 labosuisse.ch
@@ -3835,6 +3837,7 @@ labotegalavizzara.ch
 labotepizzas.ch
 labotheatre.ch
 labotheka.ch
+labotiga.ch
 labotivu.ch
 labotte.ch
 labottega-delcaffe.ch
@@ -3867,6 +3870,7 @@ labottegadigandria.ch
 labottegadilallai.ch
 labottegadimario.ch
 labottegadinatale.ch
+labottegadinonnamela.ch
 labottegadiscacco.ch
 labottegadivalentina.ch
 labottegaglutenfree.ch
@@ -3941,8 +3945,10 @@ laboursedupneu.ch
 labourservice.ch
 labourtime.ch
 labourtsapi.ch
+laboussole-ge.ch
 laboussole-soutienparental.ch
 laboussole.ch
+laboussoleassociative.ch
 laboussoledelhumour.ch
 laboussoledupapa.ch
 laboussolvoyages.ch
@@ -4161,6 +4167,7 @@ labrigadeducoin.ch
 labrigadine.ch
 labrigeneve.ch
 labrigite.ch
+labrik.ch
 labrillance.ch
 labrillante.ch
 labrillaz-aivlb.ch
@@ -4176,6 +4183,7 @@ labriochedoree.ch
 labriocheorvin.ch
 labriq.ch
 labrique-art-therapie.ch
+labrique.ch
 labriquetterie.ch
 labrkb.ch
 labro.ch
@@ -4400,6 +4408,7 @@ labware.ch
 labwater.ch
 labwaterservice.ch
 labweb.ch
+labwerk.ch
 labwerx.ch
 labwissen.ch
 labwork.ch
@@ -4588,6 +4597,7 @@ lacaninegourmande.ch
 lacanoa.ch
 lacanonica.ch
 lacanonicadisanvincenti.ch
+lacanop.ch
 lacanopee-arbres.ch
 lacanopee.ch
 lacanopeecreations.ch
@@ -4775,7 +4785,6 @@ lacasagrande.ch
 lacasaislita.ch
 lacasaitaliana.ch
 lacasaitalianeuchatel.ch
-lacasalatina.ch
 lacasaliguria.ch
 lacasaloca.ch
 lacasaluzern.ch
@@ -5201,6 +5210,7 @@ lachevrotine.ch
 lachez-prise.ch
 lachfabrik.ch
 lachfang.ch
+lachfestival.ch
 lachfinance.ch
 lachgas-supply.ch
 lachgas-zahnarzt.ch
@@ -5282,7 +5292,6 @@ lachottedumusher.ch
 lachoucroute.ch
 lachouete.ch
 lachouette-crepesmomos.ch
-lachouette.ch
 lachouettebern.ch
 lachouquette.ch
 lachoya.ch
@@ -5312,7 +5321,6 @@ lachs.ch
 lachs24.ch
 lachsack.ch
 lachsberger.ch
-lachsbier.ch
 lachsboutique.ch
 lachsburger.ch
 lachschule-graubuenden.ch
@@ -5855,6 +5863,7 @@ lacompostiere.ch
 lacompra.ch
 lacompta.ch
 lacomptabilite.ch
+lacomptaduprive.ch
 lacomte.ch
 lacomtoise.ch
 lacomunitadeicristiani.ch
@@ -5898,7 +5907,7 @@ laconstructiongroup.ch
 laconsulenza.ch
 laconsulenzatre60.ch
 laconsult.ch
-laconsultante.ch
+laconsulta.ch
 laconsultation.ch
 laconsulting.ch
 lacont.ch
@@ -6133,6 +6142,7 @@ lacrew.ch
 lacrex.ch
 lacri.ch
 lacrifill.ch
+lacrimadisole.ch
 lacrimanera.ch
 lacrimera.ch
 lacrimosa.ch
@@ -6227,6 +6237,7 @@ lactasuisse.ch
 lactatecoach.ch
 lactatelollipops.ch
 lactazym.ch
+lacte.ch
 lacte2.ch
 lactea.ch
 lactease.ch
@@ -6274,6 +6285,7 @@ lacts.ch
 lactu-senior.ch
 lactu.ch
 lactudegeneve.ch
+lactudujour.ch
 lactugeneve.ch
 lactusenior.ch
 lactvu.ch
@@ -6615,6 +6627,7 @@ ladenhueter.ch
 ladenimmurifeld.ch
 ladenkette.ch
 ladenkirche.ch
+ladenkontor.ch
 ladenkonzept.ch
 ladenkonzepte.ch
 ladenlicht.ch
@@ -6684,6 +6697,7 @@ ladermanncharpente.ch
 ladernierepage.ch
 ladero.ch
 laderoboter.ch
+laderochee.ch
 laderupe.ch
 laderupeamaurice.ch
 lades.ch
@@ -6751,9 +6765,9 @@ ladgins.ch
 ladhoka.ch
 ladi-gartenbau-gmbh.ch
 ladi.ch
-ladia-chess.ch
 ladiableraine.ch
 ladiag.ch
+ladiagonale.ch
 ladiagonela.ch
 ladiala.ch
 ladico.ch
@@ -6871,6 +6885,7 @@ ladiges.ch
 ladigitalcoach.ch
 ladigitalroom.ch
 ladigue.ch
+ladiko.ch
 ladilagaah.ch
 ladilainspiriere.ch
 ladilan.ch
@@ -7104,11 +7119,13 @@ ladtscarrard.ch
 ladu.ch
 ladube.ch
 laduche.ch
+laducret.ch
 ladulaiberico.ch
 laduma.ch
 ladune.ch
 ladunedesiloe.ch
 ladung-sichern.ch
+ladung.ch
 ladungssicherung-schweiz.ch
 ladungssicherung-shop.ch
 ladungssicherung.ch
@@ -7238,7 +7255,6 @@ ladybugit.ch
 ladybumb.ch
 ladybutterfly.ch
 ladycab.ch
-ladycaine.ch
 ladycare-lingerie.ch
 ladycare.ch
 ladycat.ch
@@ -7271,6 +7287,7 @@ ladydrive.ch
 ladydriven.ch
 ladydrivers.ch
 ladyduracell.ch
+ladyenema.ch
 ladyeva.ch
 ladyevelyn.ch
 ladyfarrier.ch
@@ -7405,7 +7422,6 @@ ladyservice.ch
 ladysfashion.ch
 ladysfirst.ch
 ladysfit.ch
-ladysfitness.ch
 ladysguide.ch
 ladysgym.ch
 ladyshave.ch
@@ -7444,7 +7460,6 @@ ladyways.ch
 ladyx.ch
 ladyxena.ch
 ladyyellow.ch
-ladzodzette.ch
 lae.ch
 laeaerguet.ch
 laeb-dehei-seniorenbetreuung.ch
@@ -7707,6 +7722,7 @@ laendlerkalaender.ch
 laendlerkapelle-feinschmoecker.ch
 laendlerkompass.ch
 laendlermuisig.ch
+laendlermusik-schweiz.ch
 laendlermusik.ch
 laendlermusiktreffen.ch
 laendlernaechte.ch
@@ -7840,6 +7856,7 @@ laerchenheim.ch
 laerchenhof-ag.ch
 laerchenhof-samnaun.ch
 laerchenhof-vordemwald.ch
+laerchenhof.ch
 laerchenholz-essenz.ch
 laerchenholz-pfaehle.ch
 laerchenholz-produkte.ch
@@ -7904,6 +7921,7 @@ laermstudio.ch
 laermzh.ch
 laernkick.ch
 laeroport.ch
+laersu.ch
 laersus-garage.ch
 laerte-skincare.ch
 laerte.ch
@@ -7956,6 +7974,7 @@ laeta.ch
 laetare.ch
 laete.ch
 laeti-art-painting.ch
+laeti-et-lulu.ch
 laeti.ch
 laetibeauty.ch
 laeticeremonie.ch
@@ -8081,6 +8100,7 @@ lafabbricadelbiscotto.ch
 lafabbricadelcioccolato.ch
 lafabbricadelgusto.ch
 lafabbrichetta.ch
+lafabla.ch
 lafabrica-trun.ch
 lafabrica.ch
 lafabricasaveur.ch
@@ -8150,6 +8170,7 @@ lafalceimport.ch
 lafalem.ch
 lafalera.ch
 lafalla.ch
+lafama.ch
 lafamiglia-fluhberg.ch
 lafamiglia-kreuz.ch
 lafamiglia-shooting.ch
@@ -8263,13 +8284,13 @@ lafeekine.ch
 lafeemaison.ch
 lafeemariage-events.ch
 lafeereflexo.ch
+lafeeriedessens.ch
 lafeetricochete.ch
 lafeeviolette.ch
 lafehandmade.ch
 lafei.ch
 lafel.ch
 lafelice.ch
-lafelicite.ch
 lafem.ch
 lafemme-cosmetic.ch
 lafemme-lashes.ch
@@ -8385,6 +8406,7 @@ lafermetteadidi.ch
 lafermeture.ch
 lafermevaudoise.ch
 lafermeyverdon.ch
+lafermezermatt.ch
 laferraillage.ch
 laferrari.ch
 laferrarissima.ch
@@ -8549,6 +8571,7 @@ lafleurdutao.ch
 lafleuriste.ch
 lafleuristerie.ch
 lafleurpompette.ch
+lafleurrealestate.ch
 lafleurstudio.ch
 laflibuste.ch
 laflor-chocolate.ch
@@ -8597,6 +8620,7 @@ lafonciere-urban-development.ch
 lafonciere.ch
 lafonciere60e.ch
 lafonciereurbandevelopment.ch
+lafondadelmijo.ch
 lafondation.ch
 lafondationbewee.ch
 lafondationduchrist-roi.ch
@@ -8748,6 +8772,7 @@ lafranchisylvia.ch
 lafranchivet.ch
 lafrange-coiffure.ch
 lafrange.ch
+lafrappe.ch
 lafrasse.ch
 lafrat-moutier.ch
 lafrat-porrentruy.ch
@@ -8802,10 +8827,9 @@ lafumashop.ch
 lafume.ch
 lafumisterie.ch
 lafurca.ch
+lafurla.ch
 lafuselliere.ch
-lafusion-sccg.ch
 lafusion.ch
-lafusionsccg.ch
 lafuste.ch
 lafutura.ch
 lafybe.ch
@@ -8857,6 +8881,7 @@ lagama.ch
 lagambade.ch
 lagamelle.ch
 lagamine.ch
+lagamma.ch
 lagamme.ch
 lagammel.ch
 lagane-consulting.ch
@@ -9151,13 +9176,13 @@ lagerfund.ch
 lagerfux.ch
 lagergeld.ch
 lagergemuese.ch
+lagergeschichten.ch
 lagergestell.ch
 lagergestelle.ch
 lagergren.ch
 lagerhaeuser.ch
 lagerhaeuseraarau.ch
 lagerhalle-mieten.ch
-lagerhalle-mittelland.ch
 lagerhalle.ch
 lagerhallemieten.ch
 lagerhallen.ch
@@ -9173,7 +9198,6 @@ lagerhaus-kloten.ch
 lagerhaus-landquart.ch
 lagerhaus-langhag.ch
 lagerhaus-mattwald.ch
-lagerhaus-mittelland.ch
 lagerhaus-muehle.ch
 lagerhaus-quartier.ch
 lagerhaus-wild-ag.ch
@@ -9213,6 +9237,7 @@ lagerkerzers.ch
 lagerkiste.ch
 lagerklar.ch
 lagerklaus.ch
+lagerkoch.ch
 lagerkochbuch.ch
 lagerkompass.ch
 lagerkorb.ch
@@ -9371,6 +9396,7 @@ lagestionimmobiliere.ch
 lagetool.ch
 lageverbund.ch
 lagevrio.ch
+lagezeile.ch
 lagezentrum.ch
 lagfin.ch
 lagfln.ch
@@ -9385,7 +9411,6 @@ laggeryson.ch
 laggner.ch
 laggnerag.ch
 laggs2020.ch
-laggsbier.ch
 laggstrail.ch
 laggwhisky.ch
 lagha-auto-export.ch
@@ -9429,7 +9454,6 @@ lagipatisserie.ch
 lagiraf.ch
 lagirafe.ch
 lagirafee.ch
-lagiraffe-marketing.ch
 lagiraffemarketing.ch
 lagirandola.ch
 lagirandolatrasporti.ch
@@ -9893,6 +9917,7 @@ lagrotte.ch
 lagrotteria.ch
 lagroup.ch
 lagroupie.ch
+lagrowthentreprise.ch
 lagru.ch
 lagrue-mlc.ch
 lagrue.ch
@@ -9969,6 +9994,7 @@ lagustav.ch
 lagutta.ch
 laguz.ch
 laguzzi.ch
+lagws.ch
 lagx.ch
 lagym.ch
 lah-dior.ch
@@ -10009,6 +10035,7 @@ lahdev.ch
 lahdior.ch
 laheidi.ch
 lahelvetica.ch
+lahercules.ch
 laheutte.ch
 lahey.ch
 lahfab.ch
@@ -10154,6 +10181,7 @@ laifestory.ch
 laifli-apartments.ch
 laifli-hotel.ch
 laifli.ch
+laift.ch
 laight-therapie.ch
 laight.ch
 laightning.ch
@@ -10239,6 +10267,7 @@ lain-design.ch
 lain-gesundheitsmassagen.ch
 lain-gmbh.ch
 lain-loe.ch
+lain-no.ch
 lain.ch
 lain96.ch
 laina.ch
@@ -10384,6 +10413,7 @@ laiterie-bourrignon.ch
 laiterie-brignon.ch
 laiterie-broc.ch
 laiterie-castella.ch
+laiterie-centrale-saviese.ch
 laiterie-charmey.ch
 laiterie-chez-steffy.ch
 laiterie-corcelles.ch
@@ -10426,6 +10456,7 @@ laiteries-prayoud.ch
 laiteries-reunies-ayent.ch
 laiteries-reunies.ch
 laiteries.ch
+laiteriesdupetitdiable.ch
 laithai-scherzingen.ch
 laithwaiteswine.ch
 laitinen.ch
@@ -10477,7 +10508,6 @@ lajmi.ch
 lajn.ch
 lajna.ch
 lajo.ch
-lajoanne.ch
 lajogne.ch
 lajoie.ch
 lajoiedecourir.ch
@@ -10636,7 +10666,6 @@ lake-zug-cruise.ch
 lake.ch
 lake2lake.ch
 lake2peak.ch
-lake41.ch
 lake4fun.ch
 lake66.ch
 lake72.ch
@@ -10648,6 +10677,7 @@ lakeandalps.ch
 lakeandelove.ch
 lakeandliving.ch
 lakeandpeak.ch
+lakeandpeaks.ch
 lakeandsea.ch
 lakeandsound.ch
 lakeandsoundfestival.ch
@@ -10667,6 +10697,8 @@ lakebier.ch
 lakeboard.ch
 lakeboat.ch
 lakebook.ch
+lakeborn-it.ch
+lakeborn.ch
 lakeboy-group.ch
 lakeboy.ch
 lakeboygroup.ch
@@ -10835,6 +10867,7 @@ lakelux.ch
 lakeluzern.ch
 lakeluzernregion.ch
 lakeluzernultra.ch
+lakely.ch
 lakem.ch
 lakemaggiore.ch
 lakemap.ch
@@ -11001,7 +11034,6 @@ lakeside.ch
 lakesideadvisers.ch
 lakesideag.ch
 lakesideai.ch
-lakesidealgos.ch
 lakesideapartment.ch
 lakesideapartments.ch
 lakesideapp.ch
@@ -11037,7 +11069,6 @@ lakesidegallery.ch
 lakesidegames.ch
 lakesidegarage.ch
 lakesidegroup.ch
-lakesidegym-biel.ch
 lakesidegym.ch
 lakesidegyn.ch
 lakesideharmony.ch
@@ -11170,7 +11201,6 @@ lakeviewinvestments.ch
 lakeviewlocarno.ch
 lakeviewproperties.ch
 lakeviewproperty.ch
-lakeviewrelocation.ch
 lakeviews.ch
 lakeviewticino.ch
 lakeviewtours.ch
@@ -11359,6 +11389,7 @@ laladogandco.ch
 laladom.ch
 lalaelegance.ch
 lalaerre.ch
+lalaevents.ch
 lalafamily.ch
 lalafane.ch
 lalafo.ch
@@ -11436,6 +11467,7 @@ lalaweb.ch
 lalayoga.ch
 lalazuri.ch
 lalbanique.ch
+lalbeauty.ch
 lalberodelleidee.ch
 lalberodigiada.ch
 lalberodimomo.ch
@@ -11636,6 +11668,7 @@ lallumee.ch
 lally.ch
 lalm.ch
 lalo.ch
+lalo4118.ch
 laloba-hairstylist.ch
 laloba-naturwerkstatt.ch
 laloba.ch
@@ -11713,6 +11746,7 @@ laltrastoria.ch
 laltravel.ch
 laltro.ch
 laltropanino.ch
+laltropaninobelli.ch
 laltrotestamento.ch
 laltv.ch
 lalu-2027.ch
@@ -12015,6 +12049,7 @@ lamaisondeschampions.ch
 lamaisondeschats.ch
 lamaisondeschefs.ch
 lamaisondeschiens.ch
+lamaisondescontes.ch
 lamaisondescopains.ch
 lamaisondesdirigeants.ch
 lamaisondesdoudous.ch
@@ -12114,6 +12149,7 @@ lamaisongeneve.ch
 lamaisongourmande.ch
 lamaisonhantee.ch
 lamaisonlavaux.ch
+lamaisonmaida.ch
 lamaisonmichel.ch
 lamaisonmontecarlo.ch
 lamaisonnature.ch
@@ -12169,6 +12205,7 @@ lamaladiemeguerit.ch
 lamaladierecentre.ch
 lamalagahla.ch
 lamalam.ch
+lamalama.ch
 lamaland.ch
 lamalapp.ch
 lamalcompare.ch
@@ -12251,6 +12288,7 @@ lamappa.ch
 lamaproductions.ch
 lamaquette.ch
 lamaquettedeanthony.ch
+lamar-kaffeepads.ch
 lamar-sa.ch
 lamar.ch
 lamara-yes.ch
@@ -12443,7 +12481,6 @@ lambda6.ch
 lambdacapital.ch
 lambdachur.ch
 lambdaconsult.ch
-lambdacorp.ch
 lambdacredit.ch
 lambdadata.ch
 lambdadigital.ch
@@ -12981,13 +13018,13 @@ lamie.ch
 lamiedepain.ch
 lamiedoree.ch
 lamiedubois.ch
-lamiefavre.ch
 lamiel.ch
 lamienne.ch
 lamiere.ch
 lamiesage.ch
 lamietsesamis.ch
 lamiette.ch
+lamif.ch
 lamifa.ch
 lamifit.ch
 lamifix.ch
@@ -13086,7 +13123,6 @@ lamira-zuerich.ch
 lamira.ch
 lamirada.ch
 lamiradakurier.ch
-lamirage.ch
 lamiramonte.ch
 lamirar.ch
 lamire.ch
@@ -13195,7 +13231,6 @@ lamoda.ch
 lamode-coiffeur.ch
 lamode.ch
 lamodeendessous.ch
-lamodeuse.ch
 lamodula.ch
 lamoeart.ch
 lamofightsport.ch
@@ -13204,7 +13239,6 @@ lamoi.ch
 lamoissondunreve.ch
 lamoka.ch
 lamokabottega.ch
-lamoleculedelavie.ch
 lamolesta.ch
 lamolex.ch
 lamoli.ch
@@ -13218,6 +13252,7 @@ lamon.ch
 lamonada.ch
 lamonade.ch
 lamonarca.ch
+lamonayoga.ch
 lamoncellerie.ch
 lamonda.ch
 lamonda3.ch
@@ -13249,6 +13284,7 @@ lamontre.ch
 lamoon-thaimassage.ch
 lamoonthairestaurant.ch
 lamora.ch
+lamoraglamour.ch
 lamoraphotography.ch
 lamorat.ch
 lamore.ch
@@ -13340,6 +13376,7 @@ lamparts.ch
 lampas.ch
 lampastic.ch
 lampconcept.ch
+lampdawn.ch
 lampdock.ch
 lampe-de-poche.ch
 lampe-fieber-deitingen.ch
@@ -13486,6 +13523,7 @@ lampert-weine.ch
 lampert-wohnhandwerk.ch
 lampert-zuckschwert.ch
 lampert.ch
+lampertcigars.ch
 lampertdebosset.ch
 lampertimmobilien.ch
 lampertinternational.ch
@@ -13866,6 +13904,7 @@ lancelot-fiduciaire.ch
 lancelot-finance.ch
 lancelot.ch
 lancelotburwell.ch
+lancelotradovic.ch
 lancely.ch
 lanceo.ch
 lanceolata.ch
@@ -13942,6 +13981,7 @@ lancya.ch
 lancyaccueille.ch
 lancycentre.ch
 lancyclopede.ch
+lancycommerces.ch
 lancyenete.ch
 lancyfc.ch
 lancylingo.ch
@@ -14611,6 +14651,7 @@ landhotel.ch
 landhotelalpenblick.ch
 landhotels.ch
 landhouse.ch
+landhus-aesch.ch
 landhus-allschwil.ch
 landhus-almens.ch
 landhus-apotheke.ch
@@ -14618,6 +14659,7 @@ landhus-bikeshop.ch
 landhus-gansingen.ch
 landhus-zuerich.ch
 landhus.ch
+landhusgarage.ch
 landhuszuerich.ch
 landhuus-frauenkirch.ch
 landhuus-jenaz.ch
@@ -15028,6 +15070,8 @@ landkraft.ch
 landkueche.ch
 landkunst.ch
 landkurier.ch
+landkurs-be.ch
+landkurs-sz.ch
 landkurs-zh.ch
 landl-advisory.ch
 landl.ch
@@ -15036,6 +15080,7 @@ landlady.ch
 landlaebe.ch
 landlauf-rodersdorf.ch
 landlead.ch
+landleaks.ch
 landleben-teufen.ch
 landleben.ch
 landledger.ch
@@ -15195,6 +15240,7 @@ landolt-electronic.ch
 landolt-elektronik.ch
 landolt-engineering.ch
 landolt-fdp.ch
+landolt-finanzen.ch
 landolt-foods.ch
 landolt-garten.ch
 landolt-gartenbau.ch
@@ -15221,6 +15267,7 @@ landolt-meier.ch
 landolt-pfister.ch
 landolt-pm.ch
 landolt-rdn.ch
+landolt-rechtsanwaelte.ch
 landolt-rh.ch
 landolt-schreinerei.ch
 landolt-services.ch
@@ -15239,6 +15286,7 @@ landoltcup.ch
 landoltdruck.ch
 landoltetcie.ch
 landoltfamily.ch
+landoltfinanzen.ch
 landoltgarten.ch
 landoltgruppe.ch
 landoltgyn.ch
@@ -15707,7 +15755,6 @@ landwertschweiz.ch
 landwertsteuer.ch
 landwirkstatt.ch
 landwirt-buch.ch
-landwirt-direkt.ch
 landwirt-gmbh.ch
 landwirt-lernen.ch
 landwirt-media.ch
@@ -15716,7 +15763,6 @@ landwirt-schafft-leben.ch
 landwirt-shop.ch
 landwirt.ch
 landwirtagrarmedien.ch
-landwirtdirekt.ch
 landwirte.ch
 landwirteberatung.ch
 landwirtin.ch
@@ -15770,9 +15816,6 @@ landwirtschaftsdrohne.ch
 landwirtschaftsfahrzeuge.ch
 landwirtschaftsgemeinschaft.ch
 landwirtschaftsgeraete.ch
-landwirtschaftsgruppe-stgallen.ch
-landwirtschaftsgruppe-toggenburg.ch
-landwirtschaftsgruppe.ch
 landwirtschaftskalender.ch
 landwirtschaftsmarkt.ch
 landwirtschaftsmaschinen.ch
@@ -15813,6 +15856,7 @@ landytech.ch
 landzahnarzt-appenzell.ch
 landzahnarzt.ch
 landzeit.ch
+landzeitung.ch
 landzeitungen.ch
 landzinshaus.ch
 landzunft-regensdorf.ch
@@ -15936,6 +15980,7 @@ lang-lebe-die-revolution.ch
 lang-lebig.ch
 lang-lit.ch
 lang-mail.ch
+lang-metamorphosen.ch
 lang-modellbau.ch
 lang-multimedia.ch
 lang-online.ch
@@ -15980,6 +16025,7 @@ langacker.ch
 langackergarage.ch
 langackerhof.ch
 langaecher.ch
+langaecker-wettingen.ch
 langag.ch
 langage-inclusif.ch
 langage-simplifie.ch
@@ -16011,6 +16057,7 @@ langbau.ch
 langbauer.ch
 langbehn.ch
 langbein.ch
+langben.ch
 langberatung.ch
 langberger.ch
 langbogenturnier.ch
@@ -16260,6 +16307,7 @@ langfilms.ch
 langfinger.ch
 langford.ch
 langfordpartnersgroup.ch
+langframes.ch
 langfred.ch
 langfrist.ch
 langfristige.ch
@@ -16272,6 +16320,7 @@ langgasse-baar.ch
 langgasse.ch
 langgasse41-43.ch
 langgasse71.ch
+langgasse75a.ch
 langgrowth.ch
 langgrowthadvisory.ch
 langgruet99.ch
@@ -16318,6 +16367,7 @@ langhi.ch
 langhoff.ch
 langhoffs.ch
 langholdings.ch
+langholz.ch
 langholzer.ch
 langhorn.ch
 langhorst.ch
@@ -16888,7 +16938,6 @@ langwies.ch
 langwilig.ch
 langwilli.ch
 langwillig.ch
-langwish.ch
 langwitch.ch
 langwolle.ch
 langwood.ch
@@ -16981,6 +17030,7 @@ laniche.ch
 lanicheandco.ch
 lanichecreative.ch
 lanicherebelle.ch
+lanico.ch
 lanidainteriors.ch
 lanidigitaldesign.ch
 lanie.ch
@@ -17285,6 +17335,7 @@ lanthania-praxis.ch
 lanthanoide.ch
 lanthar.ch
 lanthe.ch
+lanthemann-interactive.ch
 lanthemann.ch
 lanthimmo.ch
 lanthion.ch
@@ -17326,6 +17377,7 @@ lantredeuxposte.ch
 lantredugeek.ch
 lantrepotes.ch
 lantretemps.ch
+lantrodelleninfe.ch
 lants.ch
 lantsch-lenz.ch
 lantsch-lenz24.ch
@@ -17461,6 +17513,7 @@ lanzarchitekten.ch
 lanzaro.ch
 lanzarocco.ch
 lanzarogroup.ch
+lanzarone.ch
 lanzarote-finca.ch
 lanzarote-investments.ch
 lanzarote-villa.ch
@@ -17513,6 +17566,7 @@ lanzilotto-avocate.ch
 lanzilotto.ch
 lanzimmobilien.ch
 lanzindustries.ch
+lanzinet.ch
 lanzinger.ch
 lanzino.ch
 lanzio.ch
@@ -17869,6 +17923,7 @@ lapenisolapuls5.ch
 lapenna.ch
 lapenseesauvage.ch
 lapenseevivante.ch
+lapensine.ch
 lapension.ch
 lapensiondemorgins.ch
 lapenultima.ch
@@ -18033,7 +18088,6 @@ lapetiteepicerie.ch
 lapetiteescale.ch
 lapetitefabrique.ch
 lapetitefabriqueamiel.ch
-lapetitefaim.ch
 lapetitefee.ch
 lapetitefeeblanche.ch
 lapetiteferme.ch
@@ -18042,6 +18096,7 @@ lapetiteflammedecaro.ch
 lapetitefleureuse.ch
 lapetitefleuriste.ch
 lapetitefolie.ch
+lapetitefourmi.ch
 lapetitefrance.ch
 lapetitegare.ch
 lapetitegastronomieduliondor.ch
@@ -18058,6 +18113,7 @@ lapetiteligniere.ch
 lapetitemaison.ch
 lapetitemaisondanslimprimerie.ch
 lapetitemaisondelabeaute.ch
+lapetitemaisondessens.ch
 lapetitemaisonnee.ch
 lapetitemanufacture.ch
 lapetitemenagere.ch
@@ -18078,6 +18134,7 @@ lapetiterochette.ch
 lapetitesorciere.ch
 lapetitesouris.ch
 lapetitetable.ch
+lapetitetour.ch
 lapetitetribu.ch
 lapetitetroupe.ch
 lapetitetroupe2.ch
@@ -18116,6 +18173,7 @@ laphroaig-whisky.ch
 laphroaig.ch
 laphroaigwhisky.ch
 laphysio.ch
+lapia.ch
 lapiada.ch
 lapiadina.ch
 lapiadineria.ch
@@ -18182,6 +18240,7 @@ lapila.ch
 lapilanders.ch
 lapile.ch
 lapilla.ch
+lapilot.ch
 lapimachines.ch
 lapimpiniere.ch
 lapimprenelle.ch
@@ -18279,7 +18338,6 @@ lapivette.ch
 lapivoinerie.ch
 lapix.ch
 lapizza.ch
-lapizzadeigiganti.ch
 lapizzadenico.ch
 lapizzchezmanu.ch
 lapizzeria.ch
@@ -18296,6 +18354,7 @@ laplace.ch
 laplacebleue.ch
 laplaceboheme.ch
 laplacechancy.ch
+laplacedandreia.ch
 laplacedesricochets.ch
 laplacedestendances.ch
 laplacedumarche.ch
@@ -18472,6 +18531,7 @@ lapostezinal.ch
 lapostrophe.ch
 lapotagere.ch
 lapoterie.ch
+lapothek.ch
 lapothicaire.ch
 lapotiniere-bulle.ch
 lapotiniere.ch
@@ -18542,6 +18602,7 @@ lappland-individuell-bosshard.ch
 lappland-shop.ch
 lappland.ch
 lapplanddream.ch
+lapplandferien.ch
 lapplandshop.ch
 lapplandsoul.ch
 lapplandspass.ch
@@ -18666,6 +18727,7 @@ lapsuslinguae.ch
 lapsychiatrie.ch
 lapsychocorporelle.ch
 lapsychologie.ch
+lapsychologueetlesportif.ch
 laptech.ch
 laptev.ch
 lapteva.ch
@@ -18677,7 +18739,6 @@ laptitebulle.ch
 laptitecave.ch
 laptiteecole.ch
 laptitefabrique.ch
-laptitefaim.ch
 laptitelili.ch
 laptitepoubelleverte.ch
 laptiterencontre.ch
@@ -18692,7 +18753,6 @@ laptop-akkus.ch
 laptop-doktor.ch
 laptop-fuer-behoerden.ch
 laptop-fuer-schulen.ch
-laptop-kauf.ch
 laptop-kaufen.ch
 laptop-kuechentisch.ch
 laptop-paradies.ch
@@ -18709,7 +18769,6 @@ laptop-store.ch
 laptop-support.ch
 laptop-tasche.ch
 laptop-taschen.ch
-laptop-zu-kaufen.ch
 laptop.ch
 laptop4you.ch
 laptopakku.ch
@@ -18753,8 +18812,8 @@ lapuceverte.ch
 lapuerta-geneve.ch
 lapuerta-nettoyage.ch
 lapuerta.ch
+lapuertadelsol.ch
 lapule.ch
-lapulovce.ch
 lapulpe.ch
 lapumera.ch
 lapuna.ch
@@ -18832,6 +18891,7 @@ lara-berwert.ch
 lara-betreuung.ch
 lara-bodin.ch
 lara-body.ch
+lara-caramalho.ch
 lara-cash.ch
 lara-coaching.ch
 lara-coiffeur.ch
@@ -18862,6 +18922,7 @@ lara-melissa.ch
 lara-michel.ch
 lara-niethammer.ch
 lara-odermatt.ch
+lara-racing.ch
 lara-rime.ch
 lara-schindler.ch
 lara-seminara.ch
@@ -18886,7 +18947,6 @@ laraballerini.ch
 larabardot.ch
 larabaumann.ch
 larabeauty.ch
-larabeck.ch
 larabee.ch
 larabereuter.ch
 larabern.ch
@@ -18905,6 +18965,7 @@ laraboschung.ch
 larabulla.ch
 laracapelli.ch
 laracaplazi.ch
+laracaramalho.ch
 laracarbone.ch
 laracarina.ch
 laracash.ch
@@ -18941,6 +19002,7 @@ laraeichenberger.ch
 laraesk.ch
 laraetcharles.ch
 laraetelio.ch
+laraetseb.ch
 larafabian.ch
 larafaeh.ch
 larafashion.ch
@@ -19027,6 +19089,7 @@ laramodolo.ch
 laramon.ch
 larampe.ch
 laramu.ch
+laramueller.ch
 laramuge.ch
 larana.ch
 laranaa.ch
@@ -19066,7 +19129,6 @@ laras.ch
 larasamaha.ch
 larasan.ch
 larasara.ch
-larasart.ch
 larascakery.ch
 laraschaffner.ch
 laraschai.ch
@@ -19502,6 +19564,7 @@ larhu.ch
 larhue.ch
 lari-aloeshop.ch
 lari.ch
+laria.ch
 lariana.ch
 lariante-restaurant.ch
 lariante.ch
@@ -19574,6 +19637,7 @@ larippe24.ch
 larippeeole.ch
 lariquezaglobal.ch
 laris.ch
+larisa.ch
 larisacosmetic.ch
 larisafari.ch
 larisaklein.ch
@@ -19756,6 +19820,8 @@ larkitekte.ch
 larkiva.ch
 larkleisurehomes.ch
 larko.ch
+larkon.ch
+larkonrobotics.ch
 larkspire.ch
 larkspirelaw.ch
 larkspur.ch
@@ -19770,7 +19836,6 @@ larmailli.ch
 larmann.ch
 larmateur.ch
 larme.ch
-larmedia.ch
 larmes.ch
 larmesdedragons.ch
 larmesdepanthere.ch
@@ -19779,7 +19844,6 @@ larmoiredebebe.ch
 larmoireenchantee.ch
 larmor.ch
 larmurerie.ch
-larn.ch
 larnacacatrescue.ch
 larnags.ch
 larnaka.ch
@@ -19838,6 +19902,7 @@ laromagnola.ch
 laromaine.ch
 laromana.ch
 laromande.ch
+laromandedespacesverts.ch
 laromandie.ch
 laromanee.ch
 laromani.ch
@@ -19846,6 +19911,7 @@ laromanza.ch
 laromasuisse.ch
 laromat.ch
 larome.ch
+laromecafe.ch
 laron.ch
 larona.ch
 laronde.ch
@@ -19856,7 +19922,6 @@ larondeverte.ch
 laronflante.ch
 laronia.ch
 laronny.ch
-larono.ch
 laroo.ch
 laroose.ch
 laroox.ch
@@ -19871,7 +19936,6 @@ larosaimmobiliare.ch
 larosaire.ch
 larosairestudios.ch
 larosalie.ch
-larosamarket.ch
 larosapizza.ch
 larosasenzaspine.ch
 larosaskin.ch
@@ -19920,6 +19984,7 @@ larotonda-jonen.ch
 larotonda.ch
 larotondadelfestival.ch
 larotonde.ch
+larou.ch
 laroue-conseil.ch
 laroue.ch
 larouedelachanson.ch
@@ -20006,6 +20071,7 @@ larrosaedilizie.ch
 larrosee.ch
 larrosoir.ch
 larrosticino.ch
+larrut.ch
 larry-orchestra.ch
 larry.ch
 larryanddaisy.ch
@@ -20068,6 +20134,7 @@ larsaeschlimann.ch
 larsag.ch
 larsallemann.ch
 larsallenbach.ch
+larsarni.ch
 larsbadertscher.ch
 larsbau.ch
 larsbomueller.ch
@@ -20122,7 +20189,6 @@ larshenning.ch
 larshenschel.ch
 larsherren.ch
 larsherzog.ch
-larshoffmann.ch
 larshostettler.ch
 larshug.ch
 larshypnosis.ch
@@ -20137,6 +20203,7 @@ larsjundt.ch
 larsjutzeler.ch
 larskaiser.ch
 larskamber.ch
+larskeller-sailing.ch
 larskessler.ch
 larskindlimann.ch
 larsklingenberg.ch
@@ -20185,6 +20252,7 @@ larsrechsteiner.ch
 larsreimann.ch
 larsreinmann.ch
 larsroesti.ch
+larsrohr.ch
 larsrutschmann.ch
 larss4photoart.ch
 larssahli.ch
@@ -20220,6 +20288,7 @@ larswinkler.ch
 larswittwer.ch
 larswr.ch
 larswyss.ch
+larsyanis.ch
 larszander.ch
 larszauberer.ch
 larszberg.ch
@@ -20283,6 +20352,7 @@ lartdusoi.ch
 lartdusourcil.ch
 lartdutapis.ch
 lartdutemps.ch
+lartdutirage.ch
 lartduvin.ch
 larteaparte.ch
 lartebernardini.ch
@@ -20551,6 +20621,7 @@ lasalle-lausanne.ch
 lasalle-restaurant.ch
 lasalle.ch
 lasalle26.ch
+lasallebillard.ch
 lasalleblanche-fournier.ch
 lasalleblanche.ch
 lasalledebain.ch
@@ -20584,6 +20655,7 @@ lasanta.ch
 lasantasete.ch
 lasante-suisse.ch
 lasante.ch
+lasanteaucentre.ch
 lasanteaunaturel.ch
 lasantechampagne.ch
 lasantecommencedanslintestin.ch
@@ -20642,6 +20714,7 @@ lasaveurdumonde.ch
 lasavonnerie.ch
 lasavonneriedenyons.ch
 lasavonnerieduverger.ch
+lasavonneriesatignote.ch
 lasavonnette.ch
 lasaya.ch
 lasbagordas.ch
@@ -20755,7 +20828,6 @@ lasecurite.ch
 lasegretariavolante.ch
 laseiche.ch
 laseilo.ch
-laseizure.ch
 lasek.ch
 laseklasik.ch
 laselection.ch
@@ -20875,6 +20947,7 @@ laser-gravur-schweiz.ch
 laser-gravur.ch
 laser-gravuren.ch
 laser-gravurshop.ch
+laser-grischun.ch
 laser-haar-entfernung.ch
 laser-haarentfernung-basel.ch
 laser-haarentfernung-bern.ch
@@ -20978,7 +21051,6 @@ laser-stencil.ch
 laser-stgallen.ch
 laser-stop-tabac.ch
 laser-store24.ch
-laser-studio-stgallen.ch
 laser-studio.ch
 laser-suisse.ch
 laser-surgery.ch
@@ -21019,7 +21091,6 @@ laser-zahnarzt.ch
 laser-zahni.ch
 laser-zahnmedizin-luzern.ch
 laser-zentralschweiz.ch
-laser-zentrum-stgallen.ch
 laser-zentrum.ch
 laser-zuerich.ch
 laser.ch
@@ -21200,6 +21271,7 @@ laserepilationbasel.ch
 laserepilationgeneve.ch
 laseresthetic.ch
 laseresthetics.ch
+laserex.ch
 laserexpert.ch
 laserexpress.ch
 lasereyesurgery.ch
@@ -21483,7 +21555,6 @@ laserre89.ch
 laserrein.ch
 laserreinigung-basel.ch
 laserreinigung-schulung.ch
-laserreinigung-zuerich.ch
 laserreinigung-zurich.ch
 laserreinigung.ch
 laserreinigungschweiz.ch
@@ -21495,7 +21566,6 @@ laserrhinoplastik.ch
 laserrobotarm.ch
 laserroboter.ch
 laserrohlinge.ch
-laserrurerie.ch
 lasers.ch
 lasersachverstaendiger.ch
 lasersafety.ch
@@ -21530,7 +21600,6 @@ laserschnitte.ch
 laserschreiben.ch
 laserschrift.ch
 laserschule.ch
-laserschutz-folien.ch
 laserschutz.ch
 laserschutzbeauftragte-schweiz.ch
 laserschutzbeauftragte.ch
@@ -21655,6 +21724,7 @@ lasertv.ch
 lasertvshop.ch
 laserunikat.ch
 laserunikate.ch
+laserup.ch
 laservalais.ch
 laservenenpraxis.ch
 laserver.ch
@@ -21670,6 +21740,7 @@ laservorm.ch
 laserwall.ch
 laserwar.ch
 laserwas.ch
+laserweeder.ch
 laserweiterbildung.ch
 laserwelding.ch
 laserwelt-spa.ch
@@ -21768,12 +21839,14 @@ lashbloom.ch
 lashblossom.ch
 lashboutique.ch
 lashboxla.ch
+lashbrow.ch
 lashbrowboutique.ch
 lashbrowsclub.ch
 lashbrowstudio.ch
 lashchallenge.ch
 lashcheriebeautybylola.ch
 lashclinic-luzern.ch
+lashclub.ch
 lashcode.ch
 lashcontest.ch
 lashcouture.ch
@@ -21803,6 +21876,7 @@ lashesandmore.ch
 lashesandnails.ch
 lashesandnailsbykatharina.ch
 lashesbya.ch
+lashesbycc.ch
 lashesbyeli.ch
 lashesbyfabienne.ch
 lashesbyflora.ch
@@ -21821,7 +21895,6 @@ lashexpert.ch
 lashextend.ch
 lashextension.ch
 lashextensions.ch
-lashezurich.ch
 lashfee.ch
 lashflash.ch
 lashgala.ch
@@ -22355,6 +22428,7 @@ lastenflug.ch
 lastenheber.ch
 lastenklinke.ch
 lastenlift.ch
+lastenrad.ch
 lastenradkoenig.ch
 lastenradkollektiv.ch
 lastenradtest.ch
@@ -22688,12 +22762,14 @@ lasuisseaide.ch
 lasuisseamoto.ch
 lasuisseatable.ch
 lasuisseaucoeur.ch
+lasuisseaujourdhui.ch
 lasuisseauxfourneaux.ch
 lasuisseberatung.ch
 lasuissebouge.ch
 lasuissecanapes.ch
 lasuissecuisine.ch
 lasuissededemain.ch
+lasuisseenactions.ch
 lasuisseenfamille.ch
 lasuisseenforme.ch
 lasuisseenmoto.ch
@@ -22871,6 +22947,7 @@ latanieres.ch
 latanne.ch
 latansa.ch
 latanzio.ch
+latapaella.ch
 latapie.ch
 lataproom.ch
 lataqueria.ch
@@ -22925,6 +23002,7 @@ latchaux.ch
 latchaux24.ch
 latchauxkebab.ch
 latchauxtex.ch
+latchbox.ch
 latchme.ch
 latco.ch
 latconsulting.ch
@@ -23079,7 +23157,6 @@ lateliercrochet.ch
 latelierdadeline.ch
 latelierdalizee.ch
 latelierdamaya.ch
-latelierdanae.ch
 latelierdandrea.ch
 latelierdanita.ch
 latelierdanna.ch
@@ -23117,6 +23194,7 @@ latelierdelimage.ch
 latelierdelimprimeur.ch
 latelierdelou.ch
 latelierdemary.ch
+latelierdemicaela.ch
 latelierdemireille.ch
 latelierdemonpere.ch
 latelierdemontage.ch
@@ -23127,7 +23205,6 @@ latelierdenhaut.ch
 latelierdenolwenn.ch
 latelierdepat.ch
 latelierdepipa.ch
-latelierdesandra.ch
 latelierdesarah.ch
 latelierdesarchitectes.ch
 latelierdeschefs.ch
@@ -23318,6 +23395,7 @@ latenz.ch
 latenzangst.ch
 latenzstoerung.ch
 lateo.ch
+lateok.ch
 latepay.ch
 latepayment.ch
 later.ch
@@ -23336,6 +23414,7 @@ lateranga.ch
 lateranus.ch
 laterapia.ch
 lateration.ch
+lateris.ch
 laterizio.ch
 laterlife.ch
 laterlite.ch
@@ -23376,6 +23455,7 @@ laterranostra.ch
 laterrassa-scuol.ch
 laterrassa.ch
 laterrasse-gryon.ch
+laterrasse-leukerbad.ch
 laterrasse-restaurant.ch
 laterrasse.ch
 laterrasseblonde.ch
@@ -23710,8 +23790,6 @@ latitude41.ch
 latitude46.ch
 latitude46nord.ch
 latitude47.ch
-latitudebilingual.ch
-latitudebilingualeducation.ch
 latitudechampery.ch
 latitudechat.ch
 latitudedurable.ch
@@ -24000,7 +24078,6 @@ lattesso.ch
 lattestories.ch
 lattesvizzero.ch
 latthe.ch
-latti.ch
 lattice.ch
 latticelab.ch
 lattich.ch
@@ -24017,7 +24094,6 @@ lattitude.ch
 lattitudechat.ch
 lattitudenord.ch
 lattiz.ch
-lattli.ch
 lattmann-ag.ch
 lattmann-elgg.ch
 lattmann.ch
@@ -24112,6 +24188,7 @@ latzoumazchalet.ch
 latzoumazholidays.ch
 latzoumazlodge.ch
 latzoumazretreat.ch
+latzoumazski.ch
 latzoumazvacances.ch
 lau-ag.ch
 lau-creation.ch
@@ -24833,6 +24910,7 @@ lauftreffwalenstadt.ch
 lauftrek.ch
 lauftrophy.ch
 laufts.ch
+lauftscho.ch
 lauftwas.ch
 laufurlaub.ch
 laufvideoanalyse.ch
@@ -24924,6 +25002,7 @@ launch-diagnose.ch
 launch-europe.ch
 launch-iq.ch
 launch-mepha.ch
+launch-shop.ch
 launch-site.ch
 launch-startup.ch
 launch.ch
@@ -24964,6 +25043,7 @@ launchpadwebsites.ch
 launchr.ch
 launchradar.ch
 launchready.ch
+launchshop.ch
 launchspace-altstetten.ch
 launchsuisse.ch
 launchswiss.ch
@@ -24993,6 +25073,7 @@ laundry-robotics.ch
 laundry.ch
 laundry2go.ch
 laundry4you.ch
+laundryacademy.ch
 laundrybag.ch
 laundrybox.ch
 laundrybutler.ch
@@ -25209,7 +25290,6 @@ laura-vocals.ch
 laura-wherlock.ch
 laura-wittmann.ch
 laura-yoga.ch
-laura-zurich.ch
 laura.ch
 lauraaa.ch
 lauraabplanalp.ch
@@ -25460,6 +25540,7 @@ lauranowak.ch
 lauranowka.ch
 lauranussbaum.ch
 lauranussbaumer.ch
+lauraochoa.ch
 lauraoesch.ch
 lauraoliveira.ch
 lauraolivia-yogaherba.ch
@@ -25602,11 +25683,11 @@ lauraundfaebe.ch
 lauraundflo.ch
 lauraundflori.ch
 lauraundflorian.ch
-lauraundjoel.ch
 lauraundkids.ch
 lauraundleon.ch
 lauraundmarlon.ch
 lauraundsebi.ch
+lauraundyves.ch
 lauravalkovsky.ch
 lauraveda.ch
 lauravee.ch
@@ -25655,6 +25736,7 @@ laurea-massagen.ch
 laurea.ch
 laureade.ch
 laureado.ch
+laureadomicile.ch
 laureafashion.ch
 laureagmbh.ch
 laureandco.ch
@@ -25708,9 +25790,11 @@ laureline.ch
 laurelinescherler.ch
 laurelis.ch
 laurell.ch
+laurellepoggio.ch
 laurels.ch
 laurelstudio.ch
 laurelyne.ch
+lauremarcos.ch
 lauremarville.ch
 lauremichel.ch
 lauremy.ch
@@ -25752,6 +25836,7 @@ laurencecreations.ch
 laurencecretegny.ch
 laurencecurty.ch
 laurencedelley.ch
+laurencedelleyphotographies.ch
 laurencedepreux.ch
 laurencefankhauser.ch
 laurencefonjallaz.ch
@@ -26020,7 +26105,6 @@ lauriane-lumia.ch
 lauriane.ch
 laurianegasser.ch
 laurianegay-osteopathe.ch
-laurianeguichard.ch
 lauriannebas.ch
 laurianneetalexis.ch
 lauriannegasser.ch
@@ -26082,6 +26166,7 @@ laurinbutzerin.ch
 laurine-art.ch
 laurine-arts.ch
 laurine-roos.ch
+laurine-skating.ch
 laurine.ch
 laurinedejussel.ch
 laurineggimann.ch
@@ -26114,6 +26199,7 @@ laurinschwander.ch
 laurinschwitter.ch
 laurinseeholzer.ch
 laurinswoodstudio.ch
+laurinvalerian.ch
 laurinwinter.ch
 laurinwolf.ch
 laurinzoellig.ch
@@ -26173,6 +26259,7 @@ laus-freie-zone.ch
 laus-stop.ch
 laus.ch
 lausa.ch
+lausactu.ch
 lausadent.ch
 lausan.ch
 lausane.ch
@@ -26243,6 +26330,7 @@ lausanne-gare10.ch
 lausanne-geneva.ch
 lausanne-geothermie.ch
 lausanne-gestalt.ch
+lausanne-go.ch
 lausanne-grand-slam-judo.ch
 lausanne-guesthouse.ch
 lausanne-gyneco.ch
@@ -26341,6 +26429,7 @@ lausanne-sports.ch
 lausanne-studentvillage.ch
 lausanne-sur-mer.ch
 lausanne-tatortreinigung.ch
+lausanne-taxi.ch
 lausanne-theatre.ch
 lausanne-tms.ch
 lausanne-tourisme.ch
@@ -26486,6 +26575,7 @@ lausannemassage.ch
 lausannemassages.ch
 lausannemediterranee.ch
 lausannemediterranees.ch
+lausannemoudon.ch
 lausannemusees.ch
 lausannemuseum.ch
 lausannenatation.ch
@@ -26560,7 +26650,6 @@ lausannevbc.ch
 lausannevibes.ch
 lausanneville.ch
 lausannevision.ch
-lausannevocalinstitute.ch
 lausannewalkingtours.ch
 lausannewatches.ch
 lausannewave.ch
@@ -26627,6 +26716,7 @@ lausnerwaldchuez.ch
 lausona.ch
 lausound.ch
 lausoundmusic.ch
+lausperennis.ch
 lausplenafoundation.ch
 lausstop.ch
 laustante.ch
@@ -26774,6 +26864,7 @@ lautsprechervermietung.ch
 lautstark-tv.ch
 lautstark.ch
 lautstarkesleben.ch
+lautstarkmedia.ch
 lautstarktv.ch
 lautstoff.ch
 lautto.ch
@@ -27166,6 +27257,7 @@ lavauxfoodhome.ch
 lavauxgestion.ch
 lavauxguides.ch
 lavauxlab.ch
+lavauxlabs.ch
 lavauxladiesopen.ch
 lavauxlodge.ch
 lavauxmusicprod.ch
@@ -27215,6 +27307,7 @@ lavazza-ost.ch
 lavazza-point.ch
 lavazza-schweiz.ch
 lavazza-shop.ch
+lavazza-store.ch
 lavazza-svizzera.ch
 lavazza-vertretung.ch
 lavazza-zuerich.ch
@@ -27369,8 +27462,6 @@ lavenzia.ch
 laveo.ch
 lavepur.ch
 laver.ch
-lavera-kebap.ch
-lavera-pizza.ch
 lavera.ch
 laverana-naturkosmetik.ch
 laveranda-plv.ch
@@ -27533,6 +27624,7 @@ lavie-matzingen.ch
 lavie-moebel.ch
 lavie-physio.ch
 lavie-restaurant.ch
+lavie-textiles.ch
 lavie.ch
 lavie46.ch
 lavieabondante.ch
@@ -27905,8 +27997,6 @@ lavoixducoeur.ch
 lavoixducorps.ch
 lavoixdumassage.ch
 lavola.ch
-lavoleusedeprenom.ch
-lavoleusedeprenoms.ch
 lavoliere.ch
 lavollegearde.ch
 lavolontedud.ch
@@ -28002,6 +28092,7 @@ lavril.ch
 lavrille.ch
 lavrin.ch
 lavrinc-risse.ch
+lavrincrisse.ch
 lavrmedical.ch
 lavrose.ch
 lavrov.ch
@@ -28373,7 +28464,6 @@ lawmuc.ch
 lawn-manager.ch
 lawn-tennisclub.ch
 lawn.ch
-lawnation.ch
 lawncare.ch
 lawnego.ch
 lawnet.ch
@@ -28398,6 +28488,7 @@ lawohne.ch
 lawolution.ch
 lawonearth.ch
 lawonline.ch
+lawony.ch
 lawora.ch
 lawork.ch
 lawovultion.ch
@@ -28433,6 +28524,7 @@ lawrenceguillemet.ch
 lawrenceharvey.ch
 lawrencemichel.ch
 lawrences.ch
+lawrenz-app.ch
 lawrenz.ch
 lawrenzlang.ch
 lawreport.ch
@@ -28638,6 +28730,7 @@ laya-star.ch
 laya-studio.ch
 laya-yoga.ch
 laya.ch
+layacore.ch
 layacouture.ch
 layah.ch
 layali-beirut.ch
@@ -28723,6 +28816,7 @@ layereight.ch
 layerfinance.ch
 layerfit.ch
 layerix.ch
+layerkern.ch
 layerlab.ch
 layerlabs.ch
 layerlinkmachine.ch
@@ -28731,6 +28825,7 @@ layerly.ch
 layeroff.ch
 layerone.ch
 layerone3d.ch
+layeronedigital.ch
 layerpeak.ch
 layerpiper.ch
 layerplay.ch
@@ -28788,6 +28883,7 @@ laynel.ch
 laynes.ch
 laynestore.ch
 layniejames.ch
+layo.ch
 layoga.ch
 layogapokes.ch
 layon.ch
@@ -28828,6 +28924,7 @@ layrian.ch
 layrite.ch
 layritz.ch
 layrlabz.ch
+layrlamps.ch
 lays.ch
 layserglitzer.ch
 layssa.ch
@@ -28884,6 +28981,7 @@ lazaregeneve.ch
 lazaresuisse.ch
 lazarett.ch
 lazarev.ch
+lazareva-coiffure.ch
 lazarevic-3d.ch
 lazarevic-consulting.ch
 lazarevic-informatik.ch
@@ -28947,6 +29045,7 @@ lazertisgalerie.ch
 lazertown.ch
 lazeryourdream.ch
 lazewood.ch
+lazgeo.ch
 lazgroup.ch
 lazher.ch
 lazherdarts.ch
@@ -28979,6 +29078,7 @@ lazo.ch
 lazola.ch
 lazonadelivery.ch
 lazone.ch
+lazone12.ch
 lazonepietonne.ch
 lazoona.ch
 lazos.ch
@@ -29005,10 +29105,10 @@ lazure.ch
 lazuri.ch
 lazuritec.ch
 lazury.ch
-lazworx.ch
 lazy-bones.ch
 lazy-lou.ch
 lazy-mountain.ch
+lazy-online.ch
 lazy-parenting.ch
 lazy-rabbit.ch
 lazy-rancho-demo.ch
@@ -29036,7 +29136,6 @@ lazybrunch.ch
 lazybrunchbox.ch
 lazycamp.ch
 lazycat.ch
-lazycheetahcrafts.ch
 lazydaisy.ch
 lazyday.ch
 lazydays.ch

@@ -1,7 +1,6 @@
 s2-abteilung.ch
 s2-bau.ch
 s2-coach.ch
-s2-conseil.ch
 s2-hauswartung.ch
 s2-oralchirurgie.ch
 s2-parkett.ch
@@ -94,6 +93,7 @@ s2solution.ch
 s2solutions.ch
 s2system.ch
 s2systems.ch
+s2tea.ch
 s2tech.ch
 s2tp.ch
 s2u.ch

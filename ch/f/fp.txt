@@ -99,7 +99,6 @@ fpc.ch
 fpcapital.ch
 fpcarrelage.ch
 fpcgroup.ch
-fpch.ch
 fpcharpente.ch
 fpcigar.ch
 fpcj.ch
@@ -210,6 +209,7 @@ fpkfoundation.ch
 fpkoa.ch
 fpl.ch
 fpla.ch
+fplan.ch
 fplbalancoires.ch
 fplc.ch
 fplce.ch

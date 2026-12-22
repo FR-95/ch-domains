@@ -6,6 +6,7 @@ dm-arch.ch
 dm-architecture.ch
 dm-archives-suisse.ch
 dm-as.ch
+dm-ausbau.ch
 dm-auto.ch
 dm-avocat.ch
 dm-award.ch
@@ -106,7 +107,6 @@ dm-smartsolutions.ch
 dm-solutions.ch
 dm-soundservices.ch
 dm-sro.ch
-dm-strategy.ch
 dm-suisse.ch
 dm-surfaces.ch
 dm-tech.ch
@@ -142,9 +142,6 @@ dmaas.ch
 dmac.ch
 dmacher-inne.ch
 dmacherinne.ch
-dmackmotorsport.ch
-dmacktyres-switzerland.ch
-dmacktyres.ch
 dmad.ch
 dmaedels.ch
 dmaeder.ch
@@ -395,7 +392,6 @@ dmgmori-payzr.ch
 dmgmori.ch
 dmgmoripayzr.ch
 dmgp.ch
-dmgqj.ch
 dmgreen-paysage.ch
 dmgreen.ch
 dmgrobinetterie.ch
@@ -437,6 +433,7 @@ dmisg.ch
 dmitc.ch
 dmitri-demiashkin.ch
 dmitri.ch
+dmitribykhovski.ch
 dmitrievi.ch
 dmitrii.ch
 dmitriivlev.ch
@@ -473,7 +470,6 @@ dml.ch
 dmla-diagnostic.ch
 dmla.ch
 dmlaatrophique.ch
-dmlab.ch
 dmlabs.ch
 dmle.ch
 dmlegal.ch

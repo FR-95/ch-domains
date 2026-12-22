@@ -10,6 +10,7 @@ kw-cloud.ch
 kw-coaching.ch
 kw-consulting.ch
 kw-demo.ch
+kw-desk.ch
 kw-dietfurt.ch
 kw-doppelpower.ch
 kw-download.ch
@@ -41,7 +42,6 @@ kw-leuggelbach.ch
 kw-luterbach.ch
 kw-meiental.ch
 kw-mels.ch
-kw-metallbau.ch
 kw-muehlebach.ch
 kw-nautique.ch
 kw-palanggenbach.ch
@@ -206,7 +206,6 @@ kwenergy.ch
 kwenergysolar.ch
 kwentra.ch
 kwer.ch
-kwerbeet-band.ch
 kwerbeet.ch
 kwerformat.ch
 kwerk-be.ch
@@ -231,6 +230,7 @@ kwg.ch
 kwgewindefahrwerke.ch
 kwgwinterthur.ch
 kwh.ch
+kwhat.ch
 kwhaustechnik.ch
 kwhcheck.ch
 kwhdrinks.ch
@@ -435,7 +435,6 @@ kwworldwide.ch
 kwwrv.ch
 kwx.ch
 kwy.ch
-kwyym.ch
 kwz-industrie.ch
 kwz-wrestling.ch
 kwz.ch

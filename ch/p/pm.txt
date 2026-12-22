@@ -7,7 +7,6 @@ pm-agil.ch
 pm-akademie.ch
 pm-alpes.ch
 pm-am.ch
-pm-ambassade-ge.ch
 pm-americancycles.ch
 pm-atelier.ch
 pm-ausbildung.ch
@@ -63,6 +62,7 @@ pm-innovation.ch
 pm-interior.ch
 pm-international-shop.ch
 pm-international.ch
+pm-keramik.ch
 pm-knowhow.ch
 pm-kurse.ch
 pm-lab.ch
@@ -402,7 +402,6 @@ pme-consult.ch
 pme-consulting.ch
 pme-defi.ch
 pme-defis.ch
-pme-dialogue.ch
 pme-digital.ch
 pme-digitale.ch
 pme-durable.ch
@@ -505,6 +504,7 @@ pmedefis.ch
 pmedia.ch
 pmedica.ch
 pmedigital.ch
+pmedigitalstudio.ch
 pmeettoi.ch
 pmefiduciaire.ch
 pmefinance.ch
@@ -998,6 +998,7 @@ pmsugiez.ch
 pmsus.ch
 pmsvergleich.ch
 pmswitzerland.ch
+pmsy.ch
 pmsystem.ch
 pmt-affoltern.ch
 pmt-ag.ch

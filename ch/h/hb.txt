@@ -60,7 +60,6 @@ hb-klassik.ch
 hb-kriens.ch
 hb-ktm.ch
 hb-ktn.ch
-hb-laser.ch
 hb-legal.ch
 hb-lehner.ch
 hb-lex.ch
@@ -488,6 +487,7 @@ hb9iub.ch
 hb9iui.ch
 hb9ius.ch
 hb9ivv.ch
+hb9iwa.ch
 hb9ja.ch
 hb9jam.ch
 hb9jao.ch
@@ -574,6 +574,7 @@ hb9tlh.ch
 hb9tln.ch
 hb9tmh.ch
 hb9tmm.ch
+hb9tob.ch
 hb9tou.ch
 hb9tpx.ch
 hb9tqf.ch
@@ -674,6 +675,7 @@ hbbarbershop.ch
 hbbau.ch
 hbbbl.ch
 hbbbs.ch
+hbbeauty.ch
 hbbeautyfactory.ch
 hbbeautygeneva.ch
 hbbeckmann.ch
@@ -701,7 +703,6 @@ hbc-switzerland.ch
 hbc-tcgg.ch
 hbc-versicherungsmakler.ch
 hbc.ch
-hbcamps.ch
 hbcarmarket.ch
 hbcetoy.ch
 hbceuropa.ch
@@ -887,6 +888,7 @@ hbm-schweiz.ch
 hbm.ch
 hbmag.ch
 hbmail.ch
+hbmalerbetonkosmetik.ch
 hbmalerei.ch
 hbmanagement.ch
 hbmau.ch
@@ -920,6 +922,7 @@ hbmusik.ch
 hbn-editions.ch
 hbn-personal.ch
 hbn.ch
+hbnb.ch
 hbnew.ch
 hbnord.ch
 hbnp.ch
@@ -1058,18 +1061,21 @@ hbt-automobile.ch
 hbt-holding.ch
 hbt-immob.ch
 hbt-isol.ch
+hbt-nettoyage.ch
 hbt-spezialwerkzeug.ch
 hbt-treuhand.ch
 hbt.ch
 hbtag.ch
 hbtbracher.ch
 hbtc.ch
+hbtcovering.ch
 hbtdetailing.ch
 hbte.ch
 hbtec.ch
 hbtech.ch
 hbtechnics.ch
 hbtecsecure.ch
+hbtevent.ch
 hbth.ch
 hbtools.ch
 hbtrading.ch
@@ -1077,6 +1083,7 @@ hbtrainer.ch
 hbtreuhand.ch
 hbtroc.ch
 hbtschweiz.ch
+hbtstore.ch
 hbtu.ch
 hbtv.ch
 hbty.ch
@@ -1099,7 +1106,6 @@ hbv-schweiz.ch
 hbv.ch
 hbvalue.ch
 hbventures.ch
-hbvertrieb.ch
 hbvideo.ch
 hbvl.ch
 hbw-cs.ch

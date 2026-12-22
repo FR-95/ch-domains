@@ -7,7 +7,9 @@ hy-line-group.ch
 hy-line.ch
 hy-ls.ch
 hy-phen.ch
+hy-prev.ch
 hy-pro.ch
+hy-rena.ch
 hy-save.ch
 hy-speed.ch
 hy-tech-glass.ch
@@ -227,6 +229,7 @@ hybriderp.ch
 hybridership.ch
 hybridestudio.ch
 hybridevent.ch
+hybridexp.ch
 hybridfahren.ch
 hybridfahrzeug.ch
 hybridfahrzeuge.ch
@@ -375,6 +378,7 @@ hydracy.ch
 hydradelta.ch
 hydrae.ch
 hydrafacial-kosmetik.ch
+hydrafacial-lausanne.ch
 hydrafacial-winterthur.ch
 hydrafacial-zuerich.ch
 hydrafacial-zurich.ch
@@ -432,7 +436,6 @@ hydratect.ch
 hydrated.ch
 hydratight.ch
 hydratime.ch
-hydration-heroes.ch
 hydration.ch
 hydrationbreak.ch
 hydrauli.ch
@@ -628,7 +631,6 @@ hydroalpin.ch
 hydroalpslab.ch
 hydroarco.ch
 hydroarco1.ch
-hydroart.ch
 hydroathome.ch
 hydroatlas.ch
 hydrobader.ch
@@ -868,6 +870,7 @@ hydromel.ch
 hydromelalours.ch
 hydromeli.ch
 hydromella.ch
+hydromels.ch
 hydroment-vertrieb.ch
 hydroment.ch
 hydromer-nettoyage-haute-pression.ch
@@ -1073,7 +1076,6 @@ hydrovault.ch
 hydrovena.ch
 hydroverse.ch
 hydrovert.ch
-hydrovet.ch
 hydrovibes.ch
 hydrovision.ch
 hydrovit.ch
@@ -1509,7 +1511,6 @@ hyla-cleaning-solutions.ch
 hyla-cleaning-systems.ch
 hyla-cleaning.ch
 hyla-novitas.ch
-hyla-partner.ch
 hyla-reinigungssysteme.ch
 hyla-schweiz-novitas.ch
 hyla-schweiz.ch
@@ -1531,12 +1532,10 @@ hyland-healthcare.ch
 hyland.ch
 hylandhealthcare.ch
 hylandsoftware.ch
-hylapartner.ch
 hylarchos.ch
 hylarcos.ch
 hylarkos.ch
 hylas.ch
-hylaschweiz.ch
 hylase-dessau.ch
 hylase.ch
 hylasedessau.ch
@@ -1577,6 +1576,8 @@ hylt.ch
 hylta.ch
 hyltons.ch
 hylunia.ch
+hylvek.ch
+hylvex.ch
 hyly.ch
 hylyampere.ch
 hym.ch
@@ -1629,7 +1630,6 @@ hynek-emotions.ch
 hynek.ch
 hyo.ch
 hyoapp.ch
-hyodt.ch
 hyogo.ch
 hyoko.ch
 hyon.ch
@@ -1728,6 +1728,7 @@ hyper-horology.ch
 hyper-hyper.ch
 hyper-iberico.ch
 hyper-it.ch
+hyper-kids.ch
 hyper-lucky.ch
 hyper-manufacture.ch
 hyper-net.ch
@@ -1912,6 +1913,7 @@ hyperkaliaemie.ch
 hyperkaliemie.ch
 hyperkalio.ch
 hyperkalzaemie.ch
+hyperkids.ch
 hyperkommunikation.ch
 hyperlab.ch
 hyperlan.ch
@@ -2196,7 +2198,6 @@ hypno-elsaessli.ch
 hypno-empathie.ch
 hypno-energie.ch
 hypno-evolution.ch
-hypno-farewell.ch
 hypno-fertility.ch
 hypno-finder.ch
 hypno-fit.ch
@@ -2444,7 +2445,6 @@ hypnoenergie.ch
 hypnoepigenetik.ch
 hypnoerfolg.ch
 hypnofacts.ch
-hypnofarewell.ch
 hypnofast.ch
 hypnofasting.ch
 hypnofeeling.ch
@@ -2755,6 +2755,7 @@ hypnose-energiezentrum-zug.ch
 hypnose-energiezentrum.ch
 hypnose-enza.ch
 hypnose-erektile-dysfunktion.ch
+hypnose-erfahrungen.ch
 hypnose-ericksonienne.ch
 hypnose-erleben.ch
 hypnose-espace-intemporel.ch
@@ -3168,7 +3169,6 @@ hypnosebalance.ch
 hypnosebasel.ch
 hypnosebefreit.ch
 hypnosebegleitung.ch
-hypnosebehandlung.ch
 hypnosebeibauchschmerzen.ch
 hypnoseberater.ch
 hypnoseberatung.ch
@@ -3332,7 +3332,6 @@ hypnosenlp.ch
 hypnosenn.ch
 hypnosenow.ch
 hypnosens.ch
-hypnosense.ch
 hypnosensecoach.ch
 hypnosensepro.ch
 hypnosentlebuch.ch
@@ -3760,6 +3759,7 @@ hypnotherapierdv.ch
 hypnotherapieschule.ch
 hypnotherapieyverdon.ch
 hypnotherapist.ch
+hypnotherapy-zuerich.ch
 hypnotherapy-zurich.ch
 hypnotherapy.ch
 hypnotherapyinzurich.ch
@@ -3798,6 +3798,7 @@ hypnotiste.ch
 hypnotistes.ch
 hypnotix.ch
 hypnotiz.ch
+hypnotize.ch
 hypnotized.ch
 hypnoton.ch
 hypnotou.ch
@@ -3949,6 +3950,7 @@ hypocheck.ch
 hypochonder.ch
 hypoclair.ch
 hypoclic.ch
+hypoclick.ch
 hypocloud.ch
 hypocompare.ch
 hypoconnect.ch
@@ -3961,6 +3963,7 @@ hypocredit.ch
 hypocrisy.ch
 hypodeal.ch
 hypodelsol.ch
+hypodesk.ch
 hypodigital.ch
 hypodirect.ch
 hypodirekt.ch
@@ -4232,6 +4235,7 @@ hypothekenberatung24.ch
 hypothekenberatungen.ch
 hypothekenberatungschweiz.ch
 hypothekenbern.ch
+hypothekenboerse.ch
 hypothekenbroker.ch
 hypothekencheck.ch
 hypothekencoach.ch
@@ -4344,7 +4348,6 @@ hypothequevaud.ch
 hypothermiascore.ch
 hypothermie.ch
 hypothese.ch
-hypothesentest.ch
 hypotheses.ch
 hypothesis-atelier.ch
 hypothesis.ch
@@ -4426,6 +4429,7 @@ hypreme.ch
 hypress.ch
 hypressgmbh.ch
 hypresspoint.ch
+hyprev.ch
 hypridoptiker.ch
 hyprlife.ch
 hypro-innovations.ch
@@ -4453,6 +4457,7 @@ hyqu.ch
 hyquency.ch
 hyqvia.ch
 hyr.ch
+hyra-aesthetik.ch
 hyra-drive.ch
 hyra-energy.ch
 hyra-fluid.ch
@@ -4467,6 +4472,8 @@ hyrax.ch
 hyrd.ch
 hyre.ch
 hyred.ch
+hyrejra.ch
+hyrena.ch
 hyrican.ch
 hyrium.ch
 hyro.ch
@@ -4477,7 +4484,6 @@ hyron.ch
 hyronsports.ch
 hyroo.ch
 hyrox-aarau.ch
-hyrox-box.ch
 hyrox-brugg.ch
 hyrox-camp.ch
 hyrox-geneva.ch
@@ -4497,7 +4503,6 @@ hyrox24.ch
 hyroxbasel.ch
 hyroxbern.ch
 hyroxbootcamp.ch
-hyroxbox.ch
 hyroxcamp.ch
 hyroxcdf.ch
 hyroxcoach.ch

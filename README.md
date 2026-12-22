@@ -76,3 +76,5 @@ The observatory combines distinct data families without pretending they measure 
 The daily AXFR parser now preserves NS, child DS, available in-zone A/AAAA glue, SOA, before/after deltas and a SHA-256 of the received transfer. Full RRSIG/NSEC3 raw histories are not retained. Normalized technical records begin with the first successful new capture; historical values are not invented.
 
 The daily and on-change workflows use full Git history, run parser/history/import tests, maintain the official-source archive and rebuild derived observations. First bootstrap may take longer; subsequent runs reuse the committed frozen archive. The public source-use restrictions are documented at https://portal.switch.ch/pub/open-data/.
+
+The second-level .ch domain lists for 12–21 December 2026 were recovered from `antoinet/chzone`. `archive/zone-history/recovered-snapshots.json` records the source commits, capture times, SOA serials and domain counts. The source changes on 12 and 22 December are labelled in the published history. The recovered lists carry domain names only. The original nameserver, DNSSEC and glue observations for those ten days are unavailable.

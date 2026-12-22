@@ -75,6 +75,47 @@ class EventPartsTests(unittest.TestCase):
                 self.assertLessEqual((path.parent/'events.parts'/name).stat().st_size,limit)
 
 class HistoryReplayTests(unittest.TestCase):
+    def test_recovered_snapshot_between_updated_native_captures(self):
+        import contextlib,io,os,subprocess
+        spec=importlib.util.spec_from_file_location('analyzer',pathlib.Path(__file__).resolve().parents[1]/'build-observatory.py')
+        analyzer=importlib.util.module_from_spec(spec);spec.loader.exec_module(analyzer)
+        with tempfile.TemporaryDirectory() as td:
+            root=pathlib.Path(td);analyzer.ROOT=root
+            def git(*args,env=None):
+                return subprocess.check_output(['git',*args],cwd=root,env=env,stderr=subprocess.PIPE).decode().strip()
+            def capture(day,hour,names):
+                at=f'2026-12-{day}T{hour}:00:00Z'
+                (root/'ch/snapshot.txt').write_text('\n'.join(names)+'\n')
+                git('add','ch')
+                git('commit','-m','snapshot',env=dict(os.environ,GIT_AUTHOR_DATE=at,GIT_COMMITTER_DATE=at))
+                return git('rev-parse','HEAD')
+            git('init');git('config','user.email','test@example.invalid');git('config','user.name','Observation test')
+            (root/'ch').mkdir()
+            (root/'scripts').mkdir();(root/'scripts/quality-overrides.json').write_text('{}')
+            first=capture('11','01',['alpha.ch'])
+            capture('11','02',['alpha.ch','stale.ch'])
+            last=capture('13','01',['alpha.ch'])
+            capture('13','02',['alpha.ch','new.ch'])
+            archive=root/'archive/zone-history'
+            write_json(archive/'recovered-snapshots.json',{'records':[{
+                'date':'2026-12-12','capturedAt':'2026-12-12T02:00:00Z','commit':'upstream',
+                'source':'antoinet/chzone','domainCount':2}]})
+            write_json(archive/'bridges/2026-12-12.json.gz',{'previousCommit':first,'currentCommit':'upstream',
+                'registered':['archive.ch'],'deregistered':[]})
+            write_json(archive/'bridges/2026-12-13.json.gz',{'previousCommit':'upstream','currentCommit':last,
+                'registered':[],'deregistered':['archive.ch']})
+            with contextlib.redirect_stdout(io.StringIO()):analyzer.build()
+            rows=read_json(root/'site/data/summary.json')
+            self.assertEqual([r['date'] for r in rows],['2026-12-11','2026-12-12','2026-12-13'])
+            self.assertEqual([r['total'] for r in rows],[2,2,2])
+            self.assertEqual(rows[1]['source'],'antoinet/chzone')
+            self.assertFalse(rows[1]['quality']['intervalValid'])
+            self.assertFalse(rows[2]['quality']['intervalValid'])
+            for day,added,removed in [('12','archive.ch','stale.ch'),('13','new.ch','archive.ch')]:
+                events=read_json(root/f'site/data/days/2026-12-{day}.json')
+                self.assertEqual(events['registered'],[added])
+                self.assertEqual(events['deregistered'],[removed])
+
     def test_returns_first_seen_and_ns_sets_over_multiple_cycles(self):
         import os,subprocess,contextlib,io
         spec=importlib.util.spec_from_file_location('analyzer',pathlib.Path(__file__).resolve().parents[1]/'build-observatory.py');analyzer=importlib.util.module_from_spec(spec);spec.loader.exec_module(analyzer)

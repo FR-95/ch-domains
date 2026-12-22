@@ -1,0 +1,101 @@
+{
+  "bridges": [
+    "2026-12-12",
+    "2026-12-22"
+  ],
+  "coverage": "second-level-zone-names",
+  "licenseSource": "https://portal.switch.ch/pub/open-data/",
+  "records": [
+    {
+      "capturedAt": "2026-12-12T15:07:12Z",
+      "commit": "a54194471c3978df807950ecd7e94ae7094c9a08",
+      "date": "2026-12-12",
+      "domainCount": 2680065,
+      "source": "antoinet/chzone",
+      "timeSource": "git-commit",
+      "zoneSerial": "2026121231"
+    },
+    {
+      "capturedAt": "2026-12-13T13:55:13Z",
+      "commit": "2000f65a1f8d8263a72c370ed8a1e81e1c7d1310",
+      "date": "2026-12-13",
+      "domainCount": 2680400,
+      "source": "antoinet/chzone",
+      "timeSource": "git-commit",
+      "zoneSerial": "2026121329"
+    },
+    {
+      "capturedAt": "2026-12-14T14:56:53Z",
+      "commit": "2a23f8aa68f9648fd59faa5fd1c89c1ac850413a",
+      "date": "2026-12-14",
+      "domainCount": 2680795,
+      "source": "antoinet/chzone",
+      "timeSource": "git-commit",
+      "zoneSerial": "2026121431"
+    },
+    {
+      "capturedAt": "2026-12-15T19:52:24Z",
+      "commit": "89cc6618648d21c648e0b1be0c7225ca95287e10",
+      "date": "2026-12-15",
+      "domainCount": 2682107,
+      "source": "antoinet/chzone",
+      "timeSource": "git-commit",
+      "zoneSerial": "2026121541"
+    },
+    {
+      "capturedAt": "2026-12-16T11:57:17Z",
+      "commit": "a25a0438201f583328aecb2d0f101b8d03b9ef85",
+      "date": "2026-12-16",
+      "domainCount": 2682448,
+      "source": "antoinet/chzone",
+      "timeSource": "git-commit",
+      "zoneSerial": "2026121625"
+    },
+    {
+      "capturedAt": "2026-12-17T06:41:06Z",
+      "commit": "3f264ee7c92f3d5576478e41c43b08426d671884",
+      "date": "2026-12-17",
+      "domainCount": 2683076,
+      "source": "antoinet/chzone",
+      "timeSource": "git-commit",
+      "zoneSerial": "2026121715"
+    },
+    {
+      "capturedAt": "2026-12-18T05:57:25Z",
+      "commit": "5e60086c952451aa24a585fec232bd92090abf57",
+      "date": "2026-12-18",
+      "domainCount": 2683938,
+      "source": "antoinet/chzone",
+      "timeSource": "git-commit",
+      "zoneSerial": "2026121813"
+    },
+    {
+      "capturedAt": "2026-12-19T05:46:10Z",
+      "commit": "36e11cee1eee141c47557c912456636b090acec4",
+      "date": "2026-12-19",
+      "domainCount": 2684823,
+      "source": "antoinet/chzone",
+      "timeSource": "git-commit",
+      "zoneSerial": "2026121913"
+    },
+    {
+      "capturedAt": "2026-12-20T05:42:34Z",
+      "commit": "9661517e5b9ea4dd93761053887d6fe52fd2a02f",
+      "date": "2026-12-20",
+      "domainCount": 2685443,
+      "source": "antoinet/chzone",
+      "timeSource": "git-commit",
+      "zoneSerial": "2026122013"
+    },
+    {
+      "capturedAt": "2026-12-21T06:26:33Z",
+      "commit": "aa8c7dbc91bc80b090be91cd66cf3940b91a359f",
+      "date": "2026-12-21",
+      "domainCount": 2686103,
+      "source": "antoinet/chzone",
+      "timeSource": "git-commit",
+      "zoneSerial": "2026122114"
+    }
+  ],
+  "source": "https://github.com/antoinet/chzone"
+}

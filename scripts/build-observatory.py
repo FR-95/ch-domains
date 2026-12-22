@@ -19,10 +19,14 @@ def daily_snapshots():
                 meta=json.loads(git('show',r['commit']+':ns/latest.json'))
                 if meta['capturedAt'][:10]==date:r.update(capturedAt=meta['capturedAt'],timeSource='capture')
             except (subprocess.CalledProcessError,KeyError,ValueError):pass
-    current=sorted(records.values(),key=lambda r:r['date'])
-    archive=ROOT/'archive/zone-history/manifest.json'
-    if archive.exists():merged={r['date']:r for r in read_json(archive)['records']};merged.update({r['date']:r for r in current});current=[r for _,r in sorted(merged.items())]
-    return current
+    archive=ROOT/'archive/zone-history'
+    merged={}
+    for filename in ('manifest.json','recovered-snapshots.json'):
+        path=archive/filename
+        if path.exists():
+            merged.update({r['date']:r for r in read_json(path)['records']})
+    merged.update(records)
+    return [row for _,row in sorted(merged.items())]
 def initial_names(sha):
     p=subprocess.Popen(['git','archive',sha,'ch'],cwd=ROOT,stdout=subprocess.PIPE)
     names=set()
@@ -44,6 +48,26 @@ def diff(prev,cur):
         if d:(added if raw[0]=='+' else removed).add(d)
     common=added&removed
     return sorted(added-common),sorted(removed-common)
+
+def combine_deltas(first, second):
+    added, removed = map(set, first)
+    later_added, later_removed = map(set, second)
+    return sorted((added - later_removed) | (later_added - removed)), sorted((removed - later_added) | (later_removed - added))
+
+def bridge_delta(previous, current):
+    path = ROOT/'archive/zone-history/bridges'/(current['date']+'.json.gz')
+    bridge = read_json(path)
+    delta = bridge['registered'], bridge['deregistered']
+    # The last native capture for a day can move beyond the commit used to build the bridge.
+    if previous['commit'] != bridge['previousCommit']:
+        if previous['source'] != 'FR-95/ch-domains':
+            raise ValueError(f'Archived start commit changed for {path}')
+        delta = combine_deltas(diff(previous['commit'], bridge['previousCommit']), delta)
+    if current['commit'] != bridge['currentCommit']:
+        if current['source'] != 'FR-95/ch-domains':
+            raise ValueError(f'Archived end commit changed for {path}')
+        delta = combine_deltas(delta, diff(bridge['currentCommit'], current['commit']))
+    return delta
 
 def composition(names,date):
     hist=collections.Counter();fc=collections.Counter({c:0 for c in 'abcdefghijklmnopqrstuvwxyz'});fc.update({'digit':0,'other':0});c={'count':len(names),'generatedFor':date,'short':{'le3':0,'eq4':0,'le5':0},'hyphen':{'any':0,'multi':0},'digit':{'any':0,'startsDigit':0,'numericOnly':0},'idn':{'count':0}}
@@ -70,7 +94,7 @@ def build():
     baseline=set(gzip.open(ROOT/'archive/zone-history/baseline.txt.gz','rt').read().splitlines()) if snapshots[0].get('source')=='antoinet/chzone' else initial_names(snapshots[0]['commit']);seen=set(baseline);active=set(baseline);changed={};open_episodes={};closed=[];departures=[];rows=[];daydata={};cfirst=0;creturn=0
     for i,s in enumerate(snapshots):
         if i and s.get('source')!=snapshots[i-1].get('source'):
-            archived=read_json(ROOT/'archive/zone-history/bridges'/(s['date']+'.json.gz'));added,removed=archived['registered'],archived['deregistered']
+            added,removed=bridge_delta(snapshots[i-1],s)
         elif i and s.get('source')=='antoinet/chzone':
             archived=read_json(ROOT/'archive/zone-history/days'/(s['date']+'.json.gz'));added,removed=archived['registered'],archived['deregistered']
         else:added,removed=diff(snapshots[i-1]['commit'],s['commit']) if i else ([],[])
@@ -86,6 +110,8 @@ def build():
             elif d in open_episodes:
                 ep=open_episodes.pop(d);ep.update(make_episode(d,snapshots[ep['startIndex']],snapshots[ep['startIndex']-1],s,snapshots[i-1]));ep['endIndex']=i;record['returns']+=1;ep['returnNumber']=record['returns'];closed.append(ep);record['episodes'].append(ep);returns.append(d)
             seen.add(d);active.add(d)
+        if 'domainCount' in s and len(active)!=s['domainCount']:
+            raise ValueError('Recovered domain count does not match replay: '+s['date'])
         cfirst+=len(first);creturn+=len(returns)
         r={**s,'registered':len(added),'deregistered':len(removed),'net':len(added)-len(removed),'total':len(active),'firstSeen':len(first),'returned':len(returns),'cumulativeFirstSeen':cfirst,'cumulativeReturned':creturn,'cumulativeAppearances':cfirst+creturn}
         rows.append(r);daydata[s['date']]={'date':s['date'],'registered':added,'deregistered':removed,'firstSeen':first,'returned':returns}

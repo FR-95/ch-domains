@@ -4544,7 +4544,6 @@ fonsart.ch
 fonseca-automobiles.ch
 fonseca-boschservice.ch
 fonseca-constructions.ch
-fonseca-debouchage.ch
 fonseca-maerkte.ch
 fonseca-paysagiste.ch
 fonseca-port.ch
@@ -6128,7 +6127,6 @@ foodwood.ch
 foodx.ch
 foody.ch
 foodyard.ch
-foodycall.ch
 foodydoo.ch
 foodyhub.ch
 foodymarkt.ch
@@ -8332,6 +8330,7 @@ forklift-batterie.ch
 forklift-factory.ch
 forklift.ch
 forkliftfactory.ch
+forkliftinsider.ch
 forkliftonline.ch
 forklifts.ch
 forklogics.ch
@@ -9573,6 +9572,7 @@ formfraesen.ch
 formfrei.ch
 formfreistudio.ch
 formfreud.ch
+formfuchs.ch
 formfunke.ch
 formfurniture.ch
 formfused.ch
@@ -9872,6 +9872,7 @@ formulare.ch
 formularent.ch
 formularhase.ch
 formulari.ch
+formulario.ch
 formularmail.ch
 formularmanagement.ch
 formularmanufaktur.ch
@@ -10256,7 +10257,6 @@ forschungfreiwilligkeit.ch
 forschunggegenms.ch
 forschunghilftheilen.ch
 forschunglive.ch
-forschungpferd.ch
 forschungsanstalt.ch
 forschungsatelier-grips.ch
 forschungsberater.ch
@@ -11081,6 +11081,7 @@ fortis-echafaudages.ch
 fortis-energy-partner.ch
 fortis-esto.ch
 fortis-facility.ch
+fortis-group.ch
 fortis-holding.ch
 fortis-immobau.ch
 fortis-immobilien.ch
@@ -13801,6 +13802,7 @@ fotogallery-rueegg.ch
 fotogallery.ch
 fotogallerywil.ch
 fotogalliker.ch
+fotogallo.ch
 fotogarage.ch
 fotogarbani.ch
 fotogarten.ch
@@ -16255,6 +16257,7 @@ foxplus-treuhand.ch
 foxplus.ch
 foxplustreuhand.ch
 foxportal.ch
+foxprinter.ch
 foxpro.ch
 foxr-executive.ch
 foxr.ch

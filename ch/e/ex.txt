@@ -3261,6 +3261,7 @@ expert-fenetredetoit.ch
 expert-fenetres.ch
 expert-fiducaire.ch
 expert-finance.ch
+expert-fissures.ch
 expert-fleet.ch
 expert-focus.ch
 expert-footprint.ch
@@ -4710,6 +4711,7 @@ exportcontrols.ch
 exportdienst.ch
 exportdigital.ch
 exporte.ch
+exporter.ch
 exporters.ch
 exporteur.ch
 exportex.ch

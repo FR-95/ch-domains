@@ -451,7 +451,6 @@ healconic.ch
 healdylife.ch
 heale.ch
 healen.ch
-healer-geneva.ch
 healer.ch
 healerassistant.ch
 healerpeacock.ch
@@ -1379,7 +1378,6 @@ healthpiercings.ch
 healthpilot.ch
 healthpilot365.ch
 healthplan.ch
-healthplanet.ch
 healthplanner.ch
 healthplus.ch
 healthpoint-bern.ch
@@ -3979,6 +3977,7 @@ hedis-glasdesign.ch
 hedis.ch
 hedit.ch
 hediwyss.ch
+hediya.ch
 hedkandi.ch
 hedley.ch
 hedmark.ch
@@ -7443,6 +7442,7 @@ heinz-senn.ch
 heinz-sieber.ch
 heinz-staffelbach.ch
 heinz-streit.ch
+heinz-studer.ch
 heinz-taennler.ch
 heinz-theiler.ch
 heinz-ungricht.ch
@@ -7795,6 +7795,7 @@ heirihalbschue.ch
 heirihuette.ch
 heirikeller.ch
 heirimeier.ch
+heiris.ch
 heirischerer.ch
 heirischuler-statik.ch
 heirisingers.ch
@@ -9116,7 +9117,6 @@ helden-shop.ch
 helden-svaargauwest.ch
 helden-werkstatt.ch
 helden.ch
-heldenakademie.ch
 heldenau.ch
 heldenbar.ch
 heldenbier.ch
@@ -12652,6 +12652,7 @@ helvesan.ch
 helvesana.ch
 helvesat.ch
 helvescan.ch
+helvescope.ch
 helvesec.ch
 helveshop.ch
 helvesia.ch
@@ -13419,6 +13420,7 @@ helvetic-control.ch
 helvetic-core.ch
 helvetic-craft.ch
 helvetic-creative.ch
+helvetic-cycles.ch
 helvetic-dachdecker.ch
 helvetic-daemmung.ch
 helvetic-deals.ch
@@ -14547,6 +14549,7 @@ helvibridge.ch
 helvic.ch
 helvica.ch
 helvicar.ch
+helvicards.ch
 helvicare.ch
 helvicasa.ch
 helvicis.ch
@@ -14558,6 +14561,7 @@ helvident.ch
 helvie.ch
 helvier.ch
 helviet-adoption.ch
+helvigard.ch
 helvigil.ch
 helvigo.ch
 helvigor.ch
@@ -14705,7 +14709,6 @@ helvsafe.ch
 helvsat.ch
 helvsec.ch
 helvstack.ch
-helvtax.ch
 helvtech.ch
 helvti-butcher.ch
 helvti-butscher.ch
@@ -17708,6 +17711,7 @@ hermaphrodite.ch
 hermar.ch
 hermarfood.ch
 hermart.ch
+hermas.ch
 hermat-ag.ch
 hermat.ch
 hermathin.ch
@@ -18667,6 +18671,7 @@ herrmeyer.ch
 herrmi.ch
 herrmichel.ch
 herrmo.ch
+herrmueller.ch
 herrmy.ch
 herrn.ch
 herrnhuter.ch
@@ -19812,7 +19817,6 @@ herzenswellen.ch
 herzenswelt.ch
 herzenswelten.ch
 herzenswerk.ch
-herzenswerke.ch
 herzenswerkstatt.ch
 herzenswerte.ch
 herzenswort.ch
@@ -21887,8 +21891,8 @@ heurekahealth.ch
 heurekaplus.ch
 heurelibre.ch
 heuremondiale.ch
+heures-de-priere.ch
 heures-sup.ch
-heures.ch
 heuresis.ch
 heuresperdues.ch
 heureuse.ch

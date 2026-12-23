@@ -1909,6 +1909,7 @@ cine-ar.ch
 cine-audiencer.ch
 cine-bon.ch
 cine-box.ch
+cine-bulletin.ch
 cine-cadeau.ch
 cine-car.ch
 cine-cinema.ch
@@ -2560,6 +2561,7 @@ cineversoix.ch
 cineversum.ch
 cinevia.ch
 cinevibe.ch
+cinevibes.ch
 cinevillage.ch
 cineville.ch
 cinevision.ch
@@ -3542,7 +3544,6 @@ circulusvitae.ch
 circulvitalis.ch
 circum-re.ch
 circum.ch
-circumcare.ch
 circumcision.ch
 circumflex.ch
 circumia.ch
@@ -6139,7 +6140,6 @@ civio.ch
 civioai.ch
 civion.ch
 civionis.ch
-civiora.ch
 civipartners.ch
 civiq-suisse.ch
 civiq.ch
@@ -6222,5 +6222,6 @@ cizetamedicali.ch
 cizidha.ch
 cizio.ch
 cizmail.ch
+cizo.ch
 cizya.ch
 cizzy.ch

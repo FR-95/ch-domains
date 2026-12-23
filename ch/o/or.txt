@@ -631,6 +631,7 @@ orared.ch
 orareform.ch
 orareinigung.ch
 orargent.ch
+orari-preghiera.ch
 orari-tp.ch
 orari.ch
 oraria.ch
@@ -1646,7 +1647,6 @@ ordertrace.ch
 orderview.ch
 orderwine.ch
 orderxl.ch
-ordery.ch
 orderyoyo.ch
 orderzilla.ch
 ordes.ch
@@ -2662,7 +2662,6 @@ organisationsgestaltung.ch
 organisationsintelligenz.ch
 organisationskompass.ch
 organisationskultur.ch
-organisationskunst.ch
 organisationsmanagementexperte.ch
 organisationsmangel-hr.ch
 organisationsmangel.ch
@@ -3505,6 +3504,7 @@ origamiblattwerk.ch
 origamidance.ch
 origamihr.ch
 origamikraniche.ch
+origamilab.ch
 origamimail.ch
 origamimotion.ch
 origaming.ch
@@ -4528,6 +4528,7 @@ orleans.ch
 orlease.ch
 orlebarbrown.ch
 orlega.ch
+orlem.ch
 orlemann.ch
 orlen.ch
 orlenglobal.ch
@@ -6567,6 +6568,7 @@ orthotrauma-hotline.ch
 orthotrauma-praxis-azizi.ch
 orthotrauma-zentralschweiz.ch
 orthotrauma.ch
+orthotraumacampus.ch
 orthotraumazentrum.ch
 orthotrust.ch
 orthounfall.ch
@@ -6876,6 +6878,7 @@ ortsgemeinde-kleinberg.ch
 ortsgemeinde-marbach.ch
 ortsgemeinde-mels.ch
 ortsgemeinde-quinten.ch
+ortsgemeinde-rebstein.ch
 ortsgemeinde-rheineck.ch
 ortsgemeinde-sargans.ch
 ortsgemeinde-schmerikon.ch
@@ -6985,7 +6988,6 @@ ortsplanung-aarburg.ch
 ortsplanung-baar.ch
 ortsplanung-badragaz.ch
 ortsplanung-flawil.ch
-ortsplanung-frick.ch
 ortsplanung-goldach.ch
 ortsplanung-horw.ch
 ortsplanung-huenenberg.ch

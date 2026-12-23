@@ -61,6 +61,7 @@ gs-fricktal.ch
 gs-friseurexklusiv.ch
 gs-fugenabdichtung.ch
 gs-g.ch
+gs-garage.ch
 gs-gartenservice.ch
 gs-gastro.ch
 gs-generalunternehmen.ch
@@ -496,6 +497,7 @@ gschlecht.ch
 gschlechtnaturstein.ch
 gschleick.ch
 gschlumpf.ch
+gschmack-sach.ch
 gschmack.ch
 gschmacksa.ch
 gschmacksach.ch
@@ -1293,7 +1295,6 @@ gstaad-tv.ch
 gstaad-vip.ch
 gstaad-viva.ch
 gstaad-vivamayer.ch
-gstaad-volksmusik.ch
 gstaad-webdesign.ch
 gstaad-yacht-club.ch
 gstaad-zuerich.ch

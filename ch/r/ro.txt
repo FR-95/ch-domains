@@ -6697,7 +6697,6 @@ rohmer.ch
 rohmil.ch
 rohmilch-kaese.ch
 rohmilch-raclette.ch
-rohmilch.ch
 rohmilchkaese.ch
 rohmilchring.ch
 rohn-boote.ch
@@ -12210,6 +12209,7 @@ ronfless.ch
 ronfrank.ch
 ronfross.ch
 rong.ch
+ronga.ch
 ronge-talons.ch
 ronge.ch
 rongellen.ch
@@ -12438,6 +12438,7 @@ ronnyschmid.ch
 ronnyskunst.ch
 ronnyspage.ch
 ronnyspiegel.ch
+ronnyspielt.ch
 ronnythebarberbasel.ch
 ronnyvolkart.ch
 ronnywandert.ch
@@ -14945,6 +14946,7 @@ rosenmethode-schweiz.ch
 rosenmethode.ch
 rosenmethodemagden.ch
 rosenmeyer.ch
+rosenmond.ch
 rosenmontag.ch
 rosenmund-job.ch
 rosenmund-rieder.ch
@@ -18307,6 +18309,7 @@ routessuisses.ch
 routestar24.ch
 routestudio.ch
 routesuisse.ch
+routeswiss.ch
 routesync.ch
 routetwentysix.ch
 routeundrast.ch

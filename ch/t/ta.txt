@@ -3803,6 +3803,7 @@ take-a-break.ch
 take-a-breath.ch
 take-a-deep-breath.ch
 take-a-lion.ch
+take-a-seat.ch
 take-a-smile.ch
 take-a-way.ch
 take-away-88-bern.ch
@@ -7920,7 +7921,6 @@ tannebauma.ch
 tannebee.ch
 tannebode.ch
 tanneco.ch
-tanned.ch
 tannegg-dussnang.ch
 tannegg-verlag.ch
 tannegg.ch
@@ -9057,6 +9057,7 @@ tanzfabrik-chur.ch
 tanzfabrik.ch
 tanzfabrikcamp.ch
 tanzfabrikcamps.ch
+tanzfaktor.ch
 tanzferien-italien.ch
 tanzferien.ch
 tanzferienitalien.ch
@@ -9744,7 +9745,6 @@ taormina-rechtsanwalte.ch
 taormina.ch
 taorminalaw.ch
 taorminarechtsanwaelte.ch
-taos-ag.ch
 taos-lounge.ch
 taos-restaurant.ch
 taos-zurich.ch
@@ -11796,6 +11796,7 @@ taskjobs.ch
 taskless.ch
 taskli.ch
 taskline.ch
+tasklink.ch
 tasklion.ch
 tasklist.ch
 taskloop.ch
@@ -12783,6 +12784,7 @@ tatratea.ch
 tatratrucks.ch
 tatraum.ch
 tatraux.ch
+tatraverse.ch
 tatrelisse.ch
 tatreuhand.ch
 tatrix.ch
@@ -15235,6 +15237,7 @@ taxi-richterswil.ch
 taxi-riviera.ch
 taxi-roche.ch
 taxi-roland.ch
+taxi-rolle-nyon.ch
 taxi-roman.ch
 taxi-romandie.ch
 taxi-romont.ch
@@ -15900,6 +15903,7 @@ taxilesmonts.ch
 taxilespierrots.ch
 taxiletzi.ch
 taxileuchte.ch
+taxileukerbad.ch
 taxiliestal.ch
 taxilimi.ch
 taxilimmattal.ch
@@ -16294,6 +16298,7 @@ taxisharing.ch
 taxishop.ch
 taxisiders.ch
 taxisierre-dias.ch
+taxisierre-gregtaxi.ch
 taxisierre.ch
 taxisierre3960.ch
 taxisierresiders.ch

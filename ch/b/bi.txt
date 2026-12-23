@@ -2597,6 +2597,7 @@ bienen-gantrisch.ch
 bienen-garten.ch
 bienen-gesundheitsdienst.ch
 bienen-gold.ch
+bienen-heierli.ch
 bienen-heimat.ch
 bienen-heumann.ch
 bienen-honig.ch
@@ -3428,6 +3429,7 @@ bierdosen.ch
 bierdosenmuseum.ch
 bierdosensammlung.ch
 biere-abbaye.ch
+biere-alpine.ch
 biere-appro.ch
 biere-artisanale-romande.ch
 biere-beauregard.ch
@@ -3455,12 +3457,16 @@ biere.ch
 biere00.ch
 biere2028.ch
 biere24.ch
+biere2biere.ch
 biere3lacs.ch
+biereabiere.ch
+bierealpine.ch
 biereappro.ch
 biereartisanale.ch
 biereartisanaleromande.ch
 biereathlon.ch
 bierebelge.ch
+bierebiere.ch
 bierebnz.ch
 biereboutique.ch
 bieredeauville.ch
@@ -3472,11 +3478,15 @@ bieredeneu.ch
 bieredeneuch.ch
 bieredesmarecottes.ch
 bieredesuisse.ch
+bieredevillagebiere.ch
+bieredevillagedebiere.ch
 bieredoz.ch
 biereduboxer.ch
 bieredubresil.ch
 biereduchateau.ch
 bieredulac.ch
+biereduvillagebiere.ch
+biereduvillagedebiere.ch
 bierefuerfreunde.ch
 bieregg.ch
 bierelacomete.ch
@@ -3515,6 +3525,7 @@ bieretiketten-spezialist.ch
 bieretiketten.ch
 bieretta.ch
 bierevent.ch
+bierevillagebiere.ch
 bierexpress.ch
 biereyourself.ch
 bierezinal.ch
@@ -3553,6 +3564,7 @@ biergarten-sg.ch
 biergarten-solothurn.ch
 biergarten-wil.ch
 biergarten-windisch.ch
+biergarten-zh.ch
 biergarten-zuerich.ch
 biergarten.ch
 biergarten5406.ch
@@ -4528,6 +4540,7 @@ bigaporter.ch
 bigapple.ch
 bigapplebar.ch
 bigar.ch
+bigaran.ch
 bigarangroup.ch
 bigardini.ch
 bigaria.ch
@@ -6124,6 +6137,7 @@ bike-sport24.ch
 bike-sports-electronic.ch
 bike-sports.ch
 bike-stadler.ch
+bike-star.ch
 bike-station.ch
 bike-stellen.ch
 bike-store-rheinfelden.ch
@@ -6904,6 +6918,7 @@ bikers-world.ch
 bikers.ch
 bikersandfriends.ch
 bikersbase.ch
+bikersbase8372.ch
 bikersbeach.ch
 bikersbest.ch
 bikerschool-flumserberg.ch
@@ -9982,6 +9997,7 @@ biltonghouse.ch
 biltrewards.ch
 bilu.ch
 bilu27.ch
+biluff.ch
 biluki.ch
 biluna-kjj.ch
 biluna.ch
@@ -14359,6 +14375,7 @@ biolands.ch
 biolandwirt.ch
 biolandwirtschaft.ch
 biolandwirtschaftsbetrieb.ch
+biolane.ch
 biolanka.ch
 biolaser-hair.ch
 biolaser.ch
@@ -15058,6 +15075,7 @@ bionyslens.ch
 bionyx.ch
 bioo.ch
 bioobst.ch
+bioocuspharm.ch
 biood.ch
 biooekovollkorn.ch
 biooele.ch
@@ -17451,6 +17469,7 @@ birrificioilgiramondo.ch
 birrificiolugano.ch
 birrificiolumin.ch
 birrificiolumino.ch
+birrificiomontelema.ch
 birrificionoland.ch
 birrificiosottobisio.ch
 birrificiovallemaggia.ch
@@ -18770,6 +18789,7 @@ bistrot-du-concert.ch
 bistrot-du-web.ch
 bistrot-ephemere.ch
 bistrot-fribourg.ch
+bistrot-morillon.ch
 bistrot-topchef.ch
 bistrot-vecchiotorchio.ch
 bistrot.ch
@@ -19034,6 +19054,7 @@ bitc01n.ch
 bitc0in.ch
 bitca.ch
 bitcafe.ch
+bitcall.ch
 bitcanteen.ch
 bitcap.ch
 bitcape.ch
@@ -20047,8 +20068,6 @@ bitpanda-exchange.ch
 bitpanda-fusion.ch
 bitpanda-issuance.ch
 bitpanda-mtf.ch
-bitpanda-mulitlateral-trading-facility.ch
-bitpanda-organized-trading-facility.ch
 bitpanda-otc-market.ch
 bitpanda-otc.ch
 bitpanda-otf.ch
@@ -20449,7 +20468,6 @@ bitwallet.ch
 bitwarden.ch
 bitware.ch
 bitwarp.ch
-bitwat.ch
 bitwater.ch
 bitway.ch
 bitweb.ch

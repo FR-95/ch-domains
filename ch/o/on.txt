@@ -766,6 +766,7 @@ ondasuonda.ch
 ondasurf.ch
 ondata.ch
 ondate.ch
+ondatech.ch
 ondathun.ch
 ondatraining.ch
 ondawear.ch
@@ -1436,6 +1437,7 @@ onecallcollection.ch
 onecapitalgroup.ch
 onecar.ch
 onecard.ch
+onecardrocket.ch
 onecare-physio.ch
 onecare.ch
 onecareer.ch
@@ -2743,6 +2745,7 @@ onglerie-lausanne.ch
 onglerie-le-boudoir.ch
 onglerie-leytron.ch
 onglerie-marie.ch
+onglerie-martigny.ch
 onglerie-monthey.ch
 onglerie-moudon.ch
 onglerie-nailland.ch
@@ -2765,6 +2768,7 @@ onglerieconthey.ch
 ongleriedeselfes.ch
 ongleriegraindefolie.ch
 onglerieleytron.ch
+ongleriemartigny.ch
 ongleriemobile.ch
 ongleriemonthey.ch
 onglerienatnails.ch
@@ -6669,6 +6673,8 @@ onorno.ch
 onos.ch
 onou.ch
 onourwey.ch
+onouv.ch
+onouve.ch
 onova.ch
 onovas.ch
 onovis.ch
@@ -7450,7 +7456,6 @@ onyxnautic.ch
 onyxnode.ch
 onyxoil.ch
 onyxp.ch
-onyxpanther.ch
 onyxpatrimoine.ch
 onyxperformancecars.ch
 onyxpro.ch

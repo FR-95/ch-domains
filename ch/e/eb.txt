@@ -8,6 +8,7 @@ eb-bauphysik.ch
 eb-beratung.ch
 eb-cars.ch
 eb-coaching.ch
+eb-color.ch
 eb-configuration.ch
 eb-consultant.ch
 eb-coordination.ch
@@ -186,7 +187,6 @@ ebarapumps.ch
 ebarber.ch
 ebarch.ch
 ebarchitekten.ch
-ebarf.ch
 ebarimmo.ch
 ebarter.ch
 ebas.ch
@@ -879,6 +879,7 @@ ebike-total.ch
 ebike-touren.ch
 ebike-tours.ch
 ebike-tuning.ch
+ebike-unfall.ch
 ebike-valley.ch
 ebike-vergleich.ch
 ebike-versichern.ch

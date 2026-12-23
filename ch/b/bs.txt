@@ -104,6 +104,7 @@ bs-gebaeudetechnik.ch
 bs-gerber.ch
 bs-gesangverein.ch
 bs-gh.ch
+bs-gipsermaler.ch
 bs-gmbh.ch
 bs-gr.ch
 bs-grill.ch
@@ -381,7 +382,6 @@ bsb-motors.ch
 bsb-parkett.ch
 bsb-partner.ch
 bsb-schumacher.ch
-bsb-technik.ch
 bsb.ch
 bsba.ch
 bsbadvisory.ch

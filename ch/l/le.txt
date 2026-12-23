@@ -385,7 +385,6 @@ le-flair.ch
 le-floch.ch
 le-flon24.ch
 le-florissant-renens.ch
-le-flotteur-trotteur.ch
 le-fond-de-l-air.ch
 le-fonds-suisse.ch
 le-forestier.ch
@@ -3640,6 +3639,7 @@ leart-kabashi.ch
 leart.ch
 leartdesign.ch
 learte.ch
+leartgashi.ch
 leartisanchampagne.ch
 leartkabashi.ch
 leartkelmendi.ch
@@ -4331,6 +4331,7 @@ lebedeinleben.ch
 lebedeinlicht.ch
 lebedeinpotential.ch
 lebedev.ch
+lebediev.ch
 lebeeinfach.ch
 lebefane.ch
 lebefore.ch
@@ -6436,6 +6437,7 @@ lebuz.ch
 lebwohl-festival.ch
 lebyblos.ch
 lebzeit.ch
+lec-consulting.ch
 lec.ch
 leca.ch
 lecab-geneve.ch
@@ -9228,7 +9230,9 @@ leerrohrbox.ch
 leerschlag.ch
 leerstand-melden.ch
 leerstand.ch
+leerstandsmanagement.ch
 leerstandsmelder.ch
+leerstehende-liegenschaften.ch
 leerwelt.ch
 leerzeichen.ch
 leerzeile.ch
@@ -12033,6 +12037,7 @@ lehrfa.ch
 lehrfirmen-tg.ch
 lehrfit.ch
 lehrflow.ch
+lehrfunki.ch
 lehrgaenge.ch
 lehrgang-finanzberater.ch
 lehrgang-finanzplaner.ch
@@ -12229,6 +12234,7 @@ lehrstellen-schweiz.ch
 lehrstellen-solothurn.ch
 lehrstellen-sos.ch
 lehrstellen-sz.ch
+lehrstellen-test.ch
 lehrstellen-ur.ch
 lehrstellen.ch
 lehrstellenadvokatur.ch
@@ -13589,6 +13595,7 @@ lejardin.ch
 lejardinbasel.ch
 lejardincollectif.ch
 lejardindamandine.ch
+lejardindaventicum.ch
 lejardindecritures.ch
 lejardindedenise.ch
 lejardindefifi.ch
@@ -14523,6 +14530,7 @@ lemancollection.ch
 lemancom.ch
 lemancombi.ch
 lemancommodities.ch
+lemanconciergerie.ch
 lemanconnexion.ch
 lemanconseil.ch
 lemanconseils.ch
@@ -15113,6 +15121,7 @@ lememo.ch
 lemena.ch
 lemens.ch
 lemensueldelareussite.ch
+lementaletlesportif.ch
 lementaliste.ch
 lementes.ch
 lementor.ch
@@ -16915,7 +16924,6 @@ lentis.ch
 lentiscollective.ch
 lentismed.ch
 lentito.ch
-lentjes-consulting.ch
 lentjes.ch
 lentl.ch
 lento-insieme.ch
@@ -17088,6 +17096,7 @@ lenzburger-fotofestival.ch
 lenzburger-fototag.ch
 lenzburger-fototage.ch
 lenzburger-kantorei.ch
+lenzburger-kosthaus.ch
 lenzburger-lba.ch
 lenzburger-nachrichten.ch
 lenzburger-schlossberg.ch
@@ -18976,6 +18985,7 @@ lepeyi.ch
 lepflow.ch
 lephantome.ch
 lepharaoh.ch
+lephare-bouveret.ch
 lephare-stprex.ch
 lephare.ch
 lepharedecassandre.ch
@@ -20590,7 +20600,6 @@ lernfreudig.ch
 lernfreund.ch
 lernfreunde.ch
 lernfrieden.ch
-lernfritz.ch
 lernfuchs-training.ch
 lernfuchs.ch
 lernfuchstraining.ch
@@ -21175,6 +21184,8 @@ lernstudioschneider.ch
 lernstudiotukan.ch
 lernstuebli-obfelden.ch
 lernstuebli.ch
+lernstuetze-inglin.ch
+lernstuetze.ch
 lernstufe.ch
 lernstunde.ch
 lernsupport.ch
@@ -21815,10 +21826,10 @@ les-chenes.ch
 les-cherpines.ch
 les-chevaliers-du-faucon-blanc.ch
 les-chevaliers-du-zen.ch
-les-chevaliers-tolteques.ch
 les-chevaux.ch
 les-chevronnes.ch
 les-cheyennes.ch
+les-chiches.ch
 les-chiens.ch
 les-chipies.ch
 les-chirurgiens.ch
@@ -23192,7 +23203,6 @@ lesavoirsuisse.ch
 lesavoirvert.ch
 lesavon.ch
 lesavonnier.ch
-lesavore.ch
 lesavouillons.ch
 lesaxesvitals.ch
 lesaxobar.ch
@@ -23672,6 +23682,7 @@ lesclarissons.ch
 lesclassesdurock.ch
 lesclasseurs.ch
 lesclassiquesdemathod.ch
+lescleaners.ch
 lesclees.ch
 lesclees24.ch
 lesclefs.ch
@@ -23862,7 +23873,6 @@ lescreateurs.ch
 lescreateursromands.ch
 lescreatifs.ch
 lescreatifsdubatiment.ch
-lescreations.ch
 lescreationsandrea.ch
 lescreationsdanna.ch
 lescreationsdejules.ch
@@ -25391,6 +25401,7 @@ lesmurmuresdelalouve.ch
 lesmurmuresducorps.ch
 lesmursdeladole.ch
 lesmuseesdepully.ch
+lesmuseesfribourg.ch
 lesmuses.ch
 lesmusicalesdecoppet.ch
 lesmusiciensdubalcon.ch
@@ -26944,6 +26955,7 @@ letcie.ch
 letclassiccars.ch
 letclean.ch
 letdigitize.ch
+letdogs.ch
 lete.ch
 leteam.ch
 leteambornand.ch
@@ -28758,6 +28770,7 @@ leunumismatics.ch
 leunumismatik.ch
 leuoldtimer.ch
 leuon.ch
+leuorganist.ch
 leuperformance.ch
 leuphone.ch
 leuphorbia.ch

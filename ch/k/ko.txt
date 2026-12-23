@@ -2566,6 +2566,7 @@ koh-mak.ch
 koh-samui.ch
 koh-sum-shaolin.ch
 koh.ch
+koha-e-namazit.ch
 koha-soins.ch
 koha-support.ch
 koha.ch
@@ -3094,7 +3095,6 @@ kokain-winterthur.ch
 kokain-zuerich.ch
 kokain.ch
 kokainbonbon.ch
-kokainkaufenzurich.ch
 kokako.ch
 kokakola.ch
 kokalane.ch
@@ -4553,6 +4553,7 @@ komete.ch
 kometenprinzip.ch
 kometfilm.ch
 kometian.ch
+kometino.ch
 kometli.ch
 kometmedical.ch
 kometmetall.ch
@@ -6821,7 +6822,6 @@ konjunkturuhr.ch
 konka.ch
 konkav.ch
 konkibudokan.ch
-konkol-mediation.ch
 konkoll.ch
 konkoly.ch
 konkon.ch
@@ -7872,6 +7872,7 @@ kontix.ch
 kontli.ch
 konto-1e.ch
 konto-3a.ch
+konto-anmeldung.ch
 konto-eroeffnen.ch
 konto-hilfe.ch
 konto-per-mausklick.ch
@@ -10122,7 +10123,6 @@ korridorbernsuedost.ch
 korrigantherapy.ch
 korrigenda.ch
 korrigendum.ch
-korrigieren.ch
 korrigieren24.ch
 korrigiert.ch
 korrigierte-tauchmasken.ch
@@ -12166,6 +12166,7 @@ kox-wachswaren.ch
 kox.ch
 kox24.ch
 koxohome.ch
+koxone.ch
 koxwear.ch
 koy-design.ch
 koy-ote.ch

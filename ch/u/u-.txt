@@ -15,7 +15,6 @@ u-amarone.ch
 u-ambu.ch
 u-and-i.ch
 u-and-me.ch
-u-are.ch
 u-auckenthaler.ch
 u-b.ch
 u-bahn.ch
@@ -212,6 +211,7 @@ u-t-z.ch
 u-tech.ch
 u-teq.ch
 u-test.ch
+u-tiefbau.ch
 u-tiger.ch
 u-to-life.ch
 u-topia.ch

@@ -972,7 +972,6 @@ high-5.ch
 high-adventure.ch
 high-alpha.ch
 high-alps.ch
-high-art.ch
 high-ball.ch
 high-bookings.ch
 high-bridge.ch
@@ -1132,7 +1131,6 @@ highclean-tg.ch
 highclean.ch
 highcleangroup.ch
 highcloud.ch
-highcollagenswitzerland.ch
 highcom.ch
 highcoma.ch
 highcon.ch
@@ -2674,6 +2672,7 @@ hillside-hoengg.ch
 hillside-liestal.ch
 hillside-olten.ch
 hillside.ch
+hillsideaarau.ch
 hillsidebeachclub.ch
 hillsidebodrum.ch
 hillsidehotel.ch
@@ -2802,6 +2801,7 @@ hiltebrand-gartenpflege.ch
 hiltebrand-treuhand.ch
 hiltebrand.ch
 hiltebrandtennis.ch
+hiltec.ch
 hilten.ch
 hiltenbau.ch
 hiltenberg.ch
@@ -3779,6 +3779,7 @@ hinu.ch
 hinueber.ch
 hinundhaer.ch
 hinundhair.ch
+hinundher.ch
 hinundmehr.ch
 hinundveg.ch
 hinundweb.ch
@@ -4303,7 +4304,6 @@ hireswiss.ch
 hiretheron.ch
 hireup.ch
 hireupjobs.ch
-hirevery.ch
 hirevision.ch
 hirevue.ch
 hirex.ch
@@ -5211,6 +5211,7 @@ hismile.ch
 hismileteeth.ch
 hismith.ch
 hismoney.ch
+hisn.ch
 hisnet.ch
 hisnetworksolution.ch
 hiso.ch
@@ -5604,6 +5605,7 @@ historischersdachfenster.ch
 historischersenf.ch
 historischerverein-sh.ch
 historischerverein-steinamrhein.ch
+historisches-aarau.ch
 historisches-album.ch
 historisches-bauhandwerk.ch
 historisches-bauteillager-ostschweiz.ch
@@ -5974,7 +5976,6 @@ hits24.ch
 hits4kids.ch
 hitsagogo.ch
 hitsch-art.ch
-hitsch-catering.ch
 hitsch-climbing.ch
 hitsch-trading-artwork.ch
 hitsch.ch

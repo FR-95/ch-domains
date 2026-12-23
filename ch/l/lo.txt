@@ -1552,7 +1552,6 @@ location-minibus-chablais.ch
 location-minibus-geneve.ch
 location-minibus-lausanne.ch
 location-minibus.ch
-location-minivan.ch
 location-mobilier-decors.ch
 location-monte-charge.ch
 location-monte-charges.ch
@@ -1743,7 +1742,6 @@ locationmase.ch
 locationmaserati.ch
 locationmercedes.ch
 locationminibus.ch
-locationminivan.ch
 locationmobilier.ch
 locationmontecharge.ch
 locationmontemeuble.ch
@@ -7058,6 +7056,7 @@ lomankam.ch
 lomanservice.ch
 lomanto.ch
 lomantra.ch
+lomaoutdoor.ch
 lomapiercing.ch
 lomar.ch
 lomarco.ch
@@ -12543,7 +12542,6 @@ love-a-faire.ch
 love-a-language.ch
 love-affair.ch
 love-again.ch
-love-always.ch
 love-amour.ch
 love-and-food.ch
 love-and-gratitude.ch
@@ -14184,6 +14182,7 @@ loz.ch
 loza-finance.ch
 loza.ch
 lozae.ch
+lozaern-erlaebe.ch
 lozaern.ch
 lozaern850.ch
 lozaerner-chaote.ch
@@ -14195,6 +14194,7 @@ lozaerner.ch
 lozaernerbier.ch
 lozaernerfasnacht.ch
 lozaernerhaexe.ch
+lozaernerlaebe.ch
 lozaerneroktoberfest.ch
 lozaernerraegetroepfli.ch
 lozaernerrave.ch

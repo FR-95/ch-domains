@@ -2734,6 +2734,7 @@ velo-trikot.ch
 velo-tunnel.ch
 velo-ueli.ch
 velo-unfaelle.ch
+velo-unfall.ch
 velo-unterstand.ch
 velo-uri.ch
 velo-uster.ch
@@ -3754,6 +3755,7 @@ veloscapital.ch
 veloscargo.ch
 veloscargos.ch
 veloscene.ch
+veloschaden.ch
 veloschaffhausen.ch
 veloscherer.ch
 veloschloessli.ch
@@ -3894,6 +3896,7 @@ velostube-remischberger.ch
 velostudio.ch
 velostuebli.ch
 velostuessi.ch
+velosturz.ch
 velosuiss.ch
 velosuisse-event.ch
 velosuisse.ch
@@ -4052,6 +4055,7 @@ velower.ch
 velowerbung.ch
 velowerft.ch
 velowerk-huber.ch
+velowerk-seetal.ch
 velowerk-timoteo.ch
 velowerk.ch
 velowerkbasel.ch
@@ -5526,6 +5530,7 @@ venomcarsagency.ch
 venominus.ch
 venoms.ch
 venomskull.ch
+venomstudio.ch
 venomvortex.ch
 venon-events.ch
 venon.ch
@@ -7003,6 +7008,7 @@ verantwortungsvolle-unternehmen.ch
 verantwortungsvolleinkaufen.ch
 verantwortungsvoller-tourismus.ch
 verantwortungsvolles-basel.ch
+verantwortungsvolles-spielen.ch
 verantwortungsvolles-unternehmertum.ch
 verantwortungsvolles-zug.ch
 verantwortungsvollesbasel.ch
@@ -8193,6 +8199,7 @@ verein-abri.ch
 verein-abw.ch
 verein-accanto.ch
 verein-adlerhorst.ch
+verein-agid.ch
 verein-allenmoos.ch
 verein-alles-was-recht-ist.ch
 verein-alpha-horse.ch
@@ -8487,6 +8494,7 @@ verein-oskar.ch
 verein-paladin.ch
 verein-palliativ.ch
 verein-pamoja.ch
+verein-papageno.ch
 verein-pater-christian.ch
 verein-pazmundo.ch
 verein-perspektive.ch
@@ -9711,6 +9719,7 @@ vergissmeinnicht.ch
 vergissmeinnichtlink.ch
 vergissmeinnichttierschutz.ch
 vergissmeinnie.ch
+vergissmich.ch
 vergisst-man-nicht.ch
 verglasen.ch
 verglastes-wohnen.ch
@@ -12953,6 +12962,7 @@ verschrotten.ch
 verschueren.ch
 verschuldung.ch
 verschwendung.ch
+verschwindi-bus.ch
 verschwindibus.ch
 verschwoerung.ch
 verschwoerungstheoretiker.ch
@@ -14467,6 +14477,7 @@ vertraueninluft.ch
 vertraueninzahlen.ch
 vertrauenistblockchain.ch
 vertrauenmutigsein.ch
+vertrauens-arzt.ch
 vertrauens-berater.ch
 vertrauens-raum.ch
 vertrauens-schule.ch
@@ -15031,6 +15042,7 @@ verwandtenpflege.ch
 verwandtenspitex.ch
 verwant.ch
 verwarnung.ch
+verwasol.ch
 verwatech.ch
 verway.ch
 verweben.ch

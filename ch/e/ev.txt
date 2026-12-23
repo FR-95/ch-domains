@@ -3198,6 +3198,7 @@ eventmappen.ch
 eventmarketing.ch
 eventmarkt.ch
 eventmasterbook.ch
+eventmasterlch.ch
 eventmaterial-basel.ch
 eventmaterial-miete-basel.ch
 eventmaterial-mieten-basel.ch
@@ -3421,6 +3422,7 @@ eventprovider.ch
 eventpsychologie.ch
 eventpuls.ch
 eventpulse.ch
+eventpush.ch
 eventquartet.ch
 eventquest.ch
 eventquiz.ch
@@ -5544,7 +5546,6 @@ evoki.ch
 evokids.ch
 evoklabs.ch
 evokmail.ch
-evokprod.ch
 evokslayer.ch
 evol-aris.ch
 evol-forum.ch

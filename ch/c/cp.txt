@@ -172,6 +172,7 @@ cpall.ch
 cpaltaleventina.ch
 cpamartigny.ch
 cpameyrin.ch
+cpamoesano.ch
 cpamonthey.ch
 cpanchaud.ch
 cpanel.ch
@@ -543,7 +544,6 @@ cpmasupport.ch
 cpmb.ch
 cpmbg-form.ch
 cpmbg.ch
-cpmc.ch
 cpmch.ch
 cpmconsulting.ch
 cpmcubeprocurement.ch

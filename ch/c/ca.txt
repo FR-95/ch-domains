@@ -24,7 +24,6 @@ ca-caporale.ch
 ca-cartonne.ch
 ca-chauffe.ch
 ca-cib.ch
-ca-claque.ch
 ca-coaching.ch
 ca-colomb.ch
 ca-construction.ch
@@ -146,6 +145,7 @@ ca-svizra.ch
 ca-svizzera.ch
 ca-swiss.ch
 ca-switzerland.ch
+ca-sy.ch
 ca-tech.ch
 ca-teledis.ch
 ca-ti.ch
@@ -918,6 +918,7 @@ cabinet-mell.ch
 cabinet-mens-sana.ch
 cabinet-menssana.ch
 cabinet-metanoia.ch
+cabinet-meyer.ch
 cabinet-meylan.ch
 cabinet-meyrin.ch
 cabinet-minerva.ch
@@ -1838,6 +1839,7 @@ cabproductions.ch
 cabque.ch
 cabraculture.ch
 cabraja.ch
+cabral-id.ch
 cabral-transports.ch
 cabral.ch
 cabralconsulting.ch
@@ -1933,7 +1935,6 @@ cabsante.ch
 cabseal.ch
 cabsierro.ch
 cabsol.ch
-cabstar.ch
 cabster.ch
 cabsys.ch
 cabtec.ch
@@ -2108,7 +2109,6 @@ cachet.ch
 cachetdecire.ch
 cachethotelcollection.ch
 cachethotels.ch
-cachetlens.ch
 cachetur.ch
 cachin-paysagiste.ch
 cachin.ch
@@ -2829,6 +2829,7 @@ cadro.ch
 cadrohouse.ch
 cadropanoramica.ch
 cadrotech.ch
+cadrova.ch
 cadrum.ch
 cadruvi.ch
 cadruviconsulting.ch
@@ -3062,6 +3063,7 @@ caeti.ch
 caetwoerk.ch
 caeventus.ch
 caex.ch
+caf-art.ch
 caf-bienne.ch
 caf-ch.ch
 caf-cs.ch
@@ -3746,6 +3748,7 @@ cafedelapostechexbres.ch
 cafedelapostecully.ch
 cafedelapostefroideville.ch
 cafedelaposteonex.ch
+cafedelapostepuplinge.ch
 cafedelaposteropraz.ch
 cafedelapostesaillon.ch
 cafedelapromenade.ch
@@ -6513,7 +6516,6 @@ caline.ch
 calinecosmetiques.ch
 calines.ch
 calinescence.ch
-calinescosmetiques.ch
 calinet.ch
 calingo-uap.ch
 calingo.ch
@@ -7561,6 +7563,7 @@ calvinapp.ch
 calvinayre.ch
 calvincapital.ch
 calvincolors.ch
+calvincreates.ch
 calvincup.ch
 calvinenergie.ch
 calvingradpost.ch
@@ -8907,7 +8910,6 @@ campadel.ch
 campadi-rein.ch
 campadi-trun.ch
 campaf.ch
-campafari.ch
 campagepourtouteslesbeautes.ch
 campagiardini.ch
 campagna-alcol.ch
@@ -12342,7 +12344,6 @@ candymarkt.ch
 candymat.ch
 candymen-b2b.ch
 candymen.ch
-candymoon.ch
 candymovement.ch
 candynation.ch
 candyparadies.ch
@@ -12566,6 +12567,7 @@ canicamphere.ch
 canicampus.ch
 canicare.ch
 canicat.ch
+caniche.ch
 caniclub.ch
 canicoaching-amandapetitpierre.ch
 canicola.ch
@@ -12988,7 +12990,6 @@ cannabisaccess.ch
 cannabisalsmedizin.ch
 cannabisanalysis.ch
 cannabisanbau.ch
-cannabisanbauen.ch
 cannabisandhealth.ch
 cannabisapo.ch
 cannabisapo24.ch
@@ -12996,7 +12997,6 @@ cannabisapothecarium.ch
 cannabisapotheke.ch
 cannabisary.ch
 cannabisaufrechnung.ch
-cannabisbar.ch
 cannabisberatung.ch
 cannabisbit.ch
 cannabisblitz.ch
@@ -13050,7 +13050,6 @@ cannabisheilmittel.ch
 cannabishelvetica.ch
 cannabishilfe.ch
 cannabishop.ch
-cannabisindica.ch
 cannabisindustries.ch
 cannabisinitiative.ch
 cannabisinticino.ch
@@ -13104,7 +13103,6 @@ cannabisproducts.ch
 cannabisprodukte.ch
 cannabisproduzenten.ch
 cannabisqueen.ch
-cannabisrauchen.ch
 cannabisrecht.ch
 cannabisrezept.ch
 cannabisrezeptschweiz.ch
@@ -13112,7 +13110,6 @@ cannabisricetta.ch
 cannabiss.ch
 cannabissamen.ch
 cannabissamenbank.ch
-cannabissativa.ch
 cannabissc.ch
 cannabisschweiz.ch
 cannabisschweiz420.ch
@@ -14630,6 +14627,7 @@ capaul-schwarz.ch
 capaul-vorhang.ch
 capaul.ch
 capaula.ch
+capaulbau.ch
 capaulbauag.ch
 capaulbetriebe.ch
 capaulblumenthal.ch
@@ -16684,6 +16682,7 @@ car-cowboys.ch
 car-crew.ch
 car-cs.ch
 car-culator.ch
+car-data.ch
 car-deal.ch
 car-dealer.ch
 car-deco.ch
@@ -17305,7 +17304,6 @@ caramiacarbon.ch
 caramialuzern.ch
 caramila.ch
 caramiss.ch
-caramo.ch
 caramon.ch
 caramont.ch
 caramora.ch
@@ -18467,6 +18465,7 @@ cardgroup.ch
 cardgroupdata.ch
 cardguardians.ch
 cardguide.ch
+cardheaven.ch
 cardheroes.ch
 cardheure.ch
 cardhive.ch
@@ -19261,7 +19260,6 @@ carealholding.ch
 carealot.ch
 carealproperty-group.ch
 carealproperty.ch
-careamed.ch
 careandbeauty.ch
 careandcash.ch
 careandclean.ch
@@ -19279,12 +19277,10 @@ careandpaws.ch
 careandpeer.ch
 careandshare.ch
 careandyou.ch
-careanesth-sitzwachen.ch
 careanesth.ch
 careangels.ch
 careanimations.ch
 careappeal.ch
-carearound.ch
 careart.ch
 carease.ch
 careassets.ch
@@ -19636,7 +19632,6 @@ careerz.ch
 careerzone.ch
 careevo.ch
 careexperts.ch
-careexpress.ch
 carefacility.ch
 carefactory.ch
 carefair-messe.ch
@@ -19990,6 +19985,7 @@ careschweiz.ch
 carescout.ch
 carescout24.ch
 caresearch.ch
+caresela.ch
 careserve.ch
 careservice.ch
 careservices.ch
@@ -20211,7 +20207,6 @@ carexplore.ch
 carexplorer.ch
 carexport.ch
 carexpose.ch
-carexpress.ch
 carexpressautos.ch
 carexshop.ch
 carextl.ch
@@ -21629,6 +21624,7 @@ carlosantos-smlt.ch
 carlosantunes.ch
 carlosatelier.ch
 carlosautokosmetik.ch
+carlosbarcala.ch
 carlosboix.ch
 carloscastillo.ch
 carloschmid.ch
@@ -29730,6 +29726,7 @@ case-studio.ch
 case-tech.ch
 case-way.ch
 case.ch
+case13.ch
 case24.ch
 case27-vernets.ch
 case27.ch
@@ -30059,7 +30056,6 @@ cash-you.ch
 cash-zweiplus.ch
 cash.ch
 cash24.ch
-cash2go.ch
 cash2go24.ch
 cash2home.ch
 cash2plus.ch
@@ -30986,6 +30982,7 @@ casino-wazamba.ch
 casino-wettigo.ch
 casino-winaura.ch
 casino-winshark-ch.ch
+casino-winshark-switzerland.ch
 casino-winshark.ch
 casino-winterthur.ch
 casino-winz.ch
@@ -31052,6 +31049,7 @@ casinoadventure.ch
 casinoadvice.ch
 casinoaffiliates.ch
 casinoalawin.ch
+casinoaletranger.ch
 casinoallstar.ch
 casinoalterspin.ch
 casinoaltstetten.ch
@@ -31079,6 +31077,7 @@ casinoausstellung.ch
 casinoautorise.ch
 casinoaward.ch
 casinoawards.ch
+casinoawardsswitzerland.ch
 casinoazur.ch
 casinobaden.ch
 casinobadragaz.ch
@@ -31216,6 +31215,7 @@ casinodrip-ch.ch
 casinodrip.ch
 casinodrom.ch
 casinodudespin.ch
+casinoduell.ch
 casinodugrandlausanne.ch
 casinodujura.ch
 casinodulac-geneve.ch
@@ -31280,6 +31280,7 @@ casinof1.ch
 casinofantasia.ch
 casinofashion.ch
 casinofatfruit.ch
+casinofazit.ch
 casinofightseries.ch
 casinofinder.ch
 casinoflagman.ch
@@ -31509,6 +31510,7 @@ casinon1.ch
 casinonacht.ch
 casinonano.ch
 casinonaobet.ch
+casinonavi.ch
 casinonb.ch
 casinoneedforslots.ch
 casinoneon54.ch
@@ -31609,6 +31611,7 @@ casinoranker.ch
 casinoranking.ch
 casinoratgeber.ch
 casinorating.ch
+casinoratings.ch
 casinorazed.ch
 casinorealz-ch.ch
 casinoreddice.ch
@@ -31705,6 +31708,7 @@ casinoshop.ch
 casinoshopping.ch
 casinoshow.ch
 casinoshuffle.ch
+casinosiegel.ch
 casinosieger.ch
 casinosineuropa.ch
 casinosinfinity.ch
@@ -31778,6 +31782,7 @@ casinostarda-ch.ch
 casinostarda.ch
 casinostars.ch
 casinostartguthaben.ch
+casinostern.ch
 casinostgallen.ch
 casinostmoritz.ch
 casinostonevegas.ch
@@ -31883,6 +31888,7 @@ casinowazbee.ch
 casinoweb.ch
 casinowelt.ch
 casinowerk.ch
+casinowert.ch
 casinowestace.ch
 casinowetten.ch
 casinowettigo.ch
@@ -33348,7 +33354,6 @@ cataractlaser.ch
 cataractoperation.ch
 cataracts.ch
 cataractsurgery.ch
-cataratta.ch
 catarci-design.ch
 catarci.ch
 catargo.ch
@@ -33360,7 +33365,6 @@ catarinaantunesnutri.ch
 catarinaaraujo.ch
 catarinabraga.ch
 catarinacampos.ch
-catarinasilva.ch
 catarinasousa.ch
 catarinastrickler.ch
 catarino-sandstrahlen.ch
@@ -34270,7 +34274,6 @@ catini.ch
 catinox.ch
 catinstyle.ch
 catinthecity.ch
-catinvest.ch
 catio.ch
 cation.ch
 cationorm.ch
@@ -34528,7 +34531,6 @@ catsky.ch
 catsland.ch
 catsloo.ch
 catslove.ch
-catsmiles.ch
 catsmusical.ch
 catsnack.ch
 catsneedus.ch
@@ -35377,6 +35379,7 @@ cavedecorcelles.ch
 cavedecorseaux.ch
 cavedegeneve.ch
 cavedegoubing.ch
+cavedehuningue.ch
 cavedelacharrue.ch
 cavedelachena.ch
 cavedelacote.ch
@@ -35682,7 +35685,6 @@ caveshop.ch
 cavesimesch.ch
 cavesinclair.ch
 cavesorsat.ch
-cavesouvertes.ch
 cavesouvertesalamaison.ch
 cavesouvertesneuchatel.ch
 cavesouvertesvalais.ch

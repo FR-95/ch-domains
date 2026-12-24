@@ -1617,7 +1617,17 @@ location-tonnelle.ch
 location-torgon.ch
 location-toscane.ch
 location-tracking.ch
+location-utilitaire-aigle.ch
+location-utilitaire-bex.ch
+location-utilitaire-collombey.ch
 location-utilitaire-lausanne.ch
+location-utilitaire-martigny.ch
+location-utilitaire-monthey.ch
+location-utilitaire-montreux.ch
+location-utilitaire-morges.ch
+location-utilitaire-renens.ch
+location-utilitaire-sion.ch
+location-utilitaire-vevey.ch
 location-utilitaire.ch
 location-valais.ch
 location-van.ch
@@ -2629,6 +2639,7 @@ loe-kids.ch
 loe-street-food.ch
 loe-streetfood.ch
 loe.ch
+loe3d.ch
 loea.ch
 loeb-club.ch
 loeb-egge.ch
@@ -2899,7 +2910,6 @@ loesli.ch
 loesmi.ch
 loesmich.ch
 loesnich.ch
-loess.ch
 loessl.ch
 loestlab.ch
 loesung-gegen-falschparker.ch
@@ -5423,6 +5433,7 @@ logowerk.ch
 logowerkstatt.ch
 logoz.ch
 logozentrum.ch
+logozindel.ch
 logpixel.ch
 logplan.ch
 logplus.ch
@@ -5922,6 +5933,7 @@ loi-service-civil-non.ch
 loi-sur-le-cinema.ch
 loi-sur-le-co2.ch
 loi-sur-le-renseignement.ch
+loi-sur-le-travail-oui.ch
 loi-voies-cyclables.ch
 loi-vs.ch
 loi.ch
@@ -6233,6 +6245,7 @@ lokahilomilomi.ch
 lokahioils.ch
 lokahisurf.ch
 lokaj-abdichtungen.ch
+lokaj-bauvermittlungen.ch
 lokaj-creative.ch
 lokaj.ch
 lokajo.ch
@@ -7176,7 +7189,6 @@ lome.ch
 lomea.ch
 lomeah.ch
 lomec.ch
-lomed.ch
 lomede.ch
 lomelette.ch
 lomelina.ch
@@ -8529,7 +8541,6 @@ loomstore.ch
 loomv.ch
 loomy-crm.ch
 loomy-r.ch
-loomy.ch
 loomydesign.ch
 loon.ch
 loon37.ch
@@ -8574,6 +8585,7 @@ looot.ch
 looov.ch
 looove.ch
 loop-24.ch
+loop-6-seens.ch
 loop-acrobatics-bs.ch
 loop-acrobatics.ch
 loop-aero.ch
@@ -8599,6 +8611,7 @@ loop-partner.ch
 loop-pool.ch
 loop-proof.ch
 loop-reactor.ch
+loop-reboorn.ch
 loop-sool.ch
 loop-sports.ch
 loop-swiss.ch
@@ -9243,6 +9256,7 @@ lorbek-baumanagement.ch
 lorbekathletics.ch
 lorber.ch
 lorbis.ch
+lorbits.ch
 lorbleu.ch
 lorbleusanitaire.ch
 lorbrena.ch
@@ -9466,6 +9480,7 @@ lorena-gasser.ch
 lorena-hairbeauty.ch
 lorena-homeorganiser.ch
 lorena-nails.ch
+lorena-odermatt.ch
 lorena-schwarz.ch
 lorena-ugc.ch
 lorena-und-aytac.ch
@@ -9824,7 +9839,6 @@ loretadaulte.ch
 loretan-ag.ch
 loretan-architekt.ch
 loretan-fotografie.ch
-loretan-hotels.ch
 loretan-ofenbau.ch
 loretan-praxis.ch
 loretan.ch
@@ -10831,7 +10845,6 @@ lostproductions.ch
 lostproperty.ch
 lostralisco.ch
 lostregatto.ch
-lostring.ch
 lostrios.ch
 lostrivermovie.ch
 lostrosflamingos.ch
@@ -11847,6 +11860,7 @@ louis-xiv.ch
 louis-zurfluh.ch
 louis.ch
 louis14.ch
+louis1945.ch
 louis4artists.ch
 louis57travel.ch
 louisa-ana.ch
@@ -12639,6 +12653,7 @@ love-nation.ch
 love-nest.ch
 love-never-fails.ch
 love-of-fate.ch
+love-or-scam.ch
 love-patch.ch
 love-peace.ch
 love-pets.ch
@@ -13262,6 +13277,7 @@ loveofthepath.ch
 loveon.ch
 loveontherocks.ch
 loveoptic.ch
+loveorscam.ch
 loveoutloud.ch
 loveoverbrain.ch
 loveovertheborder.ch

@@ -1426,7 +1426,6 @@ teamhaenzi.ch
 teamhair.ch
 teamhairdesign.ch
 teamhammer.ch
-teamhandwerk.ch
 teamhandwerker.ch
 teamhaus.ch
 teamhausarzt.ch
@@ -2420,6 +2419,7 @@ tebo.ch
 teboag.ch
 tebofortin.ch
 tebokan.ch
+teboll.ch
 tebook24.ch
 tebookstore24.ch
 tebor.ch
@@ -2941,7 +2941,6 @@ tech4us.ch
 tech4you.ch
 tech4yu.ch
 tech7.ch
-tech97.ch
 techa-films.ch
 techa.ch
 techademics.ch
@@ -2964,7 +2963,6 @@ techamsee.ch
 techan.ch
 techand.ch
 techandbeyond.ch
-techandbrands.ch
 techandhomestore.ch
 techandlive.ch
 techandmedia.ch
@@ -6752,6 +6750,7 @@ teki.ch
 tekido.ch
 tekies.ch
 tekila.ch
+tekimmo.ch
 tekin-bodenbelaege.ch
 tekin-facility.ch
 tekin-so.ch
@@ -6790,6 +6789,7 @@ tekko-ga.ch
 tekko.ch
 tekkobackup.ch
 tekkomail.ch
+tekkteam.ch
 tekku.ch
 tekkur.ch
 tekkvis.ch
@@ -7070,6 +7070,7 @@ telarisfield.ch
 telaros.ch
 telart.ch
 telas.ch
+telaski.ch
 telassist.ch
 telast.ch
 telau.ch
@@ -7633,6 +7634,7 @@ telefonkabinen.ch
 telefonkarten.ch
 telefonkette.ch
 telefonketten.ch
+telefonklassiker.ch
 telefonkoffer.ch
 telefonkonferenz-anbieter.ch
 telefonkonferenz.ch
@@ -8599,7 +8601,6 @@ tell-technik.ch
 tell-tex.ch
 tell-token.ch
 tell-us.ch
-tell-vision.ch
 tell-waagen.ch
 tell-x.ch
 tell.ch
@@ -9107,6 +9108,7 @@ telsa.ch
 telsana.ch
 telsanita.ch
 telsante.ch
+telscom.ch
 telsearc.ch
 telsearch.ch
 telsearchschweiz.ch
@@ -11197,6 +11199,7 @@ tennisvibe.ch
 tennisvillage.ch
 tennisvira.ch
 tennisvision.ch
+tennisvukajlovic.ch
 tenniswallis.ch
 tenniswarehouse-europe.ch
 tennisway.ch
@@ -11301,6 +11304,7 @@ tensid-chemie.ch
 tensid-eqs.ch
 tensid.ch
 tensideqs.ch
+tensiftadvisory.ch
 tensigma.ch
 tensik.ch
 tensing-ge.ch
@@ -12066,7 +12070,6 @@ teralin.ch
 teraline.ch
 teralink.ch
 teralis.ch
-teralot.ch
 teralp.ch
 teralux-gmbh.ch
 teralux.ch
@@ -13156,7 +13159,6 @@ terradura.ch
 terradurabilis.ch
 terradyn.ch
 terradz.ch
-terrae.ch
 terraedes.ch
 terraelegno.ch
 terraelements.ch
@@ -14949,6 +14951,7 @@ teslahandel.ch
 teslahelp.ch
 teslahome.ch
 teslahub.ch
+teslahw3.ch
 teslahyperlighteyewear.ch
 teslajr.ch
 teslakauf.ch
@@ -16390,6 +16393,7 @@ testmaniak-redirection-v2.ch
 testmanu.ch
 testmanufaktur.ch
 testmarc.ch
+testmat.ch
 testmate.ch
 testmax.ch
 testmaxbaumberger.ch

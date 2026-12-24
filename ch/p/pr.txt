@@ -5565,6 +5565,8 @@ praxisconcept.ch
 praxisconcierge.ch
 praxisconnyhess.ch
 praxisconsulting.ch
+praxiscopilot.ch
+praxiscopilotin.ch
 praxiscoray.ch
 praxiscordial.ch
 praxiscore.ch
@@ -7719,6 +7721,7 @@ precelio.ch
 precellence.ch
 precept.ch
 precepthealth.ch
+precetto.ch
 precettocheck.ch
 precettoesecutivo.ch
 precheck.ch
@@ -8374,6 +8377,7 @@ preischl3d.ch
 preiscoach.ch
 preiscontrast.ch
 preiscracker.ch
+preisdachs.ch
 preisdatenbank.ch
 preisdeal.ch
 preisdirekt.ch
@@ -8500,7 +8504,6 @@ preisliste.ch
 preisly.ch
 preismarkt.ch
 preismax.ch
-preismelder.ch
 preismob.ch
 preismonitoring.ch
 preismonster.ch
@@ -11814,7 +11817,6 @@ prevent-building.ch
 prevent-ion.ch
 prevent-poverty.ch
 prevent.ch
-preventa.ch
 preventabite-aargau.ch
 preventabite-schaffhausen.ch
 preventabite-zuerich.ch
@@ -12377,6 +12379,7 @@ prhandel.ch
 prhandelgmbh.ch
 prhandy.ch
 prholz.ch
+prhomes.ch
 prhtg.ch
 prhymetyme.ch
 pri-bet.ch
@@ -13508,6 +13511,7 @@ prime-one.ch
 prime-pa.ch
 prime-padel.ch
 prime-partners.ch
+prime-parts.ch
 prime-partyband.ch
 prime-pass.ch
 prime-pension.ch
@@ -14033,6 +14037,7 @@ primepark.ch
 primeparkett.ch
 primeparking.ch
 primepartner.ch
+primeparts.ch
 primepass.ch
 primepassword.ch
 primepath.ch
@@ -15874,7 +15879,6 @@ priocall.ch
 priocare.ch
 prioclean.ch
 priocura.ch
-prioderm.ch
 prioenergie.ch
 prioenergy.ch
 priofinancialpress.ch
@@ -20137,6 +20141,7 @@ pro-zug.ch
 pro-zumikon.ch
 pro-zurituutsch.ch
 pro.ch
+pro1.ch
 pro100.ch
 pro11.ch
 pro13.ch
@@ -21777,6 +21782,7 @@ procwise.ch
 procxsim.ch
 procy.ch
 procyber.ch
+procycle-solutions.ch
 procycle.ch
 procycles.ch
 procycling.ch
@@ -24795,6 +24801,7 @@ programme-odyssee.ch
 programme-pme.ch
 programme-rachis.ch
 programme-recos.ch
+programme-romandie.ch
 programme.ch
 programmeangegardien.ch
 programmebatiment.ch
@@ -24816,6 +24823,7 @@ programmepeace.ch
 programmer.ch
 programmerachis.ch
 programmers.ch
+programmes-romandie.ch
 programmes-tv.ch
 programmes.ch
 programmescantonauxdeintegration.ch
@@ -27848,6 +27856,7 @@ promobears.ch
 promobecher.ch
 promobedarf.ch
 promobeer.ch
+promobid.ch
 promobier.ch
 promobikes.ch
 promobil-taxi.ch
@@ -28771,6 +28780,7 @@ pronti-svizzera.ch
 pronti.ch
 prontico.ch
 prontis.ch
+prontivia.ch
 pronto-academy.ch
 pronto-ag.ch
 pronto-bewusstseinstraining.ch
@@ -29414,6 +29424,7 @@ propertyprofessionals.ch
 propertyprofi.ch
 propertypros.ch
 propertyprotection.ch
+propertyradar.ch
 propertyrecords.ch
 propertyregistry.ch
 propertys.ch
@@ -30522,6 +30533,7 @@ prospect-plus.ch
 prospect.ch
 prospecta-schweiz.ch
 prospecta.ch
+prospectedge.ch
 prospecterlabs.ch
 prospecterventures.ch
 prospectgrid.ch
@@ -32254,7 +32266,6 @@ proust.ch
 proustachouette.ch
 prouster.ch
 prout-prout.ch
-prout.ch
 proutatwork.ch
 proutclub.ch
 prouva.ch
@@ -33747,6 +33758,7 @@ pruefungsfragen-stapler.ch
 pruefungsfragen.ch
 pruefungskammer.ch
 pruefungsklar.ch
+pruefungskompass.ch
 pruefungsnavigator.ch
 pruefungsordner.ch
 pruefungsorganisation-iaoeb.ch
@@ -33762,6 +33774,7 @@ pruefungstraining-on-demand.ch
 pruefungstraining.ch
 pruefungsunterlagen.ch
 pruefungsvorbereitung.ch
+pruefungswerkstatt.ch
 pruefungszentrum-basel.ch
 pruefungszentrum-bern.ch
 pruefungszentrum-zuerich.ch
@@ -33813,7 +33826,6 @@ prunkstueck.ch
 prunkwerk.ch
 prunogang.ch
 pruntsch.ch
-prunus.ch
 prunux.ch
 pruo-clean.ch
 pruoclean.ch

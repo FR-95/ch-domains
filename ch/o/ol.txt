@@ -280,6 +280,7 @@ old-new-fashion.ch
 old-pastor-ranch.ch
 old-pasture-ranch.ch
 old-penguins.ch
+old-post-office.ch
 old-ring.ch
 old-road.ch
 old-school-garage.ch
@@ -609,6 +610,7 @@ oldpassion.ch
 oldpen.ch
 oldpens.ch
 oldpo.ch
+oldpostoffice.ch
 oldpowerment.ch
 oldprints.ch
 oldpullman.ch

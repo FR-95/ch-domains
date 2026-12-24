@@ -27,6 +27,7 @@ ho-project.ch
 ho-ramsen.ch
 ho-sarl.ch
 ho-schreinerei.ch
+ho-shipping.ch
 ho-smart.ch
 ho-smartsolutions.ch
 ho-solutions.ch
@@ -1166,6 +1167,7 @@ hochstuhl.ch
 hochtal-avers.ch
 hochtal.ch
 hochtec.ch
+hochtech.ch
 hochtemperaturfette.ch
 hochtemperaturgrill.ch
 hochtief-bauunternehmungen.ch
@@ -6192,6 +6194,7 @@ hoi-vorsorge.ch
 hoi.ch
 hoiaargau.ch
 hoiag.ch
+hoialle.ch
 hoian-bbq.ch
 hoian.ch
 hoian2.ch
@@ -7182,6 +7185,7 @@ holismo.ch
 holisphere.ch
 holisquare.ch
 holissagl.ch
+holissentiel.ch
 holisso.ch
 holist-iq.ch
 holist-natural.ch
@@ -11189,6 +11193,7 @@ home-auktion.ch
 home-auto.ch
 home-automate.ch
 home-automation-ag.ch
+home-automation-fund.ch
 home-automation.ch
 home-automation24.ch
 home-az.ch
@@ -11487,6 +11492,7 @@ home-property.ch
 home-protect.ch
 home-protection.ch
 home-radar.ch
+home-recycler.ch
 home-redesign.ch
 home-rehabilitation.ch
 home-reinigung.ch
@@ -11700,6 +11706,7 @@ homeai.ch
 homeaid.ch
 homealarm.ch
 homealarm24.ch
+homealone.ch
 homealp.ch
 homeamaze.ch
 homeanalyse.ch
@@ -12226,7 +12233,6 @@ homefurn.ch
 homefurniture.ch
 homega.ch
 homegade.ch
-homegadget.ch
 homegae.ch
 homegaet.ch
 homegarden.ch
@@ -12637,7 +12643,6 @@ homenobi.ch
 homenote.ch
 homenow.ch
 homented.ch
-homents.ch
 homenuisier.ch
 homenursing.ch
 homenursingti.ch
@@ -13683,6 +13688,7 @@ homiiz.ch
 homilia.ch
 homilo.ch
 hominal.ch
+hominera.ch
 hominfo.ch
 homing.ch
 homingzon.ch
@@ -14744,6 +14750,7 @@ honighus.ch
 honighuus.ch
 honigimkerei.ch
 honigimkopf.ch
+honigkeller.ch
 honigkoenig.ch
 honigkuchenpferd.ch
 honigkuchenpferdchens.ch
@@ -14948,7 +14955,6 @@ honoriscars.ch
 honorisimmo.ch
 honoriss.ch
 honorix.ch
-honormobiles.ch
 honorofkings.ch
 honorshi.ch
 honorthrash.ch
@@ -15136,6 +15142,7 @@ hooker.ch
 hookers.ch
 hookersxxx.ch
 hookforce.ch
+hookforyou.ch
 hookheads.ch
 hookillus.ch
 hookipa.ch
@@ -17196,6 +17203,7 @@ hornschlittler.ch
 hornschuch.ch
 hornschule.ch
 hornsolutions.ch
+hornstein-hirt.ch
 hornstein.ch
 hornstrasse12a.ch
 horntools.ch
@@ -18204,6 +18212,7 @@ hoshii.ch
 hoshiihuettig.ch
 hoshin.ch
 hoshinka.ch
+hoshipping.ch
 hoshitech.ch
 hoshizaki.ch
 hoshizakis.ch
@@ -18231,6 +18240,7 @@ hosnerholzbau.ch
 hoso.ch
 hosoccer.ch
 hosoecaffe.ch
+hosotte.ch
 hosp-at-home.ch
 hosp-flueckiger.ch
 hosparo.ch
@@ -19740,7 +19750,6 @@ hotel-bb.ch
 hotel-beatenberg.ch
 hotel-beau-rivage.ch
 hotel-beau-sejour.ch
-hotel-beaurivage-nyon.ch
 hotel-beausite-interlaken.ch
 hotel-beausite.ch
 hotel-bedarf.ch
@@ -20781,7 +20790,6 @@ hotel-schwamendingen.ch
 hotel-schwan.ch
 hotel-schwanen-wellhausen.ch
 hotel-schwanen.ch
-hotel-schweiz-wellness.ch
 hotel-schweiz.ch
 hotel-schweizerhof-bern.ch
 hotel-schweizerhof-sils.ch
@@ -20908,7 +20916,6 @@ hotel-tannenhof.ch
 hotel-taucher.ch
 hotel-tenedo.ch
 hotel-tenne.ch
-hotel-terme.ch
 hotel-terminus.ch
 hotel-terrasse.ch
 hotel-tesserete.ch
@@ -20916,7 +20923,6 @@ hotel-tessin-garni.ch
 hotel-tessin.ch
 hotel-testa-grigia.ch
 hotel-textiles.ch
-hotel-thalasso.ch
 hotel-the-hey.ch
 hotel-thehey.ch
 hotel-theresa.ch
@@ -21286,7 +21292,6 @@ hotelbauberatung.ch
 hotelbb.ch
 hotelbeatenberg.ch
 hotelbeaulac.ch
-hotelbeaurivage-nyon.ch
 hotelbeaurivage.ch
 hotelbeausejour.ch
 hotelbeausite.ch
@@ -22467,6 +22472,7 @@ hotelneworleans.ch
 hotelnews.ch
 hotelnimo.ch
 hotelninda.ch
+hotelnivalis.ch
 hotelnmore.ch
 hotelnollen.ch
 hotelnufenen.ch
@@ -24540,6 +24546,8 @@ houseofdata.ch
 houseofdavidoff.ch
 houseofdecaf.ch
 houseofdeep.ch
+houseofdefence.ch
+houseofdefense.ch
 houseofdelights.ch
 houseofdelphi.ch
 houseofdenim.ch
@@ -24933,7 +24941,6 @@ housetohome.ch
 housetosell.ch
 housetospot.ch
 housetrap.ch
-housetrip.ch
 houseundhome.ch
 housevalue.ch
 housevibe.ch

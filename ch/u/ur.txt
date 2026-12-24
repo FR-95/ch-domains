@@ -1702,7 +1702,6 @@ urgencespediatriques.ch
 urgencesrenens.ch
 urgencesvaud.ch
 urgencesveterinaire.ch
-urgencesveterinaires.ch
 urgencesveterinairesgeneve.ch
 urgencesveterinairesvalais.ch
 urgencesvetnordvaudois.ch
@@ -1710,7 +1709,6 @@ urgencesvevey.ch
 urgencevaud.ch
 urgenceveterinairegeneve.ch
 urgencezurich3.ch
-urgency.ch
 urgent-salle-de-bain.ch
 urgent.ch
 urgentandmoving.ch
@@ -2108,6 +2106,7 @@ urkraft-brehm.ch
 urkraft-coaching.ch
 urkraft-gaps.ch
 urkraft-gym.ch
+urkraft-herz.ch
 urkraft-in-holz.ch
 urkraft-oase.ch
 urkraft-physio.ch
@@ -2638,6 +2637,7 @@ urnerwyysaeumer.ch
 urnerzeitung.ch
 urnesa.ch
 urneshop.ch
+urnestore.ch
 urneunique.ch
 urneva-design.ch
 urnex.ch

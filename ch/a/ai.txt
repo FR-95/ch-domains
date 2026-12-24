@@ -696,7 +696,6 @@ ai-motion.ch
 ai-moto.ch
 ai-movie.ch
 ai-musicworld.ch
-ai-nachhilfe.ch
 ai-nanny.ch
 ai-native.ch
 ai-natives.ch
@@ -961,7 +960,6 @@ ai-taskmeister.ch
 ai-tax-swiss.ch
 ai-tax.ch
 ai-tcm.ch
-ai-teaching.ch
 ai-team.ch
 ai-tec.ch
 ai-tech.ch
@@ -1013,7 +1011,6 @@ ai-trustpartner.ch
 ai-tu-bautech.ch
 ai-tuning.ch
 ai-tutor.ch
-ai-tutoring.ch
 ai-tv.ch
 ai-umsetzer.ch
 ai-umzug.ch
@@ -1604,6 +1601,7 @@ aiclub.ch
 aicluster-zug.ch
 aicluster.ch
 aicn-intendance.ch
+aico-failover.ch
 aico-inc.ch
 aico-zh.ch
 aico.ch
@@ -2537,6 +2535,7 @@ aigal.ch
 aigalerie.ch
 aigalli.ch
 aigame.ch
+aigames.ch
 aigarage.ch
 aigardendefender.ch
 aigarten.ch
@@ -3218,7 +3217,6 @@ aileaime.ch
 ailean.ch
 aileap.ch
 ailearn.ch
-ailearning.ch
 ailearningswitzerland.ch
 ailec-distribution.ch
 ailedo.ch
@@ -3366,7 +3364,6 @@ aim-services.ch
 aim-smartycam.ch
 aim-store.ch
 aim-suchtmedizin.ch
-aim-technologies.ch
 aim-typaldos.ch
 aim-up.ch
 aim-verhaltenstherapie.ch
@@ -3687,7 +3684,6 @@ ainaaliotta.ch
 ainabijoux.ch
 ainable.ch
 ainachhilfe.ch
-ainalbon.ch
 ainamatcha.ch
 ainanas.ch
 ainance.ch
@@ -4833,6 +4829,7 @@ aircooling.ch
 aircopter.ch
 aircord.ch
 aircorp.ch
+aircorporate.ch
 aircorviglia.ch
 aircosmetics.ch
 aircotec.ch
@@ -5903,7 +5900,6 @@ airquake.ch
 airqualite.ch
 airquality.ch
 airqualitymonitor.ch
-airqualityservices.ch
 airquee.ch
 airqueen.ch
 airqueennano.ch
@@ -6708,7 +6704,6 @@ aitcleaners.ch
 aite-zofingen.ch
 aite.ch
 aiteacher.ch
-aiteaching.ch
 aiteam.ch
 aiteamportrait.ch
 aiteams.ch

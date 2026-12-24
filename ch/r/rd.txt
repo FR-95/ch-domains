@@ -160,6 +160,7 @@ rdf.ch
 rdfamilyoffice.ch
 rdfh.ch
 rdfinance.ch
+rdflink.ch
 rdfn.ch
 rdfposapiastrelle.ch
 rdfr.ch
@@ -415,6 +416,7 @@ rdv-des-parents.ch
 rdv-echographie.ch
 rdv-facile.ch
 rdv-gennifer-coiffure.ch
+rdv-group.ch
 rdv-horns.ch
 rdv-immo.ch
 rdv-institut-hestia.ch
@@ -439,6 +441,7 @@ rdve.ch
 rdvenligne.ch
 rdventures.ch
 rdvfacile.ch
+rdvgroup.ch
 rdvguerison.ch
 rdvharmonie.ch
 rdvi.ch

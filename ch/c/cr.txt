@@ -321,6 +321,7 @@ craftedalpha.ch
 craftedbyhumans.ch
 craftedbyirene.ch
 craftedbylexi.ch
+craftedbynama.ch
 craftedbynature.ch
 craftedbythommi.ch
 craftedforleisure.ch
@@ -427,7 +428,6 @@ craftsake.ch
 craftsandfarmers.ch
 craftsandfarmersmarket.ch
 craftsart.ch
-craftscene.ch
 craftscouncil.ch
 craftsearch.ch
 craftseasonal.ch
@@ -1776,6 +1776,7 @@ cravatten.ch
 cravatten24.ch
 crave-kitchen.ch
 crave.ch
+craveandsass.ch
 cravebakery.ch
 cravebites.ch
 cravecrafters.ch
@@ -3171,7 +3172,6 @@ creanews.ch
 creanics.ch
 creanita.ch
 creanitrans.ch
-creanity.ch
 creannep.ch
 creano.ch
 creanobilis.ch
@@ -4231,6 +4231,7 @@ creative-cuisine.ch
 creative-depot.ch
 creative-design.ch
 creative-designer.ch
+creative-designs.ch
 creative-digitalsignage.ch
 creative-direction.ch
 creative-director.ch
@@ -9159,6 +9160,7 @@ crossloop.ch
 crossmail.ch
 crossmailing.ch
 crossmarketing.ch
+crossmat.ch
 crossmatches.ch
 crossmed.ch
 crossmedia-award.ch
@@ -9301,6 +9303,7 @@ crossvia.ch
 crossviews.ch
 crossvision.ch
 crossvoice.ch
+crossvol.ch
 crosswalk-ag.ch
 crosswalk.ch
 crosswalkag.ch

@@ -382,6 +382,7 @@ gladmedia.ch
 glado.ch
 glados.ch
 gladostschweiz.ch
+gladrep.ch
 gladrow.ch
 gladschweiz.ch
 gladserv.ch
@@ -1816,7 +1817,6 @@ glaserwaffen.ch
 glasex-suisse.ch
 glasex.ch
 glasexklusiv.ch
-glasexperte.ch
 glasexperten.ch
 glasexpress-zh.ch
 glasexpress.ch
@@ -4747,6 +4747,7 @@ globalbero.ch
 globalbet.ch
 globalbiogas.ch
 globalbitcoin.ch
+globalbite.ch
 globalbiz.ch
 globalblockchain.ch
 globalblue.ch

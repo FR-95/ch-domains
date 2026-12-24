@@ -4989,7 +4989,6 @@ midgardr.ch
 midgardulfkjeden.ch
 midgardwildlife.ch
 midhart.ch
-midhetjakupovic.ch
 midi-bau.ch
 midi-biel.ch
 midi-brief.ch
@@ -5024,6 +5023,7 @@ midifood.ch
 midigeneva.ch
 midigottet.ch
 midigroup.ch
+midihei.ch
 midiheki.ch
 midili-decoration.ch
 midimetto.ch
@@ -5517,6 +5517,7 @@ mier-fuer-euch.ch
 mier.ch
 mierau.ch
 mieredu.ch
+mieresbier.ch
 miergumpe.ch
 miericette.ch
 mieris.ch
@@ -6198,7 +6199,6 @@ miethandels.ch
 miethaus.ch
 mietheizung.ch
 mietheld.ch
-miethelden.ch
 miethig.ch
 miethilfe.ch
 miethlich.ch
@@ -7402,7 +7402,6 @@ migros-kulturprozent-story-lab.ch
 migros-kulturprozent.ch
 migros-lavoro.ch
 migros-lgav.ch
-migros-logistics.ch
 migros-logistique-romande.ch
 migros-loisirs.ch
 migros-luzern.ch
@@ -7761,7 +7760,6 @@ miguelmartinez.ch
 miguelmedia.ch
 miguelmerino.ch
 miguelmisteli.ch
-miguelosca.ch
 miguelpelaez.ch
 miguelpreissler.ch
 miguelramirez.ch
@@ -8070,6 +8068,7 @@ mijua.ch
 mijung.ch
 mik-ado.ch
 mik-art.ch
+mik-chal.ch
 mik-consulting.ch
 mik-mak.ch
 mik-muenchen.ch
@@ -8771,6 +8770,7 @@ mikro-tourismus.ch
 mikro-tv.ch
 mikro-wasserstrahl.ch
 mikro-waterjet.ch
+mikro-zement.ch
 mikro.ch
 mikroabenteuer.ch
 mikroaehrstoffkonzentrat.ch
@@ -9155,6 +9155,7 @@ milami-cosmetics.ch
 milamo.ch
 milamodulaire.ch
 milamoja.ch
+milamond.ch
 milamotion.ch
 milamoudon.ch
 milamovesme.ch
@@ -9198,6 +9199,7 @@ milando.ch
 milandre.ch
 milane.ch
 milaneobeauty.ch
+milanesa.ch
 milanese-fishing.ch
 milanese-net.ch
 milanese.ch
@@ -9631,6 +9633,7 @@ milecare.ch
 milecasino.ch
 milecouple.ch
 miled.ch
+miledetailing.ch
 miledix.ch
 miledu.ch
 milehigh.ch
@@ -11567,6 +11570,7 @@ mimiskatzenbetreuung.ch
 mimiskreativraum.ch
 mimisladen.ch
 mimisnest.ch
+mimisouris.ch
 mimisrefuge.ch
 mimiss.ch
 mimistar.ch
@@ -15941,6 +15945,7 @@ minschatz.ch
 minschmuck.ch
 minschu.ch
 minschuns.ch
+minschwanz.ch
 minsei.ch
 minsence.ch
 minsenf.ch
@@ -16701,7 +16706,6 @@ mir-isch-langwilig.ch
 mir-jam.ch
 mir-lieferet.ch
 mir-limousine.ch
-mir-living-more.ch
 mir-racing.ch
 mir-robots.ch
 mir-ruemlang.ch
@@ -18053,6 +18057,7 @@ mirjapollheimer.ch
 mirjasachsstiftung.ch
 mirjathomer.ch
 mirjeta.ch
+mirjewels.ch
 mirjgilgen.ch
 mirjmathys.ch
 mirjmentufnahm.ch
@@ -18070,6 +18075,7 @@ mirka-reinigungsservice.ch
 mirka.ch
 mirkafayon.ch
 mirkapazdera.ch
+mirkarma.ch
 mirkas-pict.ch
 mirko-ag.ch
 mirko-cianciulli.ch
@@ -18179,6 +18185,7 @@ miro-paysage.ch
 miro-photo.ch
 miro-reisen.ch
 miro-tech.ch
+miro-test.ch
 miro-visuals.ch
 miro.ch
 miro3d.ch
@@ -18207,7 +18214,6 @@ mirofish.ch
 mirofrei.ch
 mirogarten.ch
 mirogliofashion.ch
-miroh-consulting.ch
 miroh.ch
 mirohaller.ch
 mirohamar.ch
@@ -20724,6 +20730,7 @@ mit-tim.ch
 mit-trauer-leben.ch
 mit-u.ch
 mit-und-ohne.ch
+mit-uns-fuer-uns.ch
 mit-uns.ch
 mit-urvertrauen-ins-leben.ch
 mit-videos-verkaufen.ch
@@ -20982,9 +20989,6 @@ mitbringsel.ch
 mitbringseli.ch
 mitbringselundso.ch
 mitbringsl.ch
-mitbums.ch
-mitbumss.ch
-mitbumsss.ch
 mitbumsundherz.ch
 mitc-consulting.ch
 mitc-dm.ch
@@ -22502,6 +22506,7 @@ mitwohnzentrale.ch
 mitworten.ch
 mitwucht.ch
 mitx.ch
+mityautomotive.ch
 mityko.ch
 mityukov.ch
 mitzel.ch
@@ -22576,6 +22581,7 @@ mivalo.ch
 mivalor.ch
 mivam.ch
 mivamusic.ch
+mivando.ch
 mivanes.ch
 mivani-tec.ch
 mivani.ch

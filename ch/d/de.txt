@@ -545,6 +545,7 @@ dealauto.ch
 dealaviator.ch
 dealbee.ch
 dealbill.ch
+dealblick.ch
 dealblitz.ch
 dealblob.ch
 dealbo.ch
@@ -2001,7 +2002,6 @@ decembre.ch
 decembreetjuillet.ch
 decemess.ch
 decency.ch
-decent-consulting.ch
 decent.ch
 decentcircle.ch
 decentia-wealth.ch
@@ -2318,7 +2318,6 @@ decke.ch
 decked.ch
 deckel.ch
 deckelfraese.ch
-deckelgfunde.ch
 deckelhalter.ch
 deckelicht.ch
 deckelmaho.ch
@@ -2596,6 +2595,7 @@ declicpartner.ch
 declicperformance.ch
 declicperformances.ch
 declicrevisions.ch
+declicrh.ch
 declics.ch
 declicsante.ch
 declicsauvage.ch
@@ -3218,7 +3218,6 @@ decotvframes.ch
 decou-vertes.ch
 decouard-carrazedo.ch
 decoulon.ch
-decoulonlouis.ch
 decoupagcnc.ch
 decoupage-aux-ciseaux.ch
 decoupage-bois.ch
@@ -4308,6 +4307,7 @@ deepzone.ch
 deer-head.ch
 deer.ch
 deera.ch
+deeramour.ch
 deerandsparrow.ch
 deerberg.ch
 deercapital.ch
@@ -4518,6 +4518,7 @@ defend-ai.ch
 defend-it.ch
 defend.ch
 defend4.ch
+defenda.ch
 defendable.ch
 defendcam.ch
 defendcellcam.ch
@@ -5397,7 +5398,6 @@ deherisauer.ch
 deherisauer24.ch
 dehertist.ch
 deheus.ch
-deheym.ch
 dehghani.ch
 dehgraf.ch
 dehiimbliibe.ch
@@ -5412,6 +5412,7 @@ dehly.ch
 dehlya-studio.ch
 dehmel-family.ch
 dehmel-hauswartung.ch
+dehmel-partner.ch
 dehmel.ch
 dehmer.ch
 dehn-elvatec.ch
@@ -7153,6 +7154,7 @@ deinfisch.ch
 deinfischer.ch
 deinfischerboot.ch
 deinfitness.ch
+deinfitnessbedarf.ch
 deinfitnessstudio.ch
 deinfitti.ch
 deinflimmo.ch
@@ -7268,6 +7270,7 @@ deinheiratsantrag.ch
 deinhelfer.ch
 deinhelferli.ch
 deinherzensweg.ch
+deinherzlied.ch
 deinherzmoment.ch
 deinherzportal.ch
 deinherzraum.ch
@@ -7842,7 +7845,6 @@ deintraumberuf.ch
 deintraumdach.ch
 deintraumhaus.ch
 deintraumkleid.ch
-deintraumrestaurant.ch
 deintrend.ch
 deintrendzone.ch
 deintresor.ch
@@ -9477,6 +9479,7 @@ delicima.ch
 delicio.ch
 delicioeufs.ch
 delicious-artspace.ch
+delicious-by-mary-martino.ch
 delicious-club.ch
 delicious-code.ch
 delicious-dreams.ch
@@ -9660,7 +9663,6 @@ delinat-blog.ch
 delinat.ch
 delinbrander.ch
 deline-catalogue.ch
-deline-sc.ch
 delinea.ch
 delinear.ch
 delineate.ch
@@ -10913,6 +10915,7 @@ deltapeak.ch
 deltapersonal.ch
 deltapharm-eauxvivesgare.ch
 deltapharm.ch
+deltaphysio.ch
 deltapi.ch
 deltapizzakurierdner.ch
 deltaplan-ag.ch
@@ -10986,7 +10989,6 @@ deltasorb.ch
 deltaspace.ch
 deltaspark.ch
 deltasport.ch
-deltasrv.ch
 deltastar.ch
 deltasteel.ch
 deltastore.ch
@@ -11668,7 +11670,6 @@ demecre.ch
 demed.ch
 demedevis.ch
 demedicivc.ch
-demee.ch
 demeester.ch
 demeet.ch
 demeeuw.ch
@@ -16411,7 +16412,6 @@ depollution.ch
 depolo.ch
 depoly.ch
 depommery.ch
-depon.ch
 depona.ch
 deponat.ch
 deponia.ch
@@ -18394,7 +18394,6 @@ dergrafiker.ch
 dergrais.ch
 dergraph.ch
 dergrappa.ch
-dergrauestar.ch
 dergravierer.ch
 dergreis.ch
 dergrieche.ch
@@ -20106,6 +20105,7 @@ derrer-law.ch
 derrer-web.ch
 derrer.ch
 derrerag.ch
+derrerconsulting.ch
 derrergmbh.ch
 derrerschletti.ch
 derrersolutions.ch
@@ -20483,7 +20483,6 @@ derungsfestival.ch
 derungsforst.ch
 derungsfurrer.ch
 derungsgmbh.ch
-derungsholz.ch
 derungslicht.ch
 derungsmail.ch
 derungsoft.ch
@@ -20807,6 +20806,8 @@ desamiantage-lausanne.ch
 desamiantage-pro.ch
 desamiantage-sion.ch
 desamiantage-suisse.ch
+desamiantage-toiture.ch
+desamiantage-vaud.ch
 desamiantage.ch
 desamiantagegeneve.ch
 desamiantech.ch
@@ -21715,7 +21716,6 @@ designauktion.ch
 designausstein.ch
 designauszug.ch
 designawards.ch
-designb2b.ch
 designbad.ch
 designbaeder.ch
 designbakery.ch
@@ -22397,7 +22397,6 @@ designobjekte.ch
 designofart.ch
 designofen.ch
 designofexperiments.ch
-designoffice.ch
 designohammam.ch
 designokuechen.ch
 designone.ch
@@ -22686,7 +22685,6 @@ designwat.ch
 designway.ch
 designweb.ch
 designwebch.ch
-designwebsite.ch
 designwebstore.ch
 designweek.ch
 designweeks.ch
@@ -24731,7 +24729,6 @@ deutsch.ch
 deutsch4alle.ch
 deutsch4u.ch
 deutsch5.ch
-deutschabc.ch
 deutschakademie.ch
 deutschalbanisch-uebersetzungen.ch
 deutschalsfremdsprache.ch

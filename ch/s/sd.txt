@@ -107,7 +107,6 @@ sd-unteramt.ch
 sd-waldstaette.ch
 sd-wan.ch
 sd-wasseramt.ch
-sd-wassertechnik.ch
 sd0.ch
 sd2.ch
 sd21.ch
@@ -752,6 +751,7 @@ sdsadvisory.ch
 sdsag.ch
 sdsageneve.ch
 sdsanitaires.ch
+sdsapp.ch
 sdsar.ch
 sdsaudio.ch
 sdsavigny.ch

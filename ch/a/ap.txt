@@ -1403,7 +1403,6 @@ apex-gauger.ch
 apex-gerueste.ch
 apex-gland.ch
 apex-governance.ch
-apex-group.ch
 apex-handel.ch
 apex-hauswartung.ch
 apex-hauswartungen.ch
@@ -1486,6 +1485,7 @@ apexconstructions.ch
 apexcore.ch
 apexcraft.ch
 apexcreations.ch
+apexcustom.ch
 apexcybersecurity.ch
 apexcybersolutions.ch
 apexdental.ch
@@ -6454,6 +6454,7 @@ apptive.ch
 apptivo.ch
 apptocloud.ch
 apptodate.ch
+apptopus.ch
 apptory.ch
 apptouch.ch
 apptourney.ch
@@ -6499,6 +6500,7 @@ appunto-print.ch
 appunto.ch
 appup.ch
 appuser.ch
+appvalor.ch
 appvantage.ch
 appvecta.ch
 appventure.ch
@@ -6628,6 +6630,7 @@ apreslapluie.ch
 apresle-bip.ch
 apresleau.ch
 apreslebip.ch
+apresmazout.ch
 apresmesure.ch
 apresminuit-ent.ch
 apresnk.ch

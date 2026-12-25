@@ -2396,6 +2396,7 @@ eventaccess.ch
 eventact.ch
 eventadmin.ch
 eventadministration.ch
+eventadore.ch
 eventadvertising.ch
 eventag.ch
 eventagency.ch
@@ -4930,6 +4931,7 @@ evidencebased.ch
 evidencebasedpractice.ch
 evidencecoiffure.ch
 evidencecrm.ch
+evidencefirst.ch
 evidencegames.ch
 evidencehub.ch
 evidencelab-sdc.ch
@@ -5225,6 +5227,7 @@ evkenyeri.ch
 evkg.ch
 evki.ch
 evklommis.ch
+evknowhow.ch
 evkoladi.ch
 evkompass.ch
 evkosten.ch
@@ -5482,6 +5485,7 @@ evodyn.ch
 evoe.ch
 evoegele.ch
 evoegeli.ch
+evoelectric.ch
 evoerleben.ch
 evoeron.ch
 evoevents.ch
@@ -5929,7 +5933,6 @@ evolveandalign.ch
 evolveassetmanagement.ch
 evolvecasino.ch
 evolvecoach.ch
-evolvecoaching.ch
 evolveconsulting.ch
 evolved.ch
 evolvee.ch

@@ -436,7 +436,6 @@ be-spark.ch
 be-spiele.ch
 be-spiez.ch
 be-spok.ch
-be-sport.ch
 be-st.ch
 be-stadt-bern.ch
 be-steffisburg.ch
@@ -1223,6 +1222,7 @@ beamly.ch
 beamm.ch
 beammeup.ch
 beamnet.ch
+beamoon.ch
 beampilot.ch
 beamrea.ch
 beamreach.ch
@@ -1246,6 +1246,7 @@ bean2me.ch
 beana.ch
 beanace.ch
 beanaehatelier.ch
+beanails.ch
 beanandbean.ch
 beanandbread.ch
 beanandbrod.ch
@@ -2045,7 +2046,6 @@ beatheloser.ch
 beatherren.ch
 beatherzog.ch
 beathess.ch
-beathessag.ch
 beatheuberger.ch
 beathirs.ch
 beathirt.ch
@@ -3257,7 +3257,6 @@ beauty-by-canan.ch
 beauty-by-dali.ch
 beauty-by-kuriger.ch
 beauty-by-li.ch
-beauty-by-lina.ch
 beauty-by-linda.ch
 beauty-by-lume.ch
 beauty-by-mimi.ch
@@ -7749,6 +7748,7 @@ beertruck.ch
 beertujetsch.ch
 beerundmehr.ch
 beerunicornbrass.ch
+beerup.ch
 beerventure.ch
 beervision.ch
 beerwaiter.ch
@@ -9241,6 +9241,7 @@ beiersdorf.ch
 beifahrer.ch
 beifahrersitz.ch
 beifall.ch
+beifang.ch
 beifraustorch.ch
 beifreunden.ch
 beifuss.ch
@@ -17637,6 +17638,7 @@ bereich-immobilien.ch
 bereich.ch
 bereichernd.ch
 bereichert.ch
+bereichnetze.ch
 bereichsleiter.ch
 bereifung.ch
 bereifung24.ch
@@ -17774,6 +17776,7 @@ berfell.ch
 berfin-und-besmir.ch
 berfina-sweets.ch
 berfinbal.ch
+berfinbeauty.ch
 berfinella-pizzeria-zofingen.ch
 berfinella-pizzeria.ch
 berfinella.ch
@@ -20719,6 +20722,7 @@ bern-tierarzt.ch
 bern-timbuktu.ch
 bern-tour.ch
 bern-tourism.ch
+bern-tours.ch
 bern-transporter-mieten.ch
 bern-traumatherapie.ch
 bern-triathlon.ch
@@ -22825,6 +22829,7 @@ bernjobber.ch
 bernjobs.ch
 bernjogging.ch
 bernkader.ch
+bernkammerjaeger.ch
 bernkannsbesser.ch
 bernkannsbessser.ch
 bernkebab.ch
@@ -24772,7 +24777,6 @@ besart.ch
 besarthajra.ch
 besas-altersmedizin.ch
 besas-siloah.ch
-besas.ch
 besasatelier.ch
 besashop.ch
 besashopbiel.ch
@@ -25301,7 +25305,6 @@ besolo.ch
 besolution.ch
 besolutions.ch
 besolved.ch
-besomi-stazione.ch
 besomi.ch
 besomifamily.ch
 besomipavimenti.ch
@@ -25375,6 +25378,7 @@ bespinian.ch
 bespirit.ch
 bespo.ch
 bespoak.ch
+bespock.ch
 bespokalise.ch
 bespoke-1.ch
 bespoke-aerne.ch
@@ -27113,6 +27117,7 @@ bestenergiesag.ch
 bestenergy.ch
 bestengutscheine.ch
 bestenjoy.ch
+bestenliste.ch
 bestenlisten.ch
 bestens-aufgehoben.ch
 bestens-beraten.ch
@@ -30548,6 +30553,7 @@ betterair.ch
 betterandbeyond.ch
 betterandmore.ch
 betterathlete.ch
+betteravatar.ch
 betterave.ch
 betteraviers.ch
 betterbaby.ch
@@ -30621,6 +30627,7 @@ betterdayscoaching.ch
 betterdayz.ch
 betterdeal.ch
 betterdentalvision.ch
+betterdesign.ch
 betterdoc.ch
 betterdog.ch
 betterdogs.ch
@@ -30836,6 +30843,7 @@ betterutennis.ch
 bettervest.ch
 bettervet.ch
 bettervibes.ch
+bettervideo.ch
 betterview-erfahrungen.ch
 betterview.ch
 bettervita.ch

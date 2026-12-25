@@ -2874,6 +2874,7 @@ plantfriend.ch
 plantful-eating.ch
 plantful.ch
 plantfuleating.ch
+plantfulmind.ch
 plantgate.ch
 planthegame.ch
 plantholzbau.ch
@@ -2892,7 +2893,6 @@ plantifulbar.ch
 plantify-food.ch
 plantify-foods.ch
 plantify-me.ch
-plantify.ch
 plantigo.ch
 plantik.ch
 plantina.ch
@@ -4213,6 +4213,7 @@ platinvreneli.ch
 platiosolar.ch
 platipus-anchors.ch
 platipus.ch
+platissimo.ch
 platit.ch
 platitag.ch
 platito.ch
@@ -5484,6 +5485,7 @@ playliveroulette.ch
 playloop.ch
 playloopz.ch
 playluminara.ch
+playlupo.ch
 playmais.ch
 playmaker.ch
 playmakers.ch
@@ -7851,6 +7853,7 @@ pluginhouse.ch
 pluginhybrid.ch
 pluginmotors.ch
 pluginn.ch
+pluginpass.ch
 pluginres.ch
 plugins.ch
 pluginsolaire.ch

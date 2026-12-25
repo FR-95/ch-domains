@@ -990,6 +990,7 @@ wohlgesund.ch
 wohlgetan.ch
 wohlgewicht.ch
 wohlgewickelt.ch
+wohlgewogen.ch
 wohlgis.ch
 wohlgroth.ch
 wohlgut.ch
@@ -3537,7 +3538,6 @@ wohnvan.ch
 wohnverein.ch
 wohnverliebt.ch
 wohnverwaltung.ch
-wohnvia.ch
 wohnvielfalt.ch
 wohnvision-homestaging.ch
 wohnvision.ch
@@ -5215,7 +5215,6 @@ womansinstitute.ch
 womanskirt.ch
 womansmentalhealth.ch
 womansmentalhealthzurich.ch
-womansownbingo.ch
 womanspath.ch
 womansphere.ch
 womansspirit.ch
@@ -5585,7 +5584,6 @@ womo-golf.ch
 womo-lenzburg.ch
 womo-markt.ch
 womo-marrer.ch
-womo-melaniesilvan.ch
 womo-miete.ch
 womo-mieten.ch
 womo-on-tour.ch
@@ -8415,6 +8413,7 @@ workshow.ch
 workside.ch
 worksimulator.ch
 worksite.ch
+worksiteproject.ch
 workskillhub.ch
 workskills.ch
 workslicebalance.ch
@@ -9707,6 +9706,7 @@ wort-wert.ch
 wort-wirksam.ch
 wort-zum-sonntag.ch
 wort-zum-tag.ch
+wort-zyt-werk.ch
 wort.ch
 wortabfall.ch
 wortagentin.ch
@@ -9933,6 +9933,7 @@ wortmomente24.ch
 wortmonster.ch
 wortmusik.ch
 wortnah.ch
+wortnaht.ch
 wortnetz.ch
 wortnetz24.ch
 wortnotiz.ch

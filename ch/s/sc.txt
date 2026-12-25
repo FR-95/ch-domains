@@ -3638,6 +3638,7 @@ schaetzer.ch
 schaetzerbuch.ch
 schaetzerhandbuch.ch
 schaetzeschaetzen.ch
+schaetzevongestern.ch
 schaetzle-gebtech.ch
 schaetzle-immo.ch
 schaetzle-invest.ch
@@ -9744,6 +9745,7 @@ schlafkomfort.ch
 schlafkompass.ch
 schlafkraft.ch
 schlafkrankheit.ch
+schlafkultur.ch
 schlaflabor-basel.ch
 schlaflabor-bern.ch
 schlaflabor-fluntern.ch
@@ -10696,6 +10698,7 @@ schlaumeyer.ch
 schlaumi.ch
 schlaumobil.ch
 schlaupfau.ch
+schlaureisen.ch
 schlauri-abs.ch
 schlauri-group.ch
 schlauri-holenstein.ch
@@ -11796,6 +11799,7 @@ schlossclassicserlach.ch
 schlosscup.ch
 schlossdavos.ch
 schlossdielen.ch
+schlossdran.ch
 schlossdrogerie.ch
 schlossdruckerei.ch
 schlosseck.ch
@@ -12964,6 +12968,7 @@ schlummersack-shop.ch
 schlummerstange.ch
 schlummertrunk.ch
 schlummfix.ch
+schlumo.ch
 schlumpf-ag.ch
 schlumpf-argumente.ch
 schlumpf-christbaum.ch
@@ -13735,6 +13740,7 @@ schmid-bauunternehmung.ch
 schmid-bbm.ch
 schmid-bdb.ch
 schmid-bedachungen.ch
+schmid-benker.ch
 schmid-beratung.ch
 schmid-beratungen.ch
 schmid-berni-treuhand.ch
@@ -20103,7 +20109,6 @@ schools.ch
 schoolsabroad.ch
 schoolscout.ch
 schoolsense.ch
-schoolshop.ch
 schoolsininformationsociety.ch
 schoolspace.ch
 schoolsport.ch
@@ -22371,6 +22376,7 @@ schreinermeisterschaften.ch
 schreinerming.ch
 schreinermobil.ch
 schreinermoebel.ch
+schreinermontage.ch
 schreinermontagen-ammann.ch
 schreinermontagen-herisau.ch
 schreinermontagen.ch
@@ -24053,6 +24059,7 @@ schuhkultur.ch
 schuhladen.ch
 schuhlaeden.ch
 schuhlager.ch
+schuhland.ch
 schuhloeffel.ch
 schuhltheks.ch
 schuhlwerk.ch
@@ -27706,11 +27713,13 @@ schutz-carapax.ch
 schutz-der-wild-und-nutztiere.ch
 schutz-engeli.ch
 schutz-filisur.ch
+schutz-finden.ch
 schutz-fuer-die-familie.ch
 schutz-haus.ch
 schutz-im-netz.ch
 schutz-initiative.ch
 schutz-klick.ch
+schutz-kompass.ch
 schutz-konzept.ch
 schutz-kristalle.ch
 schutz-law.ch
@@ -27810,6 +27819,7 @@ schutzfenster.ch
 schutzfilisur.ch
 schutzfilisurshop.ch
 schutzfilter.ch
+schutzfinden.ch
 schutzfolie.ch
 schutzfolien-werk.ch
 schutzfolien.ch
@@ -28210,6 +28220,7 @@ schwager-gmbh.ch
 schwager-graphics.ch
 schwager-innenausbau.ch
 schwager-interieur.ch
+schwager-strauss.ch
 schwager-technic.ch
 schwager-theater.ch
 schwager-treuhand.ch
@@ -30799,6 +30810,7 @@ schweizer-katzenmagazin.ch
 schweizer-kavallerie.ch
 schweizer-kaviar.ch
 schweizer-keramik.ch
+schweizer-ki-agentur.ch
 schweizer-ki-akademie.ch
 schweizer-ki-verband.ch
 schweizer-kiddies.ch
@@ -32289,6 +32301,7 @@ schweizerkefir.ch
 schweizerkeller.ch
 schweizerkerze.ch
 schweizerkerzen.ch
+schweizerkiagentur.ch
 schweizerkiakademie.ch
 schweizerkiddies.ch
 schweizerkieferorthopaedie.ch
@@ -33822,6 +33835,7 @@ schwiizerwachtelgmbh.ch
 schwiizerwachtle.ch
 schwiizerwiehnacht.ch
 schwiizerwuche.ch
+schwiizerzyt.ch
 schwiizfan.ch
 schwiizgo.ch
 schwiizkompass.ch
@@ -36808,6 +36822,7 @@ scortelemed.ch
 scorthes.ch
 scortho.ch
 scortia.ch
+scorvexa.ch
 scory.ch
 scos-kickboxing.ch
 scos.ch
@@ -37540,7 +37555,6 @@ screenion.ch
 screenjoy.ch
 screenkids.ch
 screenksm.ch
-screenle.ch
 screenleaf.ch
 screenless.ch
 screenlight.ch

@@ -452,7 +452,6 @@ kucher.ch
 kuchi.ch
 kuchikaeschtli.ch
 kuchilada.ch
-kuchinox.ch
 kuchisabishii.ch
 kuchiundvorrot.ch
 kuchiwerkstatt.ch
@@ -1566,6 +1565,7 @@ kuemmi.ch
 kuemo-innenausbau.ch
 kuempel.ch
 kuen.ch
+kuendbar.ch
 kuenden.ch
 kuendig-ag.ch
 kuendig-architekt.ch
@@ -9458,6 +9458,7 @@ kurta.ch
 kurtachermann.ch
 kurtaellen.ch
 kurtafix.ch
+kurtaj.ch
 kurtalani.ch
 kurtalder.ch
 kurtaltermatt.ch

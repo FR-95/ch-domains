@@ -3791,7 +3791,6 @@ brasserielaglaciere.ch
 brasserielagrenade.ch
 brasserielamine.ch
 brasserielamule.ch
-brasserielandolt.ch
 brasserielasource.ch
 brasserielatribornes.ch
 brasserielavouivre.ch
@@ -6873,6 +6872,7 @@ bretton.ch
 brettonwoods.ch
 brettschicht-holz.ch
 brettschichtholz.ch
+brettschlacht.ch
 brettschneider.ch
 brettsperrholz.ch
 brettsperrholzplatte.ch
@@ -7320,7 +7320,6 @@ brgag.ch
 brgeo.ch
 brggr.ch
 brghs.ch
-brght.ch
 brgi.ch
 brgips.ch
 brglas.ch
@@ -7403,6 +7402,7 @@ briankeusch.ch
 brianla.ch
 brianlewin.ch
 brianmotherfuckingcrou.ch
+brianmurd.ch
 brianna-banana.ch
 briannah3d.ch
 briannakis.ch
@@ -7778,6 +7778,7 @@ bricolab.ch
 bricolage-bible.ch
 bricolage-bible7.ch
 bricolage-domicile-geneve.ch
+bricolage-geneve.ch
 bricolagegeneve.ch
 bricolageneve.ch
 bricolagepertutti.ch
@@ -8347,7 +8348,6 @@ briefmanufaktur.ch
 briefmarathon.ch
 briefmarke-swissskills.ch
 briefmarke.ch
-briefmarken-ankauf.ch
 briefmarken-auktion.ch
 briefmarken-auktionen.ch
 briefmarken-basel.ch
@@ -11225,7 +11225,6 @@ brocki-stans.ch
 brocki-stgallen.ch
 brocki-stube.ch
 brocki-suche.ch
-brocki-swiss.ch
 brocki-team.ch
 brocki-therwil.ch
 brocki-thusis.ch
@@ -13355,7 +13354,6 @@ bruderschaften.ch
 bruderschaftlaroesa.ch
 brudersgraben.ch
 brudershop.ch
-bruderspielwaren.ch
 brudersport.ch
 brudersrueti-hofferien.ch
 bruderstore.ch
@@ -13997,7 +13995,6 @@ brugggore.ch
 brugghalden-immobilien.ch
 brugghof.ch
 bruggi.ch
-bruggidussnang.ch
 bruggindoorgolf.ch
 brugginvest.ch
 bruggisser.ch
@@ -14214,6 +14211,7 @@ brumbi.ch
 brumbo.ch
 brumbrum.ch
 brumbrumcar.ch
+brumbrumm.ch
 brumby.ch
 brume-de-foret.ch
 brume-institut.ch
@@ -15732,6 +15730,7 @@ brunspezialtiefbau.ch
 brunsrenovation.ch
 brunstein-coaching.ch
 brunster.ch
+brunstkleber.ch
 brunstock.ch
 brunstrahltechnik.ch
 brunstudios.ch
@@ -16091,6 +16090,7 @@ brut.ch
 bruta.ch
 brutal-gueet.ch
 brutal.ch
+brutalbutbrilliant.ch
 brutaledigitale.ch
 brutalfamily.ch
 brutalfamilyracingteam.ch

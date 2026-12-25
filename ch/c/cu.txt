@@ -55,7 +55,6 @@ cuartero.ch
 cuartito-azul-tango.ch
 cuartito-azul.ch
 cuartito.ch
-cuas.ch
 cuasca.ch
 cuatransporte.ch
 cub-e.ch
@@ -3389,6 +3388,7 @@ curq.ch
 curraint.ch
 curraints.ch
 curran.ch
+curranfloor.ch
 currant.ch
 currantlab.ch
 currao-transportverzollung.ch
@@ -3825,6 +3825,7 @@ custic.ch
 custimmo.ch
 custimplant.ch
 custio.ch
+custiva.ch
 custivity.ch
 custmotion.ch
 custo.ch

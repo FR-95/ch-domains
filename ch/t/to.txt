@@ -1884,6 +1884,8 @@ tofudesremous.ch
 tofufarm.ch
 tofuhof.ch
 tofukind.ch
+tofurei.ch
+tofurie.ch
 tofurocker.ch
 tofvel.ch
 tofwerk.ch
@@ -2526,6 +2528,7 @@ toiwa.ch
 toix.ch
 toixinhell.ch
 toj-net.ch
+toj-welt.ch
 toj.ch
 toja-consult.ch
 toja-holding-ag.ch
@@ -2539,6 +2542,7 @@ tojobrewing.ch
 tojost.ch
 tojs-thaimassage.ch
 toju.ch
+tojwelt.ch
 tok-red.ch
 tok-restaurant.ch
 tok-sprachschule.ch
@@ -9106,6 +9110,7 @@ topskylevel.ch
 topsleep.ch
 topsleeper.ch
 topslip.ch
+topslop.ch
 topsmart.ch
 topsmash.ch
 topsmile.ch
@@ -12142,7 +12147,6 @@ tourismus-emmetten.ch
 tourismus-ennetbuergen.ch
 tourismus-entlebuch.ch
 tourismus-erlach.ch
-tourismus-ermatingen.ch
 tourismus-europa.ch
 tourismus-familienmarketing.ch
 tourismus-fitness-coach.ch
@@ -12229,7 +12233,6 @@ tourismusdaten.ch
 tourismusdialog.ch
 tourismusdienste.ch
 tourismusdoktor.ch
-tourismusermatingen.ch
 tourismuseum.ch
 tourismuseuropa.ch
 tourismusexperten.ch

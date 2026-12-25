@@ -1310,7 +1310,6 @@ aemisegger-drogerie.ch
 aemisegger-la.ch
 aemisegger.ch
 aemiseggerag.ch
-aemiseggerteigwaren.ch
 aemissegger.ch
 aemka.ch
 aeml.ch
@@ -3050,6 +3049,7 @@ aerztezentrum-rain.ch
 aerztezentrum-regensdorf.ch
 aerztezentrum-reichenburg.ch
 aerztezentrum-rheineck.ch
+aerztezentrum-rosenthal.ch
 aerztezentrum-saastal.ch
 aerztezentrum-sargans.ch
 aerztezentrum-schoenbuehl.ch

@@ -430,6 +430,7 @@ ice-magic.ch
 ice-maker.ch
 ice-makers.ch
 ice-man.ch
+ice-pak.ch
 ice-paw.ch
 ice-pod.ch
 ice-point.ch
@@ -1560,7 +1561,6 @@ ichsucherat.ch
 ichsuchtenicht.ch
 ichsuechdi.ch
 ichswiss.ch
-icht.ch
 ichtankestrom.ch
 ichtausche.ch
 ichtauschejob.ch

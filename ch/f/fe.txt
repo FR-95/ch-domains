@@ -1342,6 +1342,7 @@ feeline.ch
 feeling-7.ch
 feeling-ag.ch
 feeling-animal.ch
+feeling-coiffure-esthetique.ch
 feeling-dogs.ch
 feeling-good.ch
 feeling-groupe.ch
@@ -6608,6 +6609,7 @@ fensterreinigungsmittel.ch
 fensterreinigungsroboter.ch
 fensterreinigungteambaumgart.ch
 fensterreinigungzuerich.ch
+fensterreinigungzug.ch
 fensterrenaulttrafic.ch
 fensterrenovation.ch
 fensterrenovationen.ch
@@ -7025,7 +7027,6 @@ ferblanterie-couverture-genzoni.ch
 ferblanterie-couverture-lombard.ch
 ferblanterie-couverture-villeneuve.ch
 ferblanterie-couverture.ch
-ferblanterie-du-leman.ch
 ferblanterie-nendaz.ch
 ferblanterie-sanitaire.ch
 ferblanterie-schorderet.ch
@@ -8684,6 +8685,7 @@ ferienwohnung-brienz.ch
 ferienwohnung-brienzersee.ch
 ferienwohnung-brigels.ch
 ferienwohnung-brissago-tessin.ch
+ferienwohnung-brunegghorn.ch
 ferienwohnung-castiel.ch
 ferienwohnung-celerina.ch
 ferienwohnung-chasa-praem.ch
@@ -9303,6 +9305,7 @@ ferizi-glardon.ch
 ferizi-gmbh.ch
 ferizi-reinigung.ch
 ferizi.ch
+ferizy.ch
 ferjanidigital.ch
 ferkel.ch
 ferkelfutter.ch
@@ -10246,6 +10249,7 @@ ferracinandpartners.ch
 ferracini.ch
 ferracoustic.ch
 ferracru.ch
+ferrada.ch
 ferradas-werning.ch
 ferradat.ch
 ferradino.ch
@@ -11731,7 +11735,6 @@ festivaldulac.ch
 festivaldulied.ch
 festivaldulivresuisse.ch
 festivaldumariage.ch
-festivaldumariagevalais.ch
 festivaldupolar.ch
 festivaldurhone.ch
 festivaldurire.ch
@@ -13221,6 +13224,7 @@ feuerwehr-amwellenberg.ch
 feuerwehr-andelfingen.ch
 feuerwehr-andermatt.ch
 feuerwehr-anekdoten.ch
+feuerwehr-app.ch
 feuerwehr-appenzell.ch
 feuerwehr-arbon.ch
 feuerwehr-arlesheim.ch

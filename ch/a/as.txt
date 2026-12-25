@@ -1767,6 +1767,7 @@ ascotlife.ch
 ascotrading.ch
 ascotsa.ch
 ascott.ch
+ascottcollection.ch
 ascourtim.ch
 ascout.ch
 ascova.ch
@@ -2661,6 +2662,7 @@ asi-facility.ch
 asi-fr.ch
 asi-gartenbau.ch
 asi-ge.ch
+asi-geneve.ch
 asi-gmbh.ch
 asi-infoalloggio.ch
 asi-jura.ch
@@ -5031,6 +5033,7 @@ assainitech.ch
 assajconsulting.ch
 assal.ch
 assalam.ch
+assalia-consulting.ch
 assaloni.ch
 assaly.ch
 assamblasch.ch
@@ -5173,6 +5176,7 @@ assembleecitoyennesante.ch
 assembleecitoyennesantevaud.ch
 assembleeoliviers.ch
 assembler.ch
+assembleur.ch
 assembleurdepixels.ch
 assembli.ch
 assemblin.ch
@@ -7101,7 +7105,6 @@ assurance-complementaire.ch
 assurance-complementaires.ch
 assurance-conseil.ch
 assurance-conseils.ch
-assurance-construction.ch
 assurance-courtage.ch
 assurance-courtier.ch
 assurance-courtiers.ch
@@ -7236,7 +7239,6 @@ assurancechat.ch
 assurancechien.ch
 assurancechomage.ch
 assurancecomplementaire.ch
-assuranceconstruction.ch
 assurancedart.ch
 assurancedeces.ch
 assurancedegat-deau.ch
@@ -7385,7 +7387,6 @@ assurancesuisse.ch
 assurancesvie.ch
 assurancesvoitures.ch
 assurancetcs.ch
-assurancetransport.ch
 assurancevacances.ch
 assurancevie-defunt.ch
 assurancevie.ch

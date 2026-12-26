@@ -290,6 +290,7 @@ examen-schweiz.ch
 examen-sopro.ch
 examen-sozmed.ch
 examen-theorie.ch
+examen-theorique.ch
 examen.ch
 examendeconduite.ch
 examenecus.ch
@@ -1874,6 +1875,7 @@ existerensemble.ch
 existiert.ch
 existiertni.ch
 existnow.ch
+existo.ch
 existra.ch
 exists.ch
 exit-adventure.ch
@@ -2767,6 +2769,7 @@ expatswiss.ch
 expatswisstaxreturn.ch
 expatswitzerland.ch
 expattax-ai.ch
+expattax-check.ch
 expattax.ch
 expattaxexpert.ch
 expattaxpro.ch
@@ -4464,7 +4467,6 @@ expo-senio.ch
 expo-staefa.ch
 expo-starobinski.ch
 expo-store.ch
-expo-suisse.ch
 expo-theartofthebrick.ch
 expo-trans.ch
 expo-u60.ch

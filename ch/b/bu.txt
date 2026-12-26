@@ -102,7 +102,6 @@ bubasocks.ch
 bubastars.ch
 bubatz-battle.ch
 bubatz.ch
-bubatzmann.ch
 bubatzpinguin.ch
 bubatzroyale.ch
 bubau.ch
@@ -9858,7 +9857,6 @@ burg-pfungen.ch
 burg-rain.ch
 burg-reichenstein.ch
 burg-rheineck.ch
-burg-rychestei-laebt.ch
 burg-schiterberg.ch
 burg-schwyz.ch
 burg-sins.ch
@@ -13063,10 +13061,8 @@ businesscase.ch
 businesscases.ch
 businesscastle.ch
 businesscatering.ch
-businesscenter-baar.ch
 businesscenter-basel.ch
 businesscenter-bellinzona.ch
-businesscenter-cham.ch
 businesscenter-directory.ch
 businesscenter-eschenbach.ch
 businesscenter-ge.ch
@@ -13081,7 +13077,6 @@ businesscenter-ormalingen.ch
 businesscenter-stprex.ch
 businesscenter-vatterland.ch
 businesscenter-zg.ch
-businesscenter-zug.ch
 businesscenter.ch
 businesscenter3000.ch
 businesscenterbaar.ch
@@ -15525,6 +15520,7 @@ buz.ch
 buzag-haushaltsgeraete.ch
 buzag.ch
 buzar.ch
+buzas.ch
 buzatu.ch
 buzcamp.ch
 buzcamper.ch

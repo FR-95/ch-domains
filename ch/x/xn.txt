@@ -9147,7 +9147,6 @@ xn--caf-himugug-u8a1d.ch
 xn--caf-in-dva.ch
 xn--caf-intermezzo-dkb.ch
 xn--caf-jolie-d4a.ch
-xn--caf-l-6ra4a.ch
 xn--caf-l-dsax.ch
 xn--caf-luzern-d7a.ch
 xn--caf-mara-d1a.ch
@@ -13560,6 +13559,7 @@ xn--dwrchi-cua.ch
 xn--dynamische-abnahmevergtung-k0c.ch
 xn--dynamische-einspeisevergtung-p7c.ch
 xn--dynamowiggfisch-9kb.ch
+xn--dz-xka.ch
 xn--dzonage-bya.ch
 xn--e-amtsbro-w9a.ch
 xn--e-auszge-c6a.ch
@@ -14085,6 +14085,7 @@ xn--eiswrfel-box-glb.ch
 xn--eiswrfel-discount-52b.ch
 xn--eiswrfel-service-mzb.ch
 xn--eiswrfelbereiter-mzb.ch
+xn--eiswrfelmaschine-mieten-fpc.ch
 xn--eiswrfelmaschine-mzb.ch
 xn--eiswrfelmaschinen-52b.ch
 xn--eiswrfelservice-2vb.ch
@@ -14396,6 +14397,7 @@ xn--empreintemnages-knb.ch
 xn--empreintes-ergothrapie-r8b.ch
 xn--emrit-hra.ch
 xn--ems-genve-63a.ch
+xn--emsschtz-c6a.ch
 xn--enbloc-bro-heb.ch
 xn--enchant-hya.ch
 xn--enchant-ref-hbb.ch
@@ -17013,6 +17015,7 @@ xn--fliegende-kchin-jtb.ch
 xn--fliegendekche-5ob.ch
 xn--fliegendekchin-4pb.ch
 xn--fliegendesekretrin-ztb.ch
+xn--fliegenfischen-graubnden-ftc.ch
 xn--fliegenfischerschule-graubnden-ufd.ch
 xn--fliegenfischerschulegraubnden-9bd.ch
 xn--fliegenvorhnge-gib.ch
@@ -21175,7 +21178,6 @@ xn--glckspille-beb.ch
 xn--glckspillen-uhb.ch
 xn--glckspilz-r9a.ch
 xn--glckspilze-beb.ch
-xn--glckspilzli-uhb.ch
 xn--glckspilzweg-elb.ch
 xn--glcksplakat-uhb.ch
 xn--glcksplatz-beb.ch
@@ -22663,7 +22665,6 @@ xn--grnesbndnis-uhbe.ch
 xn--grneschnauze-elb.ch
 xn--grneschweiz-uhb.ch
 xn--grnesdach-r9a.ch
-xn--grneseele-r9a.ch
 xn--grnesei-o2a.ch
 xn--grneseiten-beb.ch
 xn--grnesgallustal-hsb.ch
@@ -23115,6 +23116,7 @@ xn--gsche-kva.ch
 xn--gschedate-q9a.ch
 xn--gschenen24-ecb.ch
 xn--gschenkldeli-ncb.ch
+xn--gschftli-3za.ch
 xn--gschftrennt-o8a.ch
 xn--gschi-graa.ch
 xn--gschiirt-6zab.ch
@@ -23796,7 +23798,6 @@ xn--handwrcherei-kcb.ch
 xn--handwrk-9wa.ch
 xn--handwrk-liestal-4kb.ch
 xn--handwrker-z2a.ch
-xn--handwrkerziimer-4kb.ch
 xn--handwrkr-4zac.ch
 xn--handwrksgnuss-ffb.ch
 xn--handwrmer-z2a.ch
@@ -25012,6 +25013,7 @@ xn--hhenhandwerk-4ib.ch
 xn--hhenhandwerker-vpb.ch
 xn--hhenklinik-ecb.ch
 xn--hhenkurve-07a.ch
+xn--hhenlinie-07a.ch
 xn--hhenlinien-ecb.ch
 xn--hhenluft-n4a.ch
 xn--hhenmesser-ecb.ch
@@ -26406,7 +26408,6 @@ xn--hrgerte-0-franken-uqb15a.ch
 xn--hrgerte-9wa1n.ch
 xn--hrgerte-akustik-4kb51a.ch
 xn--hrgerte-akustiker-uqb15a.ch
-xn--hrgerte-batterie-znb33a.ch
 xn--hrgerte-batterien-am-billigsten-uvc30d.ch
 xn--hrgerte-berater-4kb51a.ch
 xn--hrgerte-grossmann-uqb15a.ch
@@ -32817,7 +32818,6 @@ xn--kunststbli-geb.ch
 xn--kunststck-w9a.ch
 xn--kunststcke-geb.ch
 xn--kunststoff-zune-clb.ch
-xn--kunststoffdbel-qsb.ch
 xn--kunststoffgehuse-7nb.ch
 xn--kunststofflsungen-9zb.ch
 xn--kunststoffschluche-ytb.ch
@@ -32921,6 +32921,7 @@ xn--l-mobile-65a.ch
 xn--l-oeil-de-michle-6pb.ch
 xn--l-stbli-80a2d.ch
 xn--l-studios-q1a.ch
+xn--l-theorieprfung-9vb.ch
 xn--l42-stfa-5za.ch
 xn--l7-xka.ch
 xn--l73-zrich-u9a.ch
@@ -40008,7 +40009,6 @@ xn--naguchuer-02a.ch
 xn--naguwrchstatt-ffb.ch
 xn--nahrungs-ergnzung-1qb.ch
 xn--nahrungsergnzung-5nb.ch
-xn--nahrungsergnzung-schweiz-0bc.ch
 xn--nahrungsergnzung24-vtb.ch
 xn--nahrungsergnzungabo-qwb.ch
 xn--nahrungsergnzungen-vtb.ch
@@ -42335,6 +42335,7 @@ xn--parfmgroup-deb.ch
 xn--parfmmuseum-whb.ch
 xn--parfmprobe-deb.ch
 xn--parfmproben-whb.ch
+xn--parfmratgeber24-2vb.ch
 xn--parfms-6ya.ch
 xn--parfmsale-t9a.ch
 xn--parfmshop-t9a.ch
@@ -54003,6 +54004,7 @@ xn--stdele-cua.ch
 xn--stdeli-4ya.ch
 xn--stdeli-cua.ch
 xn--stdelihof-w2a.ch
+xn--stdelin-6wa.ch
 xn--stdelipark-r5a.ch
 xn--stderfahrschule-1kb.ch
 xn--stdi-1ra.ch
@@ -61426,7 +61428,6 @@ xn--wortwrtlich-vfb.ch
 xn--wortwrts-4za.ch
 xn--wottschlmpe-s8a.ch
 xn--wow-zrich-u9a.ch
-xn--wowaszrich-feb.ch
 xn--wowmuseumzrich-psb.ch
 xn--wowzrich-95a.ch
 xn--wp-agentur-zrich-uzb.ch
@@ -62843,6 +62844,7 @@ xn--zgelservicezrich-jzbl.ch
 xn--zgelshop-65a.ch
 xn--zgelstart-q9a.ch
 xn--zgeltransport-wob.ch
+xn--zgeltrio-65a.ch
 xn--zgelunternehmen-bern-pec.ch
 xn--zgelunternehmen-info-pec.ch
 xn--zgelunternehmen-luzern-slc.ch

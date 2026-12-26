@@ -85,12 +85,14 @@ ml-works.ch
 ml1.ch
 ml105.ch
 ml16.ch
+ml3.ch
 ml4.ch
 ml4ed.ch
 ml4t.ch
 ml6.ch
 ml717.ch
 ml9.ch
+mla-renovation.ch
 mla.ch
 mlab.ch
 mlabo.ch
@@ -131,6 +133,7 @@ mlaradio.ch
 mlarcher.ch
 mlarchitects.ch
 mlarchitektur.ch
+mlarenovation.ch
 mlart.ch
 mlaserdesigns.ch
 mlasermark.ch

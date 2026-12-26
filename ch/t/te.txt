@@ -1028,6 +1028,7 @@ teamaxxeva.ch
 teamazing.ch
 teamb.ch
 teambaba.ch
+teambaccino.ch
 teambachi.ch
 teambackers.ch
 teambaden.ch
@@ -4321,7 +4322,6 @@ technomad.ch
 technomag-shop.ch
 technomag.ch
 technomagshop.ch
-technomaks.ch
 technomancer.ch
 technomancy.ch
 technomania.ch
@@ -8160,6 +8160,7 @@ telepiu.ch
 telepixel.ch
 telepizza-ebikon.ch
 telepizza.ch
+telepizzakebab.ch
 teleplus.ch
 telepneumo.ch
 telepo.ch
@@ -8189,6 +8190,7 @@ telepskitreuhand.ch
 telepsy.ch
 telepsych.ch
 telepsychiatrie.ch
+teleq.ch
 teleqare.ch
 telequatre.ch
 telequatter.ch
@@ -8626,6 +8628,7 @@ tellarius.ch
 tellart.ch
 tellastory.ch
 tellastorygames.ch
+tellavell.ch
 tellavita.ch
 tellawyers.ch
 tellbank.ch
@@ -14292,6 +14295,7 @@ terres-rouges.ch
 terres-saintes.ch
 terres-sauvages.ch
 terres-vaudoises.ch
+terres.ch
 terresa.ch
 terresacree.ch
 terresaint.ch
@@ -16279,6 +16283,7 @@ testing-development.ch
 testing-for-real-now.ch
 testing-knowhow.ch
 testing-mail.ch
+testing-md.ch
 testing-nh.ch
 testing-niklashasler.ch
 testing.ch
@@ -17051,6 +17056,8 @@ teuer-nutzlos-ungerecht.ch
 teuer.ch
 teuere-verbote-nein.ch
 teuerung.ch
+teuerungsprofil.ch
+teuerungsradar.ch
 teuerungswelle.ch
 teufbach-alpakas-muotathal.ch
 teufel-audio.ch

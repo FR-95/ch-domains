@@ -1128,6 +1128,7 @@ flaschenregal.ch
 flaschenshop.ch
 flaschentasche.ch
 flaschentauschsystem.ch
+flaschentaxi.ch
 flaschenundverschluesse.ch
 flaschenverpackung.ch
 flaschenverpackungen.ch
@@ -1922,7 +1923,6 @@ flavore.ch
 flavored.ch
 flavorfactory.ch
 flavorflav.ch
-flavorflow.ch
 flavorinnovation.ch
 flavorinnovations.ch
 flavorist.ch
@@ -3881,7 +3881,6 @@ flexpertise.ch
 flexpet.ch
 flexphone.ch
 flexphysio.ch
-flexplan.ch
 flexpme.ch
 flexpo.ch
 flexpod.ch
@@ -8912,7 +8911,6 @@ flowtool.ch
 flowtools.ch
 flowtou.ch
 flowtr.ch
-flowtrade.ch
 flowtraders.ch
 flowtrail.ch
 flowtrails.ch
@@ -10551,6 +10549,7 @@ fluri-gewindeschleifen.ch
 fluri-gisler.ch
 fluri-immo.ch
 fluri-interiors.ch
+fluri-it.ch
 fluri-mandate.ch
 fluri-realestate.ch
 fluri-rihs-weine.ch
@@ -10597,7 +10596,6 @@ flurinacare.ch
 flurinadavidunterwegs.ch
 flurinaduenki.ch
 flurinaflurina.ch
-flurinafrei.ch
 flurinagarcia.ch
 flurinagoerre.ch
 flurinagutmann.ch

@@ -2045,7 +2045,6 @@ abcschool.ch
 abcschuetze.ch
 abcschutz.ch
 abcsearch.ch
-abcservices.ch
 abcservicesfinanzag.ch
 abcsmash.ch
 abcsoft.ch
@@ -3309,6 +3308,7 @@ abgabenrecht-rechtsanwalt.ch
 abgabenterror.ch
 abgabepartner.ch
 abgaberecht.ch
+abgabereif.ch
 abgabereinigung-in-bern.ch
 abgabereinigung-in-biel.ch
 abgabereinigung-in-burgdorf.ch
@@ -5881,8 +5881,6 @@ abseiz.ch
 absen.ch
 absence.ch
 absences.ch
-absencescan.ch
-absencescanner.ch
 absender.ch
 absenkkeil.ch
 absenkkeile.ch

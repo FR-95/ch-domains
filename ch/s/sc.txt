@@ -395,7 +395,6 @@ scafalle.ch
 scafast.ch
 scafast1.ch
 scaff-tech.ch
-scaff.ch
 scaffa.ch
 scaffadafoto.ch
 scaffaltecnica-sa.ch
@@ -1694,6 +1693,7 @@ scattina.ch
 scatto.ch
 scattolin.ch
 scattolini.ch
+scattoro.ch
 scattr.ch
 scattrack.ch
 scatula.ch
@@ -3303,7 +3303,6 @@ schaer-holzag.ch
 schaer-holzagentur.ch
 schaer-huttwil.ch
 schaer-immobilien.ch
-schaer-inf.ch
 schaer-informatik-mailservice.ch
 schaer-informatik.ch
 schaer-ing.ch
@@ -5939,6 +5938,7 @@ scheidegger-computer.ch
 scheidegger-dienstleistungen.ch
 scheidegger-eng.ch
 scheidegger-engineering.ch
+scheidegger-events.ch
 scheidegger-family.ch
 scheidegger-garage.ch
 scheidegger-gerueste.ch
@@ -6596,7 +6596,6 @@ schenk-dir-was.ch
 schenk-dir-zeit.ch
 schenk-ein-herz.ch
 schenk-eine-nacht.ch
-schenk-executivesearch.ch
 schenk-fahrschule.ch
 schenk-family-wine.ch
 schenk-family.ch
@@ -6608,7 +6607,6 @@ schenk-genuss.ch
 schenk-gesundheit.ch
 schenk-grindelwald.ch
 schenk-group.ch
-schenk-headhunting.ch
 schenk-heimberg.ch
 schenk-huegin.ch
 schenk-immo.ch
@@ -6687,7 +6685,6 @@ schenkegenuss.ch
 schenkegeschenke.ch
 schenkeinherz.ch
 schenkeinmal.ch
-schenkel-bau.ch
 schenkel-geomatik.ch
 schenkel-metallbau.ch
 schenkel-stall.ch
@@ -6813,7 +6810,6 @@ schenks-manufaktur.ch
 schenks-shop.ch
 schenks.ch
 schenksa.ch
-schenksearch.ch
 schenkservice.ch
 schenkshop.ch
 schenkstatt.ch
@@ -9166,8 +9162,6 @@ schiraldi.ch
 schirato-chalet.ch
 schirato-design.ch
 schirato-gstaad.ch
-schirato-horn.ch
-schirato-moutton.ch
 schirato-sheep.ch
 schirato.ch
 schiratointeriors.ch
@@ -11796,7 +11790,6 @@ schlosschorgreifensee.ch
 schlosschuchi.ch
 schlosscinema.ch
 schlossclassicserlach.ch
-schlosscup.ch
 schlossdavos.ch
 schlossdielen.ch
 schlossdran.ch
@@ -18679,6 +18672,7 @@ schoeneck-remetschwil.ch
 schoeneck.ch
 schoeneck20.ch
 schoenecker.ch
+schoeneckli.ch
 schoenedinge.ch
 schoenedingegmbh.ch
 schoenedingeshop.ch
@@ -24483,7 +24477,6 @@ schuldenbudget-nein.ch
 schuldencheck.ch
 schuldenchecker.ch
 schuldenexit.ch
-schuldenfalle.ch
 schuldenfragen.ch
 schuldenfrei.ch
 schuldenhilfe-schweiz.ch
@@ -32967,7 +32960,6 @@ schweizerwanderwege.ch
 schweizerwappen.ch
 schweizerwasser.ch
 schweizerwasserbett.ch
-schweizerwasserindose.ch
 schweizerwasserkraft.ch
 schweizerweb.ch
 schweizerwebagentur.ch
@@ -36595,6 +36587,7 @@ scoped.ch
 scopedev.ch
 scopedevelopment.ch
 scopedossier.ch
+scopefly.ch
 scopego.ch
 scopeimmo.ch
 scopeingest.ch

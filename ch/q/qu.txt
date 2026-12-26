@@ -466,6 +466,7 @@ quai27.ch
 quai29.ch
 quai37.ch
 quai4.ch
+quai44.ch
 quai4sa.ch
 quai5.ch
 quai61.ch
@@ -3616,6 +3617,7 @@ quellensanierung.ch
 quellenspezialist.ch
 quellensteuer-berater.ch
 quellensteuer-berechnen.ch
+quellensteuer-check.ch
 quellensteuer-experte.ch
 quellensteuer-hilfe.ch
 quellensteuer-optimierung.ch
@@ -4824,7 +4826,6 @@ quidproweb.ch
 quidra-foundation.ch
 quidra.ch
 quids.ch
-quidslots.ch
 quidux.ch
 quidz.ch
 quielle.ch

@@ -2981,6 +2981,7 @@ bachtelsurfer.ch
 bachteltech.ch
 bachteltrail.ch
 bachtelwald.ch
+bachtelweb.ch
 bachtelwettkampf.ch
 bachtelznueni.ch
 bachtler.ch
@@ -7170,7 +7171,6 @@ baernsicht.ch
 baernsport.ch
 baernsson.ch
 baernstein.ch
-baerntoday.ch
 baerntreit.ch
 baero-leuchten.ch
 baero-lichttechnik.ch
@@ -13722,8 +13722,10 @@ bananbun.ch
 bananciaga.ch
 banandthai.ch
 banane.ch
+bananeabricot.ch
 bananebrot.ch
 bananechips.ch
+bananeetabricot.ch
 bananen-kiste.ch
 bananen-kisten.ch
 bananen-salat.ch
@@ -14303,6 +14305,7 @@ bandspot.ch
 bandstadt.ch
 bandstahl.ch
 bandstiftung.ch
+bandstil.ch
 bandstrom.ch
 bandti.ch
 bandtreff.ch
@@ -18593,6 +18596,7 @@ baristaprofi.ch
 baristar.ch
 baristaroastery.ch
 baristaroesterei.ch
+baristas.ch
 baristaschule.ch
 baristasdelamontagne.ch
 baristashop.ch
@@ -24825,7 +24829,6 @@ batterystreet.ch
 batterytested.ch
 batterytogrid.ch
 batteryupgrade.ch
-batteryxgrid.ch
 batteur-conseil.ch
 battex.ch
 battexor.ch
@@ -27255,6 +27258,7 @@ baugli.ch
 baugpt.ch
 baugrad.ch
 baugrand-perruques.ch
+baugraph.ch
 baugrid.ch
 baugroup.ch
 baugrube.ch

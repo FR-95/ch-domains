@@ -69,7 +69,6 @@ on-grid-systems.ch
 on-grid.ch
 on-group.ch
 on-handy.ch
-on-health.ch
 on-hemp.ch
 on-hits.ch
 on-hollywood.ch
@@ -373,6 +372,7 @@ onaswiss.ch
 onaswitzerland.ch
 onatah.ch
 onateac.ch
+onatoujoursfaitcommeca.ch
 onatraining.ch
 onatravels.ch
 onatree.ch
@@ -2816,7 +2816,6 @@ onguard.ch
 onh.ch
 onhair.ch
 onhandy.ch
-onhealth.ch
 onhedge.ch
 onhemp.ch
 onhire.ch
@@ -4113,6 +4112,7 @@ online-school.ch
 online-schop.ch
 online-schreiner.ch
 online-schubiger.ch
+online-schule-papugajtschik.ch
 online-schule-schweiz.ch
 online-schule.ch
 online-schulen.ch
@@ -6680,6 +6680,7 @@ onorize.ch
 onorno.ch
 onos.ch
 onou.ch
+onoubliepas.ch
 onourwey.ch
 onouv.ch
 onouve.ch

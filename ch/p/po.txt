@@ -2523,7 +2523,6 @@ pokercruise.ch
 pokercup.ch
 pokerdavos.ch
 pokerdealer.ch
-pokerdealers.ch
 pokerdinner.ch
 pokerdreams.ch
 pokereaves.ch
@@ -4889,7 +4888,6 @@ polizeiticker-zug.ch
 polizeiticker.ch
 polizeitickerschweiz.ch
 polizeitickeruri.ch
-polizeitipps.ch
 polizeiuniform.ch
 polizeiur.ch
 polizeiuri.ch
@@ -4897,7 +4895,6 @@ polizeivalais.ch
 polizeivd.ch
 polizeiverband.ch
 polizeiverbandgraubuenden.ch
-polizeiverhalten.ch
 polizeiverlag.ch
 polizeivs.ch
 polizeiwaadt.ch
@@ -6399,6 +6396,7 @@ polystar.ch
 polyston.ch
 polystone-pools.ch
 polystudio.ch
+polystudy.ch
 polystyl.ch
 polysun.ch
 polysupport-ag.ch
@@ -6471,6 +6469,7 @@ polytrona.ch
 polytronic.ch
 polytrop.ch
 polytropag.ch
+polytropo.ch
 polytropos.ch
 polyturk.ch
 polytype-converting.ch
@@ -9752,6 +9751,8 @@ porshe.ch
 porsius.ch
 porst.ch
 porsuk.ch
+port-433.ch
+port-443.ch
 port-a-cool.ch
 port-avenches.ch
 port-bellerive.ch
@@ -10532,7 +10533,6 @@ portfolio-entrepreneur.ch
 portfolio-est.ch
 portfolio-expert.ch
 portfolio-formation.ch
-portfolio-hugofairon.ch
 portfolio-immo.ch
 portfolio-info.ch
 portfolio-inp.ch
@@ -12178,6 +12178,7 @@ posten.ch
 postenboerse.ch
 postendienst.ch
 postenebralux.ch
+postenfink.ch
 postenfrei.ch
 postenlauf-stil.ch
 postenverkauf.ch
@@ -13357,7 +13358,6 @@ pougnier-chocolaterie.ch
 pougnier-geneve.ch
 pougnier-patisserie.ch
 pougnier.ch
-pougniermartin.ch
 pouic-lab.ch
 pouic.ch
 pouilles.ch

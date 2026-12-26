@@ -2378,7 +2378,6 @@ geekcavern.ch
 geekcode.ch
 geekdesign.ch
 geekdom.ch
-geeked.ch
 geekend.ch
 geekerama.ch
 geekey.ch
@@ -4698,6 +4697,8 @@ gelb-blau46.ch
 gelb-rot-blau.ch
 gelb-schwarz-sh.ch
 gelb.ch
+gelba.ch
+gelbach.ch
 gelbart.ch
 gelbarts.ch
 gelbatterien.ch
@@ -6327,6 +6328,7 @@ gemeinsam-lesen.ch
 gemeinsam-nachhaltig.ch
 gemeinsam-ordnen.ch
 gemeinsam-pferdestark.ch
+gemeinsam-pflegen.ch
 gemeinsam-profitieren.ch
 gemeinsam-rauchfrei.ch
 gemeinsam-retten-wir-leben.ch
@@ -6382,13 +6384,16 @@ gemeinsamearchitektur.ch
 gemeinsameinsam.ch
 gemeinsamengagiert.ch
 gemeinsamentscheiden.ch
+gemeinsamepflege.ch
 gemeinsamerfolgreich.ch
 gemeinsamerinnern.ch
 gemeinsamerwachen.ch
+gemeinsames-pflegen.ch
 gemeinsames-pruefen.ch
 gemeinsames-sorgerecht.ch
 gemeinsames-wirken.ch
 gemeinsamesentfelden.ch
+gemeinsamespflegen.ch
 gemeinsamesrezeptbuch.ch
 gemeinsamessorgerecht.ch
 gemeinsamfit.ch
@@ -6432,6 +6437,7 @@ gemeinsammehrchancengegenkrebs.ch
 gemeinsamnachhaltig.ch
 gemeinsamneuezeitenleben.ch
 gemeinsamobil.ch
+gemeinsampflegen.ch
 gemeinsamplus.ch
 gemeinsampraxis.ch
 gemeinsamraus.ch
@@ -6675,7 +6681,6 @@ gemini1e.ch
 gemini24.ch
 geminiapotheke.ch
 geminic.ch
-geminicoaching.ch
 geminiconcept.ch
 geminifiduciaria.ch
 geminii.ch
@@ -9140,7 +9145,6 @@ genevaprivatedetectives.ch
 genevaprivateskitransfer.ch
 genevapro.ch
 genevaprod.ch
-genevaproject.ch
 genevaproperty.ch
 genevaprotection.ch
 genevapsy.ch
@@ -9589,6 +9593,7 @@ geneve-shiatsu.ch
 geneve-shinagawa.ch
 geneve-shotokan.ch
 geneve-skitransfer.ch
+geneve-snb.ch
 geneve-soin-beaute.ch
 geneve-solidaire.ch
 geneve-sophrologie.ch
@@ -10885,6 +10890,7 @@ gent.ch
 gent8x.ch
 genta-care.ch
 genta-cloud.ch
+genta-drive.ch
 genta-laurent.ch
 genta.ch
 gentacloud.ch
@@ -17369,6 +17375,7 @@ gesetzes-luecke.ch
 gesetzeskommentar.ch
 gesetzeskonformitaet.ch
 gesetzesluecke.ch
+gesetzesradar.ch
 gesetzessammlung.ch
 gesetzestext.ch
 gesetzestexte.ch
@@ -18322,6 +18329,7 @@ gestuet-lully.ch
 gestuet-ruetimann.ch
 gestuet-seeruecken.ch
 gestuet-staufberg.ch
+gestuet.ch
 gestuetbommerten.ch
 gestuete.ch
 gestuetsandrose.ch
@@ -20374,6 +20382,7 @@ get-on-board.ch
 get-on.ch
 get-online.ch
 get-onlinemedia.ch
+get-organized.ch
 get-out-escape.ch
 get-out.ch
 get-outdoor.ch
@@ -20622,6 +20631,7 @@ getbiz.ch
 getbizio.ch
 getblend.ch
 getblk.ch
+getbloom.ch
 getbluetens.ch
 getbodyposi.ch
 getbonbon.ch
@@ -20658,7 +20668,6 @@ getcareerly.ch
 getcars.ch
 getcasa.ch
 getcase.ch
-getcash.ch
 getcatchbox.ch
 getcater.ch
 getcere.ch
@@ -21030,7 +21039,6 @@ getleger.ch
 getlenses.ch
 getlev.ch
 getlevira.ch
-getlibra.ch
 getlide.ch
 getlife.ch
 getlifegoing.ch
@@ -22063,6 +22071,7 @@ getzmannholzbau.ch
 getzmannstyles.ch
 getzner.ch
 getzway.ch
+getzwego.ch
 getzwip.ch
 getzyvictos.ch
 geu-duebendorf.ch
@@ -22156,7 +22165,6 @@ gevolue.ch
 gevolution.ch
 gevor.ch
 gevorgyan.ch
-gevos.ch
 gevote.ch
 gevousaide.ch
 gevrey-chambertin.ch
